@@ -1,0 +1,50 @@
+:root{--bg:#f6f4ee;--card:#fffdf8;--ink:#1f2a24;--muted:#6b766f;--line:#e2ddd0;--accent:#3f5b45;--accent2:#8a4b14;
+--core:#7a1f1f;--high:#8a4b14;--medium:#3f5b45;--low:#5b6670;--awareness:#8a8f94}
+@media (prefers-color-scheme:dark){:root{--bg:#141815;--card:#1b201c;--ink:#e6e8e2;--muted:#9aa59d;--line:#2c332e;--accent:#9cc3a3;--accent2:#f0b46a;
+--core:#e48a8a;--high:#f0b46a;--medium:#9cc3a3;--low:#a8b4bd;--awareness:#9aa0a5}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+a{color:var(--accent)}
+.top{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;padding:14px 20px;border-bottom:1px solid var(--line);background:var(--card)}
+.brand{font-weight:800;text-decoration:none;color:var(--ink);letter-spacing:.2px}
+.sub{color:var(--muted);font-size:14px}
+main{max-width:860px;margin:0 auto;padding:22px 20px 40px}
+h1{font-size:30px;line-height:1.2;margin:.2em 0 .3em}
+h2{font-size:19px;margin:1.6em 0 .5em;padding-bottom:4px;border-bottom:1px solid var(--line)}
+.crumbs{font-size:14px;color:var(--muted)}
+.meta{font-size:14px;color:var(--muted)}
+.why{font-size:18px;color:var(--ink);opacity:.9}
+.muted{color:var(--muted);font-weight:400;font-size:14px}
+.pill{display:inline-block;font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;color:#fff;margin-right:6px;vertical-align:1px}
+.p-core{background:var(--core)}.p-high{background:var(--high)}.p-medium{background:var(--medium)}.p-low{background:var(--low)}.p-awareness{background:var(--awareness)}
+@media (prefers-color-scheme:dark){.pill{color:#111}}
+ul,ol{padding-left:1.3em}li{margin:.35em 0}
+.bl li::marker{color:var(--accent2)}
+table.nums{width:100%;border-collapse:collapse;font-size:15.5px;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.nums th,.nums td{padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+.nums th{width:36%;font-weight:600;color:var(--accent)}
+.nums tr:last-child th,.nums tr:last-child td{border-bottom:0}
+.flow li{padding-left:4px}
+.traps li::marker{content:"⚠  "}
+.caf{background:var(--card);border:1px dashed var(--accent2);border-radius:10px;padding:2px 16px 8px;margin-top:1.6em}
+.caf h2{border:0}.flag{font-size:12px;font-weight:600;color:var(--accent2);margin-left:6px}
+.listen audio{width:100%}
+.cards li{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 12px;list-style-position:inside}
+.blank{font:inherit;font-weight:700;border:0;border-bottom:2px solid var(--accent2);background:transparent;color:transparent;
+cursor:pointer;padding:0 4px;border-radius:3px;background:repeating-linear-gradient(45deg,var(--line),var(--line) 4px,transparent 4px,transparent 8px)}
+.blank.on{color:var(--accent2);background:transparent}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:9px 16px;border-radius:8px;font-weight:700}
+@media (prefers-color-scheme:dark){.btn{color:#111}}
+.cpglist{padding:0;list-style:none;counter-reset:n}
+.cpglist li{counter-increment:n}
+.cpglist a{display:block;padding:12px 14px;background:var(--card);border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--ink)}
+.cpglist a:hover{border-color:var(--accent)}
+.cpglist a::before{content:counter(n) ". ";color:var(--muted)}
+.pn{display:flex;justify-content:space-between;gap:10px;margin-top:2em;font-size:15px}.pn .next{margin-left:auto;text-align:right}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:18px 0}
+.how div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.how b{display:block;color:var(--accent)}.how span{font-size:15px;color:var(--muted)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:18px 0}
+.tile{display:flex;flex-direction:column;gap:4px;padding:16px;background:var(--card);border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--ink)}
+.tile b{font-size:19px}.tile:hover{border-color:var(--accent)}.tile.soon{opacity:.6;border-style:dashed}
+footer{max-width:860px;margin:0 auto;padding:0 20px 40px;font-size:13px;color:var(--muted)}
