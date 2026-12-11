@@ -163,19 +163,16 @@ def build(base_url):
 <p class="muted">Suggested order: listen to the episode, read the bottom line and key numbers, then let Anki do the rest.</p>
 <ol class="cpglist">{''.join(items)}</ol>"""
         (out / "index.html").write_text(page(cl["title"], cbody, 1))
-        clusters.append((cl, ordered, n_notes))
+        clusters.append((cl, ordered, n_cards))
     # home
     tiles = "".join(
-        f'<a class="tile" href="{cl["slug"]}/index.html"><b>{cl["title"]}</b><span>{len(o)} CPGs · {n} Anki notes</span>'
-        f'<span class="muted">{cl["blurb"]}</span></a>' for cl, o, n in clusters)
+        f'<a class="tile" href="{cl["slug"]}/index.html"><b>{cl["title"]}</b>'
+        f'<span class="muted">{len(o)} CPGs · {n} cards · 🎧 {sum(1 for e in episodes if e[0] is cl)} episodes</span></a>'
+        for cl, o, n in clusters)
     home = f"""<h1>JTS CPG Study Hub</h1>
-<p class="why">Each Joint Trauma System guideline in three passes: a short podcast episode, a one-page summary of what changes
-your management, and a lean Anki deck for the numbers you'll otherwise forget.</p>
-<div class="how"><div><b>1 · Listen</b><span>One episode per CPG. Subscribe to the feed or play it on the page.</span></div>
-<div><b>2 · Skim</b><span>Bottom line, key numbers, decision flow, traps.</span></div>
-<div><b>3 · Recall</b><span>Import the deck into Anki. About 10 new cards a day clears a topic in about two weeks.</span></div></div>
-<div class="tiles">{tiles}<div class="tile soon"><b>More topics coming</b><span class="muted">Airway, burns, TBI, CBRN, PFC…</span></div></div>
-<p class="muted">Podcast feed: <a href="feed.xml">feed.xml</a> (paste it into any podcast app that lets you add a show by URL).</p>"""
+<p class="why">Podcast, summary and Anki cards for each guideline.</p>
+<div class="tiles">{tiles}<div class="tile soon"><b>Coming next</b><span class="muted">Airway · Burns · TBI · CBRN · PFC</span></div></div>
+<p class="muted">🎧 <a href="feed.xml">Podcast feed</a></p>"""
     (SITE / "index.html").write_text(page("Home", home, 0))
     # rss
     base = base_url.rstrip("/") + "/" if base_url else ""
