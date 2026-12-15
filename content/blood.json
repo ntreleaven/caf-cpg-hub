@@ -237,6 +237,108 @@
       ]
      ]
     }
+   ],
+   "quiz": [
+    {
+     "q": "First resuscitation fluid for hemorrhagic shock?",
+     "a": "Low-titer O whole blood",
+     "d": [
+      "Normal saline 1 L",
+      "Lactated Ringer's 1 L",
+      "Hetastarch 500 mL"
+     ],
+     "x": "Blood first; avoid crystalloid."
+    },
+    {
+     "q": "TXA dose in DCR?",
+     "a": "2 g IV/IO single bolus",
+     "d": [
+      "1 g over 10 min, then 1 g over 8 h",
+      "15 mg/kg bolus",
+      "1 g IM"
+     ],
+     "x": "The 2023 update replaced 1 g + 1 g."
+    },
+    {
+     "q": "Latest time after injury to start TXA?",
+     "a": "3 h",
+     "d": [
+      "1 h",
+      "6 h",
+      "8 h"
+     ],
+     "x": "After 3 h TXA increases mortality."
+    },
+    {
+     "q": "Calcium dosing during DCR?",
+     "a": "1 g after the 1st unit, then 1 g every 4 units",
+     "d": [
+      "1 g after every unit",
+      "1 g only if iCa &lt; 0.9",
+      "2 g after every 10 units"
+     ],
+     "x": "Treat iCa &lt; 1.2 mmol/L where measurable."
+    },
+    {
+     "q": "Target SBP in hemorrhagic shock with a TBI?",
+     "a": "&gt; 110 mmHg",
+     "d": [
+      "80–90 mmHg",
+      "90 mmHg",
+      "100 mmHg"
+     ],
+     "x": "Without TBI: ~100 mmHg."
+    },
+    {
+     "q": "SBP &lt; 100, HR &gt; 100, Hct &lt; 32%, pH &lt; 7.25. How many predict ~70% massive transfusion risk?",
+     "a": "Any 3",
+     "d": [
+      "Any 1",
+      "Any 2",
+      "Only all 4"
+     ],
+     "x": "All 4 = ~85%."
+    },
+    {
+     "q": "Adult massive transfusion is defined as:",
+     "a": "≥ 10 units in 24 h",
+     "d": [
+      "≥ 4 units in 1 h",
+      "≥ 6 units in 6 h",
+      "≥ 20 units in 24 h"
+     ],
+     "x": "Pediatric: ≥ 40 mL/kg in 24 h."
+    },
+    {
+     "q": "Which crystalloid should not run with blood products?",
+     "a": "Lactated Ringer's",
+     "d": [
+      "Normal saline",
+      "Plasma-Lyte A",
+      "None; all are compatible"
+     ],
+     "x": "Its calcium can clot citrated blood."
+    },
+    {
+     "q": "Which is acceptable in hemorrhagic shock?",
+     "a": "Calcium chloride",
+     "d": [
+      "Norepinephrine",
+      "Hetastarch",
+      "rFVIIa"
+     ],
+     "x": "Vasopressors, hetastarch and rFVIIa are on the do-not-use list."
+    },
+    {
+     "q": "Pediatric DCR: size of one product 'unit'?",
+     "a": "10–15 mL/kg",
+     "d": [
+      "5 mL/kg",
+      "20–30 mL/kg",
+      "One adult unit"
+     ],
+     "x": "Blood volume 60–80 mL/kg."
+    }
    ]
   },
   {
@@ -407,6 +509,78 @@
       ]
      ]
     }
+   ],
+   "quiz": [
+    {
+     "q": "Which casualty gets prehospital blood even with normal vitals?",
+     "a": "Above-knee amputation",
+     "d": [
+      "Below-knee amputation",
+      "Isolated femur fracture",
+      "Penetrating limb wound with tourniquet"
+     ],
+     "x": "AK or multiple amputation is a stand-alone trigger."
+    },
+    {
+     "q": "Arrest from exsanguination, signs of life at pickup. First priority?",
+     "a": "Transfuse blood",
+     "d": [
+      "Start chest compressions",
+      "Give epinephrine 1 mg",
+      "Needle decompression only"
+     ],
+     "x": "Transfusion takes priority over compressions."
+    },
+    {
+     "q": "ABC score threshold that predicts massive transfusion?",
+     "a": "≥ 2",
+     "d": [
+      "≥ 1",
+      "≥ 3",
+      "4"
+     ],
+     "x": "Penetrating, FAST+, SBP &lt; 90, HR ≥ 120."
+    },
+    {
+     "q": "A prehospital unit must finish within how long of spiking?",
+     "a": "4 h",
+     "d": [
+      "1 h",
+      "8 h",
+      "24 h"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Maximum blood warmer output temperature?",
+     "a": "42 °C",
+     "d": [
+      "37 °C",
+      "40 °C",
+      "45 °C"
+     ],
+     "x": "Pressure infusers: 300 mmHg."
+    },
+    {
+     "q": "Transfusion anaphylaxis: epinephrine dose?",
+     "a": "0.3 mg IM (0.3 mL of 1:1000)",
+     "d": [
+      "1 mg IV push",
+      "0.03 mg IM",
+      "0.5 mg IV"
+     ],
+     "x": "Stop the transfusion; add diphenhydramine 25 mg."
+    },
+    {
+     "q": "Female &lt; 50, blood type unknown. Preferred product if available?",
+     "a": "O-negative",
+     "d": [
+      "O-positive with RhIg",
+      "Group-specific by dog tag",
+      "Plasma only"
+     ],
+     "x": "RhIg can't cover a whole unit of O+."
+    }
    ]
   },
   {
@@ -573,6 +747,68 @@
       ]
      ]
     }
+   ],
+   "quiz": [
+    {
+     "q": "PFC minimum standard for whole blood?",
+     "a": "Unscreened donors typed with Eldon cards",
+     "d": [
+      "LTOWB for all",
+      "Prescreened group-specific donors",
+      "No blood; crystalloid only"
+     ],
+     "x": "Best = LTOWB; better = prescreened group-specific."
+    },
+    {
+     "q": "PFC: convert a tourniquet to a pressure dressing within:",
+     "a": "2 h",
+     "d": [
+      "30 min",
+      "6 h",
+      "12 h"
+     ],
+     "x": "Leave it on if &gt; 6 h without labs and monitoring."
+    },
+    {
+     "q": "Maximum REBOA zone I occlusion time?",
+     "a": "30 min",
+     "d": [
+      "10 min",
+      "2 h",
+      "6 h"
+     ],
+     "x": "Zone III likely up to 2–3 h."
+    },
+    {
+     "q": "PFC SBP target when no blood is available?",
+     "a": "80–90 mmHg",
+     "d": [
+      "60–70 mmHg",
+      "100 mmHg",
+      "&gt; 110 mmHg"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Before calling a PFC non-responder, you must:",
+     "a": "Decompress both chests and assess for tamponade",
+     "d": [
+      "Give a 2 L crystalloid bolus",
+      "Start a vasopressor",
+      "Repeat TXA"
+     ],
+     "x": "Also recheck hemorrhage control and missed bleeding."
+    },
+    {
+     "q": "PFC urine output target?",
+     "a": "&gt; 30 mL/h",
+     "d": [
+      "&gt; 10 mL/h",
+      "&gt; 100 mL/h",
+      "&gt; 2 mL/kg/h"
+     ],
+     "x": "Or &gt; 0.5 mL/kg/h."
+    }
    ]
   },
   {
@@ -724,6 +960,68 @@
       ]
      ]
     }
+   ],
+   "quiz": [
+    {
+     "q": "Fresh whole blood kept at room temperature must be used within:",
+     "a": "24 h",
+     "d": [
+      "4 h",
+      "8 h",
+      "72 h"
+     ],
+     "x": "Or refrigerate within 8 h."
+    },
+    {
+     "q": "Walking blood bank: first-choice donors?",
+     "a": "Prescreened low-titer O",
+     "d": [
+      "Prescreened group-specific",
+      "Unscreened group O",
+      "Anyone with a matching dog tag"
+     ],
+     "x": ""
+    },
+    {
+     "q": "No typing supplies during a MASCAL. What whole blood do you give?",
+     "a": "Group O to anyone",
+     "d": [
+      "Group-specific by dog tag",
+      "None; wait for typing",
+      "Group AB"
+     ],
+     "x": "Major ABO mismatch is the bigger risk."
+    },
+    {
+     "q": "How often is the blood type on dog tags wrong?",
+     "a": "About 4%",
+     "d": [
+      "Never",
+      "About 0.1%",
+      "About 25%"
+     ],
+     "x": "Always type the donor."
+    },
+    {
+     "q": "Infectious disease follow-up for recipients of untested FWB?",
+     "a": "3, 6 and 12 months",
+     "d": [
+      "None needed",
+      "Once at 6 months",
+      "Weekly for 1 month"
+     ],
+     "x": ""
+    },
+    {
+     "q": "'Low titer' O means anti-A and anti-B below:",
+     "a": "1:256",
+     "d": [
+      "1:16",
+      "1:64",
+      "1:1024"
+     ],
+     "x": ""
+    }
    ]
   },
   {
@@ -848,6 +1146,48 @@
       ]
      ]
     }
+   ],
+   "quiz": [
+    {
+     "q": "Dried plasma is reconstituted with:",
+     "a": "Sterile water only",
+     "d": [
+      "Normal saline",
+      "Lactated Ringer's",
+      "Any crystalloid"
+     ],
+     "x": "For FLYP, spike the water bottle first."
+    },
+    {
+     "q": "Reconstituted dried plasma must be given within:",
+     "a": "8 h",
+     "d": [
+      "1 h",
+      "4 h",
+      "24 h"
+     ],
+     "x": ""
+    },
+    {
+     "q": "How is dried plasma infused?",
+     "a": "By gravity through a vented, filtered set",
+     "d": [
+      "Pressure bag at 300 mmHg",
+      "Syringe push",
+      "Rapid infuser"
+     ],
+     "x": "It comes in a glass bottle."
+    },
+    {
+     "q": "Which is a contraindication to dried plasma?",
+     "a": "IgA deficiency",
+     "d": [
+      "Blood group AB",
+      "TBI",
+      "Age &lt; 18"
+     ],
+     "x": "Also prior severe reaction, severe protein S deficiency."
+    }
    ]
   },
   {
@@ -947,6 +1287,28 @@
       ]
      ]
     }
+   ],
+   "quiz": [
+    {
+     "q": "The Type A whole blood rule is:",
+     "a": "A4A, O4E",
+     "d": [
+      "A4E, O4O",
+      "A and AB only",
+      "Anyone after crossmatch"
+     ],
+     "x": "Type A for type A only; low-titer O for everyone else."
+    },
+    {
+     "q": "Forward and reverse typing disagree. What do you give?",
+     "a": "LTOWB",
+     "d": [
+      "Type A whole blood",
+      "Group-specific by forward type",
+      "Withhold blood"
+     ],
+     "x": "E.g. an A2 subgroup."
+    }
    ]
   },
   {
@@ -1028,6 +1390,18 @@
       ]
      ]
     }
+   ],
+   "quiz": [
+    {
+     "q": "What must happen before thawed frozen RBCs are transfused?",
+     "a": "The glycerol is removed",
+     "d": [
+      "Warm to 42 °C",
+      "Add calcium",
+      "Nothing; transfuse directly"
+     ],
+     "x": "Transfusing with glycerol is lethal."
+    }
    ]
   },
   {
@@ -1106,6 +1480,18 @@
        "Hyperkalemia, which can cause cardiac arrest."
       ]
      ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Airdropped blood must be kept at:",
+     "a": "1–10 °C",
+     "d": [
+      "−18 °C or colder",
+      "20–24 °C",
+      "37 °C"
+     ],
+     "x": "Hemolyzed units risk hyperkalemia."
     }
    ]
   }

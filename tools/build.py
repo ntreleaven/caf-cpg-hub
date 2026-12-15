@@ -53,20 +53,23 @@ def cloze_preview(text):
     return re.sub(r"\{\{c(\d+)::(.+?)\}\}", rep, text)
 
 
+ASSET_V = hashlib.md5((SITE / "style.css").read_bytes() + (SITE / "app.js").read_bytes()).hexdigest()[:8]
+
+
 def page(title, body, depth, extra_head=""):
     up = "../" * depth
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{html.escape(title)} · CPG Study Hub</title>
-<link rel="stylesheet" href="{up}style.css">{extra_head}
+<link rel="stylesheet" href="{up}style.css?v={ASSET_V}">{extra_head}
 </head><body>
 <header class="top"><a class="brand" href="{up}index.html">CPG Study Hub</a>
 <span class="sub">JTS Clinical Practice Guidelines · listen · read · recall</span></header>
 <main>{body}</main>
 <footer>Unofficial study aid built from publicly posted <a href="https://jts.health.mil/index.cfm/CPGs/cpgs">Joint Trauma System CPGs</a>.
 Summaries, cards and audio are AI-assisted and may contain errors. Always check the current CPG before acting on it.</footer>
-<script src="{up}app.js"></script>
+<script src="{up}app.js?v={ASSET_V}"></script>
 </body></html>"""
 
 
@@ -79,6 +82,17 @@ def cases_html(cases, heading_tag="h3", link=None):
     return "".join(out)
 
 
+def quiz_html(items, seed):
+    out = []
+    for n, m in enumerate(items):
+        opts = [(m["a"], 1)] + [(o, 0) for o in m["d"]]
+        opts.sort(key=lambda o: hashlib.md5(f"{seed}{n}{o[0]}".encode()).hexdigest())
+        btns = "".join(f'<button class="opt" data-ok="{ok}">{t}</button>' for t, ok in opts)
+        x = f'<p class="why-ans">{m["x"]}</p>' if m.get("x") else ""
+        out.append(f'<li class="mcq"><p class="q">{m["q"]}</p><div class="opts">{btns}</div>{x}</li>')
+    return "".join(out)
+
+
 def cpg_page(cl, c, idx, total, audio_rel):
     pr, pr_hint = PRIORITY[c["priority"]]
     li = lambda xs: "".join(f"<li>{x}</li>" for x in xs)
@@ -87,7 +101,6 @@ def cpg_page(cl, c, idx, total, audio_rel):
              else '<p class="muted">Episode not generated yet. The script is ready (link below).</p>')
     caf = (f'<section class="caf"><h2>🍁 Canadian context <span class="flag">not from the CPG, verify locally</span></h2>'
            f'<ul>{li(c["caf_notes"])}</ul></section>') if c.get("caf_notes") else ""
-    cards = "".join(f'<li>{cloze_preview(k["t"])}</li>' for k in c["cards"])
     script_name = next((p.name for p in sorted((SCRIPTS / cl["slug"]).glob(f"{idx:02d}-*.md"))), None)
     script_link = (f'<a href="../scripts/{cl["slug"]}/{script_name}">Podcast script (Markdown)</a> · '
                    if script_name else "")
@@ -106,8 +119,9 @@ CPG {c['id'] if c['id'].startswith('ID') else ''} · {c['date']} · {c['pages']}
 <section><h2>Traps</h2><ul class="traps">{li(c['pitfalls'])}</ul></section>
 {caf}
 <section><h2>🩺 Practice cases <span class="muted">(tap a question to reveal)</span></h2>{cases_html(c.get("cases", []))}</section>
-<section><h2>Recall check <span class="muted">({len(c['cards'])} cards, tap a blank to reveal)</span></h2>
-<ol class="cards">{cards}</ol>
+<section><h2>Recall check <span class="muted">({len(c.get('quiz', []))} questions)</span></h2>
+<ol class="quiz">{quiz_html(c.get('quiz', []), c['id'])}</ol>
+<p class="score muted" data-total="{len(c.get('quiz', []))}"></p>
 <p class="muted">{script_link}These cards are in the <a href="../anki/{cl['slug']}.apkg">{cl['title']} Anki deck</a>.</p></section>
 {prev_next}"""
     return body

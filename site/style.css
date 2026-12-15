@@ -53,3 +53,11 @@ footer{max-width:860px;margin:0 auto;padding:0 20px 40px;font-size:13px;color:va
 .case details{border-top:1px solid var(--line);padding:8px 0}
 .case summary{cursor:pointer;font-weight:600;list-style-position:outside}
 .case details p{margin:6px 0 0;color:var(--accent2)}
+.quiz{padding-left:1.2em}.mcq{margin:14px 0}.mcq .q{margin:0 0 6px;font-weight:600}
+.opts{display:grid;gap:6px}
+.opt{font:inherit;text-align:left;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--accent)}.opt:disabled{cursor:default}
+.opt.correct{border-color:#3d8b4f;background:rgba(61,139,79,.14)}
+.opt.picked:not(.correct){border-color:#b5483a;background:rgba(181,72,58,.14)}
+.why-ans{display:none;margin:6px 0 0;font-size:15px;color:var(--muted)}.mcq.done .why-ans{display:block}
+.score{font-weight:600}
