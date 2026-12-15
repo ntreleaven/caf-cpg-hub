@@ -133,8 +133,9 @@ def build(base_url):
                 shutil.rmtree(p) if p.is_dir() else p.unlink()
     (SITE / "anki").mkdir(parents=True, exist_ok=True)
     clusters, episodes = [], []
-    for jf in sorted(CONTENT.glob("*.json")):
-        data = json.loads(jf.read_text())
+    datas = sorted((json.loads(jf.read_text()) for jf in CONTENT.glob("*.json")),
+                   key=lambda d: d["cluster"].get("num", 99))
+    for data in datas:
         cl, cpgs = data["cluster"], {c["id"]: c for c in data["cpgs"]}
         ordered = [cpgs[i] for i in cl["order"]]
         out = SITE / cl["slug"]
@@ -146,7 +147,7 @@ def build(base_url):
             shutil.copy(s, sdir / s.name)
         # anki
         decks, n_cards = [], 0
-        cl_no = len(clusters) + 1
+        cl_no = cl.get("num", len(clusters) + 1)
         for i, c in enumerate(ordered, 1):
             deck_name = f"{DECK_ROOT}::{cl_no:02d} {cl['title']}::{i:02d} {c['title']}"
             deck = genanki.Deck(stable_id("deck", cl["slug"], c["id"]), deck_name)
@@ -195,11 +196,11 @@ def build(base_url):
     # home
     tiles = "".join(
         f'<a class="tile" href="{cl["slug"]}/index.html"><b>{cl["title"]}</b>'
-        f'<span class="muted">{len(o)} CPGs · {n} cards · 🎧 {sum(1 for e in episodes if e[0] is cl)} episodes</span></a>'
+        f'<span class="muted">{len(o)} CPG{'s' if len(o) != 1 else ''} · {n} cards · 🎧 {sum(1 for e in episodes if e[0] is cl)} episodes</span></a>'
         for cl, o, n in clusters)
     home = f"""<h1>JTS CPG Study Hub</h1>
 <p class="why">Podcast, summary, practice cases and Anki cards for each guideline.</p>
-<div class="tiles">{tiles}<div class="tile soon"><b>Coming next</b><span class="muted">Airway · Burns · TBI · CBRN · PFC</span></div></div>
+<div class="tiles">{tiles}<div class="tile soon"><b>Coming next</b><span class="muted">Altitude · Infection · Hearing · Burns</span></div></div>
 <p class="muted">🎧 <a href="feed.xml">Podcast feed</a></p>"""
     (SITE / "index.html").write_text(page("Home", home, 0))
     # rss

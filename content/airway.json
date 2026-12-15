@@ -1,0 +1,142 @@
+{
+ "cluster": {
+  "num": 3,
+  "slug": "airway",
+  "title": "Airway",
+  "blurb": "Trauma airway management in austere settings: adjuncts before definitive airways, resuscitation before intubation, the SOAP ME checklist, and when to cut.",
+  "order": ["ID39"]
+ },
+ "cpgs": [
+  {
+   "id": "ID39",
+   "slug": "airway-management-in-trauma",
+   "title": "Airway Management in Trauma",
+   "date": "28 Jan 2026 (merges the trauma and prolonged field care airway CPGs)",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/Airway_Management_in_Trauma_28_Jan_2026_ID39.pdf",
+   "pages": 32,
+   "priority": "core",
+   "why": "Airway compromise is the second leading cause of potentially survivable battlefield death after hemorrhage. This 2026 rewrite is organised around the SOAP ME checklist.",
+   "bottom_line": [
+    "Airway is the <b>2nd leading cause</b> of potentially survivable combat death, after hemorrhage.",
+    "Only place a definitive airway if it's indicated. <b>Adjuncts first:</b> positioning (sit up and lean forward, recovery position, chin away from chest), NPA or OPA, and BVM with PEEP. Then a supraglottic airway, then ETT or cric.",
+    "<b>Resuscitate before you intubate.</b> In an under-resuscitated patient, induction drugs, paralysis and positive pressure can cause cardiac arrest. Give blood first, and check BP every 1–2 min during the procedure and every 3 min after.",
+    "Prepare with <b>SOAP ME</b>: Suction, Oxygen, Airway, Pharmacy, Monitors/Machine, ETCO2 &amp; other Equipment.",
+    "Preoxygenate with <b>3 min</b> of tidal breathing on a reservoir mask at maximum flow, plus a <b>nasal cannula at 15 L/min</b> left on for apneic oxygenation.",
+    "<b>Video laryngoscopy</b> gives a higher first-pass success rate, especially for less experienced providers. Use a <b>bougie</b>. Repeated attempts worsen outcomes.",
+    "In combat, the <b>surgical airway</b> is often the final common pathway because of head, face and neck trauma. <b>No surgical cric under age 12</b>: use BVM, a supraglottic airway, or a needle cric.",
+    "Confirm every tube. <b>Continuous waveform ETCO2</b> is the gold standard.",
+    "For ventilated patients: <b>PEEP 5 cmH2O</b> (BVM valve or ventilator) and consider an NG/OG tube."
+   ],
+   "key_numbers": [
+    ["Early airway indications", "GCS ≤8 · burns &gt;40% BSA · facial or neck trauma · inhalation injury with stridor or hoarseness · expanding neck hematoma"],
+    ["Preoxygenation", "3 min tidal breathing, ~90% FiO2"],
+    ["Apneic oxygenation", "Nasal cannula 15 L/min, left on throughout"],
+    ["BVM", "Squeeze ≤50% of an adult bag (just to chest rise), 1 breath every 4–6 s; bag ≤1000 mL"],
+    ["PEEP", "5 cmH2O"],
+    ["IV access before induction", "Two ≥16 G"],
+    ["BP during airway management", "Every 1–2 min during, every 3 min after"],
+    ["Ketamine", "1–2 mg/kg IV/IO (2 mg/kg first-line RSI) · 3–4 mg/kg IM if no IV"],
+    ["Etomidate", "0.3 mg/kg IV/IO (second line)"],
+    ["Rocuronium / vecuronium / succinylcholine", "1.2 / 0.1 / 1.5 mg/kg IV/IO"],
+    ["Intubation attempts", "≥3 attempts may make mask ventilation impossible (edema)"],
+    ["Cric local", "Lidocaine to skin + 1–2 mL through the cricothyroid membrane"],
+    ["ETCO2 in CPR", "&lt;10 ineffective · 10–20 effective · sudden rise ≥40 suggests ROSC"],
+    ["Pulse oximetry lag", "30–90 s"],
+    ["Peds ETT", "Size age/4 + 3.5 · depth (&gt;1 y) age/2 + 13 cm · (&lt;1 y) weight/2 + 8 cm"],
+    ["Peds tidal volume", "5–8 mL/kg"],
+    ["Peds surgical airway", "None under 12 y; needle cric 12–14 G"],
+    ["Peds atropine pre-dose", "0.02 mg/kg (min 0.1 mg, max 0.5 mg): &lt;1 y, &lt;5 y receiving succinylcholine, or any 2nd succinylcholine dose"]
+   ],
+   "flow": [
+    "<b>Position and basic adjuncts:</b> sit up, recovery position or jaw thrust; NPA (not with a basilar skull fracture) or OPA (if unconscious); BVM with PEEP.",
+    "<b>Still deteriorating</b> → supraglottic airway.",
+    "<b>Definitive airway needed</b> → SOAP ME, resuscitate with blood first, then RSI: always sedate before paralysing; video laryngoscope plus bougie.",
+    "<b>Can't intubate, but BVM keeps SpO2 &gt;90%</b> → try an alternative technique (switch VL/DL, fibreoptic, change operator) or go surgical.",
+    "<b>Can't intubate and can't keep SpO2 &gt;90%</b> → keep apneic O2 going and place an SGA. Still can't oxygenate → consider massive hemorrhage or pneumothorax; if neither is present → surgical cric.",
+    "<b>Facial trauma or rapid airway swelling</b> → surgical cric.",
+    "<b>Awake patient who needs a surgical airway and isn't near death</b> → awake cric with ketamine and local anesthetic.",
+    "<b>After placement:</b> confirm (see the tube pass the cords, auscultate, waveform ETCO2), secure, PEEP 5, NG/OG tube, ongoing sedation and analgesia."
+   ],
+   "pitfalls": [
+    "Giving induction drugs and paralytics to a patient who didn't need a definitive airway can make a bad problem much worse, especially if they're unstable.",
+    "The neutral C-spine position degrades the laryngoscopic view. Remove the front of the collar and maintain manual stabilisation.",
+    "A badly sized NPA can worsen obstruction.",
+    "A supraglottic airway isn't definitive: there's no cuff in the trachea and no protection from aspiration.",
+    "Common misplacements: right mainstem, hypopharynx and esophagus. A cric tube can end up subcutaneous.",
+    "Pulse oximetry lags 30–90 s behind changes and is unreliable in cold, hypotensive or CO-poisoned patients.",
+    "Don't over-bag. Large or fast breaths cause hyperventilation and gastric insufflation.",
+    "Neuromuscular blockers are only for providers trained and practised in their use.",
+    "Children: the trachea is narrowest below the cords, VL outperforms DL, and an LMA comes before any surgical option."
+   ],
+   "caf_notes": [
+    "The CPG's telemedicine number is a US reachback service. Know your own CAF reachback route before you deploy.",
+    "Check which induction agents and paralytics are on the CAF deployed formulary; availability (e.g. etomidate) may differ from US practice."
+   ],
+   "cards": [
+    {"t": "SOAP ME:<br>{{c1::Suction<br>Oxygen<br>Airway<br>Pharmacy<br>Monitors/Machine<br>ETCO2 &amp; Equipment::6}}", "x": "", "tags": ["#HighYield"]},
+    {"t": "Stepwise trauma airway:<br>{{c1::1. Positioning + NPA/OPA + BVM<br>2. Supraglottic airway<br>3. ETT or cricothyroidotomy::3}}", "x": "Definitive airway only if indicated.", "tags": ["#HighYield"]},
+    {"t": "Hemorrhagic shock needing intubation: {{c1::resuscitate before intubation}}", "x": "Induction + paralysis in an under-resuscitated patient can cause arrest.", "tags": ["#HighYield"]},
+    {"t": "Preoxygenation:<br>Reservoir mask at max flow for {{c1::3 min}}<br>Apneic oxygenation: nasal cannula at {{c2::15 L/min}}", "x": "", "tags": ["#HighYield"]},
+    {"t": "NPA contraindication: {{c1::suspected basilar skull fracture}}", "x": "", "tags": []},
+    {"t": "BVM:<br>Squeeze: {{c1::≤50% of an adult bag, just to chest rise}}<br>PEEP: {{c2::5 cmH2O}}", "x": "", "tags": []},
+    {"t": "Difficult mask seal (BOOTS):<br>{{c1::Bearded<br>Obese<br>Old<br>Toothless<br>Snoring::5}}", "x": "", "tags": []},
+    {"t": "RSI drugs:<br>Ketamine: {{c1::2 mg/kg IV/IO}}<br>Rocuronium: {{c2::1.2 mg/kg IV/IO}}<br>Succinylcholine: {{c2::1.5 mg/kg IV/IO}}", "x": "Etomidate 0.3 mg/kg. Ketamine IM 3–4 mg/kg if no IV. Reduce the induction dose if unstable. Always sedate before paralysing.", "tags": ["#HighYield"]},
+    {"t": "≥ {{c1::3::number}} intubation attempts may abolish your ability to mask ventilate", "x": "Airway edema.", "tags": []},
+    {"t": "Can't intubate, SpO2 &lt;90% despite a supraglottic airway: {{c1::surgical cricothyroidotomy::Mx}}", "x": "First consider massive hemorrhage or pneumothorax.", "tags": ["#HighYield"]},
+    {"t": "Gold standard to confirm tube placement = {{c1::continuous waveform capnography}}", "x": "", "tags": ["#HighYield"]},
+    {"t": "ETCO2 during CPR:<br>&lt;10: {{c1::ineffective CPR}}<br>10–20: {{c1::effective CPR}}<br>Sudden rise ≥40: {{c2::ROSC}}", "x": "", "tags": []},
+    {"t": "Pediatric ETT:<br>Size: {{c1::age/4 + 3.5}}<br>Depth (&gt;1 y): {{c2::age/2 + 13 cm}}", "x": "", "tags": []},
+    {"t": "No surgical cric under age {{c1::12}}<br>Instead: {{c2::needle cric (12–14 G), SGA or BVM}}", "x": "", "tags": ["#HighYield"]},
+    {"t": "Clinical presentation:<br>Blast to the face, midface destroyed, gurgling, SpO2 82% despite BVM<br>Mx: {{c1::surgical cricothyroidotomy::Mx}}", "x": "", "tags": ["vignette", "#HighYield"]},
+    {"t": "Clinical presentation:<br>GSW thigh, HR 140, SBP 70, GCS 13, maintaining own airway<br>Intubate now? {{c1::No – resuscitate with blood first::yes/no}}", "x": "", "tags": ["vignette"]}
+   ],
+   "quiz": [
+    {"q": "Second leading cause of potentially survivable combat death?", "a": "Airway compromise", "d": ["Tension pneumothorax", "Traumatic brain injury", "Hypothermia"], "x": "After hemorrhage."},
+    {"q": "Hypotensive casualty, protecting their own airway, will need the OR. First priority?", "a": "Resuscitate with blood before intubating", "d": ["Immediate RSI", "Surgical cric", "Supraglottic airway"], "x": "Induction + paralysis in an under-resuscitated patient can cause arrest."},
+    {"q": "Which comes first in the stepwise approach?", "a": "Positioning and NPA/OPA with BVM", "d": ["Supraglottic airway", "RSI with video laryngoscopy", "Cricothyroidotomy"]},
+    {"q": "Apneic oxygenation during intubation uses:", "a": "Nasal cannula at 15 L/min", "d": ["Nasal cannula at 2 L/min", "Non-rebreather removed at induction", "No oxygen during apnea"], "x": "Leave it in place throughout."},
+    {"q": "NPA is contraindicated with:", "a": "Suspected basilar skull fracture", "d": ["Unconsciousness", "Intact gag reflex", "Facial burns"]},
+    {"q": "First-line RSI induction agent and dose in the CPG summary?", "a": "Ketamine 2 mg/kg IV/IO", "d": ["Propofol 2 mg/kg", "Etomidate 1 mg/kg", "Midazolam 0.5 mg/kg"], "x": "Etomidate 0.3 mg/kg is second line; reduce doses if unstable."},
+    {"q": "Rocuronium dose for RSI?", "a": "1.2 mg/kg", "d": ["0.1 mg/kg", "0.6 mg/kg", "2 mg/kg"]},
+    {"q": "Can't intubate, SpO2 stays below 90% even with a supraglottic airway. Next?", "a": "Surgical cricothyroidotomy", "d": ["Another direct laryngoscopy attempt", "Remove the SGA and bag harder", "Give more paralytic"], "x": "First consider massive hemorrhage or pneumothorax."},
+    {"q": "Gold standard to confirm tube placement?", "a": "Continuous waveform capnography", "d": ["Bilateral breath sounds", "Fogging in the tube", "Pulse oximetry"]},
+    {"q": "During CPR, ETCO2 of 15 mmHg suggests:", "a": "Effective compressions", "d": ["Ineffective compressions", "ROSC", "Esophageal intubation"], "x": "&lt;10 ineffective; sudden rise ≥40 suggests ROSC."},
+    {"q": "An 8-year-old needs an emergency surgical airway. Which?", "a": "Needle cricothyroidotomy (12–14 G)", "d": ["Open surgical cric", "Bedside tracheostomy", "Percutaneous dilational cric"], "x": "No surgical cric under 12; LMA or BVM first."},
+    {"q": "Estimated uncuffed ETT size for a 6-year-old (age/4 + 3.5)?", "a": "5.0", "d": ["4.0", "6.0", "7.0"]}
+   ],
+   "cases": [
+    {"title": "Blast to the face",
+     "stem": "An IED casualty has massive midface disruption, blood pooling in the mouth and gurgling respirations. SpO2 is 82% and two-person BVM isn't getting a seal.",
+     "qa": [
+      ["What's your airway?", "Surgical cricothyroidotomy. Facial trauma with failure to oxygenate; this is the combat final common pathway."],
+      ["What do you do while preparing?", "Suction, sit him up or turn him if possible, and keep high-flow oxygen going."],
+      ["Key steps of the cric?", "Stabilise the larynx with your non-dominant hand, vertical skin incision, horizontal incision through the membrane, open it with a hook or bougie, pass the tube caudad, inflate the cuff, and don't let go of the tube."],
+      ["How do you confirm placement?", "Waveform capnography (or colorimetric), plus chest rise and bilateral breath sounds. Then secure it and attach BVM with PEEP 5."]
+     ]},
+    {"title": "Shocked and heading to the OR",
+     "stem": "A soldier with a thigh GSW arrives at your Role 2: HR 140, SBP 70, GCS 13, talking and maintaining his airway. The surgeon wants him intubated for damage-control surgery.",
+     "qa": [
+      ["Intubate now?", "No. Resuscitate before intubation: start blood first. He is protecting his own airway."],
+      ["How do you prepare?", "SOAP ME: suction, oxygen (reservoir mask plus nasal cannula at 15 L/min for 3 min), airway kit with VL and bougie, drugs, monitors, ETCO2. Two ≥16 G lines."],
+      ["What induction?", "Ketamine at a reduced dose because he's unstable, then rocuronium 1.2 mg/kg. Always sedate before paralysing."],
+      ["What do you watch during and after?", "BP every 1–2 min during the procedure and every 3 min after; be ready with more blood and pressors."]
+     ]},
+    {"title": "Losing the waveform",
+     "stem": "In prolonged field care, an intubated casualty on a portable ventilator suddenly loses his ETCO2 waveform. SpO2 starts falling.",
+     "qa": [
+      ["What are you thinking?", "Tube dislodged, total obstruction (plug, kink), apnea or cardiac arrest, or equipment failure."],
+      ["First actions?", "Check for a pulse, check the tube position and the circuit, suction the tube, and switch to BVM with PEEP. Exchange the tube over a bougie if needed."],
+      ["What PEEP setting should he be on?", "5 cmH2O to start."],
+      ["What routine care prevents problems?", "Hourly lung auscultation, oral and nasal care every 4 h, teeth brushed every 12 h, and an NG/OG tube."]
+     ]},
+    {"title": "A child you can't intubate",
+     "stem": "An 8-year-old (about 25 kg) with facial burns deteriorates. Two intubation attempts fail.",
+     "qa": [
+      ["What tube size would you have chosen?", "Age/4 + 3.5 = 5.5, inserted to age/2 + 13 = 17 cm."],
+      ["Intubation keeps failing. Surgical cric?", "No, not under 12. Use an LMA or BVM; if you must go through the neck, a needle cric with a 12–14 G cannula."],
+      ["Which laryngoscope is better in children?", "Video laryngoscopy outperforms direct laryngoscopy in children."]
+     ]}
+   ]
+  }
+ ]
+}
