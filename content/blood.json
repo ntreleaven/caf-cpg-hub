@@ -13,7 +13,65 @@
    "ID96",
    "ID26",
    "AERIAL"
-  ]
+  ],
+  "compare": {
+   "cols": [
+    "When it applies",
+    "Core actions",
+    "Numbers to know"
+   ],
+   "rows": [
+    [
+     "<b>Damage Control Resuscitation</b> (ID18)",
+     "Any hemorrhaging casualty, Role 1–3",
+     "Stop bleeding · whole blood or 1:1:1 · TXA · calcium · permissive hypotension · surgery fast",
+     "TXA 2 g ≤3 h · Ca 1 g after unit 1, then every 4 · SBP ~100 (&gt;110 TBI)"
+    ],
+    [
+     "<b>Prehospital Blood Transfusion</b> (ID82)",
+     "Point of injury / TACEVAC",
+     "Trigger check · 2-person unit check · warm, filtered, fast · reassess after each unit",
+     "Triggers HR &gt;100, SBP &lt;100, AK amp · Golden Hour Container 48 h · ≤42 °C"
+    ],
+    [
+     "<b>DCR in Prolonged Field Care</b> (ID73)",
+     "Role 1, evacuation delayed",
+     "Control (tourniquet conversion, AAJT, REBOA) · walking blood bank · trend endpoints · teleconsult",
+     "Tourniquet convert ≤2 h · urine &gt;30 mL/h · Hb &gt;8, lactate &lt;2.5 · temp &gt;35 °C"
+    ],
+    [
+     "<b>Whole Blood Transfusion</b> (ID21)",
+     "Stored products not keeping up",
+     "Activate walking blood bank · donor priority order · confirm type · rapid TTD tests",
+     "Low titer &lt;1:256 · 1 unit per donor · recipient TTD tests at 3/6/12 months"
+    ],
+    [
+     "<b>Dried Plasma</b> (ID103)",
+     "WB or 1:1:1 not immediately available",
+     "Reconstitute with sterile water · gravity through filtered set · monitor reactions",
+     "Stored 2 y at 2–25 °C · use within 8 h · not with IgA deficiency"
+    ],
+    [
+     "<b>Type A Whole Blood</b> (ID96)",
+     "Role 3 with lab typing",
+     "LTOWB until typed · forward + reverse typing · switch to type A if confirmed",
+     "O ~45% · A ~40% of donors"
+    ],
+    [
+     "<b>Frozen Deglycerolized RBCs</b> (ID26)",
+     "Mass casualty surge, ships",
+     "Blood bank thaws and processes · treat like liquid RBCs",
+     "≤ −65 °C for 10 y · ~1 h per unit to process · 14 d after"
+    ],
+    [
+     "<b>Aerial Delivery of Blood</b> (planning)",
+     "Resupply to remote teams",
+     "Request via J3 · validated cooler + parachute · check temperature on recovery",
+     "1–10 °C · hemolysis &lt;1%"
+    ]
+   ],
+   "note": "Start with Damage Control Resuscitation: the other blood guidelines build on it."
+  }
  },
  "cpgs": [
   {
@@ -366,6 +424,39 @@
      ],
      "x": "Blood volume 60–80 mL/kg."
     }
+   ],
+   "mindmap": [
+    "# Damage Control Resuscitation (ID18)",
+    "## Recognize",
+    "- Amputation, pelvis, penetrating torso",
+    "- SBP &lt;100, HR &gt;100, Hct &lt;32%, pH &lt;7.25",
+    "  - 3 of 4 = 70% MT risk · 4 = 85%",
+    "- Call the blood bank early",
+    "## Stop bleeding",
+    "- Tourniquets, junctional devices, hemostatic dressings",
+    "- REBOA (trained teams) · thoracotomy in extremis",
+    "## Blood first",
+    "- Low-titer O whole blood preferred",
+    "- Otherwise 1:1:1 plasma:platelets:RBC",
+    "- First blood ideally ≤36 min from injury",
+    "- Warm everything",
+    "## Adjuncts",
+    "- TXA 2 g IV/IO, never after 3 h",
+    "- Calcium 1 g with 1st unit, then every 4 units",
+    "- Keep iCa ≥1.2",
+    "## Targets",
+    "- SBP ~100 (90–110); &gt;110 with TBI",
+    "- Normothermia, correct acidosis",
+    "- Then lab / viscoelastic-guided",
+    "## Don't",
+    "- Crystalloid as resuscitation",
+    "- Hextend, vasopressors for hemorrhage, rFVIIa",
+    "## Move",
+    "- Damage control surgery fast",
+    "- Role 2: hemorrhage + contamination control only",
+    "## Paeds",
+    "- 10–15 mL/kg units if &lt;30 kg",
+    "- TXA 15 mg/kg then 2 mg/kg/h"
    ]
   },
   {
@@ -628,6 +719,35 @@
      ],
      "x": "RhIg can't cover a whole unit of O+."
     }
+   ],
+   "mindmap": [
+    "# Prehospital Blood Transfusion (ID82)",
+    "## Triggers",
+    "- HR &gt;100, SBP &lt;100 / no radial pulse",
+    "- AMS + shock",
+    "- Penetrating torso / junctional, pelvic fracture",
+    "- Stand-alone: AK or multiple amputation",
+    "## Check the unit (2 people)",
+    "- Product, ABO (O for RBC/WB; A or AB plasma)",
+    "- Expiry; Safe-T-Vue still white",
+    "## Give",
+    "- Filtered Y-set, warmer (≤42 °C)",
+    "- As fast as tolerated; 300 mmHg infuser",
+    "- Spike-to-finish within 4 h",
+    "## Reassess after each unit",
+    "- Goal SBP &gt;100 / HR &lt;100",
+    "- Non-compressible torso: SBP ≤90",
+    "## Adjuncts",
+    "- Calcium 1 g with 1st unit, then every 4",
+    "- TXA if eligible",
+    "## Reactions",
+    "- Anaphylaxis: epi 0.3 mg IM",
+    "- Hemolytic: stop, support",
+    "## Cold chain",
+    "- Golden Hour Container: 48 h max",
+    "- Safe-T-Vue red (≥10 °C) → return unit",
+    "## Document",
+    "- SF 518; report O+ to females 10–50"
    ]
   },
   {
@@ -868,6 +988,36 @@
      ],
      "x": "Or &gt; 0.5 mL/kg/h."
     }
+   ],
+   "mindmap": [
+    "# DCR in Prolonged Field Care (ID73)",
+    "## Recognize",
+    "- Severe injury pattern, weak/absent radial",
+    "- AMS without TBI",
+    "- Lactate &gt;4, BD &gt;6, pH &lt;7.25, INR ≥1.5",
+    "## Control",
+    "- Tourniquets, packing, junctional devices, binder",
+    "- Convert tourniquet within 2 h if safe",
+    "- &gt;6 h tourniquet: leave on unless labs + monitoring",
+    "- AAJT ~30 min abdominal · REBOA zone I ≤30 min",
+    "## Resuscitate",
+    "- Whole blood, ideally within 30 min",
+    "- Walking blood bank: 1 unit per donor",
+    "- Warm everything",
+    "## Adjuncts",
+    "- TXA 2 g ASAP (≤3 h)",
+    "- Calcium (minimum / better / best)",
+    "## Monitor",
+    "- Vitals q15 min, then q30–60",
+    "- Urine &gt;30 mL/h (or &gt;180 mL per 6 h)",
+    "- Labs q60 min until stable",
+    "## Endpoints",
+    "- SBP ~100 with blood; 80–90 without; &gt;110 TBI",
+    "- Hb &gt;8, lactate &lt;2.5, BD &lt;4",
+    "- Temp &gt;35 °C, SpO2 ≥90%",
+    "## Responders?",
+    "- Responder / transient / non-responder",
+    "- Teleconsult for non-responders and futility"
    ]
   },
   {
@@ -1092,6 +1242,32 @@
      ],
      "x": ""
     }
+   ],
+   "mindmap": [
+    "# Whole Blood Transfusion (ID21)",
+    "## Stored first",
+    "- Stored LTOWB or 1:1:1 if available and keeping up",
+    "## Activate walking blood bank",
+    "- Physician decides with trauma director + blood bank",
+    "## Donor order",
+    "- Prescreened LTOWB",
+    "- Prescreened ABO-identical",
+    "- Lapsed screening (&gt;90 d)",
+    "- Unscreened (last)",
+    "## At donation",
+    "- Rescreen, confirm ABO/Rh (dog tags ~4% wrong)",
+    "- Rapid TTD tests; retrospective samples",
+    "- 1 unit per donor (2 only in dire need)",
+    "## Products",
+    "- Low titer: anti-A/B &lt;1:256",
+    "- Stored WB: 21 d CPD, 35 d CPDA-1",
+    "- Fresh WB: use within 24 h at room temp",
+    "- 1:1:1 reconstituted is diluted (Hct ~29%)",
+    "## Rh",
+    "- Rh− or unknown females &lt;50 get Rh− priority",
+    "## Follow-up",
+    "- Recipient TTD tests at 3, 6, 12 months",
+    "- Donors: 8 weeks between donations; check iron"
    ]
   },
   {
@@ -1259,6 +1435,33 @@
      ],
      "x": "Also prior severe reaction, severe protein S deficiency."
     }
+   ],
+   "mindmap": [
+    "# Dried Plasma (ID103)",
+    "## When",
+    "- WB or 1:1:1 not immediately available",
+    "- Or delayed (donors far, FFP not thawed)",
+    "## Storage",
+    "- 2 years at 2–25 °C",
+    "## Reconstitute",
+    "- Sterile water only",
+    "- FLYP: spike water first (vacuum), swirl, 3–5 min",
+    "- octaplasLG: vented spike adaptor",
+    "- Not dissolved by 30 min → discard",
+    "- Use within 8 h",
+    "## Infuse",
+    "- Gravity, filtered vented set",
+    "- IV preferred, IO OK, warmer fine",
+    "- 3–5 min usually",
+    "## Don't give",
+    "- Prior severe transfusion reaction",
+    "- IgA deficiency",
+    "- Severe protein S deficiency",
+    "## Endpoint",
+    "- Radial pulse back / SBP ~90, better mentation",
+    "## Monitor & document",
+    "- Fever, rash, dyspnea, flank pain, dark urine",
+    "- Case report form; SAE form for reactions"
    ]
   },
   {
@@ -1382,6 +1585,28 @@
      ],
      "x": "E.g. an A2 subgroup."
     }
+   ],
+   "mindmap": [
+    "# Type A Whole Blood at Role 3 (ID96)",
+    "## Why",
+    "- O ~45%, A ~40% of US donors",
+    "- Extends the whole blood supply",
+    "## Where",
+    "- Role 3 only (needs lab typing)",
+    "## Unknown type",
+    "- LTOWB (blood bank, then walking blood bank)",
+    "- Send a typing sample now",
+    "## Typing",
+    "- Forward + reverse",
+    "- Second independent sample ideally",
+    "## Confirmed A",
+    "- Type A stored type-specific WB first",
+    "- Then LTOWB",
+    "## Confirmed O, B or AB",
+    "- LTOWB (O can get type-specific O)",
+    "## Any doubt",
+    "- Stay on LTOWB / universal components",
+    "- Clerical error reaction = CCIR"
    ]
   },
   {
@@ -1476,6 +1701,27 @@
      ],
      "x": "Transfusing with glycerol is lethal."
     }
+   ],
+   "mindmap": [
+    "# Frozen Deglycerolized RBCs (ID26)",
+    "## What",
+    "- RBCs frozen ≤ −65 °C, up to 10 years",
+    "- Frozen within 6 days of collection",
+    "## When",
+    "- Surge exceeds liquid RBC, LTOWB and FWB",
+    "- Predictable demand → pre-thaw",
+    "## Processing",
+    "- Thaw ~35–45 min",
+    "- Deglycerolize ~1 h per unit (ACP-215)",
+    "- ~1 unit per 2–3 h per device",
+    "## After processing",
+    "- 14 days at 1–6 °C",
+    "- ≥80% RBC recovery",
+    "## Clinically",
+    "- Treat exactly like liquid RBCs",
+    "- Consider Hb/Hct and BD/lactate before and after",
+    "## Where held",
+    "- Hospital ship 500 u · LHD/LHA 400 u · LPD 45 u"
    ]
   },
   {
@@ -1568,6 +1814,26 @@
      ],
      "x": "Hemolyzed units risk hyperkalemia."
     }
+   ],
+   "mindmap": [
+    "# Aerial Delivery of Blood (planning guidance)",
+    "## Why",
+    "- Hemorrhage = 91% of potentially survivable deaths",
+    "- Each minute of delay costs lives",
+    "## Request",
+    "- Medical + J3 / air mission commander",
+    "- Fixed-wing, rotary-wing or UAS",
+    "## Package",
+    "- Validated cooler + cold packs + parachute",
+    "- Keep 1–10 °C",
+    "- Pre-select drop zone",
+    "## Containers",
+    "- BloodBoxx, Golden Hour Container, Collins Box, PeliCase",
+    "## Recover",
+    "- Secure, inspect, log time, check temperature",
+    "## Before transfusing",
+    "- Screen for hemolysis if possible (look, K+)",
+    "- AABB limit &lt;1% hemolysis"
    ]
   }
  ]

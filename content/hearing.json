@@ -4,7 +4,9 @@
   "slug": "hearing",
   "title": "Aural & Acoustic Injury",
   "blurb": "Blast and noise injury to the ear: what to ask every blast casualty, when to get an audiogram, steroids for hearing loss, and when to call ENT.",
-  "order": ["ID05"]
+  "order": [
+   "ID05"
+  ]
  },
  "cpgs": [
   {
@@ -26,18 +28,54 @@
     "Temporal bone fracture: <b>15%</b> have a CSF leak. Give broad-spectrum antibiotic prophylaxis and get an expert consult. Complete immediate facial paralysis → decompression within <b>2 weeks</b>."
    ],
    "key_numbers": [
-    ["Hazardous impulse noise", "&gt;140 dB (e.g. small-calibre gunfire)"],
-    ["TM perforation healing", "80–94% spontaneous, mostly within 8 weeks"],
-    ["Audiogram", "Hearing loss persisting &gt;72 h; ideally test before 72 h to document TTS"],
-    ["Noise restriction", "No continuous noise &gt;85 dB or weapons fire while hearing loss is present"],
-    ["Steroid threshold", "&gt;25 dB loss at 3 consecutive frequencies"],
-    ["Oral steroid", "Prednisone 60 mg daily × 10 days, no taper"],
-    ["Transtympanic dexamethasone", "3 injections within 10 days, 2–6 weeks after onset (10 or 24 mg/mL)"],
-    ["Likely permanent", "&gt;60 dB shift at 3 frequencies for ≥10 days; any SNHL beyond 8 weeks"],
-    ["Ear drops", "Cipro/dex or ofloxacin, 4 drops TID × 7 days"],
-    ["Temporal bone fracture CSF leak", "15%; meningitis risk 5–11% in first week, &gt;90% of leaks close on their own"],
-    ["Facial nerve decompression window", "Within 2 weeks"],
-    ["ENT referral: screening audiogram", "PTA (500/1000/2000 Hz) &gt;30 dB · any threshold &gt;35 dB at 500–2000 Hz · &gt;45 dB at 3000 Hz · &gt;55 dB at 4000 Hz"]
+    [
+     "Hazardous impulse noise",
+     "&gt;140 dB (e.g. small-calibre gunfire)"
+    ],
+    [
+     "TM perforation healing",
+     "80–94% spontaneous, mostly within 8 weeks"
+    ],
+    [
+     "Audiogram",
+     "Hearing loss persisting &gt;72 h; ideally test before 72 h to document TTS"
+    ],
+    [
+     "Noise restriction",
+     "No continuous noise &gt;85 dB or weapons fire while hearing loss is present"
+    ],
+    [
+     "Steroid threshold",
+     "&gt;25 dB loss at 3 consecutive frequencies"
+    ],
+    [
+     "Oral steroid",
+     "Prednisone 60 mg daily × 10 days, no taper"
+    ],
+    [
+     "Transtympanic dexamethasone",
+     "3 injections within 10 days, 2–6 weeks after onset (10 or 24 mg/mL)"
+    ],
+    [
+     "Likely permanent",
+     "&gt;60 dB shift at 3 frequencies for ≥10 days; any SNHL beyond 8 weeks"
+    ],
+    [
+     "Ear drops",
+     "Cipro/dex or ofloxacin, 4 drops TID × 7 days"
+    ],
+    [
+     "Temporal bone fracture CSF leak",
+     "15%; meningitis risk 5–11% in first week, &gt;90% of leaks close on their own"
+    ],
+    [
+     "Facial nerve decompression window",
+     "Within 2 weeks"
+    ],
+    [
+     "ENT referral: screening audiogram",
+     "PTA (500/1000/2000 Hz) &gt;30 dB · any threshold &gt;35 dB at 500–2000 Hz · &gt;45 dB at 3000 Hz · &gt;55 dB at 4000 Hz"
+    ]
    ],
    "flow": [
     "<b>Blast or hazardous noise exposure</b> → ask about hearing loss, tinnitus, fullness and vertigo; examine the TM; document.",
@@ -62,51 +100,234 @@
     "A pre-deployment baseline audiogram makes the post-injury one much easier to interpret."
    ],
    "cards": [
-    {"t": "Every blast casualty: ask about {{c1::hearing loss and tinnitus}} during the trauma evaluation", "x": "Document once safe to.", "tags": ["#HighYield"]},
-    {"t": "Organ most sensitive to primary blast injury: {{c1::tympanic membrane}}", "x": "80–94% of perforations heal spontaneously, mostly within 8 weeks.", "tags": []},
-    {"t": "Debris in ear canal / through TM perforation:<br>Give: {{c1::cipro/dex or ofloxacin drops, 4 drops TID × 7 days}}<br>Avoid: {{c2::irrigation and aminoglycoside drops}}", "x": "Strict dry-ear precautions.", "tags": ["#HighYield"]},
-    {"t": "Hearing loss persisting > {{c1::72 h}} → comprehensive audiogram + ENT", "x": "Not a screening audiogram.", "tags": ["#HighYield"]},
-    {"t": "While hearing loss is present: no continuous noise > {{c1::85 dB}} or {{c1::weapons firing}}", "x": "", "tags": []},
-    {"t": "Steroids for acoustic trauma:<br>Threshold: {{c1::&gt;25 dB at 3 consecutive frequencies}}<br>Oral: {{c2::prednisone 60 mg daily × 10 days}}<br>Salvage: {{c2::transtympanic dexamethasone × 3 in 10 days}}", "x": "Salvage within 2–6 weeks. No taper needed.", "tags": ["#HighYield"]},
-    {"t": "SNHL persisting beyond {{c1::8 weeks}} is likely permanent", "x": "", "tags": []},
-    {"t": "Temporal bone fracture: {{c1::15}}% have a CSF leak → {{c2::broad-spectrum antibiotic prophylaxis + expert consult}}", "x": "", "tags": []},
-    {"t": "Complete immediate facial paralysis after temporal bone fracture: decompression within {{c1::2 weeks}}", "x": "Protect the eye; early steroids.", "tags": []},
-    {"t": "Absolute ENT referral:<br>{{c1::Temporal bone fracture<br>Hearing loss &gt;72 h<br>TM perforation &gt;8 weeks<br>Vertigo &gt;7 days<br>Clear ear drainage<br>Discoloured drainage &gt;3 days of drops<br>Facial nerve paralysis::7}}", "x": "Plus abnormal screening audiogram.", "tags": []},
-    {"t": "Positional vertigo after blast:<br>Test: {{c1::Dix-Hallpike}}<br>If positive: {{c2::Epley manoeuvre}}", "x": "Check vitamin D (low levels linked to BPPV recurrence).", "tags": []}
+    {
+     "t": "Every blast casualty: ask about {{c1::hearing loss and tinnitus}} during the trauma evaluation",
+     "x": "Document once safe to.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Organ most sensitive to primary blast injury: {{c1::tympanic membrane}}",
+     "x": "80–94% of perforations heal spontaneously, mostly within 8 weeks.",
+     "tags": []
+    },
+    {
+     "t": "Debris in ear canal / through TM perforation:<br>Give: {{c1::cipro/dex or ofloxacin drops, 4 drops TID × 7 days}}<br>Avoid: {{c2::irrigation and aminoglycoside drops}}",
+     "x": "Strict dry-ear precautions.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Hearing loss persisting > {{c1::72 h}} → comprehensive audiogram + ENT",
+     "x": "Not a screening audiogram.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "While hearing loss is present: no continuous noise > {{c1::85 dB}} or {{c1::weapons firing}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Steroids for acoustic trauma:<br>Threshold: {{c1::&gt;25 dB at 3 consecutive frequencies}}<br>Oral: {{c2::prednisone 60 mg daily × 10 days}}<br>Salvage: {{c2::transtympanic dexamethasone × 3 in 10 days}}",
+     "x": "Salvage within 2–6 weeks. No taper needed.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "SNHL persisting beyond {{c1::8 weeks}} is likely permanent",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Temporal bone fracture: {{c1::15}}% have a CSF leak → {{c2::broad-spectrum antibiotic prophylaxis + expert consult}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Complete immediate facial paralysis after temporal bone fracture: decompression within {{c1::2 weeks}}",
+     "x": "Protect the eye; early steroids.",
+     "tags": []
+    },
+    {
+     "t": "Absolute ENT referral:<br>{{c1::Temporal bone fracture<br>Hearing loss &gt;72 h<br>TM perforation &gt;8 weeks<br>Vertigo &gt;7 days<br>Clear ear drainage<br>Discoloured drainage &gt;3 days of drops<br>Facial nerve paralysis::7}}",
+     "x": "Plus abnormal screening audiogram.",
+     "tags": []
+    },
+    {
+     "t": "Positional vertigo after blast:<br>Test: {{c1::Dix-Hallpike}}<br>If positive: {{c2::Epley manoeuvre}}",
+     "x": "Check vitamin D (low levels linked to BPPV recurrence).",
+     "tags": []
+    }
    ],
    "quiz": [
-    {"q": "Organ most sensitive to primary blast injury?", "a": "Tympanic membrane", "d": ["Lung", "Bowel", "Eye"]},
-    {"q": "Blood and debris in the canal with a TM perforation. Management?", "a": "Cipro/dex drops, no irrigation, dry ear", "d": ["Irrigate with warm saline", "Neomycin-containing drops", "Remove debris with a curette in the field"]},
-    {"q": "Hearing loss lasting more than ___ needs a comprehensive audiogram.", "a": "72 hours", "d": ["24 hours", "7 days", "8 weeks"]},
-    {"q": "Threshold for high-dose steroids?", "a": "&gt;25 dB loss at 3 consecutive frequencies", "d": ["Any tinnitus", "&gt;10 dB at one frequency", "Only TM perforation"]},
-    {"q": "Oral steroid regimen?", "a": "Prednisone 60 mg daily × 10 days", "d": ["Prednisone 20 mg × 5 days", "Dexamethasone 4 mg once", "Prednisone 60 mg with 3-week taper"], "x": "The taper was removed in this version."},
-    {"q": "What percentage of TM perforations heal spontaneously?", "a": "80–94%", "d": ["20–30%", "50%", "Almost none"]},
-    {"q": "Hearing loss present. Which restriction?", "a": "No noise &gt;85 dB or weapons fire", "d": ["No flying", "Bed rest", "No restriction needed"]},
-    {"q": "Complete immediate facial paralysis after temporal bone fracture: decompression should happen within", "a": "2 weeks", "d": ["24 hours", "8 weeks", "6 months"]}
+    {
+     "q": "Organ most sensitive to primary blast injury?",
+     "a": "Tympanic membrane",
+     "d": [
+      "Lung",
+      "Bowel",
+      "Eye"
+     ]
+    },
+    {
+     "q": "Blood and debris in the canal with a TM perforation. Management?",
+     "a": "Cipro/dex drops, no irrigation, dry ear",
+     "d": [
+      "Irrigate with warm saline",
+      "Neomycin-containing drops",
+      "Remove debris with a curette in the field"
+     ]
+    },
+    {
+     "q": "Hearing loss lasting more than ___ needs a comprehensive audiogram.",
+     "a": "72 hours",
+     "d": [
+      "24 hours",
+      "7 days",
+      "8 weeks"
+     ]
+    },
+    {
+     "q": "Threshold for high-dose steroids?",
+     "a": "&gt;25 dB loss at 3 consecutive frequencies",
+     "d": [
+      "Any tinnitus",
+      "&gt;10 dB at one frequency",
+      "Only TM perforation"
+     ]
+    },
+    {
+     "q": "Oral steroid regimen?",
+     "a": "Prednisone 60 mg daily × 10 days",
+     "d": [
+      "Prednisone 20 mg × 5 days",
+      "Dexamethasone 4 mg once",
+      "Prednisone 60 mg with 3-week taper"
+     ],
+     "x": "The taper was removed in this version."
+    },
+    {
+     "q": "What percentage of TM perforations heal spontaneously?",
+     "a": "80–94%",
+     "d": [
+      "20–30%",
+      "50%",
+      "Almost none"
+     ]
+    },
+    {
+     "q": "Hearing loss present. Which restriction?",
+     "a": "No noise &gt;85 dB or weapons fire",
+     "d": [
+      "No flying",
+      "Bed rest",
+      "No restriction needed"
+     ]
+    },
+    {
+     "q": "Complete immediate facial paralysis after temporal bone fracture: decompression should happen within",
+     "a": "2 weeks",
+     "d": [
+      "24 hours",
+      "8 weeks",
+      "6 months"
+     ]
+    }
    ],
    "cases": [
-    {"title": "After the IED",
+    {
+     "title": "After the IED",
      "stem": "A soldier 10 m from an IED has minor fragment wounds. Next day he mentions ringing in both ears and muffled hearing. Otoscopy shows a small right TM perforation with blood and grit in the canal.",
      "qa": [
-      ["Ear management?", "Cipro/dex or ofloxacin drops, 4 drops TID for 7 days. Don't irrigate, no aminoglycoside drops, keep the ear dry."],
-      ["Duty restrictions?", "No continuous noise &gt;85 dB or weapons fire while hearing loss is present."],
-      ["When does he need an audiogram?", "As early as possible to document the shift, and a comprehensive audiogram plus ENT if the loss lasts &gt;72 h."],
-      ["Will the perforation heal?", "80–94% heal on their own, most within 8 weeks. Refer if it hasn't closed by 8 weeks."]
-     ]},
-    {"title": "Four days later",
+      [
+       "Ear management?",
+       "Cipro/dex or ofloxacin drops, 4 drops TID for 7 days. Don't irrigate, no aminoglycoside drops, keep the ear dry."
+      ],
+      [
+       "Duty restrictions?",
+       "No continuous noise &gt;85 dB or weapons fire while hearing loss is present."
+      ],
+      [
+       "When does he need an audiogram?",
+       "As early as possible to document the shift, and a comprehensive audiogram plus ENT if the loss lasts &gt;72 h."
+      ],
+      [
+       "Will the perforation heal?",
+       "80–94% heal on their own, most within 8 weeks. Refer if it hasn't closed by 8 weeks."
+      ]
+     ]
+    },
+    {
+     "title": "Four days later",
      "stem": "At day 4 his audiogram shows a 35 dB drop at 2, 3 and 4 kHz in the right ear.",
      "qa": [
-      ["Treatment?", "&gt;25 dB at 3 consecutive frequencies: prednisone 60 mg daily for 10 days, if not contraindicated."],
-      ["And if it doesn't improve?", "Transtympanic dexamethasone, 3 injections within 10 days, within 2–6 weeks of onset. Hyperbaric oxygen is an option."],
-      ["Follow-up?", "Audiogram within 2 weeks of finishing therapy, and at 6 months."]
-     ]},
-    {"title": "Clear fluid",
+      [
+       "Treatment?",
+       "&gt;25 dB at 3 consecutive frequencies: prednisone 60 mg daily for 10 days, if not contraindicated."
+      ],
+      [
+       "And if it doesn't improve?",
+       "Transtympanic dexamethasone, 3 injections within 10 days, within 2–6 weeks of onset. Hyperbaric oxygen is an option."
+      ],
+      [
+       "Follow-up?",
+       "Audiogram within 2 weeks of finishing therapy, and at 6 months."
+      ]
+     ]
+    },
+    {
+     "title": "Clear fluid",
      "stem": "A casualty thrown by a blast has a basal skull injury, clear fluid dripping from the left ear and left-sided facial weakness that was present immediately.",
      "qa": [
-      ["What are you worried about?", "Temporal bone fracture with CSF leak and facial nerve injury."],
-      ["Leak management?", "Broad-spectrum antibiotic prophylaxis, expert consult, head up, anti-strain precautions and stool softeners. Most leaks close on their own."],
-      ["Facial nerve?", "Document with a grading scale. Immediate complete paralysis → urgent ENT referral for decompression within 2 weeks. Protect the eye; early steroids."]
-     ]}
+      [
+       "What are you worried about?",
+       "Temporal bone fracture with CSF leak and facial nerve injury."
+      ],
+      [
+       "Leak management?",
+       "Broad-spectrum antibiotic prophylaxis, expert consult, head up, anti-strain precautions and stool softeners. Most leaks close on their own."
+      ],
+      [
+       "Facial nerve?",
+       "Document with a grading scale. Immediate complete paralysis → urgent ENT referral for decompression within 2 weeks. Protect the eye; early steroids."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Aural Blast & Acoustic Trauma (ID05)",
+    "## Ask everyone",
+    "- Every blast casualty: hearing loss? tinnitus?",
+    "- Examine the TM; document",
+    "## Eardrum",
+    "- Most blast-sensitive organ",
+    "- 80–94% heal, mostly within 8 weeks",
+    "- Cipro/dex or ofloxacin 4 drops TID × 7 d",
+    "- Never irrigate, no aminoglycosides, keep dry",
+    "## Test",
+    "- As early as possible",
+    "- Loss &gt;72 h → full audiogram + ENT",
+    "- No audiometry → evacuate",
+    "## Protect",
+    "- No noise &gt;85 dB or weapons fire while loss persists",
+    "## Steroids",
+    "- &gt;25 dB at 3 consecutive frequencies",
+    "- Prednisone 60 mg × 10 days, no taper",
+    "- Salvage: transtympanic dex × 3 in 10 days (2–6 wk)",
+    "- Loss at 8 weeks → likely permanent",
+    "## Temporal bone fracture",
+    "- CSF leak 15% → antibiotic prophylaxis + expert advice",
+    "- Immediate complete facial palsy → decompress within 2 wk",
+    "## Dizziness",
+    "- Often BPPV: Dix-Hallpike → Epley",
+    "- Check vitamin D",
+    "## Follow-up",
+    "- Audiogram within 2 wk of therapy and at 6 months"
    ]
   }
  ]

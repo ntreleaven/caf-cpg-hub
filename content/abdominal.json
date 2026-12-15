@@ -4,7 +4,9 @@
   "slug": "abdominal",
   "title": "Abdominal Injury",
   "blurb": "Blunt abdominal trauma in a deployed setting: when to operate, when a spleen can be watched before a long evacuation, and the vaccines every splenectomy patient needs.",
-  "order": ["ID09"]
+  "order": [
+   "ID09"
+  ]
  },
  "cpgs": [
   {
@@ -25,19 +27,58 @@
     "Every splenectomized or functionally asplenic patient gets vaccines against <b>pneumococcus, Hib and meningococcus (ACWY and B)</b>, at the first facility that can give them. Patients staying in theatre: <b>by post-op day 14</b>."
    ],
    "key_numbers": [
-    ["Observation before strategic evac (splenic NOM or embolization)", "≥48 h"],
-    ["Repeat imaging", "Contrast CT at 48 h, before evacuation"],
-    ["Assumed inter-theatre transport", "≥12 h, no readmission"],
-    ["NOM success, grade I–III (with embolization)", "99–100%"],
-    ["OPSI after trauma splenectomy", "2.3% incidence, 49% mortality, death within 12–48 h"],
-    ["Patients who get all needed vaccines", "Only 57%"],
-    ["Functional asplenia", "&lt;51% normal architecture or vascularization remaining"],
-    ["Pneumococcal (naïve)", "PCV13 now → PPSV23 ≥8 weeks later → PPSV23 again at 5 years"],
-    ["Hib (naïve)", "1 dose"],
-    ["MenACWY", "2 doses 1 month apart, booster every 5 years"],
-    ["MenB", "Bexsero 2 doses (0, 1 month) or Trumenba 3 doses (0, 1, 6 months)"],
-    ["Menactra with Prevnar 13", "Give Menactra 4 weeks after Prevnar 13"],
-    ["Not evacuated (e.g. host nation)", "Vaccinate by post-op day 14"]
+    [
+     "Observation before strategic evac (splenic NOM or embolization)",
+     "≥48 h"
+    ],
+    [
+     "Repeat imaging",
+     "Contrast CT at 48 h, before evacuation"
+    ],
+    [
+     "Assumed inter-theatre transport",
+     "≥12 h, no readmission"
+    ],
+    [
+     "NOM success, grade I–III (with embolization)",
+     "99–100%"
+    ],
+    [
+     "OPSI after trauma splenectomy",
+     "2.3% incidence, 49% mortality, death within 12–48 h"
+    ],
+    [
+     "Patients who get all needed vaccines",
+     "Only 57%"
+    ],
+    [
+     "Functional asplenia",
+     "&lt;51% normal architecture or vascularization remaining"
+    ],
+    [
+     "Pneumococcal (naïve)",
+     "PCV13 now → PPSV23 ≥8 weeks later → PPSV23 again at 5 years"
+    ],
+    [
+     "Hib (naïve)",
+     "1 dose"
+    ],
+    [
+     "MenACWY",
+     "2 doses 1 month apart, booster every 5 years"
+    ],
+    [
+     "MenB",
+     "Bexsero 2 doses (0, 1 month) or Trumenba 3 doses (0, 1, 6 months)"
+    ],
+    [
+     "Menactra with Prevnar 13",
+     "Give Menactra 4 weeks after Prevnar 13"
+    ],
+    [
+     "Not evacuated (e.g. host nation)",
+     "Vaccinate by post-op day 14"
+    ]
    ],
    "flow": [
     "<b>ABCs and resuscitation;</b> radiographs as indicated.",
@@ -62,55 +103,271 @@
     "Record vaccines in the CAF health record rather than the US systems the CPG names (MEDPROS, MRRS, ASIMS)."
    ],
    "cards": [
-    {"t": "Blunt abdominal trauma, unstable + positive FAST → {{c1::immediate laparotomy::Mx}}", "x": "", "tags": ["#HighYield"]},
-    {"t": "Positive FAST or CT hemoperitoneum at a surgical facility: do not {{c1::transfer::Mx}} until bleeding is assessed and controlled", "x": "", "tags": ["#HighYield"]},
-    {"t": "Indications for splenectomy:<br>{{c1::Grade IV–V<br>Any grade actively bleeding at laparotomy<br>Grade III + TBI::3}}", "x": "", "tags": ["#HighYield"]},
-    {"t": "Splenic non-operative management:<br>Eligible: {{c1::stable grade I–III}}<br>Where: {{c2::Role 2E/3, experienced trauma surgeon}}", "x": "", "tags": []},
-    {"t": "Before strategic evacuation after splenic non-operative management:<br>Observe: {{c1::≥48 h}}<br>Imaging: {{c2::contrast CT at 48 h}}", "x": "Same after embolization.", "tags": ["#HighYield"]},
-    {"t": "Failed splenic non-operative management:<br>{{c1::Any transfusion<br>Any hypotensive episode::2}}<br>Mx: {{c2::splenectomy before evacuation}}", "x": "", "tags": []},
-    {"t": "Assume strategic aeromedical evacuation lasts ≥ {{c1::12 h}}, with no option of readmission", "x": "", "tags": []},
-    {"t": "OPSI organisms:<br>{{c1::S. pneumoniae<br>H. influenzae type b<br>N. meningitidis::3}}", "x": "", "tags": ["#HighYield"]},
-    {"t": "OPSI:<br>Mortality: {{c1::~50%}}<br>Flu-like symptoms to death: {{c2::12–48 h}}", "x": "", "tags": []},
-    {"t": "Pneumococcal vaccines after splenectomy (naïve):<br>1st: {{c1::PCV13 (Prevnar 13)}}<br>Then: {{c2::PPSV23 ≥8 weeks later, repeat at 5 years}}", "x": "Check current Canadian products.", "tags": []},
-    {"t": "Meningococcal vaccines after splenectomy:<br>{{c1::MenACWY (2 doses, booster every 5 years)<br>MenB (Bexsero or Trumenba)::2}}", "x": "", "tags": []},
-    {"t": "Post-splenectomy vaccines, patient not evacuated: give by post-op day {{c1::14}}", "x": "Evacuated patients: in the immediate post-op period at the first facility that can.", "tags": []},
-    {"t": "Clinical presentation:<br>Rollover, stable, grade III splenic laceration on CT, GCS 9<br>Mx: {{c1::splenectomy::Mx}}", "x": "Hypotension doubles TBI mortality.", "tags": ["vignette", "#HighYield"]},
-    {"t": "Clinical presentation:<br>Grade II spleen, day 1 of non-operative management, BP 86/50, needs 1 unit of blood<br>Mx: {{c1::splenectomy before evacuation::Mx}}", "x": "", "tags": ["vignette"]}
+    {
+     "t": "Blunt abdominal trauma, unstable + positive FAST → {{c1::immediate laparotomy::Mx}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Positive FAST or CT hemoperitoneum at a surgical facility: do not {{c1::transfer::Mx}} until bleeding is assessed and controlled",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Indications for splenectomy:<br>{{c1::Grade IV–V<br>Any grade actively bleeding at laparotomy<br>Grade III + TBI::3}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Splenic non-operative management:<br>Eligible: {{c1::stable grade I–III}}<br>Where: {{c2::Role 2E/3, experienced trauma surgeon}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Before strategic evacuation after splenic non-operative management:<br>Observe: {{c1::≥48 h}}<br>Imaging: {{c2::contrast CT at 48 h}}",
+     "x": "Same after embolization.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Failed splenic non-operative management:<br>{{c1::Any transfusion<br>Any hypotensive episode::2}}<br>Mx: {{c2::splenectomy before evacuation}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Assume strategic aeromedical evacuation lasts ≥ {{c1::12 h}}, with no option of readmission",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "OPSI organisms:<br>{{c1::S. pneumoniae<br>H. influenzae type b<br>N. meningitidis::3}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "OPSI:<br>Mortality: {{c1::~50%}}<br>Flu-like symptoms to death: {{c2::12–48 h}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Pneumococcal vaccines after splenectomy (naïve):<br>1st: {{c1::PCV13 (Prevnar 13)}}<br>Then: {{c2::PPSV23 ≥8 weeks later, repeat at 5 years}}",
+     "x": "Check current Canadian products.",
+     "tags": []
+    },
+    {
+     "t": "Meningococcal vaccines after splenectomy:<br>{{c1::MenACWY (2 doses, booster every 5 years)<br>MenB (Bexsero or Trumenba)::2}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Post-splenectomy vaccines, patient not evacuated: give by post-op day {{c1::14}}",
+     "x": "Evacuated patients: in the immediate post-op period at the first facility that can.",
+     "tags": []
+    },
+    {
+     "t": "Clinical presentation:<br>Rollover, stable, grade III splenic laceration on CT, GCS 9<br>Mx: {{c1::splenectomy::Mx}}",
+     "x": "Hypotension doubles TBI mortality.",
+     "tags": [
+      "vignette",
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation:<br>Grade II spleen, day 1 of non-operative management, BP 86/50, needs 1 unit of blood<br>Mx: {{c1::splenectomy before evacuation::Mx}}",
+     "x": "",
+     "tags": [
+      "vignette"
+     ]
+    }
    ],
    "quiz": [
-    {"q": "Blunt trauma at a Role 2: SBP 84 after 2 units, positive FAST. Next step?", "a": "Exploratory laparotomy now", "d": ["CT abdomen first", "Transfer to Role 3 for CT", "Repeat FAST in 30 min"], "x": "Unstable + positive FAST → immediate laparotomy."},
-    {"q": "Which splenic injury needs splenectomy before long-range evacuation?", "a": "Grade IV laceration", "d": ["Stable grade I hematoma", "Stable grade II laceration", "Stable grade III, no blush, no TBI"], "x": "Grade IV–V have a high non-operative failure rate."},
-    {"q": "Minimum observation at Role 3 after splenic non-operative management, before strategic evacuation?", "a": "48 h", "d": ["12 h", "24 h", "7 days"], "x": "Plus a contrast CT at 48 h."},
-    {"q": "Stable grade III spleen in a patient with a TBI. Management?", "a": "Splenectomy", "d": ["Non-operative management", "Angioembolization alone", "Observe 24 h, then evacuate"], "x": "Hypotension doubles TBI mortality."},
-    {"q": "Which marks failure of splenic non-operative management?", "a": "Any blood transfusion", "d": ["Left shoulder pain", "Mild leukocytosis", "Low-grade fever"], "x": "Also any hypotensive episode."},
-    {"q": "Which is NOT a classic OPSI organism?", "a": "Staphylococcus aureus", "d": ["Streptococcus pneumoniae", "Haemophilus influenzae type b", "Neisseria meningitidis"]},
-    {"q": "Vaccine-naïve splenectomy patient: when is PPSV23 given?", "a": "≥8 weeks after PCV13", "d": ["Same day as PCV13", "2 weeks after PCV13", "Only if they develop an infection"], "x": "Then once more at 5 years."},
-    {"q": "Host-nation patient who stays in theatre after splenectomy: vaccinate no later than", "a": "Post-op day 14", "d": ["Post-op day 3", "6 weeks", "At the first clinic follow-up"]},
-    {"q": "MenACWY booster interval after the primary series?", "a": "Every 5 years", "d": ["Never", "Every year", "Every 10 years"]}
+    {
+     "q": "Blunt trauma at a Role 2: SBP 84 after 2 units, positive FAST. Next step?",
+     "a": "Exploratory laparotomy now",
+     "d": [
+      "CT abdomen first",
+      "Transfer to Role 3 for CT",
+      "Repeat FAST in 30 min"
+     ],
+     "x": "Unstable + positive FAST → immediate laparotomy."
+    },
+    {
+     "q": "Which splenic injury needs splenectomy before long-range evacuation?",
+     "a": "Grade IV laceration",
+     "d": [
+      "Stable grade I hematoma",
+      "Stable grade II laceration",
+      "Stable grade III, no blush, no TBI"
+     ],
+     "x": "Grade IV–V have a high non-operative failure rate."
+    },
+    {
+     "q": "Minimum observation at Role 3 after splenic non-operative management, before strategic evacuation?",
+     "a": "48 h",
+     "d": [
+      "12 h",
+      "24 h",
+      "7 days"
+     ],
+     "x": "Plus a contrast CT at 48 h."
+    },
+    {
+     "q": "Stable grade III spleen in a patient with a TBI. Management?",
+     "a": "Splenectomy",
+     "d": [
+      "Non-operative management",
+      "Angioembolization alone",
+      "Observe 24 h, then evacuate"
+     ],
+     "x": "Hypotension doubles TBI mortality."
+    },
+    {
+     "q": "Which marks failure of splenic non-operative management?",
+     "a": "Any blood transfusion",
+     "d": [
+      "Left shoulder pain",
+      "Mild leukocytosis",
+      "Low-grade fever"
+     ],
+     "x": "Also any hypotensive episode."
+    },
+    {
+     "q": "Which is NOT a classic OPSI organism?",
+     "a": "Staphylococcus aureus",
+     "d": [
+      "Streptococcus pneumoniae",
+      "Haemophilus influenzae type b",
+      "Neisseria meningitidis"
+     ]
+    },
+    {
+     "q": "Vaccine-naïve splenectomy patient: when is PPSV23 given?",
+     "a": "≥8 weeks after PCV13",
+     "d": [
+      "Same day as PCV13",
+      "2 weeks after PCV13",
+      "Only if they develop an infection"
+     ],
+     "x": "Then once more at 5 years."
+    },
+    {
+     "q": "Host-nation patient who stays in theatre after splenectomy: vaccinate no later than",
+     "a": "Post-op day 14",
+     "d": [
+      "Post-op day 3",
+      "6 weeks",
+      "At the first clinic follow-up"
+     ]
+    },
+    {
+     "q": "MenACWY booster interval after the primary series?",
+     "a": "Every 5 years",
+     "d": [
+      "Never",
+      "Every year",
+      "Every 10 years"
+     ]
+    }
    ],
    "cases": [
-    {"title": "Rollover at a Role 2",
+    {
+     "title": "Rollover at a Role 2",
      "stem": "A restrained driver from a vehicle rollover reaches your Role 2 (no CT). After 2 units of whole blood: HR 128, SBP 84, GCS 15. FAST is positive in the left upper quadrant.",
      "qa": [
-      ["Next step?", "Exploratory laparotomy now, with massive transfusion activated. Unstable + positive FAST."],
-      ["The surgeon suggests flying him to the Role 3 for a CT first. Response?", "No. A patient with a positive FAST at a surgical facility shouldn't be transferred until the bleeding is assessed and controlled; there's no surgeon in flight."],
-      ["At laparotomy, the spleen is lacerated and actively bleeding. What do you do?", "Splenectomy. Any grade of splenic injury that is actively bleeding at laparotomy is best managed by splenectomy."],
-      ["When should he get his vaccines?", "In the immediate post-op period, at the first facility that can give them. The Role 3 and Role 4 shouldn't assume it was done."]
-     ]},
-    {"title": "A stable spleen at the Role 3",
+      [
+       "Next step?",
+       "Exploratory laparotomy now, with massive transfusion activated. Unstable + positive FAST."
+      ],
+      [
+       "The surgeon suggests flying him to the Role 3 for a CT first. Response?",
+       "No. A patient with a positive FAST at a surgical facility shouldn't be transferred until the bleeding is assessed and controlled; there's no surgeon in flight."
+      ],
+      [
+       "At laparotomy, the spleen is lacerated and actively bleeding. What do you do?",
+       "Splenectomy. Any grade of splenic injury that is actively bleeding at laparotomy is best managed by splenectomy."
+      ],
+      [
+       "When should he get his vaccines?",
+       "In the immediate post-op period, at the first facility that can give them. The Role 3 and Role 4 shouldn't assume it was done."
+      ]
+     ]
+    },
+    {
+     "title": "A stable spleen at the Role 3",
      "stem": "After a fall, a stable soldier has a grade III splenic laceration on CT: no contrast blush, no hemoperitoneum, no other injuries. Strategic evacuation is offered tomorrow.",
      "qa": [
-      ["Is non-operative management an option?", "Yes, if the tactical situation allows, under an experienced trauma surgeon."],
-      ["Can he fly tomorrow?", "No. Observe at least 48 h and get a contrast CT at 48 h before strategic evacuation."],
-      ["On day 2 his BP drops to 86/50 and he needs a unit of blood. Now what?", "Non-operative management has failed. Splenectomy before evacuation."],
-      ["Which vaccines does he need (vaccine-naïve)?", "Pneumococcal (PCV13, then PPSV23 ≥8 weeks later), Hib once, MenACWY (2 doses) and MenB."]
-     ]},
-    {"title": "Spleen plus head injury",
+      [
+       "Is non-operative management an option?",
+       "Yes, if the tactical situation allows, under an experienced trauma surgeon."
+      ],
+      [
+       "Can he fly tomorrow?",
+       "No. Observe at least 48 h and get a contrast CT at 48 h before strategic evacuation."
+      ],
+      [
+       "On day 2 his BP drops to 86/50 and he needs a unit of blood. Now what?",
+       "Non-operative management has failed. Splenectomy before evacuation."
+      ],
+      [
+       "Which vaccines does he need (vaccine-naïve)?",
+       "Pneumococcal (PCV13, then PPSV23 ≥8 weeks later), Hib once, MenACWY (2 doses) and MenB."
+      ]
+     ]
+    },
+    {
+     "title": "Spleen plus head injury",
      "stem": "A rollover casualty has a grade III splenic laceration on CT and is haemodynamically stable, but has a TBI with GCS 9.",
      "qa": [
-      ["Non-operative management?", "No. Grade III spleen + TBI → splenectomy."],
-      ["Why?", "A hypotensive episode from a failed spleen would double the mortality of his TBI."]
-     ]}
+      [
+       "Non-operative management?",
+       "No. Grade III spleen + TBI → splenectomy."
+      ],
+      [
+       "Why?",
+       "A hypotensive episode from a failed spleen would double the mortality of his TBI."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Blunt Abdominal Trauma (ID09)",
+    "## Unstable",
+    "- Despite initial resuscitation → massive transfusion",
+    "- Exploratory laparotomy",
+    "## Head injury needing neurosurgery",
+    "- CT abdomen or DPL ± FAST",
+    "- Negative → evacuate for neurosurgery",
+    "- Positive + unstable → laparotomy",
+    "## Stable, suspected injury",
+    "- CT, FAST or DPL",
+    "- Spleen grade IV–V → laparotomy",
+    "- Grade I–III: liberal OR indications",
+    "## Non-operative management",
+    "- Blush / pseudoaneurysm → angioembolization",
+    "- Observe **≥48 h** before strategic evac",
+    "- Contrast CT at 48 h before evacuation",
+    "- Assume ≥12 h transport, no readmission",
+    "- NOM success grade I–III: 99–100%",
+    "## Asplenia risk",
+    "- OPSI 2.3%, 49% mortality, death in 12–48 h",
+    "- Only 57% get all vaccines",
+    "- Functional asplenia: &lt;51% normal spleen left",
+    "## Vaccines (naïve)",
+    "- PCV13 → PPSV23 ≥8 wk → PPSV23 at 5 y",
+    "- Hib × 1",
+    "- MenACWY × 2 (1 mo apart), booster q5y",
+    "  - Menactra 4 wk after Prevnar 13",
+    "- MenB: Bexsero × 2 or Trumenba × 3",
+    "- Not evacuated → vaccinate by post-op day 14"
    ]
   }
  ]

@@ -4,7 +4,46 @@
   "slug": "antibiotics",
   "title": "Antibiotics & Antifungals",
   "blurb": "Post-injury antibiotic prophylaxis, invasive fungal wound infection, sepsis in prolonged field care, and ventilator-associated pneumonia.",
-  "order": ["ID24", "ID28", "ID83", "ID45"]
+  "order": [
+   "ID24",
+   "ID28",
+   "ID83",
+   "ID45"
+  ],
+  "compare": {
+   "cols": [
+    "When it applies",
+    "Core actions",
+    "Numbers to know"
+   ],
+   "rows": [
+    [
+     "<b>Infection Prevention</b> (ID24)",
+     "Every open combat wound",
+     "Antibiotic by wound type · debride and irrigate · no primary closure · tetanus",
+     "Within 3 h · 24 h course · cefazolin 2 g · type III: ceftriaxone 2 g"
+    ],
+    [
+     "<b>Invasive Fungal Infection</b> (ID28)",
+     "High-risk blast wounds",
+     "Count risk factors · Dakin's · tissue to lab · dual antifungals if necrosis recurs",
+     "≥3 risk factors · necrosis after 2 debridements · debride every 24 h"
+    ],
+    [
+     "<b>Sepsis in PFC</b> (ID83)",
+     "Role 1, delayed evacuation",
+     "Recognize early · best antibiotics available · fluids to urine output · source control · telemedicine",
+     "qSOFA ≥2 · 30 mL/kg in 3 h · urine 0.3–0.5 mL/kg/h"
+    ],
+    [
+     "<b>Ventilator-Associated Pneumonia</b> (ID45)",
+     "Intubated patients &gt;48 h",
+     "Daily sedation holiday + SBT · bundle · cultures then empiric · prep for flight",
+     "Head up 30–45° · treat 7 days · no extubation &lt;4 h before flight"
+    ]
+   ],
+   "note": "Antibiotic choices in these guidelines are US-formulary; check local CAF availability."
+  }
  },
  "cpgs": [
   {
@@ -28,21 +67,66 @@
     "Treat anyone who received care in a <b>host-nation hospital</b> as colonized with MDROs: contact precautions and cohorting."
    ],
    "key_numbers": [
-    ["Timing", "Within 3 h of injury"],
-    ["Usual duration", "24 h (open fractures: repeat 24 h with each I&amp;D until coverage)"],
-    ["Soft tissue / type I–II open fracture", "Cefazolin 2 g IV q6–8h · or cefadroxil 1 g PO q24h / cephalexin 500 mg QID"],
-    ["Type III open fracture", "Ceftriaxone 2 g q24h"],
-    ["Severe beta-lactam allergy", "Clindamycin 900 mg IV q8h (450 mg PO TID)"],
-    ["Hollow viscus", "Ceftriaxone 2 g q24h (or cefazolin) + metronidazole 500 mg q8–12h; alt. ertapenem 1 g"],
-    ["Esophageal injury", "Cefazolin + metronidazole + fluconazole 400 mg; stop 24 h after closure"],
-    ["Penetrating brain", "Ceftriaxone 2 g q24h (± metronidazole); up to 72 h or until CSF leak closed"],
-    ["Penetrating eye", "Levofloxacin 750 mg IV/PO daily × 7 days or until ophthalmology"],
-    ["Cefazolin by weight", "1 g &lt;80 kg · 2 g 81–160 kg · 3 g &gt;160 kg"],
-    ["Re-dose", "Blood loss &gt;1500 mL"],
-    ["Retained fragments OK to leave", "Wounds &lt;2 cm, no bone/joint/vessel/cavity, not a mine, not infected"],
-    ["Wound closure (Role 4)", "3–5 days post-injury when clean"],
-    ["Tetanus, war wound", "Tdap if &gt;5 yr since booster · Tdap + TIG 500 U if unknown/incomplete"],
-    ["HIV PEP (staff exposure)", "Within 1–2 h, no later than 72 h, for 28 days"]
+    [
+     "Timing",
+     "Within 3 h of injury"
+    ],
+    [
+     "Usual duration",
+     "24 h (open fractures: repeat 24 h with each I&amp;D until coverage)"
+    ],
+    [
+     "Soft tissue / type I–II open fracture",
+     "Cefazolin 2 g IV q6–8h · or cefadroxil 1 g PO q24h / cephalexin 500 mg QID"
+    ],
+    [
+     "Type III open fracture",
+     "Ceftriaxone 2 g q24h"
+    ],
+    [
+     "Severe beta-lactam allergy",
+     "Clindamycin 900 mg IV q8h (450 mg PO TID)"
+    ],
+    [
+     "Hollow viscus",
+     "Ceftriaxone 2 g q24h (or cefazolin) + metronidazole 500 mg q8–12h; alt. ertapenem 1 g"
+    ],
+    [
+     "Esophageal injury",
+     "Cefazolin + metronidazole + fluconazole 400 mg; stop 24 h after closure"
+    ],
+    [
+     "Penetrating brain",
+     "Ceftriaxone 2 g q24h (± metronidazole); up to 72 h or until CSF leak closed"
+    ],
+    [
+     "Penetrating eye",
+     "Levofloxacin 750 mg IV/PO daily × 7 days or until ophthalmology"
+    ],
+    [
+     "Cefazolin by weight",
+     "1 g &lt;80 kg · 2 g 81–160 kg · 3 g &gt;160 kg"
+    ],
+    [
+     "Re-dose",
+     "Blood loss &gt;1500 mL"
+    ],
+    [
+     "Retained fragments OK to leave",
+     "Wounds &lt;2 cm, no bone/joint/vessel/cavity, not a mine, not infected"
+    ],
+    [
+     "Wound closure (Role 4)",
+     "3–5 days post-injury when clean"
+    ],
+    [
+     "Tetanus, war wound",
+     "Tdap if &gt;5 yr since booster · Tdap + TIG 500 U if unknown/incomplete"
+    ],
+    [
+     "HIV PEP (staff exposure)",
+     "Within 1–2 h, no later than 72 h, for 28 days"
+    ]
    ],
    "flow": [
     "<b>Point of injury</b> → clean the wound, sterile dressing, splint. Single-dose antibiotic; if evacuation is delayed, 24 h of cover.",
@@ -62,43 +146,214 @@
     "Agents on the CAF deployed formulary may differ (e.g. cefadroxil availability). Check what your Role 1 kit carries."
    ],
    "cards": [
-    {"t": "Post-injury antibiotics:<br>Timing: within {{c1::3 h of injury}}<br>Duration: {{c2::24 h}}", "x": "Narrowest spectrum, shortest course.", "tags": ["#HighYield"]},
-    {"t": "Open extremity fracture:<br>Type I/II: {{c1::cefazolin 2 g IV q6–8h::drug}}<br>Type III: {{c2::ceftriaxone 2 g q24h::drug}}", "x": "Repeat 24 h with each I&amp;D until soft tissue coverage. PO option: cefadroxil 1 g q24h.", "tags": ["#HighYield"]},
-    {"t": "Add aminoglycoside/fluoroquinolone gram-negative cover for type III fractures? {{c1::No::yes/no}}", "x": "", "tags": []},
-    {"t": "Severe penicillin/cephalosporin allergy, extremity wound: {{c1::clindamycin 900 mg IV q8h::drug}}", "x": "", "tags": []},
-    {"t": "Penetrating abdominal injury with hollow viscus:<br>{{c1::ceftriaxone 2 g (or cefazolin) + metronidazole 500 mg::2}}<br>Stop: {{c2::24 h after contamination controlled}}", "x": "Alternative: ertapenem 1 g.", "tags": ["#HighYield"]},
-    {"t": "Point of injury, evacuation delayed:<br>Can swallow: {{c1::cefadroxil 1 g PO::drug}}<br>Can't swallow: {{c2::ceftriaxone 2 g IV/IO/IM::drug}}", "x": "", "tags": ["#HighYield"]},
-    {"t": "Re-dose prophylactic antibiotics after blood loss > {{c1::1500 mL}}", "x": "", "tags": []},
-    {"t": "Burns: {{c1::topical antimicrobials only}}", "x": "Mafenide, silver sulfadiazine or silver dressings.", "tags": []},
-    {"t": "Tetanus, contaminated (war) wound, unknown immunization: {{c1::Tdap + TIG 500 U}}", "x": "Booster 5–10 yr ago: Tdap. Recent booster: nothing.", "tags": []},
-    {"t": "Patient treated in a host-nation hospital: assume {{c1::MDRO colonization}} → {{c2::contact precautions + cohorting}}", "x": "", "tags": []}
+    {
+     "t": "Post-injury antibiotics:<br>Timing: within {{c1::3 h of injury}}<br>Duration: {{c2::24 h}}",
+     "x": "Narrowest spectrum, shortest course.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Open extremity fracture:<br>Type I/II: {{c1::cefazolin 2 g IV q6–8h::drug}}<br>Type III: {{c2::ceftriaxone 2 g q24h::drug}}",
+     "x": "Repeat 24 h with each I&amp;D until soft tissue coverage. PO option: cefadroxil 1 g q24h.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Add aminoglycoside/fluoroquinolone gram-negative cover for type III fractures? {{c1::No::yes/no}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Severe penicillin/cephalosporin allergy, extremity wound: {{c1::clindamycin 900 mg IV q8h::drug}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Penetrating abdominal injury with hollow viscus:<br>{{c1::ceftriaxone 2 g (or cefazolin) + metronidazole 500 mg::2}}<br>Stop: {{c2::24 h after contamination controlled}}",
+     "x": "Alternative: ertapenem 1 g.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Point of injury, evacuation delayed:<br>Can swallow: {{c1::cefadroxil 1 g PO::drug}}<br>Can't swallow: {{c2::ceftriaxone 2 g IV/IO/IM::drug}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Re-dose prophylactic antibiotics after blood loss > {{c1::1500 mL}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Burns: {{c1::topical antimicrobials only}}",
+     "x": "Mafenide, silver sulfadiazine or silver dressings.",
+     "tags": []
+    },
+    {
+     "t": "Tetanus, contaminated (war) wound, unknown immunization: {{c1::Tdap + TIG 500 U}}",
+     "x": "Booster 5–10 yr ago: Tdap. Recent booster: nothing.",
+     "tags": []
+    },
+    {
+     "t": "Patient treated in a host-nation hospital: assume {{c1::MDRO colonization}} → {{c2::contact precautions + cohorting}}",
+     "x": "",
+     "tags": []
+    }
    ],
    "quiz": [
-    {"q": "Post-injury antibiotics should start within:", "a": "3 hours of injury", "d": ["1 hour", "6 hours", "24 hours"]},
-    {"q": "Usual prophylaxis duration for an open extremity fracture?", "a": "24 h, repeated with each debridement until coverage", "d": ["7 days", "Until the wound is closed", "72 h"]},
-    {"q": "Type III open tibia fracture. Antibiotic?", "a": "Ceftriaxone 2 g q24h", "d": ["Cefazolin + gentamicin", "Piperacillin-tazobactam", "Ciprofloxacin"], "x": "No added gram-negative cover."},
-    {"q": "Penetrating abdominal wound with colon injury?", "a": "Ceftriaxone + metronidazole", "d": ["Cefazolin alone", "Vancomycin + meropenem", "No antibiotics until cultures"]},
-    {"q": "Casualty can't swallow, evacuation delayed 12 h. TCCC antibiotic?", "a": "Ceftriaxone 2 g IV/IO/IM", "d": ["Cefadroxil 1 g PO", "Moxifloxacin 400 mg PO", "Clindamycin PO"]},
-    {"q": "When should you re-dose prophylactic antibiotics?", "a": "After &gt;1500 mL blood loss", "d": ["Every 4 hours regardless", "Never", "Only before evacuation"]},
-    {"q": "Contaminated war wound, tetanus status unknown?", "a": "Tdap + TIG 500 U", "d": ["Tdap only", "TIG only", "Nothing"]},
-    {"q": "Which hand hygiene works for C. difficile?", "a": "Soap and water", "d": ["Alcohol gel", "Chlorhexidine wipes", "Gloves alone"]}
+    {
+     "q": "Post-injury antibiotics should start within:",
+     "a": "3 hours of injury",
+     "d": [
+      "1 hour",
+      "6 hours",
+      "24 hours"
+     ]
+    },
+    {
+     "q": "Usual prophylaxis duration for an open extremity fracture?",
+     "a": "24 h, repeated with each debridement until coverage",
+     "d": [
+      "7 days",
+      "Until the wound is closed",
+      "72 h"
+     ]
+    },
+    {
+     "q": "Type III open tibia fracture. Antibiotic?",
+     "a": "Ceftriaxone 2 g q24h",
+     "d": [
+      "Cefazolin + gentamicin",
+      "Piperacillin-tazobactam",
+      "Ciprofloxacin"
+     ],
+     "x": "No added gram-negative cover."
+    },
+    {
+     "q": "Penetrating abdominal wound with colon injury?",
+     "a": "Ceftriaxone + metronidazole",
+     "d": [
+      "Cefazolin alone",
+      "Vancomycin + meropenem",
+      "No antibiotics until cultures"
+     ]
+    },
+    {
+     "q": "Casualty can't swallow, evacuation delayed 12 h. TCCC antibiotic?",
+     "a": "Ceftriaxone 2 g IV/IO/IM",
+     "d": [
+      "Cefadroxil 1 g PO",
+      "Moxifloxacin 400 mg PO",
+      "Clindamycin PO"
+     ]
+    },
+    {
+     "q": "When should you re-dose prophylactic antibiotics?",
+     "a": "After &gt;1500 mL blood loss",
+     "d": [
+      "Every 4 hours regardless",
+      "Never",
+      "Only before evacuation"
+     ]
+    },
+    {
+     "q": "Contaminated war wound, tetanus status unknown?",
+     "a": "Tdap + TIG 500 U",
+     "d": [
+      "Tdap only",
+      "TIG only",
+      "Nothing"
+     ]
+    },
+    {
+     "q": "Which hand hygiene works for C. difficile?",
+     "a": "Soap and water",
+     "d": [
+      "Alcohol gel",
+      "Chlorhexidine wipes",
+      "Gloves alone"
+     ]
+    }
    ],
    "cases": [
-    {"title": "Open fracture at Role 1",
+    {
+     "title": "Open fracture at Role 1",
      "stem": "A soldier has a gunshot wound with an open tib-fib fracture (Gustilo III). Evacuation to surgery is 8 hours away. He's alert and drinking.",
      "qa": [
-      ["Antibiotic now?", "Within 3 h. For a type III fracture the table gives ceftriaxone 2 g q24h; if only oral is possible, cefadroxil 1 g PO."],
-      ["Add gentamicin?", "No. The CPG doesn't recommend extra gram-negative cover."],
-      ["Tetanus?", "Tdap if his booster was over 5 years ago; Tdap plus TIG 500 U if unknown."],
-      ["What happens at surgery?", "Debridement and irrigation within 24 h, no primary closure, re-dose 24 h of antibiotics with each debridement until the bone is covered."]
-     ]},
-    {"title": "Host-nation transfer",
+      [
+       "Antibiotic now?",
+       "Within 3 h. For a type III fracture the table gives ceftriaxone 2 g q24h; if only oral is possible, cefadroxil 1 g PO."
+      ],
+      [
+       "Add gentamicin?",
+       "No. The CPG doesn't recommend extra gram-negative cover."
+      ],
+      [
+       "Tetanus?",
+       "Tdap if his booster was over 5 years ago; Tdap plus TIG 500 U if unknown."
+      ],
+      [
+       "What happens at surgery?",
+       "Debridement and irrigation within 24 h, no primary closure, re-dose 24 h of antibiotics with each debridement until the bone is covered."
+      ]
+     ]
+    },
+    {
+     "title": "Host-nation transfer",
      "stem": "A coalition soldier is transferred to your Role 3 after two days in a local hospital.",
      "qa": [
-      ["Infection control?", "Assume MDRO colonization: contact precautions (gown and gloves) and cohort apart from host-nation patients until tests are back."],
-      ["Daily ICU care?", "Chlorhexidine bathing."],
-      ["Cultures on arrival?", "Not unless infection is suspected."]
-     ]}
+      [
+       "Infection control?",
+       "Assume MDRO colonization: contact precautions (gown and gloves) and cohort apart from host-nation patients until tests are back."
+      ],
+      [
+       "Daily ICU care?",
+       "Chlorhexidine bathing."
+      ],
+      [
+       "Cultures on arrival?",
+       "Not unless infection is suspected."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Infection Prevention, Combat Injuries (ID24)",
+    "## Timing",
+    "- Antibiotics within **3 h**",
+    "- Usual duration **24 h**",
+    "- Re-dose if blood loss &gt;1500 mL",
+    "## Soft tissue / type I–II fracture",
+    "- Cefazolin 2 g IV q6–8h",
+    "  - 1 g &lt;80 kg · 3 g &gt;160 kg",
+    "- PO: cefadroxil or cephalexin",
+    "- Severe β-lactam allergy: clindamycin 900 mg q8h",
+    "## Type III open fracture",
+    "- Ceftriaxone 2 g q24h",
+    "- Repeat 24 h with each I&amp;D until bone covered",
+    "## Hollow viscus",
+    "- Ceftriaxone (or cefazolin) + metronidazole",
+    "- Alternative: ertapenem 1 g",
+    "## Special sites",
+    "- Oesophagus: + fluconazole 400 mg",
+    "- Penetrating brain: ceftriaxone up to 72 h",
+    "- Penetrating eye: levofloxacin 750 mg × 7 d",
+    "## Surgery",
+    "- Debride + irrigate within 24 h",
+    "- No primary closure; close at Role 4 day 3–5",
+    "- Small fragments (&lt;2 cm, no joint/vessel/cavity) can stay",
+    "- High-risk blast → fungal CPG",
+    "## Tetanus",
+    "- Tdap if &gt;5 y since booster",
+    "- Unknown: Tdap + TIG 500 U",
+    "## Infection control",
+    "- Hand hygiene, PPE, cohort host-nation patients",
+    "- Daily chlorhexidine baths in ICU"
    ]
   },
   {
@@ -119,15 +374,42 @@
     "Biopsy the junction of viable and necrotic tissue: one sample in formalin for rush histopathology and one fresh for culture. Tell the lab you suspect mould."
    ],
    "key_numbers": [
-    ["Massive transfusion risk factor", "&gt;10 units PRBC within 24 h"],
-    ["Topical antifungal trigger", "≥3 risk factors"],
-    ["Diagnosis", "Recurrent necrosis after ≥2 consecutive debridements + lab evidence"],
-    ["OR timing", "Within 6–12 h of arrival; at least every 24 h"],
-    ["Voriconazole", "6 mg/kg IV q12h × 2, then 4 mg/kg; trough day 4, goal 1–1.5"],
-    ["Posaconazole tablets", "300 mg q12h × 2, then 300 mg daily; trough day 7"],
-    ["Stop antifungals", "Wound clean for 2 weeks and patient stable (with ID input)"],
-    ["Fungal culture", "Can take up to 6 weeks"],
-    ["Co-infection", "Mucorales with a second mould ~30% of the time"]
+    [
+     "Massive transfusion risk factor",
+     "&gt;10 units PRBC within 24 h"
+    ],
+    [
+     "Topical antifungal trigger",
+     "≥3 risk factors"
+    ],
+    [
+     "Diagnosis",
+     "Recurrent necrosis after ≥2 consecutive debridements + lab evidence"
+    ],
+    [
+     "OR timing",
+     "Within 6–12 h of arrival; at least every 24 h"
+    ],
+    [
+     "Voriconazole",
+     "6 mg/kg IV q12h × 2, then 4 mg/kg; trough day 4, goal 1–1.5"
+    ],
+    [
+     "Posaconazole tablets",
+     "300 mg q12h × 2, then 300 mg daily; trough day 7"
+    ],
+    [
+     "Stop antifungals",
+     "Wound clean for 2 weeks and patient stable (with ID input)"
+    ],
+    [
+     "Fungal culture",
+     "Can take up to 6 weeks"
+    ],
+    [
+     "Co-infection",
+     "Mucorales with a second mould ~30% of the time"
+    ]
    ],
    "flow": [
     "<b>After initial debridement</b> → count risk factors.",
@@ -146,29 +428,144 @@
     "Liposomal amphotericin and voriconazole are unlikely to be at a Role 1 or 2. This is mostly a Role 3/4 and evacuation-chain problem; flag high-risk casualties early."
    ],
    "cards": [
-    {"t": "Invasive fungal infection risk factors:<br>{{c1::Dismounted blast<br>Above-knee amputation<br>Extensive perineal/GU/rectal injury<br>&gt;10 U PRBC in 24 h::4}}", "x": "Plus extensive deep burns.", "tags": ["#HighYield"]},
-    {"t": "Hallmark of invasive fungal wound infection: {{c1::recurrent necrosis after ≥2 consecutive debridements}}", "x": "May show colour change ('burnt butterscotch').", "tags": ["#HighYield"]},
-    {"t": "≥3 IFI risk factors: {{c1::Dakin's solution}} irrigation and dressings", "x": "Avoid early wound VAC.", "tags": []},
-    {"t": "Suspected IFI empiric therapy:<br>Antifungal: {{c1::liposomal amphotericin B + voriconazole::2}}<br>Antibacterial: {{c2::vancomycin + meropenem::2}}", "x": "Voriconazole doesn't cover Mucorales.", "tags": ["#HighYield"]},
-    {"t": "IFI: surgical debridement at least every {{c1::24 h}} until necrosis stops", "x": "", "tags": []},
-    {"t": "IFI biopsy site: {{c1::junction of viable and necrotic tissue}}", "x": "One in formalin for rush histopath, one fresh for culture.", "tags": []}
+    {
+     "t": "Invasive fungal infection risk factors:<br>{{c1::Dismounted blast<br>Above-knee amputation<br>Extensive perineal/GU/rectal injury<br>&gt;10 U PRBC in 24 h::4}}",
+     "x": "Plus extensive deep burns.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Hallmark of invasive fungal wound infection: {{c1::recurrent necrosis after ≥2 consecutive debridements}}",
+     "x": "May show colour change ('burnt butterscotch').",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "≥3 IFI risk factors: {{c1::Dakin's solution}} irrigation and dressings",
+     "x": "Avoid early wound VAC.",
+     "tags": []
+    },
+    {
+     "t": "Suspected IFI empiric therapy:<br>Antifungal: {{c1::liposomal amphotericin B + voriconazole::2}}<br>Antibacterial: {{c2::vancomycin + meropenem::2}}",
+     "x": "Voriconazole doesn't cover Mucorales.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "IFI: surgical debridement at least every {{c1::24 h}} until necrosis stops",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "IFI biopsy site: {{c1::junction of viable and necrotic tissue}}",
+     "x": "One in formalin for rush histopath, one fresh for culture.",
+     "tags": []
+    }
    ],
    "quiz": [
-    {"q": "Which is NOT one of the CPG's IFI risk factors?", "a": "Isolated upper limb fragment wound", "d": ["Dismounted blast injury", "Above-knee traumatic amputation", "&gt;10 U PRBC in 24 h"]},
-    {"q": "The key clinical sign of invasive fungal infection?", "a": "Recurrent necrosis after two consecutive debridements", "d": ["Fever on day 1", "Purulent discharge", "Positive blood cultures"]},
-    {"q": "Empiric antifungal therapy for suspected IFI?", "a": "Liposomal amphotericin B + voriconazole", "d": ["Fluconazole alone", "Voriconazole alone", "Topical nystatin alone"]},
-    {"q": "How often should suspected IFI wounds be debrided?", "a": "At least every 24 h", "d": ["Every 72 h", "Weekly", "Only once"]},
-    {"q": "Topical treatment for patients with ≥3 risk factors?", "a": "Dakin's solution irrigation and dressings", "d": ["Early wound VAC", "Dry gauze", "Saline only"]}
+    {
+     "q": "Which is NOT one of the CPG's IFI risk factors?",
+     "a": "Isolated upper limb fragment wound",
+     "d": [
+      "Dismounted blast injury",
+      "Above-knee traumatic amputation",
+      "&gt;10 U PRBC in 24 h"
+     ]
+    },
+    {
+     "q": "The key clinical sign of invasive fungal infection?",
+     "a": "Recurrent necrosis after two consecutive debridements",
+     "d": [
+      "Fever on day 1",
+      "Purulent discharge",
+      "Positive blood cultures"
+     ]
+    },
+    {
+     "q": "Empiric antifungal therapy for suspected IFI?",
+     "a": "Liposomal amphotericin B + voriconazole",
+     "d": [
+      "Fluconazole alone",
+      "Voriconazole alone",
+      "Topical nystatin alone"
+     ]
+    },
+    {
+     "q": "How often should suspected IFI wounds be debrided?",
+     "a": "At least every 24 h",
+     "d": [
+      "Every 72 h",
+      "Weekly",
+      "Only once"
+     ]
+    },
+    {
+     "q": "Topical treatment for patients with ≥3 risk factors?",
+     "a": "Dakin's solution irrigation and dressings",
+     "d": [
+      "Early wound VAC",
+      "Dry gauze",
+      "Saline only"
+     ]
+    }
    ],
    "cases": [
-    {"title": "Day 6 after a dismounted blast",
+    {
+     "title": "Day 6 after a dismounted blast",
      "stem": "A soldier with bilateral above-knee amputations after stepping on an IED received 14 units of PRBC on day 1. At his third washout the surgeon finds fresh necrosis in tissue that looked healthy at the last one.",
      "qa": [
-      ["What's going on?", "Invasive fungal infection: ≥3 risk factors and recurrent necrosis after two debridements."],
-      ["Drugs?", "Liposomal amphotericin B plus voriconazole, plus vancomycin and meropenem. Consult ID."],
-      ["Surgical plan?", "Aggressive debridement at least every 24 h; Dakin's irrigation and dressings; no VAC yet."],
-      ["Samples?", "From each limb, at the viable/necrotic junction: formalin for rush histopathology, fresh for culture. Warn the lab."]
-     ]}
+      [
+       "What's going on?",
+       "Invasive fungal infection: ≥3 risk factors and recurrent necrosis after two debridements."
+      ],
+      [
+       "Drugs?",
+       "Liposomal amphotericin B plus voriconazole, plus vancomycin and meropenem. Consult ID."
+      ],
+      [
+       "Surgical plan?",
+       "Aggressive debridement at least every 24 h; Dakin's irrigation and dressings; no VAC yet."
+      ],
+      [
+       "Samples?",
+       "From each limb, at the viable/necrotic junction: formalin for rush histopathology, fresh for culture. Warn the lab."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Invasive Fungal Infection (ID28)",
+    "## Risk factors",
+    "- Dismounted blast",
+    "- Above-knee amputation",
+    "- Massive transfusion (&gt;10 u PRBC in 24 h)",
+    "- Extensive perineal / GU / rectal injury",
+    "- Extensive deep burns",
+    "## ≥3 risk factors",
+    "- Dakin's irrigation and dressings",
+    "- No early wound VAC",
+    "- Send tissue: histopathology + culture",
+    "## Diagnosis",
+    "- Recurrent necrosis after ≥2 consecutive debridements",
+    "- Plus lab evidence",
+    "- Culture can take 6 weeks",
+    "- Mucorales + 2nd mould ~30%",
+    "## Surgery",
+    "- OR within 6–12 h at each facility",
+    "- Debride at least every 24 h",
+    "- Unstable needing frequent debridement → defer evac",
+    "## Drugs",
+    "- Liposomal amphotericin B + voriconazole",
+    "- Plus vancomycin + meropenem",
+    "- Voriconazole trough day 4 (1–1.5)",
+    "- Posaconazole step-down",
+    "- ID consult",
+    "## Finish",
+    "- Close only when clean, contracting, granulating",
+    "- Stop antifungals: wound clean 2 weeks + stable"
    ]
   },
   {
@@ -191,17 +588,50 @@
     "Source control: remove old lines and catheters, open infected wounds, drain abscesses. If it's a trauma patient, resuscitate with blood."
    ],
    "key_numbers": [
-    ["Septic shock", "Pressors for MAP &gt;65 and lactate &gt;2 despite fluids"],
-    ["qSOFA", "Altered mentation · RR &gt;22 · SBP &lt;100 (≥2 positive)"],
-    ["SIRS", "HR &gt;90 · RR &gt;20 · T &gt;38 or &lt;36 · WBC &gt;12 or &lt;4"],
-    ["Fluid bolus", "Up to 30 mL/kg in first 3 h; initial bolus ≤2–3 L"],
-    ["Urine output goal", "0.3–0.5 mL/kg/h"],
-    ["Targets", "SBP &gt;90 (or radial pulse) · MAP &gt;65 · cap refill ≤3 s"],
-    ["Antibiotics: minimum", "Moxifloxacin 400 mg PO daily (levofloxacin 750 mg in jungle/wet terrain)"],
-    ["Antibiotics: best", "Ceftriaxone 2 g + vancomycin 15 mg/kg q12h + metronidazole 500 mg q8h"],
-    ["Severe malaria", "IV artesunate 2.4 mg/kg at 0, 12, 24, 48 h, then oral course"],
-    ["Fungal (with telemedicine only)", "Fluconazole 400 mg daily"],
-    ["Nutrition", "If no evacuation by 72 h: 25–30 kcal/kg/day + 1–1.2 g/kg protein"]
+    [
+     "Septic shock",
+     "Pressors for MAP &gt;65 and lactate &gt;2 despite fluids"
+    ],
+    [
+     "qSOFA",
+     "Altered mentation · RR &gt;22 · SBP &lt;100 (≥2 positive)"
+    ],
+    [
+     "SIRS",
+     "HR &gt;90 · RR &gt;20 · T &gt;38 or &lt;36 · WBC &gt;12 or &lt;4"
+    ],
+    [
+     "Fluid bolus",
+     "Up to 30 mL/kg in first 3 h; initial bolus ≤2–3 L"
+    ],
+    [
+     "Urine output goal",
+     "0.3–0.5 mL/kg/h"
+    ],
+    [
+     "Targets",
+     "SBP &gt;90 (or radial pulse) · MAP &gt;65 · cap refill ≤3 s"
+    ],
+    [
+     "Antibiotics: minimum",
+     "Moxifloxacin 400 mg PO daily (levofloxacin 750 mg in jungle/wet terrain)"
+    ],
+    [
+     "Antibiotics: best",
+     "Ceftriaxone 2 g + vancomycin 15 mg/kg q12h + metronidazole 500 mg q8h"
+    ],
+    [
+     "Severe malaria",
+     "IV artesunate 2.4 mg/kg at 0, 12, 24, 48 h, then oral course"
+    ],
+    [
+     "Fungal (with telemedicine only)",
+     "Fluconazole 400 mg daily"
+    ],
+    [
+     "Nutrition",
+     "If no evacuation by 72 h: 25–30 kcal/kg/day + 1–1.2 g/kg protein"
+    ]
    ],
    "flow": [
     "<b>Suspect</b> → SAMPLER history (including travel), vital sign trends, full exam (check perineum), qSOFA/SIRS/NEWS2. Request evacuation and telemedicine now.",
@@ -223,30 +653,155 @@
     "Confirm which antimalarials and IV artesunate your deployment carries, and your reachback route for ID and critical care advice."
    ],
    "cards": [
-    {"t": "Septic shock: pressors to keep MAP > {{c1::65}} and lactate > {{c1::2 mmol/L}} despite fluids", "x": "", "tags": []},
-    {"t": "qSOFA:<br>{{c1::Altered mentation<br>RR &gt;22<br>SBP &lt;100::3}}", "x": "≥2 raises suspicion.", "tags": ["#HighYield"]},
-    {"t": "In sepsis, hypotension is a {{c1::late}} sign", "x": "Treat on fever, tachycardia, tachypnea, confusion and low urine output.", "tags": []},
-    {"t": "PFC sepsis antibiotics:<br>Minimum: {{c1::moxifloxacin 400 mg PO::drug}}<br>Best: {{c2::ceftriaxone + vancomycin + metronidazole::3}}", "x": "Better: ertapenem 1 g or ceftriaxone 2 g.", "tags": ["#HighYield"]},
-    {"t": "Sepsis fluids: up to {{c1::30 mL/kg}} crystalloid in the first 3 h<br>Urine goal: {{c2::0.3–0.5 mL/kg/h}}", "x": "LR preferred. Pressors (norepinephrine) only with telemedicine.", "tags": ["#HighYield"]},
-    {"t": "Severe malaria: {{c1::IV artesunate 2.4 mg/kg at 0, 12, 24, 48 h}}", "x": "Then 3 days Malarone or Coartem.", "tags": []}
+    {
+     "t": "Septic shock: pressors to keep MAP > {{c1::65}} and lactate > {{c1::2 mmol/L}} despite fluids",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "qSOFA:<br>{{c1::Altered mentation<br>RR &gt;22<br>SBP &lt;100::3}}",
+     "x": "≥2 raises suspicion.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "In sepsis, hypotension is a {{c1::late}} sign",
+     "x": "Treat on fever, tachycardia, tachypnea, confusion and low urine output.",
+     "tags": []
+    },
+    {
+     "t": "PFC sepsis antibiotics:<br>Minimum: {{c1::moxifloxacin 400 mg PO::drug}}<br>Best: {{c2::ceftriaxone + vancomycin + metronidazole::3}}",
+     "x": "Better: ertapenem 1 g or ceftriaxone 2 g.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Sepsis fluids: up to {{c1::30 mL/kg}} crystalloid in the first 3 h<br>Urine goal: {{c2::0.3–0.5 mL/kg/h}}",
+     "x": "LR preferred. Pressors (norepinephrine) only with telemedicine.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Severe malaria: {{c1::IV artesunate 2.4 mg/kg at 0, 12, 24, 48 h}}",
+     "x": "Then 3 days Malarone or Coartem.",
+     "tags": []
+    }
    ],
    "quiz": [
-    {"q": "Which is a qSOFA criterion?", "a": "Respiratory rate &gt;22", "d": ["Heart rate &gt;90", "Temperature &gt;38", "WBC &gt;12"]},
-    {"q": "Septic patient in PFC: initial crystalloid volume?", "a": "Up to 30 mL/kg in the first 3 h", "d": ["10 mL/kg then stop", "60 mL/kg in 1 h", "Fluids are contraindicated"]},
-    {"q": "Urine output target in sepsis resuscitation (PFC)?", "a": "0.3–0.5 mL/kg/h", "d": ["1–2 mL/kg/h", "&gt;3 mL/kg/h", "Not monitored"]},
-    {"q": "'Best' antibiotic regimen for PFC sepsis?", "a": "Ceftriaxone + vancomycin + metronidazole", "d": ["Moxifloxacin alone", "Cefazolin alone", "Fluconazole + ceftriaxone"]},
-    {"q": "Fever in a malaria-endemic area, no clear source, no test available. Action?", "a": "Consider empiric antimalarials as well as antibiotics", "d": ["Antibiotics only", "Wait for evacuation", "Antimalarials only"]},
-    {"q": "Fluid-refractory shock after 30 mL/kg. Next?", "a": "Low-dose norepinephrine with telemedicine guidance", "d": ["Another 3 L bolus", "Stop all fluids and wait", "High-dose dopamine"]}
+    {
+     "q": "Which is a qSOFA criterion?",
+     "a": "Respiratory rate &gt;22",
+     "d": [
+      "Heart rate &gt;90",
+      "Temperature &gt;38",
+      "WBC &gt;12"
+     ]
+    },
+    {
+     "q": "Septic patient in PFC: initial crystalloid volume?",
+     "a": "Up to 30 mL/kg in the first 3 h",
+     "d": [
+      "10 mL/kg then stop",
+      "60 mL/kg in 1 h",
+      "Fluids are contraindicated"
+     ]
+    },
+    {
+     "q": "Urine output target in sepsis resuscitation (PFC)?",
+     "a": "0.3–0.5 mL/kg/h",
+     "d": [
+      "1–2 mL/kg/h",
+      "&gt;3 mL/kg/h",
+      "Not monitored"
+     ]
+    },
+    {
+     "q": "'Best' antibiotic regimen for PFC sepsis?",
+     "a": "Ceftriaxone + vancomycin + metronidazole",
+     "d": [
+      "Moxifloxacin alone",
+      "Cefazolin alone",
+      "Fluconazole + ceftriaxone"
+     ]
+    },
+    {
+     "q": "Fever in a malaria-endemic area, no clear source, no test available. Action?",
+     "a": "Consider empiric antimalarials as well as antibiotics",
+     "d": [
+      "Antibiotics only",
+      "Wait for evacuation",
+      "Antimalarials only"
+     ]
+    },
+    {
+     "q": "Fluid-refractory shock after 30 mL/kg. Next?",
+     "a": "Low-dose norepinephrine with telemedicine guidance",
+     "d": [
+      "Another 3 L bolus",
+      "Stop all fluids and wait",
+      "High-dose dopamine"
+     ]
+    }
    ],
    "cases": [
-    {"title": "Day 4 in the hide",
+    {
+     "title": "Day 4 in the hide",
      "stem": "On day 4 of prolonged care, a casualty with a dressed thigh wound has T 39.2, HR 124, RR 26 and is newly confused. SBP 104. Evacuation is 18 h away.",
      "qa": [
-      ["Is this sepsis?", "Yes: qSOFA 2 (RR &gt;22, altered mentation). Don't wait for hypotension. Urgent evacuation priority and telemedicine now."],
-      ["Source?", "Take down the dressing and examine the wound; replace old IV lines and catheters."],
-      ["Antibiotics?", "Best available: ceftriaxone 2 g + vancomycin 15 mg/kg + metronidazole 500 mg; at minimum moxifloxacin 400 mg PO."],
-      ["Fluids?", "LR up to 30 mL/kg over 3 h to urine 0.3–0.5 mL/kg/h, watching for crackles. Then telemedicine about norepinephrine if he's not responding."]
-     ]}
+      [
+       "Is this sepsis?",
+       "Yes: qSOFA 2 (RR &gt;22, altered mentation). Don't wait for hypotension. Urgent evacuation priority and telemedicine now."
+      ],
+      [
+       "Source?",
+       "Take down the dressing and examine the wound; replace old IV lines and catheters."
+      ],
+      [
+       "Antibiotics?",
+       "Best available: ceftriaxone 2 g + vancomycin 15 mg/kg + metronidazole 500 mg; at minimum moxifloxacin 400 mg PO."
+      ],
+      [
+       "Fluids?",
+       "LR up to 30 mL/kg over 3 h to urine 0.3–0.5 mL/kg/h, watching for crackles. Then telemedicine about norepinephrine if he's not responding."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Sepsis in Prolonged Field Care (ID83)",
+    "## Recognize",
+    "- qSOFA ≥2: mentation, RR &gt;22, SBP &lt;100",
+    "- SIRS / NEWS2 trends",
+    "- Hypotension is late",
+    "- Full exam incl. perineum; travel history",
+    "## Call",
+    "- Evacuation request + telemedicine now",
+    "## Source",
+    "- Wounds, lines, catheters, urine",
+    "- Malaria test",
+    "## Antibiotics",
+    "- Minimum: moxifloxacin 400 mg PO",
+    "- Best: ceftriaxone + vancomycin + metronidazole",
+    "- Severe malaria: IV artesunate 2.4 mg/kg",
+    "- Fungal only with telemedicine",
+    "## Fluids",
+    "- LR up to 30 mL/kg in first 3 h",
+    "- Urine 0.3–0.5 mL/kg/h",
+    "- Watch for pulmonary oedema",
+    "- Trauma → blood",
+    "## Not responding",
+    "- Telemedicine: more fluid or low-dose norepinephrine",
+    "- MAP &gt;65, SBP &gt;90, cap refill ≤3 s",
+    "## Source control",
+    "- Remove lines, debride, drain",
+    "## Monitor",
+    "- Cap refill q30 min, urine output",
+    "- Lactate q6h if possible",
+    "- Mark cellulitis edges",
+    "- No evac by 72 h → nutrition 25–30 kcal/kg"
    ]
   },
   {
@@ -268,13 +823,34 @@
     "Aeromedical evacuation: head up 30°, orogastric tube, <b>don't extubate within 4 h of take-off</b>, chest X-ray if &gt;12 h old."
    ],
    "key_numbers": [
-    ["VAP incidence", "5–15% of ventilated patients"],
-    ["Definition timing", "&gt;48 h after intubation"],
-    ["SBT readiness", "P/F ≥150 or SpO2 ≥90% on FiO2 ≤50% and PEEP ≤8 · pH &gt;7.25 · stable · spontaneous effort"],
-    ["Head of bed", "30–45°"],
-    ["Treatment duration", "7 days"],
-    ["Before flight", "No extubation &lt;4 h before take-off · CXR if &gt;12 h old"],
-    ["DVT prophylaxis in flight", "Enoxaparin 30 mg SC BID or heparin 5000 U SC q8h"]
+    [
+     "VAP incidence",
+     "5–15% of ventilated patients"
+    ],
+    [
+     "Definition timing",
+     "&gt;48 h after intubation"
+    ],
+    [
+     "SBT readiness",
+     "P/F ≥150 or SpO2 ≥90% on FiO2 ≤50% and PEEP ≤8 · pH &gt;7.25 · stable · spontaneous effort"
+    ],
+    [
+     "Head of bed",
+     "30–45°"
+    ],
+    [
+     "Treatment duration",
+     "7 days"
+    ],
+    [
+     "Before flight",
+     "No extubation &lt;4 h before take-off · CXR if &gt;12 h old"
+    ],
+    [
+     "DVT prophylaxis in flight",
+     "Enoxaparin 30 mg SC BID or heparin 5000 U SC q8h"
+    ]
    ],
    "flow": [
     "<b>Every day</b> → sedation interruption (unless contraindicated) and an SBT if criteria are met.",
@@ -289,26 +865,115 @@
    ],
    "caf_notes": [],
    "cards": [
-    {"t": "VAP: new infiltrate + infection signs > {{c1::48 h}} after intubation", "x": "", "tags": []},
-    {"t": "Strongest evidence to reduce ventilator-associated conditions:<br>{{c1::daily sedation interruption + spontaneous breathing trials::2}}", "x": "", "tags": ["#HighYield"]},
-    {"t": "Ventilated patient head of bed: {{c1::30–45°}}", "x": "", "tags": []},
-    {"t": "Routine chlorhexidine oral care for VAP prevention? {{c1::Not recommended::yes/no}}", "x": "Toothbrushing still recommended.", "tags": []},
-    {"t": "Before aeromedical evacuation: don't extubate within {{c1::4 h}} of take-off", "x": "OG not NG tube; CXR if &gt;12 h old.", "tags": []}
+    {
+     "t": "VAP: new infiltrate + infection signs > {{c1::48 h}} after intubation",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Strongest evidence to reduce ventilator-associated conditions:<br>{{c1::daily sedation interruption + spontaneous breathing trials::2}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Ventilated patient head of bed: {{c1::30–45°}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Routine chlorhexidine oral care for VAP prevention? {{c1::Not recommended::yes/no}}",
+     "x": "Toothbrushing still recommended.",
+     "tags": []
+    },
+    {
+     "t": "Before aeromedical evacuation: don't extubate within {{c1::4 h}} of take-off",
+     "x": "OG not NG tube; CXR if &gt;12 h old.",
+     "tags": []
+    }
    ],
    "quiz": [
-    {"q": "Interventions with the strongest evidence for preventing ventilator-associated conditions?", "a": "Daily sedation interruption + spontaneous breathing trials", "d": ["Chlorhexidine mouthwash", "Routine circuit changes", "Prophylactic antibiotics"]},
-    {"q": "Head of bed elevation for ventilated patients?", "a": "30–45°", "d": ["Flat", "10°", "90°"]},
-    {"q": "Standard VAP treatment duration in this CPG?", "a": "7 days", "d": ["3 days", "14 days", "21 days"]},
-    {"q": "Minimum time between extubation and take-off?", "a": "4 hours", "d": ["30 minutes", "1 hour", "24 hours"]}
+    {
+     "q": "Interventions with the strongest evidence for preventing ventilator-associated conditions?",
+     "a": "Daily sedation interruption + spontaneous breathing trials",
+     "d": [
+      "Chlorhexidine mouthwash",
+      "Routine circuit changes",
+      "Prophylactic antibiotics"
+     ]
+    },
+    {
+     "q": "Head of bed elevation for ventilated patients?",
+     "a": "30–45°",
+     "d": [
+      "Flat",
+      "10°",
+      "90°"
+     ]
+    },
+    {
+     "q": "Standard VAP treatment duration in this CPG?",
+     "a": "7 days",
+     "d": [
+      "3 days",
+      "14 days",
+      "21 days"
+     ]
+    },
+    {
+     "q": "Minimum time between extubation and take-off?",
+     "a": "4 hours",
+     "d": [
+      "30 minutes",
+      "1 hour",
+      "24 hours"
+     ]
+    }
    ],
    "cases": [
-    {"title": "Ventilated at the Role 3",
+    {
+     "title": "Ventilated at the Role 3",
      "stem": "A blast casualty has been ventilated for 4 days at your Role 3. He's now febrile with purulent secretions and needs more oxygen. Evacuation is planned for tomorrow.",
      "qa": [
-      ["Diagnosis?", "Suspected VAP (&gt;48 h after intubation), though blast lung can mimic it."],
-      ["Treatment?", "Cultures first, then broad empiric antibiotics guided by the local antibiogram; narrow on results; 7 days."],
-      ["Flight preparation?", "Head up 30°, OG tube, CXR if &gt;12 h old, DVT prophylaxis, and no extubation within 4 h of take-off."]
-     ]}
+      [
+       "Diagnosis?",
+       "Suspected VAP (&gt;48 h after intubation), though blast lung can mimic it."
+      ],
+      [
+       "Treatment?",
+       "Cultures first, then broad empiric antibiotics guided by the local antibiogram; narrow on results; 7 days."
+      ],
+      [
+       "Flight preparation?",
+       "Head up 30°, OG tube, CXR if &gt;12 h old, DVT prophylaxis, and no extubation within 4 h of take-off."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Ventilator-Associated Pneumonia (ID45)",
+    "## Definition",
+    "- Pneumonia &gt;48 h after intubation",
+    "- 5–15% of ventilated patients",
+    "## Daily",
+    "- Sedation interruption",
+    "- SBT if: P/F ≥150, FiO2 ≤50%, PEEP ≤8, pH &gt;7.25, stable",
+    "## Bundle",
+    "- Head of bed 30–45°",
+    "- Subglottic suction tube",
+    "- Circuit care",
+    "- Oral care **without** chlorhexidine",
+    "## Suspected VAP",
+    "- Cultures first (non-invasive)",
+    "- Broad empiric, by antibiogram",
+    "- Narrow on results",
+    "- Treat **7 days**",
+    "## Before flight",
+    "- OG tube, head up",
+    "- CXR if &gt;12 h old",
+    "- No extubation &lt;4 h before take-off",
+    "- DVT prophylaxis"
    ]
   }
  ]
