@@ -92,6 +92,30 @@ def quiz_html(items, seed):
     return "".join(out)
 
 
+MARKMAP = ('<script>window.markmap={autoLoader:{toolbar:true}};</script>'
+           '<script defer src="https://cdn.jsdelivr.net/npm/markmap-autoloader@0.18"></script>')
+
+
+def mindmap_html(c):
+    mm = c.get("mindmap")
+    if not mm:
+        return ""
+    md = "---\nmarkmap:\n  initialExpandLevel: 2\n  maxWidth: 260\n  colorFreezeLevel: 2\n---\n" + "\n".join(mm)
+    return (f'<section class="mm"><h2>🧠 Mind map <span class="muted">(click a circle to fold or unfold; drag to move, pinch or scroll to zoom)</span></h2>'
+            f'<div class="markmap"><script type="text/template">{md}</script></div></section>')
+
+
+def compare_html(cl):
+    cmp_ = cl.get("compare")
+    if not cmp_:
+        return ""
+    head = "".join(f"<th>{h}</th>" for h in [""] + cmp_["cols"])
+    rows = "".join("<tr><th>" + r[0] + "</th>" + "".join(f"<td>{x}</td>" for x in r[1:]) + "</tr>" for r in cmp_["rows"])
+    note = f'<p class="muted">{cmp_["note"]}</p>' if cmp_.get("note") else ""
+    return (f'<section><h2>📋 Side-by-side summary</h2><div class="tblwrap"><table class="cmp">'
+            f'<thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div>{note}</section>')
+
+
 def cpg_page(cl, c, idx, total, audio_rel):
     pr, pr_hint = PRIORITY[c["priority"]]
     li = lambda xs: "".join(f"<li>{x}</li>" for x in xs)
@@ -114,6 +138,7 @@ CPG {c['id'] if c['id'].startswith('ID') else ''} · {c['date']} · {c['pages']}
 <section class="listen"><h2>🎧 Listen</h2>{audio}</section>
 <section><h2>Bottom line</h2><ul class="bl">{li(c['bottom_line'])}</ul></section>
 <section><h2>Key numbers</h2><table class="nums">{rows}</table></section>
+{mindmap_html(c)}
 <section><h2>Decision flow</h2><ol class="flow">{li(c['flow'])}</ol></section>
 <section><h2>Traps</h2><ul class="traps">{li(c['pitfalls'])}</ul></section>
 {caf}
@@ -174,7 +199,7 @@ def build(base_url):
             if i > 1: nav.append(f'<a href="{ordered[i-2]["slug"]}.html">← {ordered[i-2]["title"]}</a>')
             if i < len(ordered): nav.append(f'<a class="next" href="{ordered[i]["slug"]}.html">{ordered[i]["title"]} →</a>')
             body += f'<nav class="pn">{"".join(nav)}</nav>'
-            (out / f"{c['slug']}.html").write_text(page(c["title"], body, 1))
+            (out / f"{c['slug']}.html").write_text(page(c["title"], body, 1, MARKMAP if c.get("mindmap") else ""))
             pr, _ = PRIORITY[c["priority"]]
             items.append(f"""<li><a href="{c['slug']}.html"><span class="pill p-{c['priority']}">{pr}</span>
 <b>{c['title']}</b><span class="muted"> · {c['date']} · {len(c['cards'])} cards{' · 🎧' if audio_rel else ''}</span></a></li>""")
@@ -185,7 +210,8 @@ def build(base_url):
 <h1>{cl['title']}</h1><p class="why">{cl['blurb']}</p>
 <p><a class="btn" href="../anki/{cl['slug']}.apkg">⬇ Anki deck ({n_notes} notes · {n_cards} cards)</a></p>
 <p><a class="btn" href="cases.html">🩺 All practice cases ({sum(len(c.get("cases", [])) for c in ordered)})</a></p>
-<ol class="cpglist">{''.join(items)}</ol>"""
+<ol class="cpglist">{''.join(items)}</ol>
+{compare_html(cl)}"""
         (out / "index.html").write_text(page(cl["title"], cbody, 1))
         cases_body = f"""<nav class="crumbs"><a href="index.html">{cl['title']}</a></nav>
 <h1>Practice cases</h1>""" + "".join(

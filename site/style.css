@@ -61,3 +61,12 @@ footer{max-width:860px;margin:0 auto;padding:0 20px 40px;font-size:13px;color:va
 .opt.picked:not(.correct){border-color:#b5483a;background:rgba(181,72,58,.14)}
 .why-ans{display:none;margin:6px 0 0;font-size:15px;color:var(--muted)}.mcq.done .why-ans{display:block}
 .score{font-weight:600}
+.mm .markmap{position:relative;height:560px;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.mm .markmap>svg{width:100%;height:100%}
+.mm .mm-toolbar{position:absolute;right:8px;bottom:8px}
+.tblwrap{overflow-x:auto}
+table.cmp{width:100%;min-width:560px;border-collapse:collapse;font-size:15px;background:var(--card);border:1px solid var(--line);border-radius:10px}
+.cmp th,.cmp td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+.cmp thead th{background:var(--accent);color:#fff;font-weight:600}
+.cmp tbody th{width:20%;color:var(--accent);font-weight:600}
+@media print{.mm .markmap{height:720px;border:0}}
