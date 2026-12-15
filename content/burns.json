@@ -1,0 +1,264 @@
+{
+ "cluster": {
+  "num": 7,
+  "slug": "burns",
+  "title": "Burns",
+  "blurb": "Burn airway, Rule of 10s, titrating to urine output, avoiding fluid creep, escharotomy, inhalation injury, and burn care when evacuation is delayed.",
+  "order": ["ID12", "ID57"]
+ },
+ "cpgs": [
+  {
+   "id": "ID12",
+   "slug": "burn-care",
+   "title": "Burn Care",
+   "date": "10 Jun 2025",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/Burn_Care_CPG_10_June_2025_ID12_v1.3.pdf",
+   "pages": 47,
+   "priority": "core",
+   "why": "Both under- and over-resuscitation kill burn patients. In 2006 casualties from Iraq died of survivable burns after massive over-resuscitation along the evacuation chain. The trauma team leader sets the starting rate, the titration and the documentation that every later team relies on.",
+   "bottom_line": [
+    "Every burn patient is a <b>trauma patient first</b>. Stop the burning, treat bleeding and airway per TCCC/ATLS, and don't get distracted by the burn.",
+    "Intubate for <b>GCS &lt;8, deep facial/neck burns, symptomatic inhalation injury or ≥40% TBSA</b>. Use a <b>size 8 or larger ETT</b>, secure it with ties (never tape), and avoid supraglottic airways.",
+    "Count only partial- and full-thickness burns. Use the <b>Rule of Nines</b>, then re-measure with <b>Lund-Browder</b> once the wounds are cleaned. <b>≥20% TBSA</b> needs formal resuscitation.",
+    "<b>Rule of 10s</b>: LR or Plasma-Lyte at <b>10 mL/h × %TBSA</b>, plus <b>100 mL/h for each 10 kg over 80 kg</b>. Children: <b>3 mL × kg × %TBSA</b> over 24 h, half in the first 8 h, plus D5LR maintenance.",
+    "Titrate to urine output <b>30–50 mL/h</b> (0.5–1 mL/kg/h in children; <b>75–100 mL/h</b> for high-voltage electrical injury or rhabdo). Change the rate by <b>20%</b>, then wait 2 hours. <b>No boluses</b> unless MAP &lt;65.",
+    "Watch for fluid creep. Above <b>250 mL/kg in 24 h</b>, compartment syndromes follow. From <b>8–12 h</b>, add <b>5% albumin</b> (or plasma if TBI is possible) when the rate exceeds <b>1500 mL/h</b>. Document every hour on the <b>JTS Burn Resuscitation Flowsheet</b>.",
+    "Circumferential full-thickness burn with failing pulses: rule out hypovolemia, then <b>escharotomy</b> (skin into fat, across joints). Electrical injury usually needs <b>fasciotomy</b>.",
+    "<b>No prophylactic antibiotics.</b> Debride and apply a topical antimicrobial <b>within 24 h</b>. Call the burn centre early and often."
+   ],
+   "key_numbers": [
+    ["Intubate", "GCS &lt;8 · deep facial/neck burns · symptomatic inhalation injury · ≥40% TBSA"],
+    ["ETT size", "8.0 or larger (adult)"],
+    ["Formal resuscitation", "≥20% TBSA (10–20%: maintenance IV and close monitoring)"],
+    ["Rule of 10s (adult)", "10 mL/h × %TBSA, +100 mL/h per 10 kg over 80 kg"],
+    ["Paediatric formula", "3 mL × kg × %TBSA per 24 h, half in first 8 h, plus D5LR maintenance (4-2-1) if &lt;13 y"],
+    ["Urine output target", "Adult 30–50 mL/h · child 0.5–1 mL/kg/h · electrical/rhabdo 75–100 mL/h"],
+    ["Titration", "±20% if UOP off target, then reassess after 2 consecutive hours"],
+    ["Fluid ceiling", "250 mL/kg in 24 h"],
+    ["Colloid rescue", "From 8–12 h: rate &gt;1500 mL/h, projected 24 h near 250 mL/kg, ongoing shock or bladder pressure &gt;20"],
+    ["Plasma (Brooke)", "0.5 mL/kg/%TBSA plasma + 1.5 mL/kg/%TBSA crystalloid over 24 h"],
+    ["Bladder pressure", "q4h if &gt;200 mL/kg · &gt;12 early IAH · &gt;20 possible ACS · &gt;30 act now"],
+    ["Pressors", "Vasopressin 0.04 U/min (fixed), then norepinephrine 2–20 mcg/min"],
+    ["Refractory shock", "pH &lt;7.20 → PCO2 30–35, then bicarbonate · CaCl 8–16 mg/kg, keep iCa ≥1.2"],
+    ["Cyanide", "Lactate &gt;8 suggests it · hydroxocobalamin 5 g IV over 7 min"],
+    ["Inhalation injury", "Nebulized heparin 5000 U q4h via ETT, mixed with albuterol"],
+    ["Topicals", "Sulfamylon AM / Silvadene PM · one 400 g jar ≈ 20% TBSA · Silverlon 3–5 days"],
+    ["Triage", "Baux (age + %TBSA) 100 ≈ 50% mortality · host national &gt;60% may be expectant"],
+    ["Hospital stay", "About 1 day per %TBSA"]
+   ],
+   "flow": [
+    "<b>Point of injury</b> → stop the burning; brush off dry chemicals, then irrigate; treat bleeding, airway and tension pneumothorax; cover and keep warm; evacuate.",
+    "<b>Primary survey</b> → airway first: intubate if GCS &lt;8, deep facial/neck burn, symptomatic inhalation or ≥40% TBSA. ETT 8+, ties, no SGA.",
+    "<b>Size it</b> → Rule of Nines, partial and full thickness only. Lund-Browder after cleaning.",
+    "<b>≥20% TBSA</b> → Foley, LR at Rule of 10s, start the flowsheet, call the burn centre.",
+    "<b>Every hour</b> → UOP 30–50: above 50 cut 20%, below 30 raise 20%, reassess after 2 h. Track the total against 250 mL/kg.",
+    "<b>Creep</b> (rate &gt;1500 mL/h or heading to 250 mL/kg) → 5% albumin or plasma; bladder pressures q4h.",
+    "<b>Oliguria + hypotension</b> → look for bleeding and missed injury; vasopressin then norepinephrine. If volume is adequate, stop raising fluids.",
+    "<b>Limbs and chest</b> → elevate; hourly Doppler pulses; escharotomy for circumferential full-thickness burns with failing pulses or ventilation.",
+    "<b>Within 24 h</b> → debride blisters and slough with CHG in the OR; topical antimicrobial; tetanus; PPI if &gt;20%; eye exam before the swelling."
+   ],
+   "pitfalls": [
+    "Over-resuscitation is the classic error: boluses, \"catching up\" and undocumented fluids during transport all add to fluid creep.",
+    "Counting first-degree (superficial) burns, or inexperienced over-estimation of TBSA, drives over-resuscitation and wrongly labels patients expectant.",
+    "Supraglottic airways fail once oedema sets in, and tape won't stick to burned skin.",
+    "Albumin in a patient with possible TBI: use plasma instead.",
+    "Persistent oliguria with adequate volume is renal injury. More fluid just adds resuscitation morbidity.",
+    "Escharotomy won't fix the muscle compartment syndrome of high-voltage electrical injury. That needs fasciotomy.",
+    "Plain water or Gatorade alone for enteral resuscitation causes severe hyponatremia.",
+    "Prophylactic systemic antibiotics don't prevent burn infection and aren't indicated.",
+    "Hypotensive (permissive) resuscitation does not apply to burns without haemorrhage.",
+    "The 50% TBSA cut-off for host nationals depends on depth: reassess size and depth after 48–72 h before deciding on definitive care."
+   ],
+   "caf_notes": [
+    "The CPG says to call the USAISR Burn Center (DSN 312-429-2876) for every burn casualty. Confirm which burn consult and evacuation route applies to CAF patients in your theatre. Verify locally.",
+    "Find out whether your unit uses the JTS Burn Resuscitation Flowsheet or a Canadian equivalent, and make sure it travels with the patient.",
+    "Check that hydroxocobalamin (Cyanokit), Silverlon and topical burn creams are actually in your Role 1/2 holdings. Mafenide (Sulfamylon) may not be on the Canadian formulary. Verify locally.",
+    "Back home, Canadian burn centres follow ABA guidance: Parkland is often quoted instead of the Rule of 10s, but both start near the same rate. Use the JTS method on deployment."
+   ],
+   "cards": [
+    {"t": "Burn patient priorities:<br>First: {{c1::treat as a trauma patient (TCCC/ATLS) — stop the burning, bleeding, airway}}", "x": "Don't be distracted by the burn.", "tags": ["#HighYield"]},
+    {"t": "Burn: indications to intubate: {{c1::GCS &lt;8, deep facial/neck burns, symptomatic inhalation injury, ≥40% TBSA::4}}", "x": "", "tags": ["#HighYield"]},
+    {"t": "Burn airway:<br>ETT size: {{c1::8.0 or larger}}<br>Secure with: {{c2::umbilical/cotton ties (never tape)}}<br>Avoid: {{c3::supraglottic airways}}", "x": "Large tube allows bronchoscopy and avoids cast occlusion. SGAs fail as oedema builds.", "tags": ["#HighYield"]},
+    {"t": "TBSA estimate:<br>Initial: {{c1::Rule of Nines}}<br>After cleaning: {{c2::Lund-Browder}}<br>Exclude: {{c3::superficial (first-degree) burns}}", "x": "", "tags": ["#HighYield"]},
+    {"t": "Burn size needing formal fluid resuscitation: {{c1::≥20% TBSA}}", "x": "10–20%: maintenance IV and close monitoring of UOP.", "tags": ["#HighYield"]},
+    {"t": "Rule of 10s (adult):<br>Rate: {{c1::10 mL/h × %TBSA}}<br>Weight adjustment: {{c2::+100 mL/h per 10 kg over 80 kg}}", "x": "100 kg, 50% → 500 + 200 = 700 mL/h. LR or Plasma-Lyte; avoid NS.", "tags": ["#HighYield"]},
+    {"t": "Paediatric burn resuscitation:<br>24 h volume: {{c1::3 mL × kg × %TBSA}}<br>Timing: {{c2::half in the first 8 h}}<br>Add: {{c3::D5LR at maintenance (4-2-1), not titrated, if &lt;13 y}}", "x": "Children lack glycogen stores. &lt;10% TBSA: 1.5× maintenance usually enough.", "tags": ["#HighYield"]},
+    {"t": "Burn resuscitation UOP targets:<br>Adult: {{c1::30–50 mL/h}}<br>Child: {{c2::0.5–1 mL/kg/h}}<br>Electrical/rhabdo: {{c3::75–100 mL/h}}", "x": "", "tags": ["#HighYield"]},
+    {"t": "Burn fluid titration (2025 CPG): UOP off target → change rate by {{c1::20%}}, then reassess after {{c2::2 consecutive hours}}", "x": "UOP &gt;50 → decrease; &lt;30 → increase.", "tags": ["#HighYield"]},
+    {"t": "Burn resuscitation: give a fluid bolus only if {{c1::MAP &lt;65 (overt hypotension)::yes/no}}", "x": "Rapid rate changes worsen oedema. Adjust the hourly rate instead.", "tags": []},
+    {"t": "Burn fluid volume linked to abdominal/extremity compartment syndromes: &gt; {{c1::250 mL/kg in 24 h}}", "x": "", "tags": ["#HighYield"]},
+    {"t": "Colloid rescue (from 8–12 h post-burn):<br>Triggers: {{c1::rate &gt;1500 mL/h, projected 24 h near 250 mL/kg, ongoing shock, bladder pressure &gt;20::4}}<br>Adult agent: {{c2::5% albumin}}<br>If TBI possible: {{c3::plasma instead}}", "x": "Keep colloid constant; keep titrating crystalloid.", "tags": ["#HighYield"]},
+    {"t": "Plasma resuscitation (Brooke formula):<br>Plasma: {{c1::0.5 mL/kg/%TBSA over 24 h}}<br>Crystalloid: {{c2::1.5 mL/kg/%TBSA over 24 h}}", "x": "Consider early for &gt;20% TBSA if plasma is available. Evans: 1 + 1.", "tags": []},
+    {"t": "Enteral burn resuscitation: avoid if {{c1::abdominal injury, vomiting, norepinephrine &gt;15 mcg/min, &gt;40% TBSA::4}}", "x": "Must be gastric, not post-pyloric. Must contain salt and sugar — Gatorade alone causes hyponatremia.", "tags": []},
+    {"t": "Bladder pressure in burn resuscitation:<br>Measure: {{c1::q4h if &gt;200 mL/kg in 24 h}}<br>Early IAH: {{c2::&gt;12 mmHg}}<br>Possible ACS: {{c3::&gt;20 mmHg (sedate, paralyse, repeat)}}", "x": "&gt;30 mandates immediate treatment. Decompressive laparotomy in massive burns is almost always non-survivable — call the burn centre first.", "tags": []},
+    {"t": "Burn shock with hypotension despite volume:<br>1st pressor: {{c1::vasopressin 0.04 U/min (don't titrate)}}<br>2nd: {{c2::norepinephrine 2–20 mcg/min}}", "x": "If intravascular volume is adequate, stop increasing fluids even if oliguric.", "tags": ["#HighYield"]},
+    {"t": "Burn vasopressor-resistant shock: consider {{c1::missed injury/bleeding, acidemia, adrenal insufficiency, hypocalcemia::4}}", "x": "CaCl 8–16 mg/kg; keep iCa ≥1.2. pH &lt;7.20 → PCO2 30–35, then bicarbonate.", "tags": []},
+    {"t": "Smoke inhalation:<br>Risk factor: {{c1::enclosed-space fire}}<br>Intubated patients: {{c2::nebulized heparin 5000 U q4h mixed with albuterol::drug}}", "x": "Heparin alone can trigger bronchospasm. Hypoxemia may be late.", "tags": []},
+    {"t": "Fire victim, lactate &gt;8:<br>Suspect: {{c1::cyanide::Dx}}<br>Treat: {{c2::100% O2 + hydroxocobalamin 5 g IV over 7 min}}", "x": "Turns skin and urine red. Polyurethane fires.", "tags": ["#HighYield"]},
+    {"t": "Fire-suppression exposure, respiratory failure + hypocalcemia:<br>Suspect: {{c1::hydrogen fluoride::Dx}}<br>Treat: {{c2::IV calcium + nebulized calcium gluconate q4h}}", "x": "", "tags": []},
+    {"t": "Escharotomy:<br>Indication: {{c1::circumferential full-thickness burn with failing pulses or ventilation}}<br>First rule out: {{c2::hypovolemia}}<br>Depth: {{c3::through dermis into subcutaneous fat, across joints}}", "x": "Painful — sedate. Reassess pulses hourly for 12–24 h.", "tags": ["#HighYield"]},
+    {"t": "High-voltage (&gt;1000 V) electrical injury:<br>Compartment syndrome needs: {{c1::fasciotomy (escharotomy won't help)}}<br>UOP target: {{c2::75–100 mL/h until pigment clears}}", "x": "Small skin wounds hide extensive muscle damage. CK q6h.", "tags": ["#HighYield"]},
+    {"t": "Chemical burns:<br>Do: {{c1::brush off dry chemical, then copious water irrigation}}<br>Don't: {{c2::try to neutralize}}", "x": "White phosphorus: keep wet, Wood's lamp, watch calcium, second look.", "tags": []},
+    {"t": "Burns: systemic antibiotic prophylaxis? {{c1::No::yes/no}}", "x": "Tetanus as usual. Infection → vancomycin + meropenem or cefepime (ertapenem acceptable at Role 1).", "tags": ["#HighYield"]},
+    {"t": "Burn wound care:<br>Timing: {{c1::debride and apply topical within 24 h}}<br>Ideal topical: {{c2::Sulfamylon AM, Silvadene PM}}<br>Long evacuation: {{c3::Silverlon (3–5 days)}}", "x": "One 400 g jar ≈ 20% TBSA. Don't debride blisters before surgical capability.", "tags": []},
+    {"t": "Triage: Baux score = {{c1::age + %TBSA}}; score of 100 ≈ {{c2::50% mortality}}", "x": "In mass casualty, a reasonable cut-off for scarce resources is Baux ≤100.", "tags": []},
+    {"t": "Clinical presentation:<br>Vehicle fire, 45% TBSA, soot in the nares, hoarse voice, 1 h to Role 3 by air.<br>Next step: {{c1::intubate with ETT 8.0+ secured with ties before transport::Mx}}", "x": "", "tags": ["vignette", "#HighYield"]}
+   ],
+   "quiz": [
+    {"q": "Which of these is NOT an indication to intubate a burn patient in the CPG?", "a": "Any facial burn", "d": ["GCS &lt;8", "≥40% TBSA", "Symptomatic inhalation injury"], "x": "It's deep facial or neck burns, not any facial burn."},
+    {"q": "Starting LR rate for a 100 kg adult with 50% TBSA?", "a": "700 mL/h", "d": ["500 mL/h", "1250 mL/h", "1000 mL/h"], "x": "10 × 50 = 500, plus 100 mL/h for each 10 kg over 80 kg (+200)."},
+    {"q": "Adult UOP target in a thermal burn?", "a": "30–50 mL/h", "d": ["0.5 mL/kg/h minimum, no ceiling", "75–100 mL/h", "&gt;100 mL/h"], "x": "75–100 mL/h is for high-voltage electrical injury or rhabdo."},
+    {"q": "UOP is 70 mL/h for two hours. Next step?", "a": "Decrease the rate by 20% and reassess after 2 h", "d": ["Continue the same rate", "Give furosemide", "Decrease by 50%"], "x": ""},
+    {"q": "What volume in the first 24 h raises the risk of compartment syndromes?", "a": "&gt;250 mL/kg", "d": ["&gt;100 mL/kg", "&gt;4 mL/kg/%TBSA", "&gt;150 mL/kg"], "x": ""},
+    {"q": "Colloid of choice in a burn patient who may have TBI?", "a": "Plasma", "d": ["5% albumin", "Hetastarch", "25% albumin"], "x": "Albumin is associated with higher mortality in severe TBI."},
+    {"q": "First vasopressor in burn shock per the CPG?", "a": "Vasopressin 0.04 U/min", "d": ["Phenylephrine", "Dopamine", "Epinephrine"], "x": "Then norepinephrine 2–20 mcg/min."},
+    {"q": "Fire victim with lactate 11 and hypotension. Antidote?", "a": "Hydroxocobalamin 5 g IV", "d": ["Sodium nitrite", "Methylene blue", "Calcium gluconate"], "x": "Lactate &gt;8 suggests cyanide."},
+    {"q": "Treatment for limb compartment syndrome after a high-voltage injury?", "a": "Fasciotomy", "d": ["Escharotomy", "Elevation only", "Mannitol"], "x": "Escharotomy relieves the skin, not the muscle compartment."},
+    {"q": "Prophylactic systemic antibiotics for a 30% TBSA flame burn with no other wounds?", "a": "Not indicated", "d": ["Cefazolin for 24 h", "Vancomycin + meropenem", "Penicillin for 5 days"], "x": "Give tetanus prophylaxis."},
+    {"q": "Nebulized heparin for inhalation injury is mixed with what?", "a": "Albuterol", "d": ["N-acetylcysteine", "Saline only", "Ipratropium"], "x": "Heparin alone can cause bronchospasm."},
+    {"q": "Baux score for a 25-year-old with 60% TBSA?", "a": "85", "d": ["60", "100", "35"], "x": "Age + %TBSA."}
+   ],
+   "cases": [
+    {
+     "title": "Vehicle fire",
+     "stem": "A 90 kg soldier is pulled from a burning LAV. Partial- and full-thickness burns cover the face, both arms circumferentially, and the anterior trunk. Voice is hoarse with soot in the nares. GCS 15, HR 120, BP 118/70. Evacuation to Role 3 is 2 h away by air.",
+     "qa": [
+      ["Airway?", "Intubate before transport: symptomatic inhalation injury and deep facial burns. ETT 8.0 or larger, secured with ties, not tape. No supraglottic device."],
+      ["Rule of Nines estimate and starting rate?", "Arms 18% + anterior trunk 18% + face ~4.5% ≈ 40%. LR at 10 × 40 = 400 + 100 (90 kg) = 500 mL/h. Foley, flowsheet."],
+      ["Urine output at hour 3 is 15 mL/h. Response?", "Increase the rate by 20% (to 600 mL/h) and reassess after 2 h. No bolus unless MAP &lt;65."],
+      ["The radial pulses fade on hourly Doppler checks. Next?", "Confirm he's not hypovolemic, then escharotomy of both arms along mid-medial/mid-lateral lines, across the elbow, into fat. Elevate and keep checking pulses hourly."]
+     ]
+    },
+    {
+     "title": "Fluid creep",
+     "stem": "Hour 14 of resuscitation in a 70 kg patient with 55% TBSA. Running LR at 1600 mL/h; 15 L given so far. UOP 25 mL/h. Peak airway pressures are rising and bladder pressure is 22 mmHg.",
+     "qa": [
+      ["What's happening?", "Fluid creep with intra-abdominal hypertension. She's at 214 mL/kg and on track to exceed 250 mL/kg."],
+      ["Colloid?", "Yes: rate &gt;1500 mL/h and bladder pressure &gt;20. 5% albumin at 80 mL/h (70–90 kg, 50–69% TBSA row) or plasma; then titrate the crystalloid down."],
+      ["Bladder pressure management?", "Ensure full sedation and paralysis, repeat the measurement. Persistent &gt;20 → consider paracentesis. Call the burn centre before any decompressive laparotomy."],
+      ["She's normotensive with adequate volume but still oliguric. Increase fluids?", "No. Accept renal dysfunction: more fluid only adds resuscitation morbidity."]
+     ]
+    },
+    {
+     "title": "Local national child",
+     "stem": "A 20 kg local national child has scald burns of 30% TBSA. No evacuation out of theatre is possible.",
+     "qa": [
+      ["24 h fluid and starting rate?", "3 × 20 × 30 = 1800 mL; half (900 mL) over 8 h → 112 mL/h LR, titrated to UOP 0.5–1 mL/kg/h (10–20 mL/h)."],
+      ["What else does the child need?", "D5LR maintenance by 4-2-1 (40 + 20 = 60 mL/h), not titrated. 8 Fr Foley. Electrolytes every 8 h."],
+      ["Fever on day 3 with spreading redness around a burn?", "Cellulitis, usually streptococcal: penicillin-type anti-streptococcal antibiotic, IV if systemically unwell. Prophylaxis wouldn't have prevented it."],
+      ["Longer-term plan?", "&gt;20% TBSA usually needs excision and grafting within a week; call the burn centre. Nutrition 30–35 kcal/kg/day and 2 g/kg/day protein via NG. Avoid propofol during burn shock."]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ID57",
+   "slug": "burn-wound-management-pfc",
+   "title": "Burn Wound Management in Prolonged Field Care",
+   "date": "13 Jan 2017",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/Burn_Management_PFC_13_Jan_2017_ID57.pdf",
+   "pages": 20,
+   "priority": "high",
+   "why": "When the evacuation aircraft isn't coming, a Role 1 team has to run a burn resuscitation with whatever it carries: oral fluids, improvised urine measurement, ketamine and a telephone to the burn centre.",
+   "bottom_line": [
+    "Burns <b>&gt;20% TBSA</b> or with inhalation injury are life threatening. Expect <b>hypothermia</b> in every burn casualty; rewarm aggressively below <b>36°C</b>.",
+    "Get <b>telemedicine</b> early: burns are visual, so send photos of the cleaned wounds.",
+    "Airway: severe inhalation symptoms or <b>&gt;40% TBSA</b> → definitive airway (best RSI; minimum cric + ketamine + BVM with PEEP). No supraglottic devices. Suction about <b>hourly</b>; use PEEP.",
+    "Start IV/IO <b>immediately</b> (through burned skin if needed) at <b>500 mL/h</b> while you assess, then switch to the <b>Rule of 10s</b>. <b>No bolus</b> unless pulses are lost, and <b>don't catch up</b> after a delay.",
+    "No IV? <b>Oral electrolyte solution</b> works up to about <b>30% TBSA</b> with coached drinking; NG at 300–500 mL/h; rectal up to <b>500 mL/h</b>. Never plain water.",
+    "Titrate to UOP <b>30–50 mL/h</b>. Improvised: <b>&gt;180 mL every 6 h</b> is adequate. No urine measurement: keep <b>HR &lt;140</b>, palpable pulses, good refill and normal mentation.",
+    "Evacuation <b>within 24 h</b> → dry gauze, leave blisters. Longer → clean with CHG, then Silvadene/Sulfamylon daily or Silverlon. No prophylactic antibiotics.",
+    "Plan supplies: a 50% burn in an 80 kg casualty needs about <b>28 L over 72 h</b>."
+   ],
+   "key_numbers": [
+    ["Life-threatening burn", "&gt;20% TBSA or inhalation injury"],
+    ["Rewarm", "Temperature &lt;36°C"],
+    ["Intubate", "Severe inhalation symptoms or &gt;40% TBSA"],
+    ["Initial IV rate", "500 mL/h while completing assessment"],
+    ["Rule of 10s", "10 mL/h × %TBSA, +100 mL/h per 10 kg over 80 kg"],
+    ["Small burns", "Patient's hand including fingers ≈ 1% TBSA"],
+    ["TBSA error that matters", "&gt;10% over- or underestimate"],
+    ["Oral resuscitation", "Up to ~30% TBSA · NG 300–500 mL/h · rectal up to 500 mL/h"],
+    ["WHO ORS (improvised)", "1 L water + 6 level tsp sugar + ½ tsp salt"],
+    ["UOP", "30–50 mL/h · improvised: &gt;180 mL per 6 h · electrical 70–100 mL/h"],
+    ["Titration (2017 PFC)", "±25% every 1–2 h"],
+    ["No UOP measurement", "HR &lt;140, palpable pulses, good capillary refill, normal mentation"],
+    ["Ketamine for pain", "0.1–0.2 mg/kg IV, repeat every 5–10 min"],
+    ["Silverlon", "Leave 3–5 days; moisten outer gauze at least daily"],
+    ["72 h planning (50%, 80 kg)", "16 L + 8 L + 4 L = 28 L · two 400 g cream jars per day"]
+   ],
+   "flow": [
+    "<b>Prevent hypothermia</b> → cover everyone; rewarm if &lt;36°C. <b>Call telemedicine.</b>",
+    "<b>Airway</b> → stridor/distress or &gt;40% TBSA → RSI (best) or cric (minimum). Ties, NG tube, hourly suction, PEEP, EtCO2.",
+    "<b>Size</b> → Rule of Nines or palm method; exclude first-degree. Re-estimate with Lund-Browder after cleaning.",
+    "<b>Fluids</b> → IV/IO 500 mL/h now, then Rule of 10s. No IV → coached oral ORS, NG, or rectal.",
+    "<b>Monitor</b> → Foley or graduated bottle; adjust ±25% to UOP 30–50. No UOP → HR &lt;140 and mentation. Flowsheet.",
+    "<b>Limbs</b> → elevate, exercise, hourly pulses. Pulses lost and evacuation delayed → escharotomy; prepare for bleeding.",
+    "<b>Pain</b> → small frequent doses of ketamine or opioid; benzodiazepine for anxiety before wound care.",
+    "<b>Wounds</b> → evac &lt;24 h: dry gauze. &gt;24 h: CHG clean, topical cream or Silverlon. Cellulitis → cefazolin/clindamycin; invasive infection → ertapenem + ciprofloxacin."
+   ],
+   "pitfalls": [
+    "Permissive hypotension (TCCC) does not apply to burns unless there is non-compressible haemorrhage — then get expert advice.",
+    "Plain water causes hyponatremia. Use an electrolyte solution.",
+    "Trying to \"catch up\" after delayed resuscitation causes over-resuscitation.",
+    "Blood pressure falls late in burn shock and reads falsely low in burned limbs.",
+    "Wet dressings cause hypothermia, especially during evacuation.",
+    "Supraglottic devices don't overcome oedema that keeps building for 48 h.",
+    "A rising EtCO2 in an intubated burn patient can mean a clogged tube or tight chest eschar.",
+    "This 2017 PFC guideline titrates by 25% every 1–2 h; the 2025 Burn Care CPG uses 20% and waits 2 h. Prefer the newer guideline."
+   ],
+   "caf_notes": [
+    "Build the Appendix E supply list into your Role 1 kit plans: 28 L of fluid, a way to measure urine, ketamine and burn dressings per major burn.",
+    "Pre-mix or pack oral rehydration salts; they are light and turn a canteen into resuscitation fluid.",
+    "Know your telemedicine route to a burn surgeon before you deploy (the CPG lists the USAISR Burn Center). Verify locally."
+   ],
+   "cards": [
+    {"t": "PFC burns: life-threatening if {{c1::&gt;20% TBSA or inhalation injury}}", "x": "", "tags": ["#HighYield"]},
+    {"t": "PFC burns: rewarm aggressively if temperature &lt; {{c1::36°C}}", "x": "Assume every burn casualty will become hypothermic.", "tags": []},
+    {"t": "PFC burn airway:<br>Best: {{c1::RSI, sedation, portable ventilator}}<br>Minimum: {{c2::cric + ketamine + BVM with PEEP}}", "x": "Suction hourly; 3–5 mL saline if inhalation injury; PEEP for all.", "tags": []},
+    {"t": "Small burn size estimate: {{c1::patient's hand (palm + fingers) ≈ 1% TBSA}}", "x": "", "tags": []},
+    {"t": "PFC burn fluids:<br>Initial rate while assessing: {{c1::500 mL/h IV/IO}}<br>Then: {{c2::Rule of 10s}}<br>After a delay: {{c3::don't catch up}}", "x": "IV/IO may go through burned skin. No bolus unless pulses are lost.", "tags": ["#HighYield"]},
+    {"t": "Enteral burn resuscitation (PFC):<br>Oral works up to: {{c1::~30% TBSA}}<br>NG rate: {{c2::300–500 mL/h}}<br>Rectal max: {{c3::500 mL/h}}", "x": "Coached drinking on a schedule.", "tags": ["#HighYield"]},
+    {"t": "Improvised WHO ORS: 1 L water + {{c1::6 level tsp sugar + ½ tsp salt}}", "x": "Plain water causes hyponatremia.", "tags": []},
+    {"t": "PFC urine output:<br>Improvised adequate: {{c1::&gt;180 mL per 6 h}}<br>No measurement possible: {{c2::HR &lt;140, palpable pulses, good refill, normal mentation::4}}", "x": "", "tags": ["#HighYield"]},
+    {"t": "Permissive hypotension in burns without haemorrhage? {{c1::No::yes/no}}", "x": "Exception: non-compressible haemorrhage — balance with expert advice.", "tags": []},
+    {"t": "Burn analgesia in a hypovolemic patient: {{c1::ketamine 0.1–0.2 mg/kg IV, repeat q5–10 min::drug}}", "x": "Infusion for prolonged care; benzodiazepine for anxiety.", "tags": []},
+    {"t": "PFC burn wound care:<br>Evacuation &lt;24 h: {{c1::clean dry gauze, leave blisters}}<br>&gt;24 h: {{c2::CHG clean + Silvadene/Sulfamylon daily or Silverlon}}", "x": "Avoid wet dressings — hypothermia.", "tags": ["#HighYield"]},
+    {"t": "PFC burn infection:<br>Cellulitis: {{c1::cefazolin or clindamycin}}<br>Invasive (sepsis, colour change, smell): {{c2::ertapenem + ciprofloxacin}}", "x": "", "tags": []},
+    {"t": "Clinical presentation:<br>Role 1, no IV fluids, alert casualty with 25% TBSA, evacuation 36 h away.<br>Resuscitate with: {{c1::coached oral electrolyte solution at Rule of 10s rate::Mx}}", "x": "250 mL/h.", "tags": ["vignette"]}
+   ],
+   "quiz": [
+    {"q": "IV rate to start while still assessing a burn in PFC?", "a": "500 mL/h", "d": ["1 L bolus", "250 mL/h", "100 mL/h"], "x": "Then switch to the Rule of 10s."},
+    {"q": "Upper burn size for oral resuscitation alone?", "a": "About 30% TBSA", "d": ["10% TBSA", "50% TBSA", "Any size"], "x": ""},
+    {"q": "Improvised urine collection: what volume over 6 h is adequate for an adult?", "a": "&gt;180 mL", "d": ["&gt;60 mL", "&gt;500 mL", "&gt;1 L"], "x": "30 mL/h × 6."},
+    {"q": "No way to measure urine. What heart rate should you keep below?", "a": "140", "d": ["100", "120", "160"], "x": "Plus palpable pulses, good refill and normal mentation."},
+    {"q": "Evacuation in 12 h. Wound care?", "a": "Clean dry gauze, leave blisters intact", "d": ["Debride and apply Silvadene", "Wet saline dressings", "Leave uncovered"], "x": ""},
+    {"q": "Invasive burn wound infection in PFC. Antibiotics?", "a": "Ertapenem + ciprofloxacin", "d": ["Cefazolin alone", "Amoxicillin", "Doxycycline"], "x": "Cover gram-positives, gram-negatives and Pseudomonas."},
+    {"q": "Planning fluids for 72 h for a 50% burn in an 80 kg casualty?", "a": "About 28 L", "d": ["About 8 L", "About 16 L", "About 50 L"], "x": "16 + 8 + 4 L."},
+    {"q": "Rectal infusion maximum rate?", "a": "500 mL/h", "d": ["100 mL/h", "1000 mL/h", "50 mL/h"], "x": ""}
+   ],
+   "cases": [
+    {
+     "title": "Fuel fire at the patrol base",
+     "stem": "A 75 kg medic has 30% partial- and full-thickness burns from a fuel fire. Weather has grounded aircraft for at least 48 h. You have 6 L of LR, ORS sachets, a Foley kit and ketamine. He's alert and drinking.",
+     "qa": [
+      ["Starting fluid plan?", "Rule of 10s = 300 mL/h. Start LR IV at 300 mL/h, and move to coached oral ORS on a schedule as LR runs short — oral works up to about 30% TBSA."],
+      ["How do you monitor?", "Foley, UOP 30–50 mL/h, adjusting ±25% every 1–2 h. Flowsheet. Keep him warm."],
+      ["Wound care?", "Evacuation &gt;24 h away: clean with CHG and water, debride loose skin, apply Silvadene/Sulfamylon or Silverlon. Ketamine 0.1–0.2 mg/kg doses for wound care."],
+      ["Day 3: spreading redness at a burn edge, no sepsis?", "Cellulitis: cefazolin or clindamycin."]
+     ]
+    },
+    {
+     "title": "No Foley",
+     "stem": "A casualty with 40% TBSA burns has a patent airway but you have no urinary catheter and no graduated container.",
+     "qa": [
+      ["How do you titrate fluids?", "Improvise a graduated container (e.g. a Nalgene bottle) and collect all voided urine: &gt;180 mL per 6 h is adequate."],
+      ["If you truly can't measure urine?", "Keep HR &lt;140, palpable peripheral pulses, good capillary refill and intact mental status."],
+      ["Why not use blood pressure?", "BP falls late in burn shock because of catecholamines, and cuff readings on burned limbs can be falsely low."],
+      ["Airway?", "&gt;40% TBSA: intubate, because total-body oedema will threaten the airway. Get teleconsultation for ventilator management."]
+     ]
+    }
+   ]
+  }
+ ]
+}

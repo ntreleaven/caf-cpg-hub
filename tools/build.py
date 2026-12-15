@@ -200,7 +200,7 @@ def build(base_url):
         for cl, o, n in clusters)
     home = f"""<h1>JTS CPG Study Hub</h1>
 <p class="why">Podcast, summary, practice cases and Anki cards for each guideline.</p>
-<div class="tiles">{tiles}<div class="tile soon"><b>Coming next</b><span class="muted">Burns · Cardiac · CBRN · Chest</span></div></div>
+<div class="tiles">{tiles}<div class="tile soon"><b>Coming next</b><span class="muted">Cardiac · CBRN · Chest · Cold</span></div></div>
 <p class="muted">🎧 <a href="feed.xml">Podcast feed</a></p>"""
     (SITE / "index.html").write_text(page("Home", home, 0))
     # rss
