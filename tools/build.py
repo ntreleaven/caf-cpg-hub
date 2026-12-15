@@ -156,7 +156,7 @@ def build(base_url):
                     model=CLOZE_MODEL,
                     fields=[card["t"], card.get("x", ""), f"JTS CPG {c['title']} ({c['date']})"],
                     guid=genanki.guid_for(cl["slug"], c["id"], card["t"]),
-                    tags=["JTS_CPG", f"cluster::{cl['slug']}", f"cpg::{c['id']}", f"priority::{c['priority']}"],
+                    tags=["JTS_CPG", f"cluster::{cl['slug']}", f"cpg::{c['id']}", f"priority::{c['priority']}"] + card.get("tags", []),
                 )
                 deck.add_note(note)
                 n_cards += len(set(re.findall(r"\{\{c(\d+)::", card["t"])))

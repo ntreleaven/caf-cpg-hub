@@ -142,40 +142,66 @@
    ],
    "cards": [
     {
-     "t": "Hemorrhagic shock: the first resuscitation fluid is {{c1::whole blood (LTOWB)}}.",
-     "x": "Not crystalloid."
+     "t": "First resuscitation fluid for hemorrhagic shock = {{c1::low-titer O whole blood (LTOWB)::product}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
     },
     {
-     "t": "TXA: {{c1::2 g}} IV/IO single bolus, within {{c2::3 h}} of injury.",
-     "x": "After 3 h TXA increases mortality."
+     "t": "TXA in trauma:<br>Dose: {{c1::2 g IV/IO bolus}}<br>Give within: {{c2::3 h::hours}} of injury",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
     },
     {
-     "t": "Calcium in DCR: {{c1::1 g}} after the first unit, then 1 g every {{c2::4}} units.",
-     "x": "Treat iCa &lt; 1.2 mmol/L where measurable."
+     "t": "Calcium in DCR:<br>{{c1::1 g}} after the 1st unit<br>Then 1 g every {{c2::4::number}} units",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
     },
     {
-     "t": "Permissive hypotension: SBP {{c1::100}} mmHg; with TBI, SBP &gt; {{c2::110}} mmHg.",
-     "x": "Until surgical control."
+     "t": "SBP target in hemorrhagic shock:<br>Standard: {{c1::100 mmHg}}<br>With TBI: {{c2::&gt;110 mmHg}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
     },
     {
-     "t": "SBP &lt; 100, HR &gt; 100, Hct &lt; 32%, pH &lt; 7.25: any {{c1::3}} of 4 predicts ~70% risk of massive transfusion.",
-     "x": "All 4 = ~85%."
+     "t": "Predictors of massive transfusion:<br>{{c1::SBP &lt;100<br>HR &gt;100<br>Hct &lt;32%<br>pH &lt;7.25::4}}",
+     "x": "3 of 4 = ~70% risk; all 4 = ~85%.",
+     "tags": []
     },
     {
-     "t": "Adult massive transfusion = ≥ {{c1::10}} units in 24 h.",
-     "x": "Pediatric: ≥ 40 mL/kg in 24 h."
+     "t": "Massive transfusion (adult) = {{c1::≥10 units in 24 h}}",
+     "x": "",
+     "tags": []
     },
     {
-     "t": "Crystalloid to avoid with blood products: {{c1::lactated Ringer's}}.",
-     "x": "Its calcium can clot citrated blood. Use NS or Plasma-Lyte A."
+     "t": "Do NOT use in hemorrhagic shock:<br>{{c1::Hetastarch<br>Vasopressors<br>rFVIIa::3}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
     },
     {
-     "t": "Never in hemorrhagic shock: hetastarch, rFVIIa and {{c1::vasopressors}}.",
-     "x": "Give blood instead."
+     "t": "Crystalloids compatible with blood:<br>{{c1::Normal saline, Plasma-Lyte A::2}}<br>Avoid: {{c2::lactated Ringer's::crystalloid}}",
+     "x": "",
+     "tags": []
     },
     {
-     "t": "Pediatric DCR: give products in aliquots of {{c1::10–15 mL/kg}}.",
-     "x": "Blood volume 60–80 mL/kg."
+     "t": "Pediatric DCR:<br>Product 'unit' = {{c1::10–15 mL/kg}}<br>Massive transfusion = {{c2::≥40 mL/kg in 24 h}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Clinical presentation:<br>GSW abdomen + head injury, arrives 4 h after injury<br>Give TXA? {{c1::No – more than 3 h::yes/no}}<br>SBP target: {{c2::&gt;110 mmHg}}",
+     "x": "",
+     "tags": [
+      "vignette"
+     ]
     }
    ],
    "cases": [
@@ -444,32 +470,52 @@
    ],
    "cards": [
     {
-     "t": "Prehospital blood with no vitals needed: {{c1::above-knee or multiple amputation}}.",
-     "x": "Stand-alone transfusion trigger."
+     "t": "Prehospital blood triggers that need no vitals:<br>{{c1::Above-knee amputation<br>Multiple amputations::2}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
     },
     {
-     "t": "Arrest from exsanguination with signs of life at pickup: {{c1::transfuse}} before chest compressions.",
-     "x": ""
+     "t": "ABC score (≥2 predicts massive transfusion):<br>{{c1::Penetrating mechanism<br>Positive FAST<br>SBP &lt;90<br>HR ≥120::4}}",
+     "x": "",
+     "tags": []
     },
     {
-     "t": "ABC score ≥ {{c1::2}} predicts massive transfusion.",
-     "x": "1 point each: penetrating mechanism, positive FAST, SBP &lt; 90, HR ≥ 120."
+     "t": "Arrest from exsanguination: {{c1::transfuse::transfuse/compress}} before chest compressions",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
     },
     {
-     "t": "A prehospital unit must finish within {{c1::4 h}} of spiking.",
-     "x": ""
+     "t": "TACEVAC product priority:<br>1st: {{c1::cold-stored LTOWB}}<br>Last resort: {{c2::fresh group O, unknown titer}}",
+     "x": "",
+     "tags": []
     },
     {
-     "t": "Blood warmer output must never exceed {{c1::42 °C}}.",
-     "x": "Pressure infusers: 300 mmHg."
+     "t": "Prehospital blood limits:<br>Spike to finish: {{c1::4 h}}<br>Max warmer temp: {{c2::42 °C}}",
+     "x": "",
+     "tags": []
     },
     {
-     "t": "Transfusion anaphylaxis: epinephrine {{c1::0.3 mg (0.3 mL of 1:1000) IM}}.",
-     "x": "Plus diphenhydramine 25 mg IV/IM. Stop the transfusion."
+     "t": "Tx for transfusion anaphylaxis:<br>{{c1::Stop transfusion<br>Epinephrine 0.3 mg IM<br>Diphenhydramine 25 mg IV/IM::3}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
     },
     {
-     "t": "Female &lt; 50 of unknown type: give {{c1::O-negative}} if available.",
-     "x": "RhIg cannot cover a whole unit of O+."
+     "t": "Female &lt;50, unknown blood type: give {{c1::O-negative::Rh}} if available",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Clinical presentation:<br>Single above-knee amputation, HR 96, SBP 118, alert<br>Transfuse? {{c1::Yes – stand-alone trigger::yes/no}}",
+     "x": "",
+     "tags": [
+      "vignette"
+     ]
     }
    ],
    "cases": [
@@ -686,28 +732,40 @@
    ],
    "cards": [
     {
-     "t": "PFC minimum standard for whole blood: unscreened donors typed with {{c1::Eldon cards}}.",
-     "x": "Better: prescreened group-specific. Best: LTOWB for all."
+     "t": "PFC whole blood standards:<br>Best: {{c1::LTOWB for all}}<br>Better: {{c1::prescreened group-specific}}<br>Minimum: {{c1::unscreened donors + Eldon cards}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
     },
     {
-     "t": "PFC tourniquets: convert within {{c1::2 h}} if criteria met; leave on if &gt; {{c2::6 h}} without labs and monitoring.",
-     "x": ""
+     "t": "PFC tourniquets:<br>Convert by: {{c1::2 h}}<br>Leave on if: {{c2::&gt;6 h}} without labs/monitoring",
+     "x": "",
+     "tags": []
     },
     {
-     "t": "REBOA zone I occlusion: ≤ {{c1::30 min}}.",
-     "x": "Zone III likely up to 2–3 h. AAJT abdominal: ~30 min."
+     "t": "PFC SBP target:<br>With blood: {{c1::~100 mmHg}}<br>No blood: {{c1::80–90 mmHg}}<br>TBI: {{c1::&gt;110 mmHg}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
     },
     {
-     "t": "PFC with no blood available: target SBP {{c1::80–90}} mmHg.",
-     "x": "~100 with blood; &gt; 110 with TBI."
+     "t": "Before calling a non-responder, check:<br>{{c1::Hemorrhage control<br>Missed bleeding<br>Decompress both chests<br>Tamponade::4}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
     },
     {
-     "t": "Before calling a PFC non-responder: {{c1::decompress both chests}} and assess for tamponade.",
-     "x": "Also recheck hemorrhage control and look for missed bleeding."
+     "t": "PFC resuscitation endpoints:<br>Urine output: {{c1::&gt;30 mL/h}}<br>Lactate: {{c2::&lt;2.5}}<br>Base deficit: {{c2::&lt;4}}",
+     "x": "",
+     "tags": []
     },
     {
-     "t": "PFC urine output target: &gt; {{c1::30 mL/h}}.",
-     "x": "Or &gt; 0.5 mL/kg/h."
+     "t": "REBOA zone I max occlusion = {{c1::30 min}}",
+     "x": "",
+     "tags": []
     }
    ],
    "cases": [
@@ -905,28 +963,39 @@
    ],
    "cards": [
     {
-     "t": "Fresh whole blood at room temperature: use within {{c1::24 h}}.",
-     "x": "Or refrigerate within 8 h; it then becomes stored WB."
+     "t": "Walking blood bank donor order:<br>{{c1::1. Prescreened low-titer O<br>2. Prescreened group-specific<br>3. Unscreened::3}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
     },
     {
-     "t": "Walking blood bank: first-choice donors are {{c1::prescreened low-titer O}}.",
-     "x": "Then prescreened group-specific, then unscreened."
+     "t": "Fresh whole blood at room temp: use within {{c1::24 h}}",
+     "x": "",
+     "tags": []
     },
     {
-     "t": "No typing supplies or chaos: give {{c1::group O}} whole blood to anyone.",
-     "x": "Major ABO mismatch is the bigger risk."
+     "t": "Low titer = anti-A and anti-B &lt; {{c1::1:256}}",
+     "x": "",
+     "tags": []
     },
     {
-     "t": "Blood type on dog tags is wrong about {{c1::4%}} of the time.",
-     "x": "Always type the donor."
+     "t": "Recipients of untested FWB: ID testing at {{c1::3, 6 and 12 months::3}}",
+     "x": "",
+     "tags": []
     },
     {
-     "t": "Recipients of untested FWB need infectious disease testing at {{c1::3, 6 and 12}} months.",
-     "x": ""
+     "t": "Dog-tag blood type error rate = {{c1::~4%}}",
+     "x": "",
+     "tags": []
     },
     {
-     "t": "'Low titer' O means anti-A and anti-B &lt; {{c1::1:256}}.",
-     "x": ""
+     "t": "Clinical presentation:<br>MASCAL, stored blood gone, no typing supplies<br>Give: {{c1::group O fresh whole blood (unknown titer OK)}}",
+     "x": "",
+     "tags": [
+      "vignette",
+      "#HighYield"
+     ]
     }
    ],
    "cases": [
@@ -1107,20 +1176,21 @@
    ],
    "cards": [
     {
-     "t": "Dried plasma: reconstitute with {{c1::sterile water}} only.",
-     "x": "Not NS or LR. For FLYP, spike the water bottle first."
+     "t": "Dried plasma:<br>Reconstitute with: {{c1::sterile water only}}<br>Infuse by: {{c1::gravity, vented filtered set}}<br>Use within: {{c2::8 h}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
     },
     {
-     "t": "Reconstituted dried plasma: give within {{c1::8 h}}.",
-     "x": ""
+     "t": "Dried plasma contraindications:<br>{{c1::Prior severe transfusion reaction<br>IgA deficiency<br>Severe protein S deficiency::3}}",
+     "x": "",
+     "tags": []
     },
     {
-     "t": "Dried plasma is in a glass bottle, so infuse by {{c1::gravity}}.",
-     "x": "Vented, filtered set; no pressure bag."
-    },
-    {
-     "t": "Dried plasma contraindication: {{c1::IgA deficiency}}.",
-     "x": "Also prior severe transfusion reaction, severe protein S deficiency."
+     "t": "French dried plasma (FLYP): spike the {{c1::water::water/powder}} bottle first",
+     "x": "",
+     "tags": []
     }
    ],
    "cases": [
@@ -1260,12 +1330,14 @@
    ],
    "cards": [
     {
-     "t": "Type A whole blood rule: {{c1::A4A, O4E}}.",
-     "x": "Type A for type A only; low-titer O for everyone else. Role 3 only."
+     "t": "Type A whole blood (Role 3 only):<br>Rule: {{c1::A4A, O4E}}<br>Label colour: {{c2::yellow}}",
+     "x": "",
+     "tags": []
     },
     {
-     "t": "Forward and reverse typing disagree: give {{c1::LTOWB}}.",
-     "x": "E.g. A2 subgroup. Universal components also acceptable."
+     "t": "Forward and reverse typing disagree → give {{c1::LTOWB::product}}",
+     "x": "",
+     "tags": []
     }
    ],
    "cases": [
@@ -1371,8 +1443,9 @@
    "caf_notes": [],
    "cards": [
     {
-     "t": "Thawed frozen RBCs must never be given without {{c1::removing the glycerol}}.",
-     "x": "Deglycerolized RBCs are clinically equivalent to fresh RBCs."
+     "t": "Thawed frozen RBCs: never transfuse without {{c1::removing the glycerol}}",
+     "x": "",
+     "tags": []
     }
    ],
    "cases": [
@@ -1462,8 +1535,9 @@
    "caf_notes": [],
    "cards": [
     {
-     "t": "Airdropped blood must stay at {{c1::1–10 °C}}.",
-     "x": "Check packaging and drop-to-recovery time. Hemolyzed units risk hyperkalemia."
+     "t": "Airdropped blood must stay at {{c1::1–10 °C}}",
+     "x": "",
+     "tags": []
     }
    ],
    "cases": [
