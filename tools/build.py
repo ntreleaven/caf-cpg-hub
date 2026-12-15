@@ -29,19 +29,18 @@ def stable_id(*parts):
 
 
 CLOZE_MODEL = genanki.Model(
-    stable_id("jts-cpg-cloze-model-v1"),
+    stable_id("jts-cpg-cloze-model-v2"),
     "JTS CPG Cloze",
     model_type=genanki.Model.CLOZE,
     fields=[{"name": "Text"}, {"name": "Extra"}, {"name": "Source"}],
     templates=[{
         "name": "Cloze",
         "qfmt": "{{cloze:Text}}",
-        "afmt": "{{cloze:Text}}<div class=extra>{{Extra}}</div><div class=src>{{Source}}</div>",
+        "afmt": "{{cloze:Text}}<br><div class=extra>{{Extra}}</div><div class=src>{{Source}}</div>",
     }],
-    css=(".card{font-family:-apple-system,Helvetica,Arial,sans-serif;font-size:20px;line-height:1.45;"
-         "text-align:left;color:#1d2a24;background:#fbfaf6;padding:8px}"
-         ".cloze{font-weight:700;color:#8a4b14}.nightMode .cloze{color:#f0b46a}"
-         ".extra{margin-top:14px;font-size:16px;color:#4a5a52}.src{margin-top:12px;font-size:13px;color:#7b8a82}"),
+    css=(".card{font-family:arial;font-size:20px;text-align:center;color:black;background-color:white}"
+         ".cloze{font-weight:bold;color:blue}.nightMode .cloze{color:lightblue}"
+         ".extra{margin-top:12px}.src{margin-top:12px;font-size:13px;color:#888}"),
 )
 
 
