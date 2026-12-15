@@ -70,6 +70,15 @@ Summaries, cards and audio are AI-assisted and may contain errors. Always check 
 </body></html>"""
 
 
+def cases_html(cases, heading_tag="h3", link=None):
+    out = []
+    for n, k in enumerate(cases, 1):
+        qa = "".join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q, a in k["qa"])
+        src = f' <a class="muted" href="{link}">({link[:-5].replace("-", " ")})</a>' if link else ""
+        out.append(f'<div class="case"><{heading_tag}>{k["title"]}{src}</{heading_tag}><p class="stem">{k["stem"]}</p>{qa}</div>')
+    return "".join(out)
+
+
 def cpg_page(cl, c, idx, total, audio_rel):
     pr, pr_hint = PRIORITY[c["priority"]]
     li = lambda xs: "".join(f"<li>{x}</li>" for x in xs)
@@ -96,6 +105,7 @@ CPG {c['id'] if c['id'].startswith('ID') else ''} · {c['date']} · {c['pages']}
 <section><h2>Decision flow</h2><ol class="flow">{li(c['flow'])}</ol></section>
 <section><h2>Traps</h2><ul class="traps">{li(c['pitfalls'])}</ul></section>
 {caf}
+<section><h2>🩺 Practice cases <span class="muted">(tap a question to reveal)</span></h2>{cases_html(c.get("cases", []))}</section>
 <section><h2>Recall check <span class="muted">({len(c['cards'])} cards, tap a blank to reveal)</span></h2>
 <ol class="cards">{cards}</ol>
 <p class="muted">{script_link}These cards are in the <a href="../anki/{cl['slug']}.apkg">{cl['title']} Anki deck</a>.</p></section>
@@ -160,9 +170,14 @@ def build(base_url):
         cbody = f"""<nav class="crumbs"><a href="../index.html">All topics</a></nav>
 <h1>{cl['title']}</h1><p class="why">{cl['blurb']}</p>
 <p><a class="btn" href="../anki/{cl['slug']}.apkg">⬇ Anki deck ({n_notes} notes · {n_cards} cards)</a></p>
-<p class="muted">Suggested order: listen to the episode, read the bottom line and key numbers, then let Anki do the rest.</p>
+<p><a class="btn" href="cases.html">🩺 All practice cases ({sum(len(c.get("cases", [])) for c in ordered)})</a></p>
 <ol class="cpglist">{''.join(items)}</ol>"""
         (out / "index.html").write_text(page(cl["title"], cbody, 1))
+        cases_body = f"""<nav class="crumbs"><a href="index.html">{cl['title']}</a></nav>
+<h1>Practice cases</h1>""" + "".join(
+            f'<section><h2><a href="{c["slug"]}.html">{c["title"]}</a></h2>{cases_html(c["cases"])}</section>'
+            for c in ordered if c.get("cases"))
+        (out / "cases.html").write_text(page(f"Practice cases · {cl['title']}", cases_body, 1))
         clusters.append((cl, ordered, n_cards))
     # home
     tiles = "".join(
@@ -170,7 +185,7 @@ def build(base_url):
         f'<span class="muted">{len(o)} CPGs · {n} cards · 🎧 {sum(1 for e in episodes if e[0] is cl)} episodes</span></a>'
         for cl, o, n in clusters)
     home = f"""<h1>JTS CPG Study Hub</h1>
-<p class="why">Podcast, summary and Anki cards for each guideline.</p>
+<p class="why">Podcast, summary, practice cases and Anki cards for each guideline.</p>
 <div class="tiles">{tiles}<div class="tile soon"><b>Coming next</b><span class="muted">Airway · Burns · TBI · CBRN · PFC</span></div></div>
 <p class="muted">🎧 <a href="feed.xml">Podcast feed</a></p>"""
     (SITE / "index.html").write_text(page("Home", home, 0))
