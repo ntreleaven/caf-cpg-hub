@@ -1,0 +1,121 @@
+{
+ "cluster": {
+  "num": 4,
+  "slug": "altitude",
+  "title": "Altitude",
+  "blurb": "AMS, HACE and HAPE far forward: prevention, rapid-ascent prophylaxis, and the rule that descent is the treatment.",
+  "order": ["ID95"]
+ },
+ "cpgs": [
+  {
+   "id": "ID95",
+   "slug": "altitude-emergencies",
+   "title": "Altitude Emergencies in the Prehospital Environment",
+   "date": "05 Mar 2024",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/Altitude_Emergencies_Prehospital_Environment_05_Mar_2024_ID95_v1.2.pdf",
+   "pages": 24,
+   "priority": "high",
+   "why": "Covers point of injury up to Role 2. It adapts the Wilderness Medical Society guidelines to missions that can't always ascend slowly or descend on demand.",
+   "bottom_line": [
+    "<b>Descent is the first-line and definitive treatment</b> for nearly all high altitude illness. AMS usually resolves after descending <b>300–1000 m</b>.",
+    "Prevention: above <b>3000 m</b>, raise sleeping altitude by no more than <b>500 m/day</b>. For people at high HAPE risk the limit is <b>350 m/night</b>.",
+    "<b>Acetazolamide</b> prevents all forms of HAI: <b>125 mg PO q12h</b>, starting 24 h before ascent. Treatment dose is <b>250 mg q12h</b>.",
+    "<b>Dexamethasone</b> is second-line prevention because it masks symptoms without helping acclimatization. It treats severe AMS and HACE: HACE dose <b>8 mg, then 4 mg q6h</b>.",
+    "<b>HAPE</b>: oxygen and descent with minimal exertion. Give <b>nifedipine</b> only if evacuation is delayed. Acetazolamide and dexamethasone don't treat HAPE.",
+    "For HACE and HAPE, <b>don't delay evacuation</b> for drugs, oxygen or a portable hyperbaric chamber (PHC). The PHC is a stopgap.",
+    "<b>Rapid-ascent protocol:</b> to 2500 m, no prophylaxis. 2500–3500 m within 24 h: acetazolamide 125 mg BID. ≥3500 m: dexamethasone 4 mg q6h plus acetazolamide 125 mg BID, starting 24 h before, and return down within 48 h."
+   ],
+   "key_numbers": [
+    ["Altitude bands", "Intermediate 1500–2500 m · high 2500–4500 m · very high 4500–5500 m · extreme &gt;5500 m"],
+    ["Sleeping ascent above 3000 m", "≤500 m/day (≤350 m/night if HAPE-prone)"],
+    ["Acclimatization", "70–80% of ventilatory acclimatization in 4–7 days; staging 3–7 days helps"],
+    ["AMS onset", "1–6 h after arrival (up to 48 h); rare below 2000 m"],
+    ["Lake Louise score", "Mild 3–5 · moderate 6–9 · severe 10–12 (headache required)"],
+    ["Acetazolamide prevention", "125 mg PO q12h from 24 h before ascent (250 mg q12h for rapid ascent &gt;3500 m with immediate tasks)"],
+    ["Acetazolamide treatment", "250 mg PO q12h (peds 2.5 mg/kg, max 250)"],
+    ["Dexamethasone", "Prevention 4 mg q12h · AMS treatment 4 mg q6h · HACE 8 mg then 4 mg q6h (peds 0.15 mg/kg)"],
+    ["Nifedipine (HAPE)", "ER 30 mg q12h or IR 20 mg q8h, same for prevention and treatment"],
+    ["PDE5 inhibitors (HAPE)", "Tadalafil 10 mg q12h or sildenafil 50 mg q8h; never with nifedipine"],
+    ["Oxygen", "Titrate to SpO2 &gt;90%; low flow &lt;2 L/min overnight for AMS"],
+    ["HAPE recurrence", "50–60% after a first episode"],
+    ["PHC", "~8 min to inflate · pump 10–20/min · 1–2 h sessions"],
+    ["Diving then altitude", "Wait 12–24 h after the last dive"]
+   ],
+   "flow": [
+    "<b>Symptoms at altitude</b> → stop the ascent.",
+    "<b>Altered mental status or ataxia?</b> → suspect <b>HACE</b>: rapid evacuation to the lowest possible altitude, oxygen to SpO2 &gt;90%, dexamethasone 8 mg then 4 mg q6h, acetazolamide 250 mg q12h as an adjunct. Check for HAPE too.",
+    "<b>Breathlessness at rest, cough, crackles, SpO2 low for the altitude?</b> → suspect <b>HAPE</b>: rapid evacuation and oxygen. If evacuation is prolonged or unavailable: nifedipine (or a PDE5 inhibitor if nifedipine isn't an option).",
+    "<b>Neither</b> → <b>AMS</b>. Score it with Lake Louise.",
+    "<b>Mild (3–5)</b> → descend 300–1000 m if possible, or rest at altitude until symptoms resolve; ibuprofen or acetaminophen; watch for progression.",
+    "<b>Moderate (6–9)</b> → descend; acetazolamide 250 mg q12h; consider dexamethasone 4 mg q6h (max 2 doses).",
+    "<b>Severe (10–12)</b> → descend; acetazolamide; dexamethasone; monitor for HACE. Use a PHC if you can't descend.",
+    "<b>Resuming ascent</b> → only once asymptomatic, at ≤500 m/day."
+   ],
+   "pitfalls": [
+    "Dexamethasone hides AMS symptoms without acclimatizing the patient. Stopping it at altitude can unmask AMS.",
+    "Wait time before re-ascending after dexamethasone: the text says <b>48 h</b> symptom-free off the drug; the algorithm box says 24 h. Use the stricter number.",
+    "HAPE presents on its own, without AMS, in 50% of cases, often on the second night at a new sleeping altitude.",
+    "Don't make a HAPE patient walk down carrying a load. Descend with minimal exertion, ideally by vehicle.",
+    "Never combine nifedipine with a PDE5 inhibitor: risk of hypotension.",
+    "Inhaled salmeterol is <b>not</b> recommended for HAPE prevention.",
+    "Air evacuation: fly as low as possible, or with cabin pressure below the altitude of injury.",
+    "Rule out mimics: dehydration, CO poisoning, hypoglycemia, hyponatremia, head injury, hypothermia. A new focal neurological deficit is not HACE."
+   ],
+   "caf_notes": [
+    "Check that the unit's medical kit carries acetazolamide, dexamethasone, nifedipine and a PHC before a mountain deployment or exercise.",
+    "Sickle cell trait isn't an HAI risk factor but raises the risk of splenic infarction at altitude; check how CAF screening handles this."
+   ],
+   "cards": [
+    {"t": "First-line and definitive treatment of all high altitude illness: {{c1::descent::Mx}}<br>AMS resolves after descending {{c2::300–1000 m}}", "x": "", "tags": ["#HighYield"]},
+    {"t": "Gradual ascent above {{c1::3000 m}}:<br>Sleeping altitude up by ≤ {{c2::500 m/day}}<br>HAPE-prone: ≤ {{c2::350 m/night}}", "x": "", "tags": ["#HighYield"]},
+    {"t": "AMS diagnosis:<br>{{c1::Headache}} plus ≥1 of {{c2::nausea/vomiting, anorexia, fatigue/weakness, dizziness::4}}", "x": "Onset 1–6 h, up to 48 h. Lake Louise mild 3–5, moderate 6–9, severe 10–12.", "tags": []},
+    {"t": "Acetazolamide:<br>Prevention: {{c1::125 mg PO q12h, starting 24 h before ascent}}<br>Treatment: {{c2::250 mg PO q12h}}", "x": "Rapid ascent &gt;3500 m with immediate tasks: 250 mg q12h for prevention.", "tags": ["#HighYield"]},
+    {"t": "HACE diagnosis:<br>AMS + {{c1::ataxia OR altered mental status}}<br>No AMS: {{c1::ataxia AND altered mental status}}", "x": "", "tags": ["#HighYield"]},
+    {"t": "HACE:<br>Dexamethasone {{c1::8 mg IM/IV/PO, then 4 mg q6h}}<br>Plus: {{c2::immediate descent, O2 to SpO2 &gt;90%, acetazolamide as adjunct}}", "x": "Peds dex 0.15 mg/kg q6h (max 4 mg).", "tags": ["#HighYield"]},
+    {"t": "HAPE diagnosis:<br>2 symptoms: {{c1::dyspnea at rest, cough, ↓ exercise tolerance, chest tightness::4}}<br>2 signs: {{c2::crackles/wheeze, central cyanosis, tachycardia, tachypnea::4}}", "x": "50% present without AMS, often night 2.", "tags": []},
+    {"t": "HAPE, evacuation delayed:<br>{{c1::Nifedipine ER 30 mg q12h (or IR 20 mg q8h)}}<br>Not a candidate: {{c2::tadalafil 10 mg q12h or sildenafil 50 mg q8h}}", "x": "Never combine with nifedipine. Acetazolamide and dex don't treat HAPE.", "tags": ["#HighYield"]},
+    {"t": "Dexamethasone is second line for AMS prevention because it {{c1::masks symptoms without aiding acclimatization}}", "x": "", "tags": []},
+    {"t": "Rapid ascent to ≥3500 m (unacclimatized):<br>{{c1::Dexamethasone 4 mg q6h + acetazolamide 125 mg BID}}, starting {{c2::24 h before}}<br>Return down within {{c2::48 h}}", "x": "To 2500 m: no prophylaxis. 2500–3500 m in &lt;24 h: acetazolamide 125 mg BID.", "tags": []},
+    {"t": "Portable hyperbaric chamber: {{c1::temporary stopgap until descent}}", "x": "Inflate ~8 min, pump 10–20/min. Limits exams and treatments while inside.", "tags": []},
+    {"t": "Clinical presentation:<br>Day 2 at 4200 m, headache, now stumbling and confused<br>Dx: {{c1::HACE::Dx}}", "x": "", "tags": ["vignette", "#HighYield"]}
+   ],
+   "quiz": [
+    {"q": "Definitive treatment for nearly all high altitude illness?", "a": "Descent", "d": ["Acetazolamide", "Dexamethasone", "Portable hyperbaric chamber"]},
+    {"q": "Above 3000 m, maximum increase in sleeping altitude per day?", "a": "500 m", "d": ["300 m", "1000 m", "1500 m"], "x": "350 m/night for people at high HAPE risk."},
+    {"q": "Standard acetazolamide prophylaxis dose?", "a": "125 mg PO q12h from 24 h before ascent", "d": ["500 mg PO daily on arrival", "250 mg PO q6h", "1 g IV once"]},
+    {"q": "Why is dexamethasone second line for AMS prevention?", "a": "It masks symptoms without aiding acclimatization", "d": ["It worsens HAPE", "It's ineffective", "It causes hypotension with nifedipine"]},
+    {"q": "Headache plus ataxia after AMS. Diagnosis?", "a": "HACE", "d": ["Severe AMS", "HAPE", "Dehydration"], "x": "AMS + ataxia OR altered mental status."},
+    {"q": "HACE dexamethasone regimen?", "a": "8 mg, then 4 mg q6h", "d": ["4 mg q12h", "0.5 mg/kg once", "16 mg daily"]},
+    {"q": "Which drug treats HAPE when evacuation is delayed?", "a": "Nifedipine", "d": ["Acetazolamide", "Dexamethasone", "Inhaled salmeterol"]},
+    {"q": "What must never be combined with nifedipine?", "a": "A PDE5 inhibitor (tadalafil/sildenafil)", "d": ["Acetazolamide", "Oxygen", "Dexamethasone"], "x": "Risk of hypotension."},
+    {"q": "Unacclimatized unit going straight to 4000 m. Prophylaxis?", "a": "Dexamethasone 4 mg q6h + acetazolamide 125 mg BID", "d": ["Acetazolamide alone", "No prophylaxis needed", "Nifedipine alone"], "x": "Start 24 h before; return down within 48 h."},
+    {"q": "Lake Louise score of 7 means:", "a": "Moderate AMS", "d": ["Mild AMS", "Severe AMS", "HACE"]}
+   ],
+   "cases": [
+    {"title": "Confused on the ridge",
+     "stem": "A patrol flew to 4200 m two days ago. A soldier with a headache since arrival is now walking unsteadily and giving odd answers. Helicopter evacuation is 6 hours away.",
+     "qa": [
+      ["Diagnosis?", "HACE: AMS plus ataxia and altered mental status."],
+      ["Treatment while waiting?", "Descend on foot or by vehicle as far as possible. Oxygen to SpO2 &gt;90%. Dexamethasone 8 mg, then 4 mg q6h. Acetazolamide 250 mg q12h as an adjunct. PHC if you can't descend."],
+      ["What else do you look for?", "HAPE alongside it: breathlessness at rest, crackles, low SpO2. And mimics like hypoglycemia or head injury."],
+      ["What do you tell the pilot?", "Fly as low as possible, or with cabin pressure below the altitude of injury."]
+     ]},
+    {"title": "Breathless on night two",
+     "stem": "On the second night at a new camp at 3800 m, a fit 25-year-old is short of breath at rest, coughing, with crackles in the right mid-zone. SpO2 is lower than his teammates'. He has no headache.",
+     "qa": [
+      ["Diagnosis?", "HAPE. Half of cases present without AMS, often on night two."],
+      ["How should he descend?", "With minimal exertion, by vehicle if possible. Take his load off him."],
+      ["Drugs if evacuation is delayed?", "Nifedipine ER 30 mg q12h. If he can't take it, tadalafil or sildenafil, but never with nifedipine."],
+      ["Will acetazolamide or dexamethasone help?", "Not for HAPE itself."]
+     ]},
+    {"title": "Rapid insertion",
+     "stem": "Your unit is ordered to insert by air to 3700 m tomorrow and start work immediately. No one is acclimatized.",
+     "qa": [
+      ["Prophylaxis?", "Dexamethasone 4 mg q6h plus acetazolamide 125 mg BID, starting 24 h before. The text allows 250 mg q12h acetazolamide for rapid ascent &gt;3500 m with immediate tasks."],
+      ["What's the time limit?", "Complete the mission and return to lower altitude within 48 h. Stopping dexamethasone at altitude can bring on AMS."],
+      ["What would change if the target were 2400 m?", "No prophylaxis needed."]
+     ]}
+   ]
+  }
+ ]
+}

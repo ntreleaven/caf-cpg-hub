@@ -196,11 +196,11 @@ def build(base_url):
     # home
     tiles = "".join(
         f'<a class="tile" href="{cl["slug"]}/index.html"><b>{cl["title"]}</b>'
-        f'<span class="muted">{len(o)} CPG{'s' if len(o) != 1 else ''} · {n} cards · 🎧 {sum(1 for e in episodes if e[0] is cl)} episodes</span></a>'
+        f'<span class="muted">{len(o)} CPG{'s' if len(o) != 1 else ''} · {n} cards · 🎧 {(k := sum(1 for e in episodes if e[0] is cl))} episode{'s' if k != 1 else ''}</span></a>'
         for cl, o, n in clusters)
     home = f"""<h1>JTS CPG Study Hub</h1>
 <p class="why">Podcast, summary, practice cases and Anki cards for each guideline.</p>
-<div class="tiles">{tiles}<div class="tile soon"><b>Coming next</b><span class="muted">Altitude · Infection · Hearing · Burns</span></div></div>
+<div class="tiles">{tiles}<div class="tile soon"><b>Coming next</b><span class="muted">Burns · Cardiac · CBRN · Chest</span></div></div>
 <p class="muted">🎧 <a href="feed.xml">Podcast feed</a></p>"""
     (SITE / "index.html").write_text(page("Home", home, 0))
     # rss
