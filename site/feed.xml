@@ -2,39 +2,7 @@
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"><channel>
 <title>JTS CPG Study Hub</title><link>https://ntreleaven.github.io/caf-cpg-hub/index.html</link><language>en</language>
 <description>One episode per Joint Trauma System clinical practice guideline. Unofficial study aid.</description>
-<itunes:block>Yes</itunes:block><item><title>Damage Control Resuscitation</title>
-<description>Blood &amp; Resuscitation: JTS CPG 12 Jul 2019 (rapid updates Jun &amp; Aug 2023)</description>
-<enclosure url="https://ntreleaven.github.io/caf-cpg-hub/audio/blood/damage-control-resuscitation.m4a" length="18700480" type="audio/mp4"/>
-<guid isPermaLink="false">blood-ID18</guid><pubDate>Thu, 10 Dec 2026 21:52:45 -0000</pubDate>
-<link>https://ntreleaven.github.io/caf-cpg-hub/blood/damage-control-resuscitation.html</link></item><item><title>Prehospital Blood Transfusion</title>
-<description>Blood &amp; Resuscitation: JTS CPG 30 Oct 2020 (rapid update Jun 2023)</description>
-<enclosure url="https://ntreleaven.github.io/caf-cpg-hub/audio/blood/prehospital-blood-transfusion.m4a" length="9714768" type="audio/mp4"/>
-<guid isPermaLink="false">blood-ID82</guid><pubDate>Thu, 10 Dec 2026 21:51:19 -0000</pubDate>
-<link>https://ntreleaven.github.io/caf-cpg-hub/blood/prehospital-blood-transfusion.html</link></item><item><title>Damage Control Resuscitation in Prolonged Field Care</title>
-<description>Blood &amp; Resuscitation: JTS CPG 01 Oct 2018 (rapid updates Jun &amp; Sep 2023)</description>
-<enclosure url="https://ntreleaven.github.io/caf-cpg-hub/audio/blood/dcr-prolonged-field-care.m4a" length="15741828" type="audio/mp4"/>
-<guid isPermaLink="false">blood-ID73</guid><pubDate>Thu, 10 Dec 2026 21:53:08 -0000</pubDate>
-<link>https://ntreleaven.github.io/caf-cpg-hub/blood/dcr-prolonged-field-care.html</link></item><item><title>Whole Blood Transfusion</title>
-<description>Blood &amp; Resuscitation: JTS CPG 15 May 2018</description>
-<enclosure url="https://ntreleaven.github.io/caf-cpg-hub/audio/blood/whole-blood-transfusion.m4a" length="17507833" type="audio/mp4"/>
-<guid isPermaLink="false">blood-ID21</guid><pubDate>Thu, 10 Dec 2026 21:53:00 -0000</pubDate>
-<link>https://ntreleaven.github.io/caf-cpg-hub/blood/whole-blood-transfusion.html</link></item><item><title>Use of Dried Plasma in the Deployed Trauma System</title>
-<description>Blood &amp; Resuscitation: JTS CPG 09 Jun 2026 (v1.1; rapid update Aug 2026)</description>
-<enclosure url="https://ntreleaven.github.io/caf-cpg-hub/audio/blood/dried-plasma.m4a" length="15761652" type="audio/mp4"/>
-<guid isPermaLink="false">blood-ID103</guid><pubDate>Thu, 10 Dec 2026 21:52:36 -0000</pubDate>
-<link>https://ntreleaven.github.io/caf-cpg-hub/blood/dried-plasma.html</link></item><item><title>Transfusion of Type A Whole Blood for the Role 3</title>
-<description>Blood &amp; Resuscitation: JTS CPG 30 May 2025 (v1.1)</description>
-<enclosure url="https://ntreleaven.github.io/caf-cpg-hub/audio/blood/type-a-whole-blood-role-3.m4a" length="4780158" type="audio/mp4"/>
-<guid isPermaLink="false">blood-ID96</guid><pubDate>Thu, 10 Dec 2026 21:51:02 -0000</pubDate>
-<link>https://ntreleaven.github.io/caf-cpg-hub/blood/type-a-whole-blood-role-3.html</link></item><item><title>Frozen and Deglycerolized Red Blood Cells</title>
-<description>Blood &amp; Resuscitation: JTS CPG 05 Aug 2024 (v1.2)</description>
-<enclosure url="https://ntreleaven.github.io/caf-cpg-hub/audio/blood/frozen-deglycerolized-rbc.m4a" length="4126013" type="audio/mp4"/>
-<guid isPermaLink="false">blood-ID26</guid><pubDate>Thu, 10 Dec 2026 21:50:43 -0000</pubDate>
-<link>https://ntreleaven.github.io/caf-cpg-hub/blood/frozen-deglycerolized-rbc.html</link></item><item><title>Aerial Delivery of Fresh and Stored Blood Products</title>
-<description>Blood &amp; Resuscitation: JTS CPG 01 Dec 2025 (Operational Planning Guidance)</description>
-<enclosure url="https://ntreleaven.github.io/caf-cpg-hub/audio/blood/aerial-delivery-blood.m4a" length="4183952" type="audio/mp4"/>
-<guid isPermaLink="false">blood-AERIAL</guid><pubDate>Thu, 10 Dec 2026 21:51:10 -0000</pubDate>
-<link>https://ntreleaven.github.io/caf-cpg-hub/blood/aerial-delivery-blood.html</link></item><item><title>Blunt Abdominal Trauma, Splenectomy, and Post-Splenectomy Vaccination</title>
+<itunes:block>Yes</itunes:block><item><title>Blunt Abdominal Trauma, Splenectomy, and Post-Splenectomy Vaccination</title>
 <description>Abdominal Injury: JTS CPG 13 May 2020</description>
 <enclosure url="https://ntreleaven.github.io/caf-cpg-hub/audio/abdominal/blunt-abdominal-trauma-splenectomy.m4a" length="11272053" type="audio/mp4"/>
 <guid isPermaLink="false">abdominal-ID09</guid><pubDate>Tue, 15 Dec 2026 18:27:16 -0000</pubDate>
@@ -66,4 +34,36 @@
 <description>Aural &amp; Acoustic Injury: JTS CPG 14 Aug 2025</description>
 <enclosure url="https://ntreleaven.github.io/caf-cpg-hub/audio/hearing/aural-blast-acoustic-trauma.m4a" length="4617553" type="audio/mp4"/>
 <guid isPermaLink="false">hearing-ID05</guid><pubDate>Tue, 15 Dec 2026 18:48:16 -0000</pubDate>
-<link>https://ntreleaven.github.io/caf-cpg-hub/hearing/aural-blast-acoustic-trauma.html</link></item></channel></rss>
+<link>https://ntreleaven.github.io/caf-cpg-hub/hearing/aural-blast-acoustic-trauma.html</link></item><item><title>Damage Control Resuscitation</title>
+<description>Blood &amp; Resuscitation: JTS CPG 12 Jul 2019 (rapid updates Jun &amp; Aug 2023)</description>
+<enclosure url="https://ntreleaven.github.io/caf-cpg-hub/audio/blood/damage-control-resuscitation.m4a" length="18700480" type="audio/mp4"/>
+<guid isPermaLink="false">blood-ID18</guid><pubDate>Thu, 10 Dec 2026 21:52:45 -0000</pubDate>
+<link>https://ntreleaven.github.io/caf-cpg-hub/blood/damage-control-resuscitation.html</link></item><item><title>Prehospital Blood Transfusion</title>
+<description>Blood &amp; Resuscitation: JTS CPG 30 Oct 2020 (rapid update Jun 2023)</description>
+<enclosure url="https://ntreleaven.github.io/caf-cpg-hub/audio/blood/prehospital-blood-transfusion.m4a" length="9714768" type="audio/mp4"/>
+<guid isPermaLink="false">blood-ID82</guid><pubDate>Thu, 10 Dec 2026 21:51:19 -0000</pubDate>
+<link>https://ntreleaven.github.io/caf-cpg-hub/blood/prehospital-blood-transfusion.html</link></item><item><title>Damage Control Resuscitation in Prolonged Field Care</title>
+<description>Blood &amp; Resuscitation: JTS CPG 01 Oct 2018 (rapid updates Jun &amp; Sep 2023)</description>
+<enclosure url="https://ntreleaven.github.io/caf-cpg-hub/audio/blood/dcr-prolonged-field-care.m4a" length="15741828" type="audio/mp4"/>
+<guid isPermaLink="false">blood-ID73</guid><pubDate>Thu, 10 Dec 2026 21:53:08 -0000</pubDate>
+<link>https://ntreleaven.github.io/caf-cpg-hub/blood/dcr-prolonged-field-care.html</link></item><item><title>Whole Blood Transfusion</title>
+<description>Blood &amp; Resuscitation: JTS CPG 15 May 2018</description>
+<enclosure url="https://ntreleaven.github.io/caf-cpg-hub/audio/blood/whole-blood-transfusion.m4a" length="17507833" type="audio/mp4"/>
+<guid isPermaLink="false">blood-ID21</guid><pubDate>Thu, 10 Dec 2026 21:53:00 -0000</pubDate>
+<link>https://ntreleaven.github.io/caf-cpg-hub/blood/whole-blood-transfusion.html</link></item><item><title>Use of Dried Plasma in the Deployed Trauma System</title>
+<description>Blood &amp; Resuscitation: JTS CPG 09 Jun 2026 (v1.1; rapid update Aug 2026)</description>
+<enclosure url="https://ntreleaven.github.io/caf-cpg-hub/audio/blood/dried-plasma.m4a" length="15761652" type="audio/mp4"/>
+<guid isPermaLink="false">blood-ID103</guid><pubDate>Thu, 10 Dec 2026 21:52:36 -0000</pubDate>
+<link>https://ntreleaven.github.io/caf-cpg-hub/blood/dried-plasma.html</link></item><item><title>Transfusion of Type A Whole Blood for the Role 3</title>
+<description>Blood &amp; Resuscitation: JTS CPG 30 May 2025 (v1.1)</description>
+<enclosure url="https://ntreleaven.github.io/caf-cpg-hub/audio/blood/type-a-whole-blood-role-3.m4a" length="4780158" type="audio/mp4"/>
+<guid isPermaLink="false">blood-ID96</guid><pubDate>Thu, 10 Dec 2026 21:51:02 -0000</pubDate>
+<link>https://ntreleaven.github.io/caf-cpg-hub/blood/type-a-whole-blood-role-3.html</link></item><item><title>Frozen and Deglycerolized Red Blood Cells</title>
+<description>Blood &amp; Resuscitation: JTS CPG 05 Aug 2024 (v1.2)</description>
+<enclosure url="https://ntreleaven.github.io/caf-cpg-hub/audio/blood/frozen-deglycerolized-rbc.m4a" length="4126013" type="audio/mp4"/>
+<guid isPermaLink="false">blood-ID26</guid><pubDate>Thu, 10 Dec 2026 21:50:43 -0000</pubDate>
+<link>https://ntreleaven.github.io/caf-cpg-hub/blood/frozen-deglycerolized-rbc.html</link></item><item><title>Aerial Delivery of Fresh and Stored Blood Products</title>
+<description>Blood &amp; Resuscitation: JTS CPG 01 Dec 2025 (Operational Planning Guidance)</description>
+<enclosure url="https://ntreleaven.github.io/caf-cpg-hub/audio/blood/aerial-delivery-blood.m4a" length="4183952" type="audio/mp4"/>
+<guid isPermaLink="false">blood-AERIAL</guid><pubDate>Thu, 10 Dec 2026 21:51:10 -0000</pubDate>
+<link>https://ntreleaven.github.io/caf-cpg-hub/blood/aerial-delivery-blood.html</link></item></channel></rss>
