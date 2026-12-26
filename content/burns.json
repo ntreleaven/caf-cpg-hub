@@ -421,13 +421,13 @@
     },
     {
      "q": "UOP is 70 mL/h for two hours. Next step?",
-     "a": "Decrease the rate by 20% and reassess after 2 h",
+     "a": "Cut the rate by 20%",
      "d": [
       "Continue the same rate",
-      "Give furosemide",
-      "Decrease by 50%"
+      "Give furosemide 20 mg IV",
+      "Cut the rate by 50%"
      ],
-     "x": ""
+     "x": "Reassess after 2 h."
     },
     {
      "q": "What volume in the first 24 h raises the risk of compartment syndromes?",
@@ -451,23 +451,23 @@
     },
     {
      "q": "First vasopressor in burn shock per the CPG?",
-     "a": "Vasopressin 0.04 U/min",
+     "a": "Vasopressin",
      "d": [
       "Phenylephrine",
       "Dopamine",
       "Epinephrine"
      ],
-     "x": "Then norepinephrine 2–20 mcg/min."
+     "x": "0.04 U/min, then norepinephrine 2–20 mcg/min."
     },
     {
      "q": "Fire victim with lactate 11 and hypotension. Antidote?",
-     "a": "Hydroxocobalamin 5 g IV",
+     "a": "Hydroxocobalamin",
      "d": [
       "Sodium nitrite",
-      "Methylene blue",
+      "Methylene blue 1 mg/kg",
       "Calcium gluconate"
      ],
-     "x": "Lactate &gt;8 suggests cyanide."
+     "x": "5 g IV. Lactate &gt;8 suggests cyanide."
     },
     {
      "q": "Treatment for limb compartment syndrome after a high-voltage injury?",
@@ -838,9 +838,9 @@
      "q": "Upper burn size for oral resuscitation alone?",
      "a": "About 30% TBSA",
      "d": [
-      "10% TBSA",
-      "50% TBSA",
-      "Any size"
+      "About 10% TBSA",
+      "About 50% TBSA",
+      "Any size if drinking"
      ],
      "x": ""
     },
@@ -866,20 +866,20 @@
     },
     {
      "q": "Evacuation in 12 h. Wound care?",
-     "a": "Clean dry gauze, leave blisters intact",
+     "a": "Dry gauze, blisters intact",
      "d": [
       "Debride and apply Silvadene",
       "Wet saline dressings",
-      "Leave uncovered"
+      "Leave uncovered to dry"
      ],
-     "x": ""
+     "x": "Use clean gauze."
     },
     {
      "q": "Invasive burn wound infection in PFC. Antibiotics?",
      "a": "Ertapenem + ciprofloxacin",
      "d": [
-      "Cefazolin alone",
-      "Amoxicillin",
+      "Cefazolin 2 g IV alone",
+      "Amoxicillin-clavulanate alone",
       "Doxycycline"
      ],
      "x": "Cover gram-positives, gram-negatives and Pseudomonas."

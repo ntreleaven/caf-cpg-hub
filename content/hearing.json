@@ -169,9 +169,9 @@
      "q": "Organ most sensitive to primary blast injury?",
      "a": "Tympanic membrane",
      "d": [
-      "Lung",
-      "Bowel",
-      "Eye"
+      "Lung parenchyma",
+      "Small and large bowel",
+      "Globe of the eye"
      ]
     },
     {
@@ -194,12 +194,13 @@
     },
     {
      "q": "Threshold for high-dose steroids?",
-     "a": "&gt;25 dB loss at 3 consecutive frequencies",
+     "a": "&gt;25 dB loss at 3 frequencies",
      "d": [
-      "Any tinnitus",
-      "&gt;10 dB at one frequency",
-      "Only TM perforation"
-     ]
+      "Any new tinnitus",
+      "&gt;10 dB loss at a single frequency",
+      "TM perforation on its own"
+     ],
+     "x": "Three consecutive frequencies."
     },
     {
      "q": "Oral steroid regimen?",
@@ -222,12 +223,13 @@
     },
     {
      "q": "Hearing loss present. Which restriction?",
-     "a": "No noise &gt;85 dB or weapons fire",
+     "a": "No noise &gt;85 dB",
      "d": [
       "No flying",
-      "Bed rest",
+      "Strict bed rest",
       "No restriction needed"
-     ]
+     ],
+     "x": "Includes weapons fire."
     },
     {
      "q": "Complete immediate facial paralysis after temporal bone fracture: decompression should happen within",

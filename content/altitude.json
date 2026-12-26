@@ -208,21 +208,22 @@
     },
     {
      "q": "Standard acetazolamide prophylaxis dose?",
-     "a": "125 mg PO q12h from 24 h before ascent",
+     "a": "125 mg PO q12h, from 24 h before",
      "d": [
-      "500 mg PO daily on arrival",
-      "250 mg PO q6h",
+      "500 mg PO daily, starting on arrival",
+      "250 mg PO q6h, from 72 h before",
       "1 g IV once"
      ]
     },
     {
      "q": "Why is dexamethasone second line for AMS prevention?",
-     "a": "It masks symptoms without aiding acclimatization",
+     "a": "It masks symptoms",
      "d": [
-      "It worsens HAPE",
-      "It's ineffective",
+      "It makes HAPE more likely",
+      "It doesn't prevent AMS",
       "It causes hypotension with nifedipine"
-     ]
+     ],
+     "x": "It doesn't aid acclimatization."
     },
     {
      "q": "Headache plus ataxia after AMS. Diagnosis?",
@@ -238,9 +239,9 @@
      "q": "HACE dexamethasone regimen?",
      "a": "8 mg, then 4 mg q6h",
      "d": [
-      "4 mg q12h",
-      "0.5 mg/kg once",
-      "16 mg daily"
+      "4 mg q12h until descent",
+      "0.5 mg/kg as a single dose",
+      "16 mg once daily"
      ]
     },
     {
@@ -254,23 +255,23 @@
     },
     {
      "q": "What must never be combined with nifedipine?",
-     "a": "A PDE5 inhibitor (tadalafil/sildenafil)",
+     "a": "A PDE5 inhibitor",
      "d": [
       "Acetazolamide",
-      "Oxygen",
+      "Supplemental oxygen",
       "Dexamethasone"
      ],
-     "x": "Risk of hypotension."
+     "x": "Tadalafil or sildenafil: risk of hypotension."
     },
     {
      "q": "Unacclimatized unit going straight to 4000 m. Prophylaxis?",
-     "a": "Dexamethasone 4 mg q6h + acetazolamide 125 mg BID",
+     "a": "Dexamethasone + acetazolamide",
      "d": [
-      "Acetazolamide alone",
-      "No prophylaxis needed",
+      "Acetazolamide alone, starting on arrival",
+      "No prophylaxis if under 48 h",
       "Nifedipine alone"
      ],
-     "x": "Start 24 h before; return down within 48 h."
+     "x": "Dexamethasone 4 mg q6h + acetazolamide 125 mg BID. Start 24 h before; return down within 48 h."
     },
     {
      "q": "Lake Louise score of 7 means:",
@@ -278,7 +279,7 @@
      "d": [
       "Mild AMS",
       "Severe AMS",
-      "HACE"
+      "No mountain sickness"
      ]
     }
    ],

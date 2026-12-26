@@ -192,9 +192,9 @@
    "quiz": [
     {
      "q": "Blunt trauma at a Role 2: SBP 84 after 2 units, positive FAST. Next step?",
-     "a": "Exploratory laparotomy now",
+     "a": "Exploratory laparotomy",
      "d": [
-      "CT abdomen first",
+      "CT abdomen with contrast first",
       "Transfer to Role 3 for CT",
       "Repeat FAST in 30 min"
      ],
@@ -234,8 +234,8 @@
      "q": "Which marks failure of splenic non-operative management?",
      "a": "Any blood transfusion",
      "d": [
-      "Left shoulder pain",
-      "Mild leukocytosis",
+      "Left shoulder tip pain",
+      "Mild leukocytosis on day 2",
       "Low-grade fever"
      ],
      "x": "Also any hypotensive episode."

@@ -329,7 +329,7 @@
      "a": "Low-titer O whole blood",
      "d": [
       "Normal saline 1 L",
-      "Lactated Ringer's 1 L",
+      "Lactated Ringer's 1 L bolus",
       "Hetastarch 500 mL"
      ],
      "x": "Blood first; avoid crystalloid."
@@ -356,11 +356,11 @@
     },
     {
      "q": "Calcium dosing during DCR?",
-     "a": "1 g after the 1st unit, then 1 g every 4 units",
+     "a": "1 g after unit 1, then every 4 units",
      "d": [
-      "1 g after every unit",
-      "1 g only if iCa &lt; 0.9",
-      "2 g after every 10 units"
+      "1 g after every unit transfused",
+      "1 g only if iCa is below 0.9 mmol/L",
+      "2 g after every 10 units, no dose before"
      ],
      "x": "Treat iCa &lt; 1.2 mmol/L where measurable."
     },
@@ -409,8 +409,8 @@
      "a": "Calcium chloride",
      "d": [
       "Norepinephrine",
-      "Hetastarch",
-      "rFVIIa"
+      "Hetastarch 500 mL",
+      "Recombinant factor VIIa"
      ],
      "x": "Vasopressors, hetastarch and rFVIIa are on the do-not-use list."
     },
@@ -701,13 +701,13 @@
     },
     {
      "q": "Transfusion anaphylaxis: epinephrine dose?",
-     "a": "0.3 mg IM (0.3 mL of 1:1000)",
+     "a": "0.3 mg IM",
      "d": [
       "1 mg IV push",
       "0.03 mg IM",
       "0.5 mg IV"
      ],
-     "x": "Stop the transfusion; add diphenhydramine 25 mg."
+     "x": "0.3 mL of 1:1000. Stop the transfusion; add diphenhydramine 25 mg."
     },
     {
      "q": "Female &lt; 50, blood type unknown. Preferred product if available?",
@@ -930,9 +930,9 @@
    "quiz": [
     {
      "q": "PFC minimum standard for whole blood?",
-     "a": "Unscreened donors typed with Eldon cards",
+     "a": "Unscreened, Eldon-typed donors",
      "d": [
-      "LTOWB for all",
+      "LTOWB for every casualty",
       "Prescreened group-specific donors",
       "No blood; crystalloid only"
      ],
@@ -970,13 +970,13 @@
     },
     {
      "q": "Before calling a PFC non-responder, you must:",
-     "a": "Decompress both chests and assess for tamponade",
+     "a": "Decompress both chests",
      "d": [
       "Give a 2 L crystalloid bolus",
       "Start a vasopressor",
-      "Repeat TXA"
+      "Repeat the TXA dose"
      ],
-     "x": "Also recheck hemorrhage control and missed bleeding."
+     "x": "Also assess for tamponade, and recheck hemorrhage control and missed bleeding."
     },
     {
      "q": "PFC urine output target?",
@@ -1226,9 +1226,9 @@
      "q": "Infectious disease follow-up for recipients of untested FWB?",
      "a": "3, 6 and 12 months",
      "d": [
-      "None needed",
+      "None if well",
       "Once at 6 months",
-      "Weekly for 1 month"
+      "Weekly for the first month"
      ],
      "x": ""
     },
@@ -1401,7 +1401,7 @@
      "d": [
       "Normal saline",
       "Lactated Ringer's",
-      "Any crystalloid"
+      "Any available crystalloid"
      ],
      "x": "For FLYP, spike the water bottle first."
     },
@@ -1417,10 +1417,10 @@
     },
     {
      "q": "How is dried plasma infused?",
-     "a": "By gravity through a vented, filtered set",
+     "a": "Gravity, vented filtered set",
      "d": [
       "Pressure bag at 300 mmHg",
-      "Syringe push",
+      "Syringe push through any line",
       "Rapid infuser"
      ],
      "x": "It comes in a glass bottle."
@@ -1430,8 +1430,8 @@
      "a": "IgA deficiency",
      "d": [
       "Blood group AB",
-      "TBI",
-      "Age &lt; 18"
+      "Traumatic brain injury",
+      "Age under 18"
      ],
      "x": "Also prior severe reaction, severe protein S deficiency."
     }

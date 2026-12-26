@@ -244,21 +244,21 @@
     },
     {
      "q": "Hypotensive casualty, protecting their own airway, will need the OR. First priority?",
-     "a": "Resuscitate with blood before intubating",
+     "a": "Resuscitate with blood first",
      "d": [
-      "Immediate RSI",
-      "Surgical cric",
-      "Supraglottic airway"
+      "Immediate RSI before any blood",
+      "Surgical cricothyroidotomy",
+      "Supraglottic airway without drugs"
      ],
      "x": "Induction + paralysis in an under-resuscitated patient can cause arrest."
     },
     {
      "q": "Which comes first in the stepwise approach?",
-     "a": "Positioning and NPA/OPA with BVM",
+     "a": "Positioning, NPA/OPA and BVM",
      "d": [
       "Supraglottic airway",
-      "RSI with video laryngoscopy",
-      "Cricothyroidotomy"
+      "RSI with video laryngoscopy and bougie",
+      "Surgical cricothyroidotomy"
      ]
     },
     {
@@ -275,14 +275,14 @@
      "q": "NPA is contraindicated with:",
      "a": "Suspected basilar skull fracture",
      "d": [
-      "Unconsciousness",
+      "Unconsciousness without a gag reflex",
       "Intact gag reflex",
-      "Facial burns"
+      "Superficial facial burns"
      ]
     },
     {
      "q": "First-line RSI induction agent and dose in the CPG summary?",
-     "a": "Ketamine 2 mg/kg IV/IO",
+     "a": "Ketamine 2 mg/kg",
      "d": [
       "Propofol 2 mg/kg",
       "Etomidate 1 mg/kg",
@@ -311,11 +311,11 @@
     },
     {
      "q": "Gold standard to confirm tube placement?",
-     "a": "Continuous waveform capnography",
+     "a": "Waveform capnography",
      "d": [
       "Bilateral breath sounds",
       "Fogging in the tube",
-      "Pulse oximetry"
+      "Pulse oximetry above 95%"
      ]
     },
     {
@@ -330,13 +330,13 @@
     },
     {
      "q": "An 8-year-old needs an emergency surgical airway. Which?",
-     "a": "Needle cricothyroidotomy (12–14 G)",
+     "a": "Needle cricothyroidotomy",
      "d": [
-      "Open surgical cric",
+      "Open surgical cricothyroidotomy",
       "Bedside tracheostomy",
       "Percutaneous dilational cric"
      ],
-     "x": "No surgical cric under 12; LMA or BVM first."
+     "x": "12–14 G. No surgical cric under 12; LMA or BVM first."
     },
     {
      "q": "Estimated uncuffed ETT size for a 6-year-old (age/4 + 3.5)?",

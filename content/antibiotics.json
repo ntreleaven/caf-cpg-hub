@@ -208,7 +208,7 @@
    "quiz": [
     {
      "q": "Post-injury antibiotics should start within:",
-     "a": "3 hours of injury",
+     "a": "3 hours",
      "d": [
       "1 hour",
       "6 hours",
@@ -217,12 +217,13 @@
     },
     {
      "q": "Usual prophylaxis duration for an open extremity fracture?",
-     "a": "24 h, repeated with each debridement until coverage",
+     "a": "24 h, repeated at each debridement",
      "d": [
-      "7 days",
-      "Until the wound is closed",
-      "72 h"
-     ]
+      "7 days from the time of injury",
+      "Continuously until the wound is closed",
+      "72 h, then switch to oral"
+     ],
+     "x": "Continue this until soft tissue coverage."
     },
     {
      "q": "Type III open tibia fracture. Antibiotic?",
@@ -247,17 +248,17 @@
      "q": "Casualty can't swallow, evacuation delayed 12 h. TCCC antibiotic?",
      "a": "Ceftriaxone 2 g IV/IO/IM",
      "d": [
-      "Cefadroxil 1 g PO",
-      "Moxifloxacin 400 mg PO",
-      "Clindamycin PO"
+      "Cefadroxil 1 g PO, crushed",
+      "Moxifloxacin 400 mg PO, crushed",
+      "Clindamycin 300 mg PO"
      ]
     },
     {
      "q": "When should you re-dose prophylactic antibiotics?",
      "a": "After &gt;1500 mL blood loss",
      "d": [
-      "Every 4 hours regardless",
-      "Never",
+      "Every 4 hours regardless of bleeding",
+      "Never, one dose is enough",
       "Only before evacuation"
      ]
     },
@@ -265,9 +266,9 @@
      "q": "Contaminated war wound, tetanus status unknown?",
      "a": "Tdap + TIG 500 U",
      "d": [
-      "Tdap only",
+      "Tdap now, TIG only if infected",
       "TIG only",
-      "Nothing"
+      "No tetanus prophylaxis"
      ]
     },
     {
@@ -468,7 +469,7 @@
    "quiz": [
     {
      "q": "Which is NOT one of the CPG's IFI risk factors?",
-     "a": "Isolated upper limb fragment wound",
+     "a": "Isolated hand fragment wound",
      "d": [
       "Dismounted blast injury",
       "Above-knee traumatic amputation",
@@ -477,39 +478,42 @@
     },
     {
      "q": "The key clinical sign of invasive fungal infection?",
-     "a": "Recurrent necrosis after two consecutive debridements",
+     "a": "Recurrent wound necrosis",
      "d": [
-      "Fever on day 1",
-      "Purulent discharge",
+      "High fever on the first day",
+      "Purulent discharge from the wound",
       "Positive blood cultures"
-     ]
+     ],
+     "x": "After two consecutive debridements."
     },
     {
      "q": "Empiric antifungal therapy for suspected IFI?",
-     "a": "Liposomal amphotericin B + voriconazole",
+     "a": "Amphotericin B + voriconazole",
      "d": [
-      "Fluconazole alone",
-      "Voriconazole alone",
+      "Fluconazole alone, high dose",
+      "Voriconazole alone until cultures return",
       "Topical nystatin alone"
-     ]
+     ],
+     "x": "Use liposomal amphotericin B."
     },
     {
      "q": "How often should suspected IFI wounds be debrided?",
      "a": "At least every 24 h",
      "d": [
       "Every 72 h",
-      "Weekly",
-      "Only once"
+      "Weekly, unless febrile",
+      "Only once, then close the wound"
      ]
     },
     {
      "q": "Topical treatment for patients with ≥3 risk factors?",
-     "a": "Dakin's solution irrigation and dressings",
+     "a": "Dakin's solution",
      "d": [
-      "Early wound VAC",
+      "Negative pressure dressing early",
       "Dry gauze",
-      "Saline only"
-     ]
+      "Plain saline irrigation"
+     ],
+     "x": "As irrigation and dressings."
     }
    ],
    "cases": [
@@ -697,17 +701,18 @@
      "d": [
       "Heart rate &gt;90",
       "Temperature &gt;38",
-      "WBC &gt;12"
+      "White cell count above 12"
      ]
     },
     {
      "q": "Septic patient in PFC: initial crystalloid volume?",
-     "a": "Up to 30 mL/kg in the first 3 h",
+     "a": "Up to 30 mL/kg in 3 h",
      "d": [
-      "10 mL/kg then stop",
-      "60 mL/kg in 1 h",
-      "Fluids are contraindicated"
-     ]
+      "10 mL/kg, then stop",
+      "60 mL/kg in the first hour",
+      "None: fluids are contraindicated"
+     ],
+     "x": "Over the first 3 h."
     },
     {
      "q": "Urine output target in sepsis resuscitation (PFC)?",
@@ -715,35 +720,36 @@
      "d": [
       "1–2 mL/kg/h",
       "&gt;3 mL/kg/h",
-      "Not monitored"
+      "No target: not monitored"
      ]
     },
     {
      "q": "'Best' antibiotic regimen for PFC sepsis?",
-     "a": "Ceftriaxone + vancomycin + metronidazole",
+     "a": "Ceftriaxone, vancomycin, metronidazole",
      "d": [
       "Moxifloxacin alone",
-      "Cefazolin alone",
-      "Fluconazole + ceftriaxone"
+      "Cefazolin, then oral cefadroxil",
+      "Fluconazole, ceftriaxone and gentamicin"
      ]
     },
     {
      "q": "Fever in a malaria-endemic area, no clear source, no test available. Action?",
-     "a": "Consider empiric antimalarials as well as antibiotics",
+     "a": "Antibiotics + antimalarials",
      "d": [
       "Antibiotics only",
-      "Wait for evacuation",
-      "Antimalarials only"
+      "Hold treatment until evacuation",
+      "Antimalarials only, then reassess"
      ]
     },
     {
      "q": "Fluid-refractory shock after 30 mL/kg. Next?",
-     "a": "Low-dose norepinephrine with telemedicine guidance",
+     "a": "Low-dose norepinephrine",
      "d": [
-      "Another 3 L bolus",
+      "Another 3 L crystalloid bolus",
       "Stop all fluids and wait",
       "High-dose dopamine"
-     ]
+     ],
+     "x": "Get telemedicine guidance."
     }
    ],
    "cases": [
@@ -896,20 +902,21 @@
    "quiz": [
     {
      "q": "Interventions with the strongest evidence for preventing ventilator-associated conditions?",
-     "a": "Daily sedation interruption + spontaneous breathing trials",
+     "a": "Sedation breaks + breathing trials",
      "d": [
-      "Chlorhexidine mouthwash",
-      "Routine circuit changes",
-      "Prophylactic antibiotics"
-     ]
+      "Chlorhexidine mouthwash every 12 h",
+      "Routine ventilator circuit changes",
+      "Prophylactic broad-spectrum antibiotics"
+     ],
+     "x": "Daily sedation interruption with spontaneous breathing trials."
     },
     {
      "q": "Head of bed elevation for ventilated patients?",
      "a": "30–45°",
      "d": [
-      "Flat",
-      "10°",
-      "90°"
+      "0° (flat)",
+      "10–20°",
+      "80–90°"
      ]
     },
     {
