@@ -106,14 +106,18 @@ def mindmap_html(c):
 
 
 def compare_html(cl):
+    """cluster.compare is one table {cols, rows, note, title?} or a list of them."""
     cmp_ = cl.get("compare")
     if not cmp_:
         return ""
-    head = "".join(f"<th>{h}</th>" for h in [""] + cmp_["cols"])
-    rows = "".join("<tr><th>" + r[0] + "</th>" + "".join(f"<td>{x}</td>" for x in r[1:]) + "</tr>" for r in cmp_["rows"])
-    note = f'<p class="muted">{cmp_["note"]}</p>' if cmp_.get("note") else ""
-    return (f'<section><h2>📋 Side-by-side summary</h2><div class="tblwrap"><table class="cmp">'
-            f'<thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div>{note}</section>')
+    out = ""
+    for t in (cmp_ if isinstance(cmp_, list) else [cmp_]):
+        head = "".join(f"<th>{h}</th>" for h in [""] + t["cols"])
+        rows = "".join("<tr><th>" + r[0] + "</th>" + "".join(f"<td>{x}</td>" for x in r[1:]) + "</tr>" for r in t["rows"])
+        note = f'<p class="muted">{t["note"]}</p>' if t.get("note") else ""
+        out += (f'<section><h2>📋 {t.get("title", "Side-by-side summary")}</h2><div class="tblwrap"><table class="cmp">'
+                f'<thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div>{note}</section>')
+    return out
 
 
 def cpg_page(cl, c, idx, total, audio_rel):
@@ -226,7 +230,7 @@ def build(base_url):
         for cl, o, n in clusters)
     home = f"""<h1>JTS CPG Study Hub</h1>
 <p class="why">Podcast, summary, practice cases and Anki cards for each guideline.</p>
-<div class="tiles">{tiles}<div class="tile soon"><b>Coming next</b><span class="muted">Cardiac · CBRN · Chest · Cold</span></div></div>
+<div class="tiles">{tiles}<div class="tile soon"><b>Coming next</b><span class="muted">Chest · Cold · COVID · Dental</span></div></div>
 <p class="muted">🎧 <a href="feed.xml">Podcast feed</a></p>"""
     (SITE / "index.html").write_text(page("Home", home, 0))
     # rss

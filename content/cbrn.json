@@ -1,0 +1,2018 @@
+{
+ "cluster": {
+  "num": 9,
+  "slug": "cbrn",
+  "title": "CBRN",
+  "blurb": "One sequence for contaminated casualties, nerve agent and cyanide antidotes, delayed killers like phosgene and mustard, radiation dose from the clock, spotting a biological attack, and radar overexposure.",
+  "order": [
+   "ID69-1",
+   "ID69-2",
+   "ID93",
+   "ID101",
+   "ID98"
+  ],
+  "compare": [
+   {
+    "title": "Which agent is it?",
+    "cols": [
+     "Onset",
+     "Clues",
+     "First treatment"
+    ],
+    "rows": [
+     [
+      "Nerve agent",
+      "Seconds–minutes (skin: up to hours)",
+      "Wet, twitchy, small pupils, seizures",
+      "3 ATNAA + 1 CANA, atropine until dry"
+     ],
+     [
+      "Opioid agent",
+      "Seconds–minutes",
+      "Dry, still, small pupils, slow breathing",
+      "Naloxone 2–4 mg, double; ventilate"
+     ],
+     [
+      "Cyanide",
+      "Seconds–minutes",
+      "Collapse, normal SpO2, high lactate",
+      "Hydroxocobalamin 5 g IV/IO"
+     ],
+     [
+      "Chlorine",
+      "Immediate",
+      "Burning eyes and throat, stridor, secretions",
+      "Fresh air, oxygen, early large ETT"
+     ],
+     [
+      "Phosgene",
+      "2–24 h",
+      "Cut-hay smell, well at first, then oedema",
+      "Strict rest, CXR at 8 h, PEEP"
+     ],
+     [
+      "Sulfur mustard",
+      "2–10 h",
+      "Painless contact, later red eyes and blisters",
+      "Decon ≤3–5 min, supportive, follow CBC"
+     ],
+     [
+      "Lewisite",
+      "Immediate",
+      "Instant pain, then blisters and shock",
+      "Decon, dimercaprol if severe"
+     ],
+     [
+      "BZ",
+      "Variable",
+      "Agitated, big pupils, hot and dry",
+      "Benzodiazepine, cooling"
+     ],
+     [
+      "Radiation",
+      "Minutes–days, then a well phase",
+      "Vomiting, then falling lymphocytes",
+      "Trauma first; &gt;2 Gy: G-CSF + romiplostim"
+     ],
+     [
+      "Botulism",
+      "Hours–days",
+      "Alert, afebrile, dry, descending paralysis",
+      "Airway, early antitoxin"
+     ],
+     [
+      "Anthrax / plague",
+      "Days",
+      "Wide mediastinum / haemoptysis",
+      "Empiric antibiotics; droplet for plague"
+     ],
+     [
+      "Radio frequency",
+      "Immediate",
+      "Warmth, sweating, burns",
+      "Treat as heat injury"
+     ]
+    ],
+    "note": "Mixed exposures happen, and trauma can hide any of these."
+   },
+   {
+    "title": "Which guideline when?",
+    "cols": [
+     "When it applies",
+     "Core actions",
+     "Decon"
+    ],
+    "rows": [
+     [
+      "Part 1: Initial Response",
+      "Any suspected CBRN casualty",
+      "PPE, CRESS, (MARCHE)²",
+      "Clothes off = 90–95%"
+     ],
+     [
+      "Part 2: Chemical",
+      "Toxidrome or blisters",
+      "Antidote in minutes",
+      "RSDL on intact skin; soap and water for gases"
+     ],
+     [
+      "Part 3: Radiation",
+      "Detonation, dirty bomb, orphan source",
+      "Time the vomit, CBCs, early surgery",
+      "After trauma care; &lt;2× background"
+     ],
+     [
+      "Part 4: Biological",
+      "Cluster of odd illness",
+      "Isolate, name the syndrome, treat empirically",
+      "Only for powder or aerosol release"
+     ],
+     [
+      "RF overexposure",
+      "Worked near a live emitter",
+      "Check heat, eyes, limbs",
+      "None"
+     ]
+    ],
+    "note": ""
+   }
+  ]
+ },
+ "cpgs": [
+  {
+   "id": "ID69-1",
+   "slug": "cbrn-initial-response",
+   "title": "CBRN Part 1: Initial Response",
+   "date": "08 Apr 2026 (v1.2)",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/CBRN_Injury_Part1_Initial_Response_08_Apr_2026_ID69_v1.2.pdf",
+   "pages": 29,
+   "priority": "core",
+   "why": "A contaminated trauma casualty can take out your whole team. This guideline gives you one sequence, (MARCHE)², that puts protection, antidotes and decontamination alongside normal trauma care.",
+   "bottom_line": [
+    "<b>Protect yourself first:</b> PPE on, move upwind, uphill and upstream. Time, distance, shielding.",
+    "Run <b>(MARCHE)²</b>: Massive haemorrhage/Mask · Airway/Antidote · Respiration/Rapid decon · Circulation/Countermeasures · Hypothermia/Head · Extraction/Evacuation.",
+    "Use <b>CRESS</b> (Consciousness, Respirations, Eyes, Secretions, Skin) to name the toxidrome. <b>Don't wait for a detector.</b>",
+    "<b>Wet and twitchy = nerve agent</b> → ATNAA + a benzodiazepine. <b>Dry and still = opioid</b> → naloxone. Unsure → give both.",
+    "<b>Hot zone:</b> only M-A-R, then get out. <b>Warm zone:</b> decontaminate and treat life threats together. <b>Cold zone:</b> re-triage, then full care.",
+    "<b>Taking off clothing removes 90–95%</b> of contamination.",
+    "Anyone with suspected <b>liquid</b> agent on them is triaged <b>immediate</b> until spot decontamination is done, then re-triaged.",
+    "Expect <b>hypothermia</b> from the agent and from decon. Expect <b>heat injury</b> in staff wearing PPE."
+   ],
+   "key_numbers": [
+    [
+     "Clothing removal",
+     "Removes 90–95% of contamination"
+    ],
+    [
+     "RSDL",
+     "Rub ≥2 min, remove, reapply · intact skin only (not wounds, eyes or hair) · can stay on 24 h"
+    ],
+    [
+     "Hypochlorite 0.5%",
+     "9 parts water : 1 part 5% bleach · not in eyes, chest, abdomen, open brain or cord"
+    ],
+    [
+     "ATNAA",
+     "Atropine 2.1 mg + pralidoxime 600 mg"
+    ],
+    [
+     "CANA / AAS",
+     "Diazepam 10 mg / midazolam 10 mg (AAS is replacing CANA)"
+    ],
+    [
+     "ROCS",
+     "Naloxone 10 mg autoinjector"
+    ],
+    [
+     "Cyanide antidote",
+     "Hydroxocobalamin 5 g IV/IO"
+    ],
+    [
+     "Glove rule for contaminated debris",
+     "3 pairs of nitrile; change the outer pair every 20 min"
+    ],
+    [
+     "Improvised respiratory protection",
+     "EPOS hood, up to 1 h"
+    ],
+    [
+     "Warm zone targets (head injury)",
+     "SpO2 &gt;90–95% · SBP 100–110"
+    ],
+    [
+     "Triage sieve: signs of chemical toxicity",
+     "Confusion, cyanosis, secretions, HR &lt;40, non-thermal burn &gt;3%"
+    ]
+   ],
+   "flow": [
+    "<b>Recognize</b> → several casualties, no obvious trauma, matching toxidrome. PPE on. Move upwind, uphill, upstream.",
+    "<b>Hot zone (M-A-R)²</b> → tourniquet and mask → antidote if nerve agent, cyanide or opioid → spot decon if agent is visible, in a wound, or the suit is breached → get out.",
+    "<b>Warm zone</b> → recheck M-A-R → cut out clothing, decontaminate → 'expose to treat' only for life-saving steps → IV/IO, countermeasures → keep warm.",
+    "<b>Altered mental status</b> → agent, antidote, blast or head injury? Keep SpO2 and BP up while you work it out.",
+    "<b>Cold zone</b> → re-triage → repeat primary survey → secondary survey → look for retained contaminated debris (no-touch technique, sealed hypochlorite container).",
+    "<b>Hand over</b> → agent suspected, decon done, antidotes and times on the CBRN casualty card."
+   ],
+   "pitfalls": [
+    "Waiting for agent identification before giving an antidote.",
+    "RSDL is not for eyes, wounds or hair. Cut long hair; don't shave it (spreads contamination).",
+    "Tourniquets still come first: massive haemorrhage kills faster than most agents.",
+    "Pinpoint pupils occur with both nerve agents and opioids. Secretions and twitching separate them.",
+    "After skin exposure to a nerve agent, small pupils can be late or absent.",
+    "Replace dirty tourniquets and dressings during decon, or you carry agent into the cold zone.",
+    "Exposure is not contamination. A properly decontaminated patient is not a threat to staff."
+   ],
+   "caf_notes": [
+    "Drug names here are US kit (ATNAA, CANA, AAS, ROCS). <b>CAF autoinjectors may hold a different oxime or dose.</b> Read the label on what you are issued. Verify locally.",
+    "Check who runs casualty decontamination on your deployment: JTS assumes non-medical augmentees do much of the work. Verify locally.",
+    "NATO medical CBRN doctrine (AMedP-7 series) is the shared reference with allies."
+   ],
+   "cards": [
+    {
+     "t": "CRESS stands for: {{c1::Consciousness, Respirations, Eyes, Secretions, Skin::5}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "(MARCHE)² CBRN half: {{c1::Mask, Antidote, Rapid spot decon, Countermeasures, (Hypothermia/Head), Evacuation}}",
+     "x": "Runs alongside TCCC MARCH.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Nerve agent vs opioid:<br>Wet and twitchy: {{c1::nerve agent}}<br>Dry and still: {{c1::opioid}}<br>Can't tell: {{c2::give both antidotes}}",
+     "x": "Naloxone has no important interaction with ATNAA, CANA or AAS.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Autoinjectors (US):<br>ATNAA: {{c1::atropine 2.1 mg + pralidoxime 600 mg}}<br>AAS: {{c2::midazolam 10 mg}}<br>ROCS: {{c3::naloxone 10 mg}}",
+     "x": "CANA = diazepam 10 mg.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Hot zone: what may you do? {{c1::Tourniquet + mask, antidote, rapid spot decon, extract::4}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Antidote-worthy rapid killers in the hot zone: {{c1::nerve agent, cyanide, opioid::3}}",
+     "x": "Hydroxocobalamin needs IV/IO, so it often waits for the warm zone.",
+     "tags": []
+    },
+    {
+     "t": "Removing clothing clears {{c1::90–95%}} of contamination",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "RSDL:<br>Contact time: {{c1::≥2 min rubbing}}<br>Don't use on: {{c2::eyes, wounds, hair::3}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "0.5% hypochlorite, don't use in: {{c1::eyes, chest or abdominal cavity, open brain or cord wounds::3}}",
+     "x": "Made from 9 parts water : 1 part 5% bleach.",
+     "tags": []
+    },
+    {
+     "t": "Suspected liquid agent on the skin: triage category {{c1::immediate, until spot decon is done}}",
+     "x": "Then re-triage.",
+     "tags": []
+    },
+    {
+     "t": "Contaminated long hair: {{c1::cut, don't shave::Mx}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Anticholinergic (BZ) toxidrome:<br>Pupils: {{c1::dilated}}<br>Secretions: {{c1::dry}}<br>Skin: {{c1::hot and dry}}",
+     "x": "Opposite of nerve agent.",
+     "tags": []
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Casualty: unconscious, fast laboured breathing, pinpoint pupils, drooling, sweaty, twitching. Agent class?",
+     "a": "Nerve agent",
+     "d": [
+      "Aerosolized opioid",
+      "Hydrogen cyanide",
+      "BZ (anticholinergic)"
+     ],
+     "x": "Wet and twitchy."
+    },
+    {
+     "q": "First action when you suspect a chemical release?",
+     "a": "Put on your own PPE",
+     "d": [
+      "Identify the agent by detector",
+      "Start decontaminating casualties",
+      "Give ATNAA to all casualties"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Which is appropriate in the hot zone?",
+     "a": "Tourniquet and mask",
+     "d": [
+      "Definitive airway",
+      "Secondary survey",
+      "Full-body wet decontamination"
+     ],
+     "x": "Then antidote, spot decon, extract."
+    },
+    {
+     "q": "How much contamination does removing clothing clear?",
+     "a": "90–95%",
+     "d": [
+      "About 30%",
+      "50–60%",
+      "Under 10%"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Where can RSDL be used?",
+     "a": "Intact skin",
+     "d": [
+      "Open wounds",
+      "Eyes and eyelids",
+      "Scalp and hair"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Unresponsive with pinpoint pupils; you can't tell nerve agent from opioid. Best action?",
+     "a": "Treat for both",
+     "d": [
+      "Naloxone only",
+      "ATNAA only",
+      "Await detector result"
+     ],
+     "x": "No significant interaction between the antidotes."
+    },
+    {
+     "q": "Liquid agent on a walking casualty's sleeve. Triage category until spot decon?",
+     "a": "Immediate",
+     "d": [
+      "Delayed",
+      "Minimal, as he can walk",
+      "Expectant"
+     ],
+     "x": "Decon is a medical intervention."
+    },
+    {
+     "q": "How do you deal with contaminated long hair?",
+     "a": "Cut it short",
+     "d": [
+      "Shave the scalp",
+      "Apply RSDL lotion",
+      "Leave it covered"
+     ],
+     "x": "Shaving can spread the agent."
+    },
+    {
+     "q": "First step when a decontaminated casualty enters the cold zone?",
+     "a": "Re-triage and reassess",
+     "d": [
+      "Start the secondary survey",
+      "Repeat full decontamination",
+      "Book strategic evacuation"
+     ],
+     "x": "Decon can change their condition."
+    },
+    {
+     "q": "Contaminated fragment in a wound. How do you remove it?",
+     "a": "Instruments, no-touch",
+     "d": [
+      "Double-gloved fingers",
+      "Leave it in for Role 3 care",
+      "High-pressure lavage"
+     ],
+     "x": "Into a sealed container with hypochlorite."
+    }
+   ],
+   "cases": [
+    {
+     "title": "Drone over the checkpoint",
+     "stem": "A drone releases a mist. Five soldiers collapse. The nearest has a femoral bleed, pinpoint pupils, drooling and jerking limbs. You are 30 m away and your mask is in its carrier.",
+     "qa": [
+      [
+       "First step?",
+       "Your own mask and PPE. Then approach, planning a route out that is upwind, uphill and upstream."
+      ],
+      [
+       "At the casualty, what order?",
+       "Tourniquet and mask → ATNAA + AAS/CANA → spot decon with RSDL on visible liquid → extract."
+      ],
+      [
+       "Would you intubate there?",
+       "No. Airway management is generally deferred until the warm zone."
+      ],
+      [
+       "In the warm zone they are still bleeding under a wet tourniquet. What now?",
+       "Recheck haemorrhage control, then replace the contaminated tourniquet during cut-out and decon."
+      ],
+      [
+       "In the cold zone the temperature is 33.8°C. Why?",
+       "Nerve agent, exposure and wet decon all cause hypothermia. Rewarm actively and re-triage."
+      ]
+     ]
+    },
+    {
+     "title": "Quiet room",
+     "stem": "Six people are found unconscious in a sealed building. Respiratory rates are 4–6, pupils pinpoint, skin dry, no secretions, no twitching.",
+     "qa": [
+      [
+       "Toxidrome?",
+       "Opioid: dry and still."
+      ],
+      [
+       "Antidote?",
+       "Naloxone (ROCS 10 mg autoinjector or IV/IO/nasal), plus ventilation. Doses may need repeating."
+      ],
+      [
+       "If two of them were also drooling?",
+       "Treat for both: ATNAA + AAS/CANA and naloxone."
+      ],
+      [
+       "What do you hand over?",
+       "Suspected agent, decon status, drugs with times, response and CRESS changes."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# CBRN Part 1: Initial Response",
+    "## Protect",
+    "- PPE before patients",
+    "- Upwind · uphill · upstream",
+    "- Time · distance · shielding",
+    "## CRESS toxidromes",
+    "- Nerve agent: wet and twitchy, small pupils",
+    "- Opioid: dry and still, small pupils",
+    "- Cyanide: unconscious, normal pupils, no secretions",
+    "- Chlorine/phosgene: awake, wet eyes and airway",
+    "- Mustard: normal early, blisters late",
+    "- BZ: agitated, big pupils, hot and dry",
+    "## Hot zone (M-A-R)²",
+    "- Haemorrhage + **Mask**",
+    "- Airway + **Antidote**",
+    "  - ATNAA + AAS/CANA",
+    "  - Naloxone",
+    "  - Hydroxocobalamin if IV/IO feasible",
+    "- Respiration + **Rapid spot decon**",
+    "- Extract",
+    "## Warm zone",
+    "- Recheck M-A-R",
+    "- Clothing off = 90–95%",
+    "- Swap dirty tourniquets",
+    "- IV/IO and countermeasures",
+    "- Keep warm",
+    "- Watch staff for heat injury",
+    "## Cold zone",
+    "- Re-triage first",
+    "- Secondary survey",
+    "- Retained debris: no-touch, sealed container",
+    "- CBRN casualty card",
+    "## Decon agents",
+    "- Soap and water: removes, doesn't destroy",
+    "- RSDL: intact skin only, ≥2 min",
+    "- 0.5% hypochlorite: not eyes or cavities",
+    "- Eyes: water or saline"
+   ]
+  },
+  {
+   "id": "ID69-2",
+   "slug": "cbrn-chemical-agents",
+   "title": "CBRN Part 2: Chemical Agents",
+   "date": "25 Mar 2022",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/CBRN_Injury_Response_Part_2_Medical_Management_25_Mar_2022_ID69.pdf",
+   "pages": 31,
+   "priority": "core",
+   "why": "Nerve agents and cyanide kill in minutes and have antidotes. Phosgene and mustard look harmless at first and then get worse. Knowing which is which decides who you treat now and who you watch.",
+   "bottom_line": [
+    "<b>Nerve agent, any symptom beyond isolated small pupils or a mild runny nose:</b> 3 ATNAA + 1 CANA. Titrate atropine to <b>dry secretions and easy breathing</b>, not to heart rate or pupils.",
+    "<b>Still sick after that:</b> pralidoxime 500 mg IV/IO, scopolamine 0.8 mg, then atropine <b>2 → 4 → 8 → 16 mg every 3–5 min</b>.",
+    "<b>Still unconscious although dry?</b> Suspect subclinical seizures → midazolam 10 mg.",
+    "<b>Cyanide:</b> sudden collapse, normal SpO2, severe lactic acidosis → <b>hydroxocobalamin 5 g IV/IO</b>, may repeat. Give oxygen even if SpO2 is normal.",
+    "<b>Chlorine</b> hurts at once. <b>Phosgene</b> is delayed: keep them <b>at rest</b> and observe. CXR normal at <b>8 h</b> makes severe oedema unlikely.",
+    "<b>Mustard:</b> painless contact, injury hours later. Decon within <b>3–5 min</b> is the only thing that limits it. No antidote.",
+    "<b>Lewisite:</b> immediate pain, and it has an antidote: <b>dimercaprol (BAL)</b>.",
+    "<b>Opioid agents:</b> naloxone 2–4 mg, doubling. <b>BZ:</b> benzodiazepines and cooling."
+   ],
+   "key_numbers": [
+    [
+     "Nerve agent, first treatment",
+     "3 ATNAA + 1 CANA"
+    ],
+    [
+     "Atropine escalation",
+     "2, 4, 8, 16 mg IV/IO q3–5 min until secretions dry"
+    ],
+    [
+     "Atropine infusion",
+     "10% of total loading dose per hour (count 6 mg from ATNAAs, 10 mg for scopolamine) · 20% if re-bolused"
+    ],
+    [
+     "Pralidoxime after ATNAA ×3",
+     "500 mg IV/IO over 5 min, then 10 mg/kg/h"
+    ],
+    [
+     "Scopolamine",
+     "0.8 mg IV/IO (≈ atropine 10 mg)"
+    ],
+    [
+     "Soman ageing half-life",
+     "2 min"
+    ],
+    [
+     "Hydroxocobalamin",
+     "5 g IV/IO over 15 min (child 70 mg/kg) · may repeat"
+    ],
+    [
+     "Phosgene onset",
+     "Usually 2–6 h, up to 24 h"
+    ],
+    [
+     "CXR after pulmonary agent",
+     "Normal at 8 h → severe oedema unlikely"
+    ],
+    [
+     "Mustard decon window",
+     "3–5 min"
+    ],
+    [
+     "Mustard observation if well",
+     "6–10 h"
+    ],
+    [
+     "Mustard burns",
+     "Effects at 2–10 h · &gt;25% BSA can be fatal"
+    ],
+    [
+     "Mustard marrow",
+     "WBC falls day 3–5, lowest about day 9 · &lt;500 = poor prognosis"
+    ],
+    [
+     "Mustard fluids",
+     "Not by burn formula; titrate to UOP 30–50 mL/h"
+    ],
+    [
+     "BAL for Lewisite",
+     "3 mg/kg deep IM q4h × 2 days, then q12h × 7–10 days"
+    ],
+    [
+     "Naloxone",
+     "2–4 mg, then 4, 8, 16 mg · infusion = ⅔ of response dose per hour"
+    ],
+    [
+     "Physostigmine safety check",
+     "QRS &lt;100 ms and atropine at the bedside"
+    ]
+   ],
+   "flow": [
+    "<b>Wet, twitchy, small pupils</b> → nerve agent → ATNAA ×3 + CANA → RSDL → IO → pralidoxime → scopolamine → escalating atropine → midazolam → infusions.",
+    "<b>Sudden collapse, pink or normal colour, normal SpO2, high lactate</b> → cyanide → oxygen + hydroxocobalamin 5 g.",
+    "<b>Eye and throat pain straight away</b> → chlorine (or Lewisite if skin pain too) → oxygen, salbutamol, prepare for a difficult airway.",
+    "<b>Well now, smelled cut hay</b> → phosgene → strict rest, CXR now and at 8 h, observe up to 24 h.",
+    "<b>Pulmonary oedema</b> → large ETT, suction, PEEP, lung-protective ventilation. No diuresis, no prophylactic antibiotics, careful fluids.",
+    "<b>Blisters hours after exposure</b> → mustard → irrigate eyes, burn-style wound care, follow CBC daily.",
+    "<b>Agitated, big pupils, hot and dry</b> → BZ → benzodiazepine + cooling. <b>Dry and still</b> → naloxone + ventilation."
+   ],
+   "pitfalls": [
+    "Tachycardia is not a reason to stop atropine. Hypoxia is often the cause.",
+    "Cholinesterase levels don't guide acute care and don't match severity.",
+    "The CPG text says to give hydroxocobalamin over <b>15 min</b>, but its quick-reference table says <b>5 min</b>. 15 min is the standard infusion rate.",
+    "Nitrite cyanide kits cause methaemoglobinaemia: a bad idea in a bleeding patient. Use them only if there's no hydroxocobalamin.",
+    "Phosgene patients who feel well are still casualties. Exertion makes the lungs worse.",
+    "Mustard patients look fine and can still injure your staff. Double nitrile or butyl gloves.",
+    "Hydroxocobalamin turns skin and urine red for weeks and can upset colour-based lab tests and pulse oximetry.",
+    "The chlorine danger limit (IDLH) is printed as both 100 ppm and 10 ppm in this CPG. Don't quote it from here."
+   ],
+   "caf_notes": [
+    "The autoinjector count (3 + 1) assumes US ATNAA. If CAF kit carries a different oxime or dose, follow the CAF aide-memoire. Verify locally.",
+    "Hydroxocobalamin (Cyanokit) is also the drug for smoke-inhalation cyanide in Canadian EDs, so this is a transferable skill.",
+    "Salbutamol = albuterol in Canada.",
+    "Find out how much atropine your Role 2 really holds: one severe case may need 10–20 mg in the first hours."
+   ],
+   "cards": [
+    {
+     "t": "Symptomatic nerve agent, unknown dose:<br>Immediately give: {{c1::3 ATNAA + 1 CANA}}",
+     "x": "Not for isolated miosis or mild rhinorrhoea.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Atropine in nerve agent:<br>Escalation: {{c1::2, 4, 8, 16 mg q3–5 min}}<br>Endpoint: {{c2::dry secretions, easy ventilation}}",
+     "x": "Not heart rate, not pupils.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Tachycardia: a contraindication to atropine in nerve agent poisoning? {{c1::No::yes/no}}",
+     "x": "Often from hypoxia.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Pralidoxime:<br>Why early: {{c1::prevents ageing (irreversible binding)}}<br>Fastest-ageing agent: {{c2::soman, 2 min}}",
+     "x": "Dose after 3 ATNAA: 500 mg IV/IO, then 10 mg/kg/h.",
+     "tags": []
+    },
+    {
+     "t": "Atropine infusion rate: {{c1::10% of the loading dose per hour}}",
+     "x": "Include the 6 mg from ATNAAs. Go to 20% if a re-bolus is needed.",
+     "tags": []
+    },
+    {
+     "t": "Nerve agent: dry and atropinized but still unconscious.<br>Suspect: {{c1::subclinical seizures}}<br>Give: {{c1::midazolam 10 mg}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Cyanide clues: {{c1::sudden collapse, normal SpO2, severe lactic acidosis::3}}",
+     "x": "Venous blood looks arterial. Almond smell is unreliable.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Cyanide antidote: {{c1::hydroxocobalamin 5 g IV/IO over 15 min::drug + dose}}",
+     "x": "Repeat if poor response. Child 70 mg/kg.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Nitrite cyanide kit in trauma: main harm {{c1::methaemoglobinaemia}}",
+     "x": "Plus vasodilation.",
+     "tags": []
+    },
+    {
+     "t": "Chlorine vs phosgene:<br>Immediate irritation: {{c1::chlorine}}<br>Delayed 2–24 h, smells of cut hay: {{c1::phosgene}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Phosgene, currently well:<br>Activity: {{c1::strict rest}}<br>Reassuring test: {{c2::normal CXR at 8 h}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Toxic lung oedema:<br>Avoid: {{c1::diuresis, empiric fluids, prophylactic antibiotics::3}}<br>ETT: {{c2::as large as possible}}",
+     "x": "Sloughed mucosa blocks small tubes.",
+     "tags": []
+    },
+    {
+     "t": "Mustard:<br>Decon must happen within: {{c1::3–5 min}}<br>Observe if well: {{c2::6–10 h}}<br>Antidote: {{c3::none}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Mustard marrow suppression: WBC lowest at about day {{c1::9}}",
+     "x": "Count &lt;500 = poor prognosis. G-CSF may be used.",
+     "tags": []
+    },
+    {
+     "t": "Mustard burn fluids: {{c1::titrate to UOP 30–50 mL/h, not a burn formula}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Lewisite vs mustard:<br>Pain: {{c1::immediate}}<br>Antidote: {{c2::dimercaprol (BAL)}}",
+     "x": "Reserve BAL for shock or severe respiratory symptoms, in hospital.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Opioid agent:<br>Naloxone start: {{c1::2–4 mg, then double}}<br>Infusion: {{c2::⅔ of response dose per hour}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "BZ delirium, first-line: {{c1::benzodiazepine + cooling::Mx}}",
+     "x": "Physostigmine only with QRS &lt;100 ms and atropine ready.",
+     "tags": []
+    },
+    {
+     "t": "Clinical presentation:<br>4 h after a smoky release that smelled of hay, a soldier who felt fine gets breathless after a ruck march.<br>Agent: {{c1::phosgene::Dx}}",
+     "x": "",
+     "tags": [
+      "vignette"
+     ]
+    },
+    {
+     "t": "Clinical presentation:<br>Soldier handled an oily patch at noon with no pain. At 20:00: red painful eyes and blisters.<br>Agent: {{c1::sulfur mustard::Dx}}",
+     "x": "Lewisite would have hurt at once.",
+     "tags": [
+      "vignette"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Nerve agent: 3 ATNAA + 1 CANA given. HR 135, still pouring secretions and wheezing. Next?",
+     "a": "More atropine",
+     "d": [
+      "Hold atropine until HR &lt;100",
+      "Give a beta blocker",
+      "Observe for 30 minutes"
+     ],
+     "x": "Titrate to secretions, not heart rate."
+    },
+    {
+     "q": "What is the endpoint for atropine?",
+     "a": "Dry secretions, easy ventilation",
+     "d": [
+      "Heart rate above 120 beats per minute",
+      "Pupils of normal size",
+      "Normal cholinesterase"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Nerve agent casualty is dry and ventilating but unresponsive. What do you give?",
+     "a": "Midazolam 10 mg",
+     "d": [
+      "Naloxone 10 mg",
+      "Flumazenil 0.2 mg",
+      "A 4th ATNAA"
+     ],
+     "x": "Subclinical seizures."
+    },
+    {
+     "q": "Nerve agent vapour exposure, only small pupils and no other symptoms. Treatment?",
+     "a": "Observation only",
+     "d": [
+      "One ATNAA and one CANA",
+      "Three ATNAA",
+      "Pralidoxime infusion"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Collapse with SpO2 99%, lactate 16, pink skin. Antidote?",
+     "a": "Hydroxocobalamin 5 g",
+     "d": [
+      "Methylene blue 1–2 mg/kg",
+      "Atropine 2 mg",
+      "Dimercaprol 3 mg/kg"
+     ],
+     "x": "Cyanide."
+    },
+    {
+     "q": "Why avoid the nitrite kit in a bleeding cyanide casualty?",
+     "a": "It lowers oxygen carriage",
+     "d": [
+      "It causes hyperkalaemia",
+      "It prolongs the QT interval",
+      "It inhibits platelets"
+     ],
+     "x": "Methaemoglobinaemia."
+    },
+    {
+     "q": "Soldier exposed to phosgene 2 h ago feels well. Best plan?",
+     "a": "Strict rest, CXR at 8 h",
+     "d": [
+      "Return to light duties today",
+      "Prophylactic furosemide now",
+      "Discharge if SpO2 is normal"
+     ],
+     "x": "Exertion worsens pulmonary oedema."
+    },
+    {
+     "q": "Skin contact with mustard. Decon must happen within what time to limit absorption?",
+     "a": "5 minutes",
+     "d": [
+      "30 minutes",
+      "2 hours",
+      "10 hours"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Which blister agent causes immediate pain and has an antidote?",
+     "a": "Lewisite",
+     "d": [
+      "Sulfur mustard",
+      "Nitrogen mustard",
+      "Phosgene"
+     ],
+     "x": "Dimercaprol (BAL)."
+    },
+    {
+     "q": "Mustard, 30% BSA blistered. How do you guide fluids?",
+     "a": "Urine output",
+     "d": [
+      "Parkland formula",
+      "Rule of 10s only",
+      "Fixed 2 L per day"
+     ],
+     "x": "30–50 mL/h; needs are usually less than thermal burns."
+    },
+    {
+     "q": "When is the white cell count usually lowest after mustard?",
+     "a": "Around day 9",
+     "d": [
+      "Within 24 hours",
+      "Around day 3",
+      "After 6 weeks"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Agitated, HR 140, big pupils, 39.5°C, dry skin after a smoke munition. First-line?",
+     "a": "Benzodiazepine, cooling",
+     "d": [
+      "Physostigmine without an ECG",
+      "Atropine 2 mg, repeat",
+      "Naloxone 4 mg, doubling"
+     ],
+     "x": "BZ."
+    },
+    {
+     "q": "Naloxone 6 mg in total restored breathing. Infusion rate?",
+     "a": "4 mg/h",
+     "d": [
+      "1 mg/h",
+      "6 mg/h",
+      "12 mg/h"
+     ],
+     "x": "⅔ of the response dose per hour."
+    }
+   ],
+   "cases": [
+    {
+     "title": "Twitching in the bunker",
+     "stem": "A 24-year-old is carried in with drooling, pinpoint pupils, wheeze and fasciculations. RR 34, HR 128, SpO2 84%. Liquid is visible on the sleeve. No injury.",
+     "qa": [
+      [
+       "Immediate treatment?",
+       "PPE for you. 3 ATNAA + 1 CANA while the sleeve comes off and RSDL goes on. Suction, oxygen, assist ventilation."
+      ],
+      [
+       "Five minutes later still very wet. Next drugs?",
+       "IO access, pralidoxime 500 mg over 5 min, scopolamine 0.8 mg, then atropine 2 → 4 → 8 → 16 mg every 3–5 min."
+      ],
+      [
+       "It took 20 mg of IV atropine to dry them out. What infusion rate?",
+       "Count everything: 6 mg from the ATNAAs + 10 mg equivalent for the scopolamine + 20 mg = 36 mg. 10% per hour ≈ 3.6 mg/h. Raise to 20% if they need another bolus."
+      ],
+      [
+       "HR is 140. Stop atropine?",
+       "No. The target is dry secretions and easy ventilation."
+      ],
+      [
+       "Lungs clear but GCS 5?",
+       "Assume subclinical seizures: midazolam 10 mg."
+      ]
+     ]
+    },
+    {
+     "title": "Two gases, two clocks",
+     "stem": "A tanker attack releases gas. Group A has streaming eyes, cough and stridor within a minute. Group B, further downwind, noticed a smell of cut hay and feels fine.",
+     "qa": [
+      [
+       "Which agents?",
+       "A: chlorine. B: phosgene."
+      ],
+      [
+       "Who worries you most right now?",
+       "Group A: stridor means laryngeal oedema or spasm. Large ETT early, surgical airway kit open."
+      ],
+      [
+       "What do you do with Group B?",
+       "Treat them as casualties: strict rest, baseline CXR, repeat at 8 h, observe up to 24 h."
+      ],
+      [
+       "One of B gets oedema at 5 h. Management?",
+       "Early onset is a bad sign. Oxygen, PEEP, lung-protective ventilation, inline suction. No diuretics; fluids only for true hypovolaemia. Consider steroids per the protocol."
+      ]
+     ]
+    },
+    {
+     "title": "The oily shell",
+     "stem": "An EOD tech handled a leaking shell 9 h ago with no pain. Now: red gritty eyes, hoarse voice and large blisters on both forearms.",
+     "qa": [
+      [
+       "Agent?",
+       "Sulfur mustard: delayed onset. Lewisite would have hurt immediately."
+      ],
+      [
+       "Is decontamination still needed?",
+       "Yes, to protect staff and stop ongoing contact, though it is too late to prevent the injury."
+      ],
+      [
+       "Eye care?",
+       "Irrigate, anticholinergic drops or ointment to prevent synechiae, antibiotic/steroid ointment to eyes and lids, ophthalmology."
+      ],
+      [
+       "What will you follow over 2 weeks?",
+       "Airway (hoarseness is early warning), then CBC: falls day 3–5, lowest about day 9."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# CBRN Part 2: Chemical Agents",
+    "## Nerve agents",
+    "- Wet, twitchy, small pupils, seizures",
+    "- 3 ATNAA + 1 CANA",
+    "- Then in order",
+    "  - Pralidoxime 500 mg IV/IO",
+    "  - Scopolamine 0.8 mg",
+    "  - Atropine 2-4-8-16 mg q3–5 min",
+    "  - Midazolam 10 mg if dry but unconscious",
+    "- Endpoint: dry and easy to ventilate",
+    "- Infusion 10%/h of loading dose",
+    "- RSDL on skin",
+    "## Cyanide",
+    "- Collapse, SpO2 normal, lactate high",
+    "- Oxygen + hydroxocobalamin 5 g",
+    "- Avoid nitrites in trauma",
+    "## Lung agents",
+    "- Chlorine: immediate",
+    "  - Laryngospasm, secretions",
+    "- Phosgene: delayed 2–24 h",
+    "  - Strict rest",
+    "  - CXR at 8 h",
+    "- Large ETT, PEEP, suction",
+    "- No diuretics, no prophylactic antibiotics",
+    "## Blister agents",
+    "- Mustard: painless, then hours",
+    "  - Decon ≤3–5 min",
+    "  - Observe 6–10 h",
+    "  - WBC lowest day ~9",
+    "  - Fluids to UOP 30–50",
+    "- Lewisite: instant pain",
+    "  - BAL 3 mg/kg IM",
+    "## Incapacitating agents",
+    "- Opioid: naloxone 2–4 mg, double, ⅔ infusion",
+    "- BZ: benzodiazepine + cooling",
+    "  - Physostigmine only if QRS &lt;100",
+    "- Riot agents: fresh air, wash, watch asthma"
+   ]
+  },
+  {
+   "id": "ID93",
+   "slug": "cbrn-radiation-nuclear",
+   "title": "CBRN Part 3: Radiation and Nuclear",
+   "date": "20 Aug 2024 (v1.3)",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/CBRN_3_20_Aug_2024_ID93_v1.3.pdf",
+   "pages": 36,
+   "priority": "high",
+   "why": "Radiation frightens staff more than it should. The trauma kills first, and nobody on record has been harmed by saving a contaminated casualty. Your job is to treat the injury, write down when vomiting started, and operate early.",
+   "bottom_line": [
+    "<b>Trauma care comes before decontamination.</b> No medical responder is documented to have had a clinically significant dose from life-saving care of a contaminated casualty.",
+    "<b>Exposed is not contaminated.</b> Irradiation alone needs no decon. Undressing removes about <b>90%</b> of external contamination.",
+    "<b>Record the time of exposure and the time of first vomit</b> before giving an antiemetic. This is your dose estimate.",
+    "Vomiting <b>&lt;1 h</b> = severe · <b>1–4 h</b> = moderate · <b>none by 8–10 h</b> = probably &lt;1 Gy.",
+    "<b>CBC every 6–8 h.</b> A lymphocyte fall of <b>&gt;50% in 48 h</b> means a potentially lethal dose.",
+    "<b>&gt;2 Gy</b> → G-CSF (or similar) plus romiplostim as soon as possible, ideally within <b>24 h</b>. Don't wait for the CBC.",
+    "<b>Operate within 36–48 h</b>, before counts fall. Transfuse <b>irradiated, leukoreduced</b> blood.",
+    "Trauma or burns plus radiation is much deadlier than either alone. <b>&gt;6 Gy</b> with trauma is expectant when resources are short."
+   ],
+   "key_numbers": [
+    [
+     "Units",
+     "1 Gy = 100 rad · 1 Sv = 100 rem · for gamma, 1 R ≈ 1 rad ≈ 1 rem"
+    ],
+    [
+     "Acute radiation syndrome",
+     "Whole-body (or ≥70%) dose &gt;1 Gy"
+    ],
+    [
+     "LD50/60",
+     "~4 Gy untreated · ~6 Gy with treatment"
+    ],
+    [
+     "1–2 Gy",
+     "Vomits after 2 h · outpatient observation"
+    ],
+    [
+     "2–4 Gy",
+     "Vomits at 1–2 h · hospital"
+    ],
+    [
+     "4–6 Gy",
+     "Vomits &lt;1 h · mortality 20–70%"
+    ],
+    [
+     "6–8 Gy",
+     "Vomits &lt;30 min · mortality &gt;70%"
+    ],
+    [
+     "&gt;8 Gy",
+     "Vomits &lt;10 min · palliative"
+    ],
+    [
+     "Decon goal",
+     "&lt;2× background"
+    ],
+    [
+     "Zones",
+     "Extreme hot &gt;10 R/h · hot &gt;1 R/h · warm 100 mR/h · cold &lt;10 mR/h"
+    ],
+    [
+     "Fragment removal in the hot zone",
+     "Try for &lt;10 s, tourniquet on first"
+    ],
+    [
+     "Filgrastim",
+     "10 mcg/kg/day SC until ANC &gt;1,000 on 3 daily CBCs"
+    ],
+    [
+     "Pegfilgrastim",
+     "6 mg SC, repeat once at 1 week"
+    ],
+    [
+     "Sargramostim",
+     "7 mcg/kg SC"
+    ],
+    [
+     "Romiplostim",
+     "10 mcg/kg SC once"
+    ],
+    [
+     "Ondansetron",
+     "0.15 mg/kg or 8 mg IV · 8 mg PO q4h"
+    ],
+    [
+     "Potassium iodide (18–40 y)",
+     "130 mg PO daily; best before, or ≤4 h after exposure"
+    ],
+    [
+     "Prussian blue (cesium)",
+     "3 g PO three times a day"
+    ],
+    [
+     "DTPA (Pu, Am, Cm)",
+     "1 g IV daily · Ca-DTPA in first 24 h, then Zn-DTPA"
+    ],
+    [
+     "Uranium",
+     "Sodium bicarbonate to urine pH 8–9"
+    ],
+    [
+     "Skin dose",
+     "3 Gy hair loss · 6 Gy erythema · 10–15 Gy dry peeling · 15–25 Gy moist peeling"
+    ]
+   ],
+   "flow": [
+    "<b>Hot zone</b> → time, distance, shielding. Stop bleeding, mask on, leave. No radiation antidote is needed here.",
+    "<b>Stabilize trauma</b> → then undress (cut, don't tear), wipe or wash, protect mouth, nose and wounds. Recheck until &lt;2× background.",
+    "<b>Triage</b> → by injury first. When dose is known: &lt;2 Gy no change; 2–6 Gy usually move up; &gt;6 Gy expectant.",
+    "<b>Estimate dose</b> → time to vomit, temperature, serial lymphocytes. Dicentric assay after 24 h is the gold standard.",
+    "<b>&gt;2 Gy</b> → cytokine + romiplostim now. Admit and evacuate before illness declares itself.",
+    "<b>Needs surgery?</b> → within 36–48 h.",
+    "<b>Internal contamination</b> → identify the isotope, then the matching blocker or chelator within 24 h.",
+    "<b>ANC &lt;1,000</b> → reverse isolation, gut decontamination, avoid antacids. Fever → neutropenic fever protocol."
+   ],
+   "pitfalls": [
+    "Delaying a tourniquet or airway to decontaminate.",
+    "Giving ondansetron before writing down the time of first vomit.",
+    "The latent phase looks like recovery. It isn't.",
+    "Time to vomiting is quick but imprecise, with many false positives (fear, head injury, other causes).",
+    "Skin redness within minutes suggests a thermal or chemical burn. Radiation burns usually show after a week or more.",
+    "PPE stops alpha and beta particles and dust. It does not stop gamma rays or neutrons.",
+    "Potassium iodide protects only the thyroid, and only from radioiodine. It is not a general radiation antidote.",
+    "RSDL has no role for radioactive material.",
+    "The CPG is inconsistent about what a 50% lymphocyte drop at 48 h means (≥3, 3–4 or &gt;4 Gy). Read all of them as 'serious'."
+   ],
+   "caf_notes": [
+    "Reach-back numbers in the CPG are American (AFRRI, REAC/TS). Find the CAF or Health Canada equivalent before deploying. Verify locally.",
+    "Check which cytokines your deployed pharmacy carries and where Prussian blue and DTPA are held nationally. Verify locally.",
+    "SI units (Gy, Sv) are standard in Canada; US detectors may read in R/h or rem. Check the prefix: milli and micro are easy to mix up."
+   ],
+   "cards": [
+    {
+     "t": "Contaminated trauma casualty, first priority: {{c1::life-saving trauma care, then decon}}",
+     "x": "Risk to staff is very low.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Irradiated but not contaminated: decon needed? {{c1::No::yes/no}}",
+     "x": "Like after an X-ray.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Before giving an antiemetic after radiation exposure: {{c1::record the time of first vomiting}}",
+     "x": "Best early dose estimate.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Time to vomiting → severity:<br>&lt;1 h: {{c1::severe}}<br>1–4 h: {{c1::moderate}}<br>None by 8–10 h: {{c2::probably &lt;1 Gy}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Best early lab marker of radiation dose: {{c1::lymphocyte fall}}<br>Worrying: {{c1::&gt;50% in 48 h}}",
+     "x": "CBC q6–8 h.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Phases of acute radiation syndrome: {{c1::prodrome, latent, manifest illness, recovery or death::4}}",
+     "x": "Higher dose = shorter phases.",
+     "tags": []
+    },
+    {
+     "t": "ARS syndromes, lowest to highest dose: {{c1::haematopoietic, gastrointestinal, neurovascular::3}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "LD50/60:<br>Untreated: {{c1::~4 Gy}}<br>Treated: {{c1::~6 Gy}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Radiation dose &gt;2 Gy, early drugs: {{c1::G-CSF + romiplostim, ideally ≤24 h::2}}",
+     "x": "Don't wait for the CBC.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Surgery after significant radiation: do it within {{c1::36–48 h}}",
+     "x": "Before neutrophils and platelets fall.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Blood for irradiated casualties: {{c1::irradiated and leukoreduced}}",
+     "x": "Send HLA typing before transfusion.",
+     "tags": []
+    },
+    {
+     "t": "Isotope → treatment:<br>Cesium: {{c1::Prussian blue}}<br>Plutonium/americium: {{c2::DTPA (Ca first 24 h, then Zn)}}<br>Uranium: {{c3::sodium bicarbonate}}<br>Radioiodine: {{c4::potassium iodide}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Decontamination target reading: {{c1::&lt;2× background}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Trauma + dose &gt;6 Gy in a mass casualty: {{c1::expectant::category}}",
+     "x": "Re-triage as resources arrive.",
+     "tags": []
+    },
+    {
+     "t": "Clinical presentation:<br>Scrap worker: burned hand with no flame, a week of vomiting, bloody diarrhoea, pancytopenia. Family is ill too.<br>Dx: {{c1::radiation exposure from an orphan source::Dx}}",
+     "x": "Think Goiânia, Brazil, 1987.",
+     "tags": [
+      "vignette"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Bleeding casualty covered in radioactive dust. What comes first?",
+     "a": "Control the bleeding",
+     "d": [
+      "Full wet decontamination",
+      "Survey with a radiation meter",
+      "Wait for staff in lead aprons"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Which casualty needs decontamination?",
+     "a": "Dust on uniform after a dirty bomb",
+     "d": [
+      "Whole-body dose from a sealed source",
+      "Patient after a CT scan",
+      "Vomiting at 2 h after gamma exposure only"
+     ],
+     "x": "Exposure alone doesn't contaminate."
+    },
+    {
+     "q": "What do you record before giving ondansetron?",
+     "a": "Time of first vomit",
+     "d": [
+      "Urine output per hour",
+      "Serum amylase level",
+      "Baseline QT interval"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Vomiting started 40 min after exposure. What does it suggest?",
+     "a": "Severe exposure",
+     "d": [
+      "Dose under 1 Gy",
+      "No real exposure",
+      "Internal iodine uptake"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Which test best estimates dose in the first 48 h at Role 3?",
+     "a": "Serial lymphocytes",
+     "d": [
+      "Serial platelet counts",
+      "C-reactive protein",
+      "Dicentric assay at 6 hours"
+     ],
+     "x": "Dicentric assay needs a sample after 24 h."
+    },
+    {
+     "q": "Estimated dose 3 Gy, CBC not available. Cytokines?",
+     "a": "Give them now",
+     "d": [
+      "Wait until ANC &lt;1,000",
+      "Only if febrile",
+      "Only at Role 4"
+     ],
+     "x": "Ideally within 24 h."
+    },
+    {
+     "q": "When should an open fracture fixation happen after a 3 Gy dose?",
+     "a": "Within 48 h",
+     "d": [
+      "At 7 to 10 days",
+      "After counts recover",
+      "At any convenient time"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Cesium-137 inhaled. Treatment?",
+     "a": "Prussian blue",
+     "d": [
+      "Potassium iodide",
+      "Calcium DTPA",
+      "Sodium bicarbonate"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Potassium iodide protects against what?",
+     "a": "Radioiodine uptake",
+     "d": [
+      "All gamma radiation",
+      "Bone marrow failure",
+      "Cesium absorption"
+     ],
+     "x": "Thyroid only."
+    },
+    {
+     "q": "Day 5 after about 5 Gy: feels well. What does this mean?",
+     "a": "Latent phase",
+     "d": [
+      "Full recovery",
+      "Wrong dose estimate",
+      "Marrow regeneration"
+     ],
+     "x": "Illness is coming at about day 8–18."
+    },
+    {
+     "q": "What protects responders from gamma rays?",
+     "a": "Time, distance, shielding",
+     "d": [
+      "A MOPP 4 suit with a mask on",
+      "Double nitrile gloves",
+      "An N95 respirator"
+     ],
+     "x": "PPE stops particles and dust, not gamma."
+    },
+    {
+     "q": "Open femur fracture plus an estimated 7 Gy, resources overwhelmed. Triage?",
+     "a": "Expectant",
+     "d": [
+      "Delayed",
+      "Immediate",
+      "Minimal, reassess"
+     ],
+     "x": "&gt;6 Gy combined with significant trauma. Re-triage as resources arrive."
+    }
+   ],
+   "cases": [
+    {
+     "title": "Dirty bomb at the gate",
+     "stem": "An explosive device with a radioactive source detonates. A guard has an amputated leg, dust all over and a small metal fragment in the thigh that reads very high. The medic is afraid to go near.",
+     "qa": [
+      [
+       "What do you tell the medic?",
+       "No responder is documented to have had a significant dose from life-saving care. Mask and gloves on, tourniquet now."
+      ],
+      [
+       "The fragment?",
+       "Tourniquet above it, one quick attempt with an instrument (&lt;10 s), throw it as far away as possible. If it won't come, move on and shield it."
+      ],
+      [
+       "At the warm zone?",
+       "Stabilize, then cut off clothes (about 90% of contamination), wipe away from face and wounds, irrigate wounds. Goal &lt;2× background."
+      ],
+      [
+       "Does he need cytokines?",
+       "Only if the estimated whole-body dose is &gt;2 Gy. In a dirty bomb the blast is usually the main threat. Watch for vomiting and follow lymphocytes."
+      ]
+     ]
+    },
+    {
+     "title": "Counting the hours",
+     "stem": "After a nuclear detonation 20 km away, four soldiers reach your Role 2. A vomited at 30 min. B vomited at 90 min and has an open tibia fracture. C vomited at 5 h. D has not vomited at 12 h.",
+     "qa": [
+      [
+       "Rank the likely doses.",
+       "A severe (roughly &gt;4–6 Gy), B moderate (2–4 Gy), C mild (1–2 Gy), D probably &lt;1 Gy."
+      ],
+      [
+       "Who gets cytokines?",
+       "A and B now (&gt;2 Gy). Don't wait for the CBC."
+      ],
+      [
+       "B's fracture?",
+       "Operate within 36–48 h. Irradiated, leukoreduced blood if needed."
+      ],
+      [
+       "C and D?",
+       "C: observe and repeat CBCs. D: reassure and re-check. Vomiting can also come from fear or head injury."
+      ],
+      [
+       "A feels fine on day 3?",
+       "Latent phase. Evacuate now, before the manifest illness."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# CBRN Part 3: Radiation",
+    "## Rules",
+    "- Trauma before decon",
+    "- Exposed ≠ contaminated",
+    "- Time · distance · shielding",
+    "- PPE stops dust, not gamma",
+    "## Decon",
+    "- Undress: ~90% gone (cut, don't tear)",
+    "- Wipe or wash, protect face and wounds",
+    "- Goal &lt;2× background",
+    "- No RSDL",
+    "## Estimate dose",
+    "- Time to vomit",
+    "  - &lt;1 h severe",
+    "  - 1–4 h moderate",
+    "  - None by 8–10 h: &lt;1 Gy",
+    "- Lymphocytes: &gt;50% fall in 48 h = bad",
+    "- Dicentric assay after 24 h",
+    "## Acute radiation syndrome",
+    "- &gt;1 Gy whole body",
+    "- Prodrome → latent → illness",
+    "- LD50: 4 Gy → 6 Gy with care",
+    "## Treat",
+    "- &gt;2 Gy: G-CSF + romiplostim ≤24 h",
+    "- Surgery ≤36–48 h",
+    "- Irradiated, leukoreduced blood",
+    "- ANC &lt;1,000: isolation, gut decon",
+    "- Ondansetron after timing the vomit",
+    "## Isotopes",
+    "- Cesium: Prussian blue 3 g TID",
+    "- Pu/Am: Ca-DTPA → Zn-DTPA",
+    "- Uranium: bicarbonate",
+    "- Iodine: KI 130 mg ≤4 h",
+    "## Combined injury",
+    "- Far deadlier together",
+    "- 2–6 Gy: usually up-triage",
+    "- &gt;6 Gy: expectant if resources short"
+   ]
+  },
+  {
+   "id": "ID101",
+   "slug": "cbrn-biological-casualties",
+   "title": "CBRN Part 4: Biological Casualties",
+   "date": "27 Feb 2025",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/CBRN_Part_4_General_Approach_to_Biological_Casualties_27_Feb_2025_ID101.pdf",
+   "pages": 45,
+   "priority": "high",
+   "why": "A biological attack looks like a normal outbreak until someone notices it is wrong. The guideline doesn't ask you to memorize every agent. It asks you to spot the pattern, protect your team, and treat before you have a name.",
+   "bottom_line": [
+    "<b>Protect → Understand → Mitigate.</b> Isolate at triage, work out the syndrome, treat early.",
+    "<b>Infections take days; toxins take minutes to days; chemicals take seconds to hours.</b> Toxins don't spread from person to person.",
+    "<b>Red flags:</b> many cases at once, wrong place or season, wrong severity, no response to usual treatment, downwind pattern, dead animals first.",
+    "<b>One case of smallpox is an attack.</b> It no longer exists in nature.",
+    "Name the <b>syndrome</b>, pick <b>empiric precautions</b>, start <b>broad-spectrum antimicrobials now</b>. Don't wait for the lab.",
+    "<b>Botulism:</b> awake, afebrile, <b>descending</b> flaccid paralysis → airway watch + early antitoxin. It halts but doesn't reverse.",
+    "<b>Inhalational anthrax:</b> severe illness with a <b>wide mediastinum</b>; not contagious. <b>Pneumonic plague:</b> haemoptysis; <b>droplet</b> precautions.",
+    "Most patients present too late to need decon. If there is powder or a known aerosol release: undress, soap and water."
+   ],
+   "key_numbers": [
+    [
+     "CDC Category A",
+     "Anthrax, botulism, plague, smallpox, tularemia, viral haemorrhagic fevers"
+    ],
+    [
+     "Droplet precautions",
+     "Surgical mask within 6–10 ft (2–3 m) · beds &gt;3 ft (1 m) apart with a curtain"
+    ],
+    [
+     "Airborne precautions",
+     "N95 + negative-pressure room · field: fan exhausting outside, door shut"
+    ],
+    [
+     "Suspected VHF",
+     "Contact + droplet + face/eye protection · N95 for aerosol-generating procedures"
+    ],
+    [
+     "Vesicular rash (smallpox?)",
+     "Airborne + contact"
+    ],
+    [
+     "Sepsis screen",
+     "Minimum qSOFA · better NEWS2"
+    ],
+    [
+     "Anthrax incubation",
+     "Up to 60 days (spores persist)"
+    ],
+    [
+     "Anthrax PEP, unvaccinated",
+     "Doxycycline, ciprofloxacin or levofloxacin + vaccine at 0, 2, 4 weeks · antibiotic ≥42 days"
+    ],
+    [
+     "Anthrax PEP, vaccinated",
+     "30 days of antibiotic after unprotected aerosol exposure"
+    ],
+    [
+     "Systemic anthrax treatment",
+     "2 bactericidal drugs + protein-synthesis inhibitor (e.g. ciprofloxacin + meropenem + minocycline) ± antitoxin"
+    ],
+    [
+     "Plague",
+     "Gentamicin or a fluoroquinolone · PEP doxycycline or fluoroquinolone"
+    ],
+    [
+     "Tularemia",
+     "Severe: gentamicin · PEP: doxycycline or ciprofloxacin"
+    ],
+    [
+     "Smallpox vaccine after exposure",
+     "Best within 3 days"
+    ],
+    [
+     "Mpox vaccine after exposure",
+     "Within 4 days ideally; some benefit to day 14"
+    ],
+    [
+     "Severe malaria",
+     "Artesunate IV"
+    ],
+    [
+     "Decon augmentees",
+     "Role 1–2: ≥8 non-medical people · Role 3: ≥20"
+    ]
+   ],
+   "flow": [
+    "<b>Triage point</b> → mask coughers, separate, hand hygiene, sepsis screen.",
+    "<b>History</b> → travel, exposures, animals, food, unit mates ill, vaccines, prophylaxis taken.",
+    "<b>Syndrome</b> → undifferentiated fever · respiratory · neurologic · GI · skin/lymph node · haemorrhagic.",
+    "<b>Empiric precautions</b> → pneumonia with haemoptysis: droplet. Vesicular rash: airborne + contact. Fever + bleeding: contact + droplet + eye protection.",
+    "<b>Rule out the common</b> → malaria in every fever from an endemic area.",
+    "<b>Treat now</b> → broad empiric antimicrobials + sepsis care. Tailor once you have results.",
+    "<b>Call</b> → infectious disease/lab reach-back, preventive medicine and chain of command. Keep chain of custody on samples.",
+    "<b>Outbreak steps</b> → confirm diagnosis and outbreak, case definition, count cases, time-place-person, control measures."
+   ],
+   "pitfalls": [
+    "Waiting for a definite diagnosis before isolating or treating.",
+    "Mixing up botulism and nerve agent: botulism is dry, afebrile and flaccid with a clear mind; nerve agent is wet, twitchy and confused.",
+    "Post-op fever in a biothreat setting may not be a surgical infection, and surgical prophylaxis can mask an early bacterial agent.",
+    "RSDL works on T-2 mycotoxin but not on other biological agents.",
+    "Environmental lab results can't be used directly to treat a patient. Clinical lab results can.",
+    "Weaponized bacteria may be resistant to the usual drugs.",
+    "A contagious agent can shut down your walking blood bank and delay evacuation. Plan for prolonged care.",
+    "Evacuating a contagious high-consequence case needs very senior approval and special isolation systems. Ask early."
+   ],
+   "caf_notes": [
+    "Reach-back in the CPG is American (USAMRIID, ADVISOR line). The Canadian high-containment lab is the National Microbiology Laboratory in Winnipeg; check the CAF route for samples and advice. Verify locally.",
+    "Vaccine and drug names follow US licensing (e.g. BioThrax, ACAM2000). CAF stock and policy may differ. Verify locally.",
+    "Botulinum antitoxin and anthrax antitoxins are held centrally, so ask on first suspicion, not after confirmation."
+   ],
+   "cards": [
+    {
+     "t": "Biological casualty framework: {{c1::Protect, Understand, Mitigate::3}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Onset after exposure:<br>Chemical: {{c1::seconds to hours}}<br>Toxin: {{c2::minutes to days}}<br>Infection: {{c3::days to weeks}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Do toxins spread person to person? {{c1::No::yes/no}}",
+     "x": "Heavy surface contamination can still expose staff.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "CDC Category A agents: {{c1::anthrax, botulism, plague, smallpox, tularemia, viral haemorrhagic fevers::6}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Single confirmed case of {{c1::smallpox}} = biological attack until proven otherwise",
+     "x": "Eradicated in 1980.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Botulism vs nerve agent:<br>Paralysis: {{c1::descending, flaccid}}<br>Mental status: {{c1::normal}}<br>Mouth: {{c1::dry}}",
+     "x": "Nerve agent: seizures, secretions, fasciculations.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Botulism treatment: {{c1::airway support + early antitoxin::2}}",
+     "x": "Antitoxin stops progression but doesn't reverse weakness.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Severe pneumonia, no lab yet:<br>Haemoptysis: {{c1::pneumonic plague}}<br>Wide mediastinum: {{c2::inhalational anthrax}}",
+     "x": "Pneumonic tularemia can also widen the mediastinum.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Empiric precautions:<br>Pneumonic plague: {{c1::droplet}}<br>Smallpox: {{c2::airborne + contact}}<br>VHF: {{c3::contact + droplet + eye protection}}",
+     "x": "N95 for aerosol-generating procedures in VHF.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Inhalational anthrax: person-to-person spread? {{c1::No::yes/no}}",
+     "x": "Standard precautions.",
+     "tags": []
+    },
+    {
+     "t": "Systemic anthrax regimen: {{c1::2 bactericidal antibiotics + protein-synthesis inhibitor}}",
+     "x": "E.g. ciprofloxacin + meropenem + minocycline, ± antitoxin.",
+     "tags": []
+    },
+    {
+     "t": "Anthrax aerosol exposure, unvaccinated: {{c1::antibiotic ≥42 days + vaccine at 0, 2, 4 weeks::Mx}}",
+     "x": "Spores can persist up to 60 days.",
+     "tags": []
+    },
+    {
+     "t": "Skin and node clues:<br>Painless black eschar, big oedema: {{c1::cutaneous anthrax}}<br>Very painful groin node: {{c2::bubonic plague}}<br>Painful ulcer + node: {{c3::tularemia}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Hot and cold feel reversed after a fish meal: {{c1::ciguatera::Dx}}",
+     "x": "Ascending paralysis: tetrodotoxin or saxitoxin.",
+     "tags": []
+    },
+    {
+     "t": "Clinical presentation:<br>Three soldiers from one tent: double vision, ptosis, slurred speech, dry mouth, afebrile, alert.<br>Dx: {{c1::botulism::Dx}}<br>Watch: {{c1::respiratory failure}}",
+     "x": "",
+     "tags": [
+      "vignette"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Three afebrile soldiers with ptosis, diplopia and weakness moving down the body. Alert. Diagnosis?",
+     "a": "Botulism",
+     "d": [
+      "Sarin exposure",
+      "Bacterial meningitis",
+      "Tetrodotoxin"
+     ],
+     "x": "Tetrodotoxin ascends, with paresthesias."
+    },
+    {
+     "q": "What does botulinum antitoxin do?",
+     "a": "Halts progression",
+     "d": [
+      "Reverses paralysis quickly",
+      "Kills the bacteria",
+      "Prevents future cases"
+     ],
+     "x": "Give it early."
+    },
+    {
+     "q": "Fever, rapid pneumonia and haemoptysis. Which empiric precautions?",
+     "a": "Droplet",
+     "d": [
+      "Standard only",
+      "Contact only",
+      "Airborne + contact"
+     ],
+     "x": "Pneumonic plague."
+    },
+    {
+     "q": "Severe respiratory illness, no haemoptysis, wide mediastinum. Suspect?",
+     "a": "Inhalational anthrax",
+     "d": [
+      "Pneumonic plague",
+      "Q fever pneumonia",
+      "Staphylococcal enterotoxin B"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Which finding most suggests a deliberate release?",
+     "a": "Cases clustered downwind",
+     "d": [
+      "A winter influenza peak",
+      "Norovirus in a dining hall",
+      "Malaria in an endemic area"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Febrile soldier returning from an endemic area. What must you always rule out?",
+     "a": "Malaria",
+     "d": [
+      "Brucellosis",
+      "Smallpox",
+      "Glanders"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Which patient needs decontamination?",
+     "a": "Powder on clothing today",
+     "d": [
+      "Fever 6 days after exposure",
+      "Haemoptysis for 2 days",
+      "Ptosis for 1 day, no exposure site"
+     ],
+     "x": "Soap and water after undressing."
+    },
+    {
+     "q": "Synchronous centrifugal pustules in two soldiers. Precautions?",
+     "a": "Airborne + contact",
+     "d": [
+      "Standard precautions only",
+      "Droplet only",
+      "Contact only, open ward"
+     ],
+     "x": "Smallpox until proven otherwise."
+    },
+    {
+     "q": "Post-exposure vaccine for smallpox works best within…",
+     "a": "3 days",
+     "d": [
+      "24 hours",
+      "7 days",
+      "14 days"
+     ],
+     "x": ""
+    },
+    {
+     "q": "When do you start antimicrobials in a septic suspected biological casualty?",
+     "a": "At once, empirically",
+     "d": [
+      "After culture results return",
+      "After PCR confirms the agent",
+      "On arrival at Role 4"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Which toxin can be removed from intact skin with RSDL?",
+     "a": "T-2 mycotoxin",
+     "d": [
+      "Botulinum toxin",
+      "Ricin",
+      "Staph enterotoxin B"
+     ],
+     "x": ""
+    }
+   ],
+   "cases": [
+    {
+     "title": "The same fever, twice too many",
+     "stem": "Over 36 hours, 14 soldiers from two companies come in with fever and fast-moving pneumonia. Two are coughing blood. All were on the east side of camp. Rats have been found dead.",
+     "qa": [
+      [
+       "What are your red flags?",
+       "Large cluster, severe disease in healthy adults, geographic pattern, animal deaths."
+      ],
+      [
+       "First action?",
+       "Protect: mask patients, droplet precautions, cohort, staff masks and eye protection. N95 for aerosol-generating procedures."
+      ],
+      [
+       "Leading diagnosis and treatment?",
+       "Pneumonic plague. Gentamicin or a fluoroquinolone now, plus sepsis care."
+      ],
+      [
+       "Close contacts?",
+       "PEP with doxycycline or a fluoroquinolone; monitor for fever."
+      ],
+      [
+       "Who do you call?",
+       "Chain of command, preventive medicine, infectious disease reach-back and the lab (chain of custody)."
+      ]
+     ]
+    },
+    {
+     "title": "White powder",
+     "stem": "A clerk opens an envelope and powder covers their hands and shirt. They are well. Two people were in the room. None is vaccinated against anthrax.",
+     "qa": [
+      [
+       "Decontamination?",
+       "Yes: contain the powder, remove clothing carefully, soap and water, dry off. Staff wear respiratory protection."
+      ],
+      [
+       "Is the clerk contagious?",
+       "No. Inhalational anthrax doesn't spread person to person."
+      ],
+      [
+       "If anthrax is credible, what PEP?",
+       "Doxycycline, ciprofloxacin or levofloxacin for at least 42 days (up to 60) with vaccine at 0, 2 and 4 weeks."
+      ],
+      [
+       "Day 6: one has fever, breathlessness and a wide mediastinum?",
+       "Inhalational anthrax. Two bactericidal drugs + a protein-synthesis inhibitor, consider antitoxin, and look for meningitis."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# CBRN Part 4: Biological",
+    "## Protect",
+    "- Isolate at triage",
+    "- Empiric precautions",
+    "  - Droplet: pneumonic plague",
+    "  - Airborne + contact: smallpox",
+    "  - Contact + droplet + eyes: VHF",
+    "- Decon only if powder or aerosol release",
+    "## Understand",
+    "- Timing",
+    "  - Chemical: seconds–hours",
+    "  - Toxin: minutes–days",
+    "  - Infection: days–weeks",
+    "- Syndrome first",
+    "- Rule out malaria",
+    "- Red flags",
+    "  - Cluster · wrong season · downwind",
+    "  - Dead animals · drug failure",
+    "## Key pictures",
+    "- Botulism: descending, alert, dry, afebrile",
+    "- Inhalational anthrax: wide mediastinum",
+    "- Pneumonic plague: haemoptysis",
+    "- Smallpox: synchronous pustules",
+    "- Cutaneous anthrax: painless eschar",
+    "- Bubonic plague: painful bubo",
+    "## Mitigate",
+    "- Empiric antimicrobials now",
+    "- Anthrax: 2 bactericidal + PSI ± antitoxin",
+    "- Plague: gentamicin or fluoroquinolone",
+    "- Botulism: antitoxin early",
+    "- Tularemia: gentamicin",
+    "## After exposure",
+    "- Anthrax: ≥42 d antibiotic + vaccine",
+    "- Plague/tularemia: doxycycline",
+    "- Smallpox: vaccine ≤3 d",
+    "## Trauma team",
+    "- Decon worsens hypothermia",
+    "- Post-op fever may be the agent",
+    "- Blood donors may be lost",
+    "- Expect delayed evacuation"
+   ]
+  },
+  {
+   "id": "ID98",
+   "slug": "radiofrequency-overexposure",
+   "title": "Radio Frequency (RF-EMF) Overexposure",
+   "date": "12 Jul 2024 (v1.2)",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/Radiofrequency_EMF_Overexposure_CPG_12_Jul_2024_ID98_v1.2.pdf",
+   "pages": 19,
+   "priority": "awareness",
+   "why": "Someone will walk in front of a radar and come to you worried about radiation. This is a heat injury, not a nuclear one. Most people are fine, but a few need burn, heat stroke or compartment syndrome care.",
+   "bottom_line": [
+    "RF energy is <b>non-ionizing</b>. The harm is <b>heat</b>, and it is <b>not cumulative</b>.",
+    "Most common: <b>warmth, sweating, skin burns</b>. Most reported cases have mild or no symptoms.",
+    "<b>Above 3 GHz</b> → surface injury: skin and eyes. <b>Below 3 GHz</b> → deep heating: heat stroke, deep tissue damage.",
+    "Don't miss <b>compartment syndrome without a visible burn</b>, and ask about <b>implants</b>.",
+    "Treat burns, heat illness and eye injuries <b>the same as from any other cause</b>.",
+    "Back to baseline within <b>2–4 h</b> with no new deficit → full duty. Aircrew follow aviation rules.",
+    "Document the emitter, frequency, power, distance and duration, then report the incident."
+   ],
+   "key_numbers": [
+    [
+     "Frequency range covered",
+     "100 kHz to 300 GHz"
+    ],
+    [
+     "Skin and eye pattern",
+     "&gt;3 GHz (≤19 mm penetration)"
+    ],
+    [
+     "Deep heating pattern",
+     "100 kHz to 3 GHz"
+    ],
+    [
+     "Painful spark discharges",
+     "Below 5 MHz"
+    ],
+    [
+     "Cool superficial burns",
+     "Within 20 min, tepid water ~15°C, up to 20 min; no ice"
+    ],
+    [
+     "Return to duty",
+     "Baseline function within 2–4 h"
+    ],
+    [
+     "Safety margin in limits",
+     "50× unrestricted areas · 10× restricted areas"
+    ],
+    [
+     "USAF 2014–2022",
+     "126 suspected cases, 1 confirmed injury"
+    ]
+   ],
+   "flow": [
+    "<b>Move away</b> and make sure the emitter is off.",
+    "<b>Life threats first</b> (TCCC). Temperature, vitals, ECG if indicated.",
+    "<b>Examine</b> → skin, eyes with visual acuity, neurologic, limbs for compartment syndrome, implants.",
+    "<b>Hot?</b> → heat exhaustion: fluids. Heat stroke: cool immediately.",
+    "<b>Neurologic symptoms</b> → look for another cause, treat as TBI if it fits. Persistent or worsening → priority evacuation.",
+    "<b>Document and report</b> → source, frequency, power, distance, time, body part."
+   ],
+   "pitfalls": [
+    "Calling it 'radiation injury'. It isn't ionizing: no marrow failure, no decontamination.",
+    "Being reassured by normal skin after low-frequency exposure, which heats deep tissue.",
+    "Blaming RF for TBI-like symptoms: there is no established causal link, so look for other causes.",
+    "Icing a burn: vasoconstriction makes it worse."
+   ],
+   "caf_notes": [
+    "The hotline and reporting codes in the CPG are American. Use your unit radiation safety officer or bioscience/occupational health contact. Verify locally."
+   ],
+   "cards": [
+    {
+     "t": "RF overexposure harms tissue by {{c1::heating}}<br>Cumulative? {{c1::No}}",
+     "x": "Non-ionizing.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "RF injury pattern:<br>&gt;3 GHz: {{c1::skin and eyes}}<br>&lt;3 GHz: {{c2::deep or whole-body heating}}",
+     "x": "Penetration falls as frequency rises.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Hidden limb emergency after RF exposure with normal skin: {{c1::compartment syndrome}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "RF exposure, return to full duty if: {{c1::baseline within 2–4 h, no new deficit}}",
+     "x": "Aircrew: aviation rules.",
+     "tags": []
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Main way RF energy injures tissue?",
+     "a": "Heating",
+     "d": [
+      "DNA ionization",
+      "Free neutron damage",
+      "Toxic metabolites"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Exposure at 10 GHz. Where do you look for injury first?",
+     "a": "Skin and eyes",
+     "d": [
+      "Bone marrow",
+      "Bowel and liver",
+      "Deep thigh muscle"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Low-frequency exposure, painful tense forearm, normal skin. Concern?",
+     "a": "Compartment syndrome",
+     "d": [
+      "Radiation dermatitis",
+      "Superficial burn only",
+      "Conversion disorder diagnosis"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Warm feeling after a brief radar exposure, back to normal at 2 h. Disposition?",
+     "a": "Full duty",
+     "d": [
+      "Evacuate to Role 4",
+      "30 days off duty",
+      "Serial CBCs for 48 h"
+     ],
+     "x": "Unless aircrew."
+    }
+   ],
+   "cases": [
+    {
+     "title": "In front of the radar",
+     "stem": "A technician worked 12 minutes in front of a radar that was live. They are sweating, nauseated, with a headache, blurred vision and a red face. Temperature 38.4°C.",
+     "qa": [
+      [
+       "Is this radiation sickness?",
+       "No. RF is non-ionizing. It is a heat injury."
+      ],
+      [
+       "What do you examine?",
+       "Temperature trend, skin and TBSA, visual acuity and eyes, neurologic exam, limbs, implants, ECG."
+      ],
+      [
+       "Treatment?",
+       "Cool environment, fluids and electrolytes, antiemetic, cool any burn with tepid water. Watch for heat stroke."
+      ],
+      [
+       "At 3 h they are normal. Now what?",
+       "Full duty if at baseline (aviation rules if aircrew). Record emitter, frequency, distance and time, and report it."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# RF-EMF Overexposure",
+    "## What it is",
+    "- Non-ionizing: heat",
+    "- Not cumulative",
+    "- Most cases mild",
+    "## Pattern",
+    "- &gt;3 GHz: skin and eyes",
+    "- &lt;3 GHz: deep, heat stroke",
+    "- &lt;5 MHz: painful sparks",
+    "## Check",
+    "- Temperature",
+    "- Skin, TBSA",
+    "- Eyes, acuity",
+    "- Neuro",
+    "- Limbs: compartment syndrome",
+    "- Implants, ECG",
+    "## Treat",
+    "- Like any burn, heat or eye injury",
+    "- Tepid water ≤20 min, no ice",
+    "- TBI-like: find another cause",
+    "## Disposition",
+    "- Baseline in 2–4 h → duty",
+    "- Persistent/worse neuro → evacuate",
+    "- Document source, power, distance, time · report"
+   ]
+  }
+ ]
+}

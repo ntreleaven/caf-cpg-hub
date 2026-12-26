@@ -1,0 +1,471 @@
+{
+ "cluster": {
+  "num": 8,
+  "slug": "cardiac",
+  "title": "Cardiac",
+  "blurb": "Acute coronary syndrome where there is no cath lab: ECG patterns, antiplatelets and anticoagulation, when to give tenecteplase, and evacuation.",
+  "order": [
+   "ID86"
+  ]
+ },
+ "cpgs": [
+  {
+   "id": "ID86",
+   "slug": "acute-coronary-syndrome",
+   "title": "Acute Coronary Syndrome",
+   "date": "14 May 2021",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/Acute_Coronary_Syndrome_14_May_2021_ID86.pdf",
+   "pages": 31,
+   "priority": "core",
+   "why": "Heart attack was the most common medical diagnosis moved by US critical care air transport teams. Deployed, PCI is usually more than two hours away, so you may be the one giving the fibrinolytic.",
+   "bottom_line": [
+    "<b>12-lead ECG early.</b> Non-diagnostic but suspicious → repeat <b>every 15 min for the first hour</b>. Troponin every 3–6 h if you have it.",
+    "<b>Aspirin 162–325 mg chewed</b> for every suspected ACS, then a P2Y12 inhibitor and anticoagulation once ACS is diagnosed.",
+    "<b>STEMI:</b> PCI if it can happen within <b>120 min</b>. If not, <b>fibrinolytic within 30 min</b> of diagnosis, then evacuate to a PCI centre anyway.",
+    "<b>Tenecteplase</b> is preferred: a single weight-based bolus, <b>30–50 mg</b>. Go through the contraindication list line by line first.",
+    "<b>Never give fibrinolytics for NSTEMI or unstable angina.</b>",
+    "<b>Enoxaparin</b> is preferred over heparin for transport because it needs no aPTT monitoring.",
+    "Hold <b>nitroglycerin</b> if SBP &lt;100, inferior STEMI, or a PDE-5 inhibitor in the last 24 h.",
+    "Oxygen only if <b>SpO2 &lt;90%</b>. No routine morphine. No NSAIDs.",
+    "Call cardiology early, send the ECG, and evacuate <b>URGENT</b> with a critical care team."
+   ],
+   "key_numbers": [
+    [
+     "STEMI ECG, most leads",
+     "≥1 mm (0.1 mV) in ≥2 contiguous leads"
+    ],
+    [
+     "STEMI ECG, V2–V3",
+     "Men &lt;40: ≥2.5 mm · men ≥40: ≥2 mm · women: ≥1.5 mm"
+    ],
+    [
+     "Serial testing",
+     "ECG q15 min × 1 h · troponin q3–6 h"
+    ],
+    [
+     "PCI window",
+     "≤120 min from first medical contact"
+    ],
+    [
+     "Fibrinolytic timing",
+     "≤30 min from diagnosis · symptoms ≤12 h (12–24 h with cardiology advice)"
+    ],
+    [
+     "Tenecteplase",
+     "&lt;60 kg: 30 mg · 60–69: 35 · 70–79: 40 · 80–89: 45 · ≥90: 50 mg IV bolus"
+    ],
+    [
+     "Aspirin",
+     "162–325 mg chewed, then 81 mg daily"
+    ],
+    [
+     "Clopidogrel",
+     "≤75 y: 300 mg load · &gt;75 y: 75 mg · then 75 mg daily"
+    ],
+    [
+     "Ticagrelor",
+     "180 mg, then 90 mg twice daily"
+    ],
+    [
+     "Enoxaparin, STEMI &lt;75 y",
+     "30 mg IV + 1 mg/kg SC (max 100 mg for first 2 doses), then 1 mg/kg q12h"
+    ],
+    [
+     "Enoxaparin, STEMI ≥75 y",
+     "No IV bolus · 0.75 mg/kg SC q12h"
+    ],
+    [
+     "Enoxaparin, NSTEMI",
+     "1 mg/kg SC q12h"
+    ],
+    [
+     "Heparin",
+     "60 U/kg bolus (max 4,000 STEMI / 5,000 NSTEMI), then 12 U/kg/h (max 1,000) · aPTT 50–70 s"
+    ],
+    [
+     "Statin",
+     "Atorvastatin 80 mg within 2 h"
+    ],
+    [
+     "Nitroglycerin",
+     "0.3–0.4 mg SL q5 min × 3 · IV from 5–10 mcg/min"
+    ],
+    [
+     "Bleeding after lysis",
+     "Cryoprecipitate 10 U + TXA 10–15 mg/kg; stop all antithrombotics"
+    ],
+    [
+     "Neuro checks after lysis",
+     "q15 min × 1 h, then q30 min × 6 h · keep SBP ≤160"
+    ],
+    [
+     "Transfuse",
+     "Only if Hb &lt;8 g/dL (80 g/L)"
+    ],
+    [
+     "HEART score",
+     "0–3 low (1.7% MACE) · 4–6 moderate (16.6%) · 7–10 high (50.1%)"
+    ]
+   ],
+   "flow": [
+    "<b>Suspected ACS</b> → 12-lead ECG + aspirin. Think about PE, dissection, pneumothorax, oesophageal rupture, myocarditis.",
+    "<b>No ECG available (Role 1)</b> → urgent evacuation to Role 3 or a PCI centre.",
+    "<b>STEMI or Sgarbossa-positive LBBB</b> → P2Y12 inhibitor + anticoagulant + statin. PCI ≤120 min? Go. Not possible → check contraindications → tenecteplase ≤30 min → evacuate.",
+    "<b>Inferior STEMI</b> → right-sided leads, hold nitroglycerin. <b>ST depression V1–V3</b> → posterior leads V7–V9.",
+    "<b>Troponin positive or worrying ECG, no STEMI</b> → same drugs, <b>no fibrinolytic</b>, evacuate for cardiology.",
+    "<b>Normal ECG and troponin</b> → HEART score. 0–3: trend troponins, consider cardiology. ≥4: aspirin and evacuate.",
+    "<b>Shock</b> → norepinephrine first, echo for a mechanical complication. Wide-complex rhythm at 50–110 after lysis with a well patient → leave it alone.",
+    "<b>Evacuate</b> → URGENT, critical care team, SpO2 &gt;90%. Unstable in flight → divert to the nearest PCI."
+   ],
+   "pitfalls": [
+    "Atypical symptoms (dyspnea, fatigue, syncope, epigastric pain) are the presentation in about a third of confirmed MIs, especially in older people, women and people with diabetes.",
+    "One normal ECG doesn't rule it out: repeat it. About 25% of NSTEMIs have an occluded artery.",
+    "de Winter, left main pattern, hyperacute T waves, Wellens and posterior MI don't meet STEMI criteria but need urgent cardiology review.",
+    "Accelerated idioventricular rhythm looks like slow VT. After reperfusion it is benign and needs no treatment.",
+    "The CPG says to avoid ketamine for intubating an acute MI; use etomidate. This is the opposite of the usual trauma habit.",
+    "In inferior/RV infarct, keep PEEP and tidal volume as low as possible: high chest pressure drops RV filling.",
+    "Early beta blockers can cause shock. Start them at Role 2/3, and not if SBP &lt;100, HR &lt;60, pulmonary oedema or heart block."
+   ],
+   "caf_notes": [
+    "This guideline is from 2021. Newer ACC/AHA guidance uses <b>half-dose tenecteplase at age ≥75</b>, which this CPG does not mention. Ask cardiology for older contractors or civilians.",
+    "Clopidogrel is the usual P2Y12 inhibitor alongside a fibrinolytic; the CPG lists clopidogrel and ticagrelor without separating them. Verify locally.",
+    "Know before you deploy: which Role has tenecteplase, who reads ECGs remotely, and which host-nation hospital does PCI. Verify locally.",
+    "Hemoglobin of 8 g/dL is 80 g/L in Canadian units."
+   ],
+   "cards": [
+    {
+     "t": "STEMI reperfusion:<br>PCI if achievable within: {{c1::120 min}}<br>Otherwise fibrinolytic within: {{c2::30 min of diagnosis}}",
+     "x": "Evacuate to a PCI centre even after lysis.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Fibrinolytic window in STEMI:<br>Offer up to: {{c1::12 h of symptoms}}<br>With cardiology advice: {{c2::12–24 h}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Fibrinolytics in NSTEMI/unstable angina? {{c1::No, contraindicated::yes/no}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Tenecteplase dose:<br>&lt;60 kg: {{c1::30 mg}}<br>Each extra 10 kg: {{c1::+5 mg}}<br>Max (≥90 kg): {{c1::50 mg}}",
+     "x": "Single IV bolus.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "STEMI ECG cut-offs:<br>Most leads: {{c1::≥1 mm in 2 contiguous leads}}<br>V2–V3 men ≥40: {{c2::≥2 mm}}<br>V2–V3 women: {{c2::≥1.5 mm}}",
+     "x": "Men &lt;40: ≥2.5 mm in V2–V3.",
+     "tags": []
+    },
+    {
+     "t": "Suspected ACS, non-diagnostic ECG: {{c1::repeat ECG q15 min for 1 h::Mx}}",
+     "x": "Troponin q3–6 h.",
+     "tags": []
+    },
+    {
+     "t": "ACS loading doses:<br>Aspirin: {{c1::162–325 mg chewed}}<br>Clopidogrel ≤75 y: {{c2::300 mg}}<br>Ticagrelor: {{c3::180 mg}}",
+     "x": "Clopidogrel &gt;75 y: 75 mg.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Preferred anticoagulant for ACS evacuation: {{c1::enoxaparin::drug}}",
+     "x": "No aPTT monitoring needed in flight. HIT: fondaparinux.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Enoxaparin in STEMI:<br>&lt;75 y: {{c1::30 mg IV + 1 mg/kg SC, then q12h}}<br>≥75 y: {{c2::0.75 mg/kg SC q12h, no IV bolus}}",
+     "x": "NSTEMI: 1 mg/kg SC q12h.",
+     "tags": []
+    },
+    {
+     "t": "Nitroglycerin contraindications in ACS: {{c1::SBP &lt;100, inferior STEMI, PDE-5 inhibitor within 24 h::3}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Oxygen in ACS: give only if SpO2 {{c1::&lt;90%}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "ST depression V1–V3:<br>Next step: {{c1::posterior leads V7–V9}}<br>Looking for: {{c1::posterior STEMI::Dx}}",
+     "x": "Inferior STEMI: do right-sided leads for RV infarct.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "ECG pattern → lesion:<br>de Winter (J-point depression + tall T waves): {{c1::proximal LAD}}<br>ST elevation in aVR + diffuse ST depression: {{c2::left main}}<br>Wellens (biphasic or deep inverted T in V2–V3): {{c3::proximal LAD}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Life-threatening bleed after fibrinolysis: {{c1::stop all antithrombotics, cryoprecipitate 10 U, TXA 10–15 mg/kg::3}}",
+     "x": "Suspected ICH: CT head and neurosurgery.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Cardiogenic shock in ACS, first-line pressor: {{c1::norepinephrine::drug}}",
+     "x": "Start 5 mcg/min.",
+     "tags": []
+    },
+    {
+     "t": "Intubating acute MI (JTS):<br>Use: {{c1::etomidate}}<br>Avoid: {{c2::ketamine}}",
+     "x": "Ketamine raises myocardial oxygen demand.",
+     "tags": []
+    },
+    {
+     "t": "Clinical presentation:<br>1 h after tenecteplase: pain gone, BP normal, wide-complex rhythm at 80.<br>Dx: {{c1::accelerated idioventricular rhythm::Dx}}<br>Mx: {{c1::nothing; it is benign}}",
+     "x": "",
+     "tags": [
+      "vignette"
+     ]
+    },
+    {
+     "t": "Clinical presentation:<br>Role 3, 48-year-old, anterior STEMI 2 h ago, PCI 6 h away, no contraindications, 82 kg.<br>Next: {{c1::tenecteplase 45 mg IV, then evacuate::Mx}}",
+     "x": "Plus aspirin, P2Y12 inhibitor, enoxaparin, statin.",
+     "tags": [
+      "vignette"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "STEMI at Role 3. The nearest cath lab is 5 h away. Best reperfusion plan?",
+     "a": "Tenecteplase now, then evacuate",
+     "d": [
+      "Evacuate for PCI without fibrinolytic",
+      "Heparin infusion and watch for 24 h",
+      "Fibrinolytic only if pain persists 12 h"
+     ],
+     "x": "PCI can't happen within 120 min."
+    },
+    {
+     "q": "Tenecteplase dose for a 75 kg patient?",
+     "a": "40 mg",
+     "d": [
+      "35 mg",
+      "50 mg",
+      "0.9 mg/kg"
+     ],
+     "x": "70–79 kg = 40 mg."
+    },
+    {
+     "q": "Which ACS patient must NOT get a fibrinolytic?",
+     "a": "NSTEMI with rising troponin",
+     "d": [
+      "Anterior STEMI, symptoms for 3 h",
+      "Inferior STEMI, symptoms for 6 h",
+      "STEMI with a cath lab 4 h away by air"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Which situation is a reason to hold nitroglycerin?",
+     "a": "ST elevation in II, III, aVF",
+     "d": [
+      "Systolic BP of 135",
+      "Heart rate of 95",
+      "Sildenafil taken four days ago"
+     ],
+     "x": "Inferior STEMI. Also SBP &lt;100 or a PDE-5 inhibitor within 24 h."
+    },
+    {
+     "q": "Why is enoxaparin preferred over heparin for evacuation?",
+     "a": "No aPTT monitoring needed",
+     "d": [
+      "Full reversal agent",
+      "No bleeding risk",
+      "It is safe in severe renal failure"
+     ],
+     "x": "Transport teams can't check aPTT."
+    },
+    {
+     "q": "First ECG is non-diagnostic but the story is worrying. What next?",
+     "a": "ECG every 15 min for 1 h",
+     "d": [
+      "Repeat the ECG at 8 h",
+      "Discharge if troponin normal",
+      "Give tenecteplase on clinical grounds"
+     ],
+     "x": ""
+    },
+    {
+     "q": "ST depression in V1–V3. What do you record next?",
+     "a": "Leads V7–V9",
+     "d": [
+      "Leads V1R–V6R",
+      "A long rhythm strip",
+      "Nothing else is needed"
+     ],
+     "x": "Posterior STEMI."
+    },
+    {
+     "q": "Give oxygen in ACS when SpO2 is below…",
+     "a": "90%",
+     "d": [
+      "94%",
+      "96%",
+      "100%"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Intracranial bleed after tenecteplase. Which treatment does the CPG list?",
+     "a": "Cryoprecipitate and TXA",
+     "d": [
+      "Protamine alone",
+      "Vitamin K and platelets by slow IV",
+      "Desmopressin"
+     ],
+     "x": "Cryo 10 U + TXA 10–15 mg/kg."
+    },
+    {
+     "q": "Induction drug the CPG recommends for acute MI with shock?",
+     "a": "Etomidate",
+     "d": [
+      "Ketamine",
+      "High-dose propofol",
+      "Thiopental"
+     ],
+     "x": ""
+    },
+    {
+     "q": "HEART score of 5 with normal ECG and troponin at Role 2?",
+     "a": "Aspirin and evacuate",
+     "d": [
+      "Return to duty tomorrow",
+      "Tenecteplase, then evacuate",
+      "Outpatient stress test at home"
+     ],
+     "x": "≥4 needs cardiology evaluation."
+    },
+    {
+     "q": "ST elevation cut-off in V2–V3 for a 45-year-old man?",
+     "a": "2 mm",
+     "d": [
+      "1 mm",
+      "2.5 mm",
+      "1.5 mm"
+     ],
+     "x": ""
+    }
+   ],
+   "cases": [
+    {
+     "title": "Chest pain at the airfield",
+     "stem": "A 52-year-old, 91 kg loadmaster has had crushing chest pain for 90 minutes. The Role 3 ECG shows 3 mm ST elevation in V2–V5. BP 138/84, HR 88, SpO2 96%. The nearest PCI centre is a 7-hour flight.",
+     "qa": [
+      [
+       "First drugs?",
+       "Aspirin 162–325 mg chewed, a P2Y12 inhibitor (clopidogrel 300 mg), enoxaparin 30 mg IV + 1 mg/kg SC (91 mg; the cap is 100 mg), and atorvastatin 80 mg. SL nitroglycerin is allowed. No oxygen at 96%."
+      ],
+      [
+       "Reperfusion?",
+       "PCI within 120 min is impossible. Go through the contraindications, then tenecteplase 50 mg IV bolus (≥90 kg) within 30 min of diagnosis."
+      ],
+      [
+       "What monitoring after lysis?",
+       "Neuro checks every 15 min for 1 h, then every 30 min for 6 h. Avoid SBP &gt;160."
+      ],
+      [
+       "40 min later: wide-complex rhythm at 75, pain gone, BP 126/80?",
+       "Accelerated idioventricular rhythm: a benign reperfusion rhythm. No treatment."
+      ],
+      [
+       "Evacuation?",
+       "URGENT with a critical care team, to a PCI centre, with cardiology teleconsultation documented."
+      ]
+     ]
+    },
+    {
+     "title": "Inferior trouble",
+     "stem": "A 60-year-old contractor has nausea, sweating and epigastric pain. ECG: ST elevation in II, III and aVF. BP 92/60, HR 54.",
+     "qa": [
+      [
+       "What extra ECG?",
+       "Right-sided leads (V1R–V6R) to look for right ventricular infarction."
+      ],
+      [
+       "Nitroglycerin?",
+       "No. Inferior STEMI and SBP &lt;100 are both contraindications."
+      ],
+      [
+       "Beta blocker?",
+       "No. SBP &lt;100 and HR &lt;60."
+      ],
+      [
+       "BP falls and they need intubation. Plan?",
+       "Etomidate, not ketamine. Norepinephrine ready. Keep PEEP and tidal volume as low as you can to protect RV filling."
+      ],
+      [
+       "New shock on day 2 after lysis. What are you looking for?",
+       "Ventricular septal rupture, papillary/chordal rupture or free wall rupture. Echo is the test; surgery is the definitive treatment."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Acute Coronary Syndrome (ID86)",
+    "## Diagnose",
+    "- 12-lead ECG early",
+    "  - Non-diagnostic: q15 min × 1 h",
+    "- Troponin q3–6 h",
+    "- STEMI: ≥1 mm in 2 contiguous leads",
+    "  - V2–V3: men ≥2 mm (≥2.5 if &lt;40), women ≥1.5",
+    "- Look harder",
+    "  - ST depression V1–V3 → posterior leads",
+    "  - Inferior STEMI → right-sided leads",
+    "  - LBBB → Sgarbossa",
+    "  - de Winter · Wellens · aVR",
+    "## Drugs for all ACS",
+    "- Aspirin 162–325 mg chewed",
+    "- P2Y12: clopidogrel 300 or ticagrelor 180",
+    "- Enoxaparin (no aPTT)",
+    "- Atorvastatin 80 mg within 2 h",
+    "## STEMI reperfusion",
+    "- PCI ≤120 min → go",
+    "- Otherwise tenecteplase ≤30 min",
+    "  - &lt;60 kg 30 mg … ≥90 kg 50 mg",
+    "  - Symptoms ≤12 h (12–24 h: ask cardiology)",
+    "- Then evacuate anyway",
+    "- Never in NSTEMI/UA",
+    "## Hold",
+    "- Nitro: SBP &lt;100 · inferior STEMI · PDE-5 in 24 h",
+    "- Oxygen unless SpO2 &lt;90%",
+    "- Morphine (routine) · NSAIDs",
+    "- Beta blocker if SBP &lt;100, HR &lt;60, oedema, block",
+    "## Complications",
+    "- Bleed: cryo 10 U + TXA, stop everything",
+    "- Shock: norepinephrine",
+    "- Rupture: echo, surgery",
+    "- AIVR: leave alone",
+    "- Intubate: etomidate, low PEEP in RV infarct",
+    "## Low-risk pathway",
+    "- HEART 0–3: trend troponins",
+    "- HEART ≥4: aspirin + evacuate",
+    "## Evacuate",
+    "- URGENT, critical care team",
+    "- Cardiology teleconsult + ECG sent",
+    "- Unstable in flight → divert to PCI"
+   ]
+  }
+ ]
+}
