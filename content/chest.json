@@ -1,0 +1,1430 @@
+{
+ "cluster": {
+  "num": 10,
+  "slug": "chest",
+  "title": "Chest & Aortic Occlusion",
+  "blurb": "When to open the chest, when to put a balloon in the aorta, and how to handle the chest injuries that mostly need a well-placed tube.",
+  "order": [
+   "ID20",
+   "ID38",
+   "ID74"
+  ],
+  "compare": [
+   {
+    "title": "Thoracotomy or REBOA?",
+    "cols": [
+     "Thoracotomy (ERT)",
+     "REBOA"
+    ],
+    "rows": [
+     [
+      "Bleeding site",
+      "Chest, heart, or below the diaphragm",
+      "Below the diaphragm only"
+     ],
+     [
+      "Best timing",
+      "At arrest or just before it",
+      "Before arrest, SBP 60–80"
+     ],
+     [
+      "Tamponade",
+      "Treats it",
+      "Contraindicated"
+     ],
+     [
+      "Penetrating chest",
+      "Yes",
+      "No"
+     ],
+     [
+      "Penetrating abdomen or pelvis",
+      "Option",
+      "Option (Zone 1 in arrest)"
+     ],
+     [
+      "Blunt, no signs of life",
+      "No",
+      "No"
+     ],
+     [
+      "CPR ≥15 min, no signs of life",
+      "No",
+      "No"
+     ],
+     [
+      "Aortic occlusion limit",
+      "30–40 min",
+      "Complete 60 min (Zone 1: aim &lt;30) · partial 2 h Zone 1, 4 h Zone 3"
+     ],
+     [
+      "Needs",
+      "Surgeon, blood, trained team",
+      "Surgeon, blood, trained team, femoral access"
+     ],
+     [
+      "Slow step",
+      "Exposure",
+      "Common femoral access"
+     ],
+     [
+      "Main harm",
+      "Uses up blood and staff; sharps injuries",
+      "Ischaemia, limb loss at the sheath"
+     ]
+    ],
+    "note": "Both are bridges to surgery. No ERT in a MASCAL. For REBOA, weigh the number of casualties and your resources first."
+   },
+   {
+    "title": "Which chest injury is it?",
+    "cols": [
+     "Clues",
+     "First move",
+     "Call the surgeon when"
+    ],
+    "rows": [
+     [
+      "Tension pneumothorax",
+      "Hypotension, breathless, absent breath sounds",
+      "Needle or tube, no imaging",
+      "Two needles and a tube haven't helped"
+     ],
+     [
+      "Open pneumothorax",
+      "Sucking wound &gt;2/3 tracheal width",
+      "Vented seal, then tube elsewhere",
+      "Large defect"
+     ],
+     [
+      "Massive haemothorax",
+      "Shock, decreased breath sounds",
+      "Tube ≥28 Fr, blood",
+      "1,500 mL, or &gt;200–250 mL/h"
+     ],
+     [
+      "Tamponade",
+      "Wound in the box, hypotension",
+      "eFAST, blood",
+      "Straight away"
+     ],
+     [
+      "Airway injury",
+      "Emphysema, haemoptysis, big leak",
+      "Airway, tube to water seal",
+      "Can't ventilate"
+     ],
+     [
+      "Contained great vessel injury",
+      "Wide mediastinum, often stable",
+      "Pain control, esmolol, CTA",
+      "On diagnosis"
+     ],
+     [
+      "Oesophageal injury",
+      "Trajectory, food in the chest tube",
+      "Drain, antibiotics, NG",
+      "On suspicion"
+     ],
+     [
+      "Diaphragm injury",
+      "Thoracoabdominal wound, bowel in chest",
+      "NG tube, then CXR",
+      "On suspicion"
+     ],
+     [
+      "Flail / contusion",
+      "Paradoxical movement, falling SpO2",
+      "Pain control, oxygen",
+      "Rarely; fixation waits for Role 4"
+     ]
+    ],
+    "note": ""
+   }
+  ]
+ },
+ "cpgs": [
+  {
+   "id": "ID20",
+   "slug": "emergent-resuscitative-thoracotomy",
+   "title": "Emergent Resuscitative Thoracotomy (ERT)",
+   "date": "18 Jul 2018",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/Emergent_Resuscitative_Thoracotomy_ERT_18_Jul_2018_ID20.pdf",
+   "pages": 15,
+   "priority": "core",
+   "why": "You will have seconds to decide whether to open a chest, and the answer depends on mechanism, time since arrest, signs of life and what it would cost the other casualties. Decide the rules before the patient arrives.",
+   "bottom_line": [
+    "<b>Four goals:</b> stop chest bleeding, release tamponade, open cardiac massage, clamp the descending aorta.",
+    "<b>Penetrating</b> torso or limb trauma + vitals lost <b>&lt;15 min</b> ago, or about to arrest → <b>do it</b>.",
+    "<b>Blunt</b> → only if they had prehospital vitals and then arrest <b>in front of you</b>, or are in refractory shock and about to arrest.",
+    "<b>Arrested before arrival but signs of life now</b> (narrow-complex rhythm or cardiac motion on ultrasound) → relative indication.",
+    "<b>Blunt, arrested before arrival, no signs of life → don't.</b>",
+    "<b>Not in a MASCAL</b>, and not if it uses up blood, surgeons or tables that more salvageable casualties need.",
+    "Only at a facility with <b>surgery and blood</b> (usually Role 2+), by people trained to do it. If they can reach the OR in time, go to the OR.",
+    "No cardiac injury and still asystolic after <b>5–10 min</b> → stop."
+   ],
+   "key_numbers": [
+    [
+     "Penetrating arrest cutoff",
+     "&lt;15 min since loss of vitals"
+    ],
+    [
+     "Wartime survival",
+     "About 10–22% overall · up to 25% of penetrating ERT at a forward facility"
+    ],
+    [
+     "Survival by where they arrested (Afghanistan)",
+     "Field 0% · transport 10% · after arrival 42%"
+    ],
+    [
+     "Time from arrest to ERT",
+     "Survivors 6 min · non-survivors 18 min"
+    ],
+    [
+     "Blunt trauma survival (civilian)",
+     "&lt;5% · ≤1% if arrested in the field or transport"
+    ],
+    [
+     "Incision",
+     "Left 4th intercostal space, sternum to table · nipple line or inframammary crease"
+    ],
+    [
+     "Pericardium",
+     "Open lengthwise, ≥1 finger breadth anterior to the phrenic nerve"
+    ],
+    [
+     "Defibrillation",
+     "Internal 20 J · external 200 J (retractor out, chest closed)"
+    ],
+    [
+     "Aortic clamp",
+     "Just above the diaphragm · max 30–40 min in shock"
+    ],
+    [
+     "Stop",
+     "Asystole with no cardiac injury after 5–10 min"
+    ]
+   ],
+   "flow": [
+    "<b>Pulse?</b> Yes, SBP &lt;90 → profound shock pathway (OR, or REBOA if the bleeding is below the diaphragm).",
+    "<b>No pulse</b> → organized ECG rhythm or cardiac motion on ultrasound?",
+    "<b>No signs of life + blunt</b> → dead. <b>No signs of life + penetrating</b> → devastating head injury or CPR ≥15 min → dead; otherwise treat as penetrating below.",
+    "<b>Signs of life</b> → intubate, give volume, find the bleeding. No response → blunt: thoracotomy or REBOA only if you suspect a reversible cause.",
+    "<b>Penetrating, by site</b> → chest: <b>thoracotomy</b> · abdomen, pelvis or junctional: thoracotomy or Zone 1 REBOA · neck: OR · limb: tourniquet and resuscitate.",
+    "<b>Sequence</b> → left anterolateral incision → pericardium → control the heart → control the lung → clamp the aorta → massage and defibrillate → repair.",
+    "<b>Right chest</b> → right chest tube, or extend to a clamshell."
+   ],
+   "pitfalls": [
+    "<b>Poor exposure</b> from too short an incision is one of the commonest technical errors. Go from sternum to table.",
+    "Err high, not low. Don't waste time counting ribs.",
+    "An empty aorta feels like the oesophagus. An <b>OG/NG tube</b> tells them apart.",
+    "Don't delay for a secure airway or skin prep.",
+    "Massage an empty heart and nothing happens. Give blood at the same time.",
+    "Penetrating chest wound: arm lines may not work until bleeding is controlled. Abdominal, pelvic or leg wound: use arm or central access.",
+    "The internal mammary arteries only bleed once the heart restarts. Control them then.",
+    "Lung lacerations can cause <b>air embolism</b>. Clamp the hilum early or flood the field.",
+    "Unclamping causes hypotension, hyperkalaemia and acidosis. Warn the team first.",
+    "Sharps injuries are a real risk with many hands in one chest. Full PPE."
+   ],
+   "caf_notes": [
+    "One contributor to this guideline is from Canadian Forces Health Services.",
+    "<b>Who opens the chest?</b> The CPG expects a trained operator with surgical backup in the building. Agree with your surgeon beforehand what you would start while they scrub. Verify locally.",
+    "Settle the <b>MASCAL and blood-supply rule</b> with your team before the first casualty, so that nobody argues it at the bedside.",
+    "The guideline dates from 2018. Check whether your trauma directorate has newer criteria."
+   ],
+   "cards": [
+    {
+     "t": "ERT, goals: {{c1::Stop chest bleeding, release tamponade, open cardiac massage, clamp the descending aorta::4}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "ERT, penetrating trauma:<br>Do it if vitals lost: {{c1::&lt;15 min ago, or arrest is imminent}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "ERT, blunt trauma:<br>Do it only if: {{c1::prehospital vitals + arrest witnessed after arrival, or refractory shock with arrest imminent}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Blunt trauma, arrested before arrival, no signs of life:<br>ERT? {{c1::No::yes/no}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Signs of life that count on arrival (ERT): {{c1::Narrow-complex ECG rhythm, organized cardiac motion on ultrasound::2}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "ERT during a MASCAL? {{c1::No::yes/no}}",
+     "x": "Too much blood, staff and table time for a low yield.",
+     "tags": []
+    },
+    {
+     "t": "ERT, incision:<br>Side and space: {{c1::left anterolateral, 4th ICS}}<br>Landmark: {{c1::nipple line or inframammary crease}}<br>Length: {{c1::sternum to table}}",
+     "x": "If in doubt, go higher.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "ERT, opening the pericardium:<br>Avoid the {{c1::phrenic nerve::structure}} by cutting {{c1::anterior to it, lengthwise}}",
+     "x": "At least one finger breadth anterior.",
+     "tags": []
+    },
+    {
+     "t": "ERT, right chest or mediastinal injury:<br>Mx: {{c1::Extend to a clamshell::incision}}",
+     "x": "Or a separate right thoracotomy. At least place a right chest tube.",
+     "tags": []
+    },
+    {
+     "t": "Heart wound during ERT, temporary control: {{c1::Finger, side-biting clamp, Foley catheter, skin stapler::4}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "ERT, defibrillation:<br>Internal paddles: {{c1::20 J}}<br>External: {{c1::200 J, with the retractor out}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "ERT, aortic clamp:<br>Where: {{c1::just above the diaphragm}}<br>Max time in shock: {{c2::30–40 min}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "ERT, telling an empty aorta from the oesophagus: {{c1::Pass an OG/NG tube::trick}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "ERT, asystole and no cardiac injury:<br>Stop after: {{c1::5–10 min}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "GSW to the chest, pulse lost 6 minutes ago in the ambulance, PEA. No other casualties. What now?",
+     "a": "Left anterolateral thoracotomy",
+     "d": [
+      "Zone 1 REBOA",
+      "Declare death on arrival",
+      "Pericardiocentesis, then CT if pulse returns"
+     ],
+     "x": "Penetrating and under 15 minutes."
+    },
+    {
+     "q": "Rollover, no vitals at the scene or en route, asystole, no cardiac motion. What now?",
+     "a": "Stop resuscitation",
+     "d": [
+      "Left anterolateral thoracotomy",
+      "Clamshell thoracotomy",
+      "Zone 1 REBOA with CPR"
+     ],
+     "x": "Blunt with no signs of life."
+    },
+    {
+     "q": "Which blunt trauma patient is an indication for ERT?",
+     "a": "Arrests after arriving with vitals",
+     "d": [
+      "Arrested at the scene, asystolic on arrival",
+      "Arrested in transport, no cardiac motion",
+      "Isolated severe head injury with fixed pupils"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Where do you make the incision?",
+     "a": "Left 4th intercostal space",
+     "d": [
+      "Right 4th intercostal space",
+      "Left 7th space",
+      "Midline over the sternum, notch to xiphoid"
+     ],
+     "x": "If unsure, go higher rather than lower."
+    },
+    {
+     "q": "One of the commonest technical errors in ERT?",
+     "a": "Making the incision too short",
+     "d": [
+      "Clamping the aorta early",
+      "Opening the pericardium before the aorta is clamped",
+      "Skipping skin prep"
+     ],
+     "x": "Go from sternum to table."
+    },
+    {
+     "q": "How do you protect the phrenic nerve when opening the pericardium?",
+     "a": "Cut lengthwise, anterior to it",
+     "d": [
+      "Cut lengthwise, posterior to it",
+      "Cut crosswise at the apex",
+      "Cut crosswise through the lateral wall"
+     ],
+     "x": "At least one finger breadth anterior."
+    },
+    {
+     "q": "Internal paddles are on the heart. What energy?",
+     "a": "20 J",
+     "d": [
+      "2 J",
+      "120 J",
+      "200 J"
+     ],
+     "x": "200 J is the external setting."
+    },
+    {
+     "q": "The aorta is flat and hard to identify. What helps?",
+     "a": "Passing an orogastric tube",
+     "d": [
+      "Feeling for a pulse",
+      "Clamping the first tubular structure you feel",
+      "Opening the right chest"
+     ],
+     "x": "It marks the oesophagus, just medial and anterior to the aorta."
+    },
+    {
+     "q": "Longest tolerated thoracic aortic clamp time in a patient already in shock?",
+     "a": "30–40 min",
+     "d": [
+      "5–10 min",
+      "60–90 min",
+      "120–180 min"
+     ],
+     "x": "Take it off or move it lower as soon as you can."
+    },
+    {
+     "q": "Chest open, no cardiac injury, asystole. When do you stop?",
+     "a": "After 5–10 minutes",
+     "d": [
+      "Immediately",
+      "After 30 minutes",
+      "When the blood bank is empty"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Penetrating thigh wound, arrest, no torso injury. First approach?",
+     "a": "Tourniquet and resuscitate",
+     "d": [
+      "Left thoracotomy, aortic clamp",
+      "Zone 1 REBOA, then transfusion",
+      "Bilateral chest tubes, then REBOA"
+     ],
+     "x": "The algorithm sends penetrating limb wounds here."
+    },
+    {
+     "q": "Average time from arrest to ERT among wartime survivors?",
+     "a": "6 min",
+     "d": [
+      "1 min",
+      "12 min",
+      "18 min"
+     ],
+     "x": "Non-survivors averaged 18 minutes."
+    }
+   ],
+   "cases": [
+    {
+     "title": "Six minutes without a pulse",
+     "stem": "A 24-year-old with one gunshot wound left of the sternum lost their pulse 6 minutes out. Your Role 2 has a surgeon, one table and 20 units of blood. The ECG is narrow at 40/min. There are no other casualties.",
+     "qa": [
+      [
+       "Do you open the chest?",
+       "Yes. Penetrating chest trauma, under 15 minutes, signs of life, resources available."
+      ],
+      [
+       "Who does what while the surgeon cuts?",
+       "One person on the airway, one on access and blood, one placing a right chest tube, one on suction. An OG tube goes in. Everyone in PPE."
+      ],
+      [
+       "The pericardium is tense and dark. Next?",
+       "Open it lengthwise, anterior to the phrenic nerve. Evacuate clot, find the hole, put a finger on it."
+      ],
+      [
+       "The finger won't stay on. Options?",
+       "Side-biting clamp, Foley catheter or skin stapler."
+      ],
+      [
+       "The heart is beating but empty. What now?",
+       "Volume, clamp the aorta just above the diaphragm, start the 30–40 minute clock, go to the OR."
+      ]
+     ]
+    },
+    {
+     "title": "Two trucks",
+     "stem": "Two vehicles collide. Four casualties arrive together. One has CPR in progress: no vitals at the scene, asystole, no cardiac motion. Another is pale with a positive FAST and a systolic of 80.",
+     "qa": [
+      [
+       "Thoracotomy for the first?",
+       "No. Blunt arrest before arrival with no signs of life."
+      ],
+      [
+       "Would a rhythm of narrow-complex PEA change it?",
+       "It would become a relative indication, but this is a multiple-casualty event and the resources are needed next door."
+      ],
+      [
+       "Who gets the table?",
+       "The second casualty: alive, bleeding below the diaphragm, salvageable."
+      ],
+      [
+       "That patient arrests as they reach the table. Now?",
+       "Witnessed arrest after arrival with prehospital vitals: ERT is indicated if it won't cost the others their care. REBOA is an alternative if the chest is clear."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Resuscitative Thoracotomy",
+    "## Do it",
+    "- Penetrating, vitals lost &lt;15 min",
+    "- Penetrating, arrest imminent",
+    "- Blunt, arrests after arrival",
+    "- Blunt, refractory shock, arrest imminent",
+    "## Maybe",
+    "- Prehospital arrest with signs of life",
+    "  - Narrow-complex rhythm",
+    "  - Cardiac motion on ultrasound",
+    "- Salvageable head injury, arrests after arrival",
+    "## Don't",
+    "- Blunt, prehospital arrest, no signs of life",
+    "- MASCAL or scarce blood",
+    "- Devastating head injury",
+    "## Steps",
+    "- Left 4th space, sternum to table",
+    "- Open pericardium anterior to phrenic",
+    "- Control the heart",
+    "- Control the lung",
+    "- Clamp aorta above diaphragm",
+    "- Massage, shock at 20 J",
+    "- Right side: clamshell",
+    "## Alongside",
+    "- Blood and access",
+    "- Intubate, don't delay for it",
+    "- OG tube",
+    "- Right chest tube",
+    "- PPE, sharps",
+    "## Stop",
+    "- Asystole, no cardiac injury, 5–10 min",
+    "- Return of pulse but blood running out",
+    "- Clamp off by 30–40 min"
+   ]
+  },
+  {
+   "id": "ID38",
+   "slug": "reboa",
+   "title": "REBOA for Hemorrhagic Shock",
+   "date": "03 Dec 2025 (v1.4, updated Apr 2026)",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/REBOA_for_Hemorrhagic_Shock_4.3.2026_ID38_v1.4.pdf",
+   "pages": 46,
+   "priority": "high",
+   "why": "A balloon in the aorta buys time for bleeding below the diaphragm, and starts an ischaemia clock the moment it goes up. As trauma team leader you own the decision, the clock and the plan for getting it down again.",
+   "bottom_line": [
+    "<b>REBOA is a bridge.</b> No surgeon within reach and no blood means no REBOA.",
+    "<b>For:</b> severe shock or arrest from bleeding <b>below the diaphragm</b>, including high thigh amputations that tourniquets can't control.",
+    "<b>Not for:</b> major chest bleeding, tamponade or penetrating chest trauma. <b>Clear the chest first</b> (CXR, eFAST or bilateral chest tubes).",
+    "<b>Get a femoral arterial line early.</b> Access is the slow step. Mortality is high once pulses are gone.",
+    "<b>Zone 1</b> (45–49 cm) for the abdomen or arrest. <b>Zone 3</b> (26–29 cm) for pelvis or junctional bleeding, once the abdomen is cleared. <b>Never Zone 2.</b>",
+    "<b>Partial is preferred</b> if you have the catheter and the training: 2 h in Zone 1, 4 h in Zone 3. <b>Complete:</b> under 30 min ideal, 60 min maximum.",
+    "<b>Targets:</b> SBP 90–110 above the balloon, 20–50 below it (partial).",
+    "<b>Deflate slowly</b>, with blood running and anaesthesia ready.",
+    "<b>Most complications come from the sheath.</b> Flush it, check the leg every hour, never flush one that won't aspirate."
+   ],
+   "key_numbers": [
+    [
+     "Best time to act (infographic)",
+     "SBP 60–80, before arrest"
+    ],
+    [
+     "Zone 1",
+     "Descending thoracic aorta · 45–49 cm · P-tip at sternal notch"
+    ],
+    [
+     "Zone 3",
+     "Just above the bifurcation · 26–29 cm · P-tip at xiphoid"
+    ],
+    [
+     "Complete occlusion",
+     "Zone 1: &lt;30 min ideal, 60 max · Zone 3: 60 max"
+    ],
+    [
+     "Partial occlusion",
+     "Zone 1: 2 h · Zone 3: 4 h"
+    ],
+    [
+     "Pressure above the balloon",
+     "SBP 90–110 (MAP 55–65) · &gt;110 if head injury"
+    ],
+    [
+     "Pressure below the balloon (partial)",
+     "SBP 20–50 (MAP about 20)"
+    ],
+    [
+     "Starting volume (complete, 7 Fr)",
+     "Zone 1: 8 mL · Zone 3: 2 mL · capacity 24 mL"
+    ],
+    [
+     "Sheath",
+     "7 Fr (4 Fr for COBRA-OS) · common femoral, 2 cm below the inguinal ligament"
+    ],
+    [
+     "Deflation",
+     "About 1 mL/min · partial: raise distal SBP by 20 every 10 min"
+    ],
+    [
+     "Flushing",
+     "Catheter arterial line often every 15 min · sheath at least hourly"
+    ],
+    [
+     "After sheath removal",
+     "30 min direct pressure · leg checks hourly × 24 h · duplex at 24–48 h"
+    ]
+   ],
+   "flow": [
+    "<b>MAP &lt;60 or suspected shock</b> → common femoral arterial line, ultrasound-guided, on the side with the better pulse.",
+    "<b>Chest, neck or arm bleeding?</b> → No REBOA. Treat the source.",
+    "<b>Bleeding below the diaphragm and still failing</b> → surgeon and blood ready? → upsize to 7 Fr.",
+    "<b>Where?</b> → abdomen or arrest: Zone 1. Pelvis or junctional with a clear abdomen: Zone 3.",
+    "<b>Inflate</b> → proximal SBP 90–110. <b>Call out the time.</b> Hold or suture the catheter: it migrates down as pressure rises.",
+    "<b>Partial as soon as the pressure allows</b> → distal SBP 20–50.",
+    "<b>Damage control</b> → clamp and pack first. Repairs and shunts can wait until the balloon is down.",
+    "<b>Deflate</b> → volume in, warn anaesthesia, slowly, be ready to re-inflate.",
+    "<b>Sheath out</b> → once bleeding and coagulopathy are controlled, where vascular problems can be fixed."
+   ],
+   "pitfalls": [
+    "<b>Deciding too late.</b> Mortality is high once pulses are lost, just as with thoracotomy.",
+    "Missing chest bleeding. The balloon makes it worse.",
+    "Going in below the bifurcation, into the superficial femoral artery: thrombosis and limb loss.",
+    "Using the groin crease as your landmark. Use the inguinal ligament.",
+    "Wire or catheter doesn't pass freely → don't inflate. Switch groins or open the chest.",
+    "Thinking it is partial when it is complete. Measure below the balloon.",
+    "Relaxing because the blood pressure looks good. A full balloon is a cross-clamp.",
+    "<b>Never flush a sheath that won't aspirate.</b> Assume clot and exchange it over a wire.",
+    "<b>The CPG disagrees with itself on sheaths before transport.</b> The main text says don't remove it just before transport. The step-by-step appendix says that if transport is over 4 h, take it out at least 30 min before. Decide with the surgeon and receiving team.",
+    "It also gives hourly leg checks for 24 h in the text, but its algorithm says 4 h. Use 24."
+   ],
+   "caf_notes": [
+    "<b>Check what you will carry.</b> The CPG is written around US DoD catheters (ER-REBOA-PLUS, pREBOA-PRO). Canadian licensing and CAF supply may differ. Verify locally.",
+    "The CPG wants a formal hands-on course (such as BEST or RAPToR) <b>before deployment</b> for teams that don't do this at home.",
+    "<b>Evacuation:</b> a Zone 1 complete balloon must never be inflated in transport. Partial needs a trained escort and arrival within the time limit. Confirm with your aeromedical evacuation cell.",
+    "<b>Never leave a sheath in for transfer to a host nation hospital.</b> Think of this in any handover outside the coalition system."
+   ],
+   "cards": [
+    {
+     "t": "REBOA, indication: bleeding {{c1::below the diaphragm::where}} with severe shock or arrest",
+     "x": "Bridge to surgery.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "REBOA, contraindications: {{c1::Major chest bleeding, tamponade, penetrating chest trauma::3}}",
+     "x": "Occlusion makes chest bleeding worse.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Before REBOA, rule out chest bleeding with: {{c1::CXR, eFAST or bilateral chest tubes::3 options}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "REBOA, must have before starting: {{c1::Surgical control nearby, blood running::2}}",
+     "x": "Plus a trained team.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "REBOA, slowest step: {{c1::Common femoral artery access}}",
+     "x": "So place a femoral arterial line early.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "REBOA Zone 1:<br>Where: {{c1::descending thoracic aorta}}<br>Use for: {{c1::abdominal bleeding, arrest}}<br>Depth: {{c2::45–49 cm}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "REBOA Zone 3:<br>Where: {{c1::just above the bifurcation}}<br>Use for: {{c1::pelvic or junctional bleeding, abdomen cleared}}<br>Depth: {{c2::26–29 cm}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "REBOA Zone 2: {{c1::Never. Visceral arteries}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Complete REBOA, time limits:<br>Zone 1: {{c1::&lt;30 min ideal, 60 max}}<br>Zone 3: {{c1::60 min}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Partial REBOA, time limits:<br>Zone 1: {{c1::2 h}}<br>Zone 3: {{c1::4 h}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Partial REBOA, target SBP:<br>Above balloon: {{c1::90–110}}<br>Below balloon: {{c1::20–50}}",
+     "x": "MAP 55–65 above, about 20 below.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "REBOA, head injury: SBP target above the balloon {{c1::&gt;110}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "REBOA, sheath enters the superficial femoral artery:<br>Risk: {{c1::Thrombosis and limb loss}}",
+     "x": "Aim 2 cm below the inguinal ligament, not the groin crease.",
+     "tags": []
+    },
+    {
+     "t": "REBOA, deflation:<br>Rate: {{c1::about 1 mL/min}}<br>Expect: {{c1::hypotension, acidosis, washout}}",
+     "x": "Volume first. Be ready to re-inflate.",
+     "tags": []
+    },
+    {
+     "t": "Arterial sheath won't aspirate:<br>Dx: {{c1::Clotted until proven otherwise}}<br>Mx: {{c2::Don't flush; exchange over a wire}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "REBOA sheath out:<br>Pressure for: {{c1::30 min}}<br>Leg checks: {{c1::hourly × 24 h}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Zone 1 complete REBOA inflated during transport? {{c1::Never::yes/no}}",
+     "x": "Zone 3: rare, short rotary-wing hop only.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Femoral sheath in a transfer to a host nation hospital? {{c1::Never leave it in::yes/no}}",
+     "x": "",
+     "tags": []
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which patient is the best REBOA candidate?",
+     "a": "Pelvic fracture, SBP 70, chest clear on X-ray",
+     "d": [
+      "Chest gunshot wound, SBP 70, large haemothorax",
+      "Neck stab wound, SBP 70",
+      "Axillary wound, SBP 70"
+     ],
+     "x": "Bleeding below the diaphragm."
+    },
+    {
+     "q": "What must you rule out before inflating?",
+     "a": "Major bleeding in the chest",
+     "d": [
+      "A long-bone fracture",
+      "Raised intracranial pressure",
+      "Previous femoral puncture"
+     ],
+     "x": "CXR, eFAST or bilateral chest tubes."
+    },
+    {
+     "q": "What is the slowest step in REBOA?",
+     "a": "Common femoral artery access",
+     "d": [
+      "Inflating the balloon",
+      "Priming the pressure transducers and tubing",
+      "Position X-ray"
+     ],
+     "x": "Place a femoral arterial line early."
+    },
+    {
+     "q": "Positive FAST, SBP 65. Which zone?",
+     "a": "Zone 1",
+     "d": [
+      "Zone 2",
+      "Zone 3",
+      "Zone 3, then Zone 2"
+     ],
+     "x": "Suspected abdominal bleeding."
+    },
+    {
+     "q": "Open pelvic fracture, negative FAST. Which zone?",
+     "a": "Zone 3",
+     "d": [
+      "Zone 1 then Zone 2",
+      "Zone 2",
+      "No zone fits here"
+     ],
+     "x": "26–29 cm, just above the bifurcation."
+    },
+    {
+     "q": "Longest acceptable complete occlusion in Zone 1?",
+     "a": "60 min",
+     "d": [
+      "15 min",
+      "2 hours",
+      "4 hours"
+     ],
+     "x": "Under 30 minutes is the goal."
+    },
+    {
+     "q": "Partial occlusion in Zone 1 should ideally be limited to:",
+     "a": "2 hours",
+     "d": [
+      "30 minutes",
+      "1 hour",
+      "6 hours"
+     ],
+     "x": "Zone 3 is 4 hours."
+    },
+    {
+     "q": "Partial REBOA: target systolic below the balloon?",
+     "a": "20–50 mmHg",
+     "d": [
+      "0–10 mmHg",
+      "60–80 mmHg",
+      "90–110 mmHg"
+     ],
+     "x": "Above it: 90–110."
+    },
+    {
+     "q": "The guidewire meets resistance. What do you do?",
+     "a": "Try the other groin",
+     "d": [
+      "Inflate at the current depth",
+      "Push through with a stiffer wire",
+      "Withdraw 5 cm and inflate the balloon"
+     ],
+     "x": "Resistance may mean vessel injury. Thoracotomy is the other option."
+    },
+    {
+     "q": "Where should the needle enter?",
+     "a": "2 cm below the inguinal ligament",
+     "d": [
+      "At the groin crease, over the pulse",
+      "5 cm below the inguinal ligament, medially",
+      "Just above the inguinal ligament, laterally"
+     ],
+     "x": "Too low puts you in the superficial femoral artery."
+    },
+    {
+     "q": "The sheath won't aspirate. What next?",
+     "a": "Exchange over a wire",
+     "d": [
+      "Flush firmly with 10 mL saline",
+      "Give alteplase down the sheath",
+      "Leave it and recheck in an hour"
+     ],
+     "x": "Flushing can send clot down the leg."
+    },
+    {
+     "q": "Before you deflate the balloon you should:",
+     "a": "Have blood running and warn anaesthesia",
+     "d": [
+      "Stop the transfusion",
+      "Remove the sheath and hold pressure for 30 min",
+      "Lower the proximal SBP to 70"
+     ],
+     "x": "Expect hypotension and washout."
+    },
+    {
+     "q": "Which patient can fly with the balloon inflated?",
+     "a": "Partial, with a trained escort",
+     "d": [
+      "Zone 1 complete, on a 20-minute flight",
+      "Zone 1 complete, on any flight with blood",
+      "Zone 2 partial, with a surgeon on board"
+     ],
+     "x": "And only if they arrive within the time limit."
+    },
+    {
+     "q": "Handover to a host nation hospital. What about the sheath?",
+     "a": "Remove it before the transfer",
+     "d": [
+      "Leave it in, transduced",
+      "Leave it in, heparin-locked",
+      "Cap it and write the time on the leg"
+     ],
+     "x": "The CPG says it must never be left in."
+    }
+   ],
+   "cases": [
+    {
+     "title": "Pelvis and a falling pressure",
+     "stem": "A soldier is crushed by a vehicle. SBP 68, unstable pelvis in a binder, FAST negative, chest X-ray clear. Two units in, no response. The surgeon is scrubbing next door. You carry a complete-occlusion catheter.",
+     "qa": [
+      [
+       "Is REBOA reasonable?",
+       "Yes: bleeding below the diaphragm, chest cleared, surgeon and blood available, not yet arrested."
+      ],
+      [
+       "Which zone and depth?",
+       "Zone 3, 26–29 cm. The abdomen looks clear."
+      ],
+      [
+       "You feel a weak left femoral pulse and a good right one. Which side?",
+       "Right. A weak pulse suggests a proximal iliac or femoral injury."
+      ],
+      [
+       "Balloon is up at 14:05. What do you say out loud?",
+       "The time, zone, depth, volume and new blood pressure. Someone holds the catheter. Limit: 60 minutes."
+      ],
+      [
+       "At 14:40 the pelvis is packed. How do you deflate?",
+       "Volume in, anaesthesia warned, about 1 mL per minute, ready to re-inflate."
+      ]
+     ]
+    },
+    {
+     "title": "Two hours to the surgeon",
+     "stem": "An advanced resuscitation team has a casualty with a gunshot wound to the abdomen. Whole blood is running and SBP is still 60. The surgical team is 90 minutes away. They have a partial catheter and have trained on it.",
+     "qa": [
+      [
+       "Which four conditions allow partial REBOA here?",
+       "They would die otherwise; the team is trained; blood is available but failing; surgical handoff is under 2 h (Zone 1) or 4 h (Zone 3)."
+      ],
+      [
+       "Zone and targets?",
+       "Zone 1. SBP 90–110 above, 20–50 below."
+      ],
+      [
+       "Would you do it with a complete-occlusion catheter?",
+       "No. Zone 1 complete can't stay up in transport and the limit is 60 minutes at most."
+      ],
+      [
+       "En route the sheath stops aspirating. What do you do?",
+       "Don't flush. Treat it as clotted: exchange over a wire, check the leg, tell the receiving team."
+      ],
+      [
+       "What goes in the handover?",
+       "Inflation time, zone, depth, balloon volume, pressures above and below, blood given, hourly leg checks."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# REBOA",
+    "## Use it",
+    "- Bleeding below the diaphragm",
+    "- SBP 60–80, before arrest",
+    "- Arrest with a clear chest",
+    "- High thigh amputation, tourniquets failing",
+    "## Don't",
+    "- Major chest bleeding",
+    "- Tamponade",
+    "- Penetrating chest or neck",
+    "- No surgeon or no blood",
+    "- CPR &gt;15 min or no signs of life",
+    "## Access",
+    "- Femoral arterial line early",
+    "- 2 cm below inguinal ligament",
+    "- Ultrasound",
+    "- Upsize to 7 Fr",
+    "## Zones",
+    "- Zone 1: 45–49 cm, abdomen or arrest",
+    "- Zone 2: never",
+    "- Zone 3: 26–29 cm, pelvis or junctional",
+    "## Clock",
+    "- Complete Z1: &lt;30, max 60 min",
+    "- Complete Z3: 60 min",
+    "- Partial Z1: 2 h",
+    "- Partial Z3: 4 h",
+    "## Targets",
+    "- Above: SBP 90–110",
+    "- Below: SBP 20–50",
+    "- Head injury: &gt;110 above",
+    "## Getting it down",
+    "- Volume first",
+    "- 1 mL per minute",
+    "- Ready to re-inflate",
+    "## Sheath",
+    "- Flush at least hourly",
+    "- Won't aspirate: don't flush, exchange",
+    "- Out: 30 min pressure",
+    "- Leg checks hourly × 24 h",
+    "- Never to host nation"
+   ]
+  },
+  {
+   "id": "ID74",
+   "slug": "wartime-thoracic-injury",
+   "title": "Wartime Thoracic Injury",
+   "date": "26 Dec 2018",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/Wartime_Thoracic_Injury_26_Dec_2018_ID74.pdf",
+   "pages": 31,
+   "priority": "core",
+   "why": "Most chest trauma is fixed with a chest tube that you can place yourself. Your job is to put it in early, spot the few who need a surgeon now, and send nobody up in an aircraft with an untreated pneumothorax.",
+   "bottom_line": [
+    "<b>A chest tube is the first treatment</b> for most penetrating chest trauma. Absent breath sounds in a sick patient need no imaging first.",
+    "<b>Tension:</b> needle at the <b>4th–5th space, anterior axillary line</b>, 14 G or bigger, <b>8 cm</b> long. Then a tube. Two failed needles → think of another diagnosis.",
+    "<b>Massive haemothorax:</b> <b>1,500 mL</b> at once, or more than <b>200–250 mL/h</b>, or ongoing transfusion → thoracotomy.",
+    "<b>Tamponade:</b> don't wait for muffled heart sounds. Hypotension + pericardial blood = surgery. A negative ultrasound doesn't exclude it.",
+    "<b>In extremis</b> → left anterolateral thoracotomy + right chest tube. <b>Has a pulse + pericardial blood</b> → sternotomy.",
+    "<b>Chest and abdomen, unstable</b> → bilateral chest tubes + laparotomy + pericardial window through the diaphragm.",
+    "<b>Before a long transport:</b> no pneumothorax is too small for a tube. If unsure, put one in.",
+    "<b>Big air leak</b> → take the tube off suction, onto water seal. Think airway injury."
+   ],
+   "key_numbers": [
+    [
+     "Needle decompression",
+     "≥14 G, 8 cm · 4th–5th ICS anterior axillary line · alternate 2nd ICS mid-clavicular (primary site in children)"
+    ],
+    [
+     "Chest tube size",
+     "≥24 Fr · haemothorax ≥28 Fr"
+    ],
+    [
+     "Thoracotomy triggers",
+     "1,500 mL at once · or &gt;200–250 mL/h · or ongoing transfusion need"
+    ],
+    [
+     "Sucking chest wound",
+     "Matters when the hole is &gt;2/3 of tracheal diameter"
+    ],
+    [
+     "The 'box'",
+     "Below the clavicles, above the costal margin, medial to the mid-clavicular lines"
+    ],
+    [
+     "Airway injury",
+     "Usually within 2 cm of the carina"
+    ],
+    [
+     "Retained haemothorax",
+     "Blood still there after 72 h of drainage · act if &gt;300 mL and clinically significant"
+    ],
+    [
+     "Pleural tPA",
+     "50 mg in 100 mL saline, clamp several hours, daily up to 3 days"
+    ],
+    [
+     "Trauma pneumonectomy",
+     "Mortality 50–100%"
+    ],
+    [
+     "Combat vs civilian",
+     "Chest injury in 10% of combat casualties, mostly penetrating · civilian &gt;90% blunt"
+    ]
+   ],
+   "flow": [
+    "<b>Shocked or can't breathe + chest wound</b> → decompress first (needle or tube), think later.",
+    "<b>CPR or in extremis</b> → left thoracotomy + right chest tube.",
+    "<b>Abdominal wound too</b> → chest tube(s) + laparotomy ± window through the diaphragm. Blood in the pericardium → sternotomy. Chest tube pouring → add thoracotomy.",
+    "<b>Central wound</b> → ultrasound. Pericardial blood → sternotomy. Unclear, no ultrasound, or haemothorax present → subxiphoid window (only if stable) or sternotomy.",
+    "<b>Lateral wound</b> → chest tube. 1,500 mL or ongoing bleeding → anterolateral thoracotomy on that side.",
+    "<b>Subclavian</b> → proximal control first: right side by sternotomy, left side by high anterior thoracotomy (3rd space).",
+    "<b>Tamponade far from a surgeon</b> → blood or fluid, ultrasound-guided pericardiocentesis to buy time. It will refill.",
+    "<b>Flail chest</b> → pain control, regional block, oxygen, chest tube before evacuation, low threshold to intubate."
+   ],
+   "pitfalls": [
+    "A 5 cm IV cannula rarely reaches the pleura. Carry dedicated 8 cm needles.",
+    "A needle is a holding measure. It does nothing for a haemothorax.",
+    "Negative pericardial ultrasound + penetrating chest wound: blood may have drained into the pleura.",
+    "Contained great vessel injury seldom causes hypotension. Look for bleeding elsewhere.",
+    "Haemothorax may come from the <b>abdomen</b> through a torn diaphragm.",
+    "Lung bleeds at low pressure and often stops with a tube. Intercostal arteries don't.",
+    "Suction on a big air leak can make ventilation worse.",
+    "Don't pack the pericardium: you can cause tamponade.",
+    "<b>The CPG contradicts itself on flail chest.</b> The text says every flail chest gets a tube before evacuation, even without a visible pneumothorax. Its audit criteria count a tube without a pneumothorax or haemothorax as a miss. For transport, follow the text and write down why."
+   ],
+   "caf_notes": [
+    "<b>Contact list:</b> the CPG's ECMO numbers go to the US military team. Find out the CAF route before you need it. Verify locally.",
+    "<b>Check your kit</b> for 8 cm decompression needles, ≥28 Fr tubes, Heimlich valves and autotransfusion gear.",
+    "The guideline dates from 2018. Current TCCC and Canadian trauma teaching may differ on tube size, finger thoracostomy and antibiotics. Verify locally.",
+    "Rib fixation usually waits for Role 4, which for you means home."
+   ],
+   "cards": [
+    {
+     "t": "Needle decompression:<br>Site: {{c1::4th–5th ICS, anterior axillary line}}<br>Needle: {{c1::≥14 G, 8 cm}}",
+     "x": "Alternate: 2nd ICS mid-clavicular (primary in children).",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Two needle decompressions, no improvement:<br>Think: {{c1::Haemothorax, contusion, diaphragm injury::3}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Clinical presentation: Chest wound, SBP 70, absent breath sounds on the left.<br>Dx: {{c1::Tension pneumothorax}}<br>Mx: {{c2::Decompress now, no imaging}}",
+     "x": "",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Chest tube size:<br>Combat trauma: {{c1::≥24 Fr}}<br>Haemothorax: {{c1::≥28 Fr}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Massive haemothorax, thoracotomy if:<br>At once: {{c1::1,500 mL}}<br>Per hour: {{c1::&gt;200–250 mL}}",
+     "x": "Or an ongoing transfusion need.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Sucking chest wound:<br>First Mx: {{c1::Vented chest seal}}<br>Then: {{c1::Chest tube through a separate incision}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Wound beside the sternum, SBP 75, lungs clear, pericardial fluid on eFAST.<br>Dx: {{c1::Cardiac tamponade}}<br>Mx: {{c2::Immediate surgery}}",
+     "x": "Pericardiocentesis only buys time.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Penetrating chest wound, negative pericardial ultrasound:<br>Cardiac injury ruled out? {{c1::No::yes/no}}",
+     "x": "Blood can drain into the pleura.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Penetrating chest trauma, incision:<br>In extremis: {{c1::Left anterolateral thoracotomy + right chest tube}}<br>Pulse + pericardial blood: {{c2::Sternotomy}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Chest + abdominal wounds, unstable:<br>Mx: {{c1::Bilateral chest tubes, laparotomy, window through the diaphragm::3}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Small pneumothorax before a long flight:<br>Mx: {{c1::Chest tube}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Subcutaneous emphysema, haemoptysis, huge air leak after a chest tube.<br>Dx: {{c1::Tracheobronchial injury}}<br>Tube on: {{c2::water seal, not suction}}",
+     "x": "Confirm with bronchoscopy.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Tracheobronchial injury, usual site: within {{c1::2 cm of the carina}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Clinical presentation: Wide mediastinum after a blast, stable.<br>Dx: {{c1::Contained great vessel injury}}<br>Test: {{c1::CT angiogram}}<br>Mx: {{c2::Pain control, then esmolol}}",
+     "x": "If hypotensive, look for another bleed.",
+     "tags": [
+      "vignette"
+     ]
+    },
+    {
+     "t": "Chest tube drains food or gastric contents:<br>Dx: {{c1::Oesophageal perforation}}<br>Damage control Mx: {{c2::Wide drainage, broad-spectrum antibiotics, NG above the injury::3}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Flail chest before evacuation:<br>Mx: {{c1::Pain control, oxygen, chest tube, low threshold to intubate::4}}",
+     "x": "The underlying contusion does the damage.",
+     "tags": []
+    },
+    {
+     "t": "Retained haemothorax:<br>Definition: {{c1::undrained blood after 72 h of chest tube}}<br>Intervene if: {{c1::&gt;300 mL and clinically significant}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Death after trauma pneumonectomy, usual cause: {{c1::Acute right heart failure}}",
+     "x": "Call ECMO early.",
+     "tags": []
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Preferred adult site for needle decompression in this guideline?",
+     "a": "4th–5th space, anterior axillary line",
+     "d": [
+      "2nd space at the mid-clavicular line",
+      "7th intercostal space, posterior axillary line",
+      "3rd intercostal space at the sternal border"
+     ],
+     "x": "The 2nd space is the alternate site, and the primary one in children."
+    },
+    {
+     "q": "Why avoid a standard 5 cm IV cannula for decompression?",
+     "a": "It rarely reaches the pleura",
+     "d": [
+      "It kinks once the lung re-expands",
+      "It is more likely to injure the heart",
+      "It cannot be connected to a one-way valve"
+     ],
+     "x": "Use an 8 cm needle."
+    },
+    {
+     "q": "Two needle decompressions have failed. Best next thought?",
+     "a": "Look for another diagnosis",
+     "d": [
+      "Third needle, same site",
+      "Needle the opposite side as well",
+      "Repeat the X-ray"
+     ],
+     "x": "Haemothorax, contusion or diaphragm injury. Place a tube."
+    },
+    {
+     "q": "Minimum chest tube size for a suspected haemothorax?",
+     "a": "At least 28 Fr",
+     "d": [
+      "At least 14 Fr",
+      "At least 20 Fr",
+      "Any size with suction"
+     ],
+     "x": "At least 24 Fr for other combat chest trauma."
+    },
+    {
+     "q": "Chest tube returns 900 mL, then 250–300 mL every hour. What now?",
+     "a": "Thoracotomy",
+     "d": [
+      "A second chest tube, then observe",
+      "Clamp the tube to tamponade",
+      "CT chest tomorrow morning"
+     ],
+     "x": "More than 200–250 mL/h is a trigger."
+    },
+    {
+     "q": "Hypotension with pericardial blood on eFAST after a fragment wound. Next test?",
+     "a": "None, go to surgery",
+     "d": [
+      "CT chest with contrast",
+      "Formal echocardiogram first",
+      "Repeat eFAST in 15 minutes"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Penetrating chest wound with a pulse and clear haemopericardium. Usual incision?",
+     "a": "Median sternotomy",
+     "d": [
+      "Clamshell",
+      "Left anterolateral thoracotomy",
+      "Right posterolateral thoracotomy"
+     ],
+     "x": "Left anterolateral is for patients in extremis."
+    },
+    {
+     "q": "Unstable with chest and abdominal wounds. Best plan?",
+     "a": "Chest tubes, laparotomy, pericardial window",
+     "d": [
+      "CT head to pelvis, then decide on the first cavity",
+      "Posterolateral thoracotomy, then delayed laparotomy",
+      "Laparotomy alone, with chest imaging after surgery"
+     ],
+     "x": "It checks every major cavity."
+    },
+    {
+     "q": "Tiny pneumothorax, well patient, 6-hour flight tonight. What do you do?",
+     "a": "Place a chest tube",
+     "d": [
+      "Observe and repeat the CXR on landing",
+      "Put a decompression needle in the kit",
+      "Give oxygen and fly at a lower altitude"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Large air leak, and ventilation worsens on suction. First move?",
+     "a": "Switch to water seal",
+     "d": [
+      "Increase the suction pressure",
+      "Clamp the chest tube and wait",
+      "Remove the tube and seal the hole"
+     ],
+     "x": "A Heimlich valve is an alternative."
+    },
+    {
+     "q": "Contained mediastinal haematoma and SBP 75. Most likely reason for the hypotension?",
+     "a": "Bleeding from another injury",
+     "d": [
+      "The haematoma itself",
+      "Neurogenic shock until proven otherwise",
+      "Pain medication"
+     ],
+     "x": "Contained great vessel injuries rarely cause shock."
+    },
+    {
+     "q": "Left subclavian artery injury. How do you get proximal control?",
+     "a": "High left anterior thoracotomy",
+     "d": [
+      "Median sternotomy with left neck extension",
+      "Left infraclavicular incision, lateral third",
+      "Right anterolateral thoracotomy, 4th space"
+     ],
+     "x": "Third space. The right side needs a sternotomy."
+    },
+    {
+     "q": "Which site should you not pack?",
+     "a": "Pericardium",
+     "d": [
+      "Apex of the chest",
+      "Chest wall",
+      "Pulmonary hilum"
+     ],
+     "x": "Risk of causing tamponade."
+    },
+    {
+     "q": "Retained haemothorax means blood remains after how long with a chest tube?",
+     "a": "72 h",
+     "d": [
+      "12 h",
+      "24 h",
+      "2 weeks"
+     ],
+     "x": "Consider more drainage if over 300 mL and clinically significant."
+    }
+   ],
+   "cases": [
+    {
+     "title": "Fragment beside the sternum",
+     "stem": "A soldier has a fragment wound 2 cm left of the sternum. SBP 82, HR 130, breath sounds equal. eFAST: no pneumothorax, pericardial view negative, small left haemothorax.",
+     "qa": [
+      [
+       "Does the negative pericardial view reassure you?",
+       "No. The wound is in the box and blood may have drained into the left chest."
+      ],
+      [
+       "What do you do first?",
+       "Left chest tube, at least 28 Fr. Blood running."
+      ],
+      [
+       "It drains 400 mL and SBP stays at 85. Next?",
+       "To the OR. High suspicion of cardiac injury → sternotomy. A subxiphoid window is only for stable patients."
+      ],
+      [
+       "They lose their pulse on the way. Now?",
+       "Left anterolateral resuscitative thoracotomy plus right chest tube."
+      ],
+      [
+       "No surgeon for 40 minutes and the pericardium is now full. What can you do?",
+       "Transfuse and do an ultrasound-guided pericardiocentesis. Expect it to refill."
+      ]
+     ]
+    },
+    {
+     "title": "Ready to fly",
+     "stem": "After a rollover, a casualty has six left rib fractures with a flail segment, SpO2 91% on oxygen, a small apical pneumothorax and a 5-hour flight at 20:00.",
+     "qa": [
+      [
+       "Can the pneumothorax be watched?",
+       "No. Not before prolonged transport. Place a chest tube."
+      ],
+      [
+       "If there were no pneumothorax, would they still get a tube?",
+       "The CPG text says yes for any flail chest before evacuation. Document the reason."
+      ],
+      [
+       "How do you treat the pain?",
+       "Regional or local block plus careful systemic analgesia. Too much opioid depresses breathing."
+      ],
+      [
+       "Would you intubate before the flight?",
+       "Low threshold. Contusion worsens over hours, and 91% on oxygen leaves no reserve."
+      ],
+      [
+       "The tube bubbles continuously and tidal volumes fall on suction. What now?",
+       "Take it off suction, onto water seal or a Heimlich valve. Suspect airway injury, add a second tube if the lung stays down, arrange bronchoscopy."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Wartime Thoracic Injury",
+    "## Tension",
+    "- 4th–5th ICS, anterior axillary line",
+    "- ≥14 G, 8 cm",
+    "- Then a chest tube",
+    "- Two failures: rethink",
+    "## Haemothorax",
+    "- Tube ≥28 Fr",
+    "- 1,500 mL at once: thoracotomy",
+    "- &gt;200–250 mL/h: thoracotomy",
+    "- May come from the abdomen",
+    "## Tamponade",
+    "- Wound in the box",
+    "- eFAST; negative doesn't exclude",
+    "- Surgery now",
+    "- Pericardiocentesis buys time",
+    "## Incision",
+    "- In extremis: left anterolateral + right tube",
+    "- Pulse + pericardial blood: sternotomy",
+    "- Chest + abdomen: tubes, laparotomy, window",
+    "- Subclavian: right sternotomy, left high thoracotomy",
+    "## Airway injury",
+    "- Emphysema, haemoptysis, big leak",
+    "- Water seal, not suction",
+    "- Second tube",
+    "- Bronchoscopy",
+    "## Chest wall",
+    "- Seal, then tube elsewhere",
+    "- Flail: pain control, oxygen, tube before flight",
+    "## Quiet but serious",
+    "- Wide mediastinum: CTA, esmolol",
+    "- Oesophagus: drain, antibiotics",
+    "- Diaphragm: NG tube, then CXR",
+    "## Before transport",
+    "- Tube for any pneumothorax",
+    "- Unsure: tube",
+    "- Low threshold to intubate"
+   ]
+  }
+ ]
+}
