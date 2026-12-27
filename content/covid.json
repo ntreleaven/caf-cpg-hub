@@ -1,0 +1,553 @@
+{
+ "cluster": {
+  "num": 12,
+  "slug": "covid",
+  "title": "COVID-19",
+  "blurb": "Hold a hypoxic, infectious patient with limited oxygen, and know which parts of the 2021 advice to ignore.",
+  "order": [
+   "ID85"
+  ],
+  "compare": [
+   {
+    "title": "2021 guideline vs now",
+    "cols": [
+     "This CPG (Apr 2021)",
+     "Ontario Health (Jul 2025)"
+    ],
+    "rows": [
+     [
+      "Mild, high risk",
+      "No clear advice; antibody drugs under emergency authorization",
+      "Nirmatrelvir/ritonavir within 5 days, or remdesivir within 7 days"
+     ],
+     [
+      "Needs oxygen",
+      "Remdesivir, dexamethasone, or both",
+      "Dexamethasone + remdesivir"
+     ],
+     [
+      "High-flow or non-invasive ventilation",
+      "Dexamethasone ± remdesivir",
+      "Dexamethasone + baricitinib or tocilizumab"
+     ],
+     [
+      "Ventilated",
+      "Dexamethasone",
+      "Dexamethasone + baricitinib or tocilizumab"
+     ],
+     [
+      "Dexamethasone dose",
+      "6 mg daily, up to 10 days",
+      "Same"
+     ],
+     [
+      "Antibody drugs",
+      "Bamlanivimab, casirivimab-imdevimab",
+      "Not listed"
+     ],
+     [
+      "Convalescent plasma",
+      "Tracked as an audit measure",
+      "Not listed"
+     ]
+    ],
+    "note": "Ontario is one province. Check your own, and CAF direction. <a href=\"https://www.ontariohealth.ca/content/dam/ontariohealth/documents/summary-of-recommendations-for-drug-therapy-for-adults-with-covid-19.pdf\">Ontario Health summary</a>."
+   },
+   {
+    "title": "MedCon levels",
+    "cols": [
+     "Patient",
+     "Do this"
+    ],
+    "rows": [
+     [
+      "0",
+      "Released from isolation",
+      "Back to work"
+     ],
+     [
+      "1",
+      "Mild, SpO2 &gt;94% on air, stable",
+      "Isolate, monitor"
+     ],
+     [
+      "2",
+      "Symptoms progressing",
+      "Continuous monitoring, plan the move"
+     ],
+     [
+      "3",
+      "Oxygen up to 4 L/min",
+      "Move to higher care in theatre"
+     ],
+     [
+      "4",
+      "Oxygen over 4 L/min",
+      "Move out of theatre, critical care transport"
+     ],
+     [
+      "5 / 5I",
+      "ICU care / intubated",
+      "Urgent critical care transport"
+     ]
+    ],
+    "note": "A US theatre tool. Useful as a shared language for planning."
+   }
+  ]
+ },
+ "cpgs": [
+  {
+   "id": "ID85",
+   "slug": "covid-19-in-austere-environments",
+   "title": "COVID-19 in Austere Operational Environments",
+   "date": "23 Apr 2021",
+   "pdf": "https://jts.health.mil/assets/docs/Management_of_COVID-19_in_Austere_Operational_Environments.pdf",
+   "pages": 41,
+   "priority": "awareness",
+   "why": "Read this as a guide to holding one ventilated, hypoxic, infectious patient for 24 hours with limited oxygen. That part still holds. The 2021 drug advice does not.",
+   "bottom_line": [
+    "<b>The drug figure is from early 2021 and is out of date.</b> Use current Canadian guidance (see the 2021 vs now table on the cluster page).",
+    "<b>Oxygen is the limiting supply.</b> Count it on day one, plan the refill, and bring <b>double</b> what you expect to need for a move.",
+    "<b>Ask for evacuation early.</b> It can take more than 24 h. Start at MedCon 2, when symptoms are progressing, before oxygen is needed.",
+    "<b>Watch days 5–7.</b> That's when patients tend to crash.",
+    "<b>Intubate cleanly:</b> best PPE, 5 min passive pre-oxygenation, RSI, video laryngoscope, avoid bagging, viral filter, EtCO2.",
+    "<b>Clamp the tube before any disconnection.</b> It protects the team and keeps the lungs open.",
+    "<b>Lung-protective ventilation:</b> 6 mL/kg ideal weight, plateau &lt;30, driving pressure &lt;15, accept a high CO2 if pH &gt;7.30.",
+    "<b>Keep the lungs dry</b>, prone early, give clot prophylaxis, and call a remote intensivist."
+   ],
+   "key_numbers": [
+    [
+     "Walk test",
+     "3 min on the spot · fail = can't finish, or SpO2 &lt;94%"
+    ],
+    [
+     "Typical crash",
+     "Day 5–7 of symptoms"
+    ],
+    [
+     "MedCon 3 vs 4",
+     "Up to 4 L/min vs more than 4 L/min"
+    ],
+    [
+     "D-cylinder at 15 L/min",
+     "20–30 min"
+    ],
+    [
+     "D-cylinder on a ventilator, 100%, high-pressure hose",
+     "30–45 min"
+    ],
+    [
+     "SAROS concentrator",
+     "3 L/min · battery 30 min"
+    ],
+    [
+     "SpO2 goal to save oxygen",
+     "88–92%"
+    ],
+    [
+     "Tidal volume",
+     "6 mL/kg ideal body weight"
+    ],
+    [
+     "Pressures",
+     "Plateau &lt;30 · driving &lt;15 · peak &lt;35 cmH2O"
+    ],
+    [
+     "PEEP",
+     "Go up to 12 early if BP allows · consider inverse ratio at 18"
+    ],
+    [
+     "Prone",
+     "16 h in every 24"
+    ],
+    [
+     "Vasopressors",
+     "Norepinephrine first · add vasopressin 0.04 units/min above 12 µg/min · MAP 60–65"
+    ],
+    [
+     "Dexamethasone (needs oxygen)",
+     "6 mg daily, up to 10 days (same in 2021 and now)"
+    ],
+    [
+     "May not tolerate flight",
+     "Needs &gt;3 L/min to keep SpO2 &gt;93%"
+    ]
+   ],
+   "flow": [
+    "<b>Suspected case</b> → mask on the patient → isolate, away from the trauma bay → one designated provider.",
+    "<b>Assess</b> → vitals, work of breathing, walk test → malaria test if febrile in an endemic area → think PE, pneumothorax, MI.",
+    "<b>Mild, SpO2 &gt;94%</b> (MedCon 1) → isolate and monitor, by video if you can.",
+    "<b>Getting worse</b> (MedCon 2) → continuous monitoring, start the evacuation request.",
+    "<b>Needs oxygen</b> (MedCon 3–4) → dexamethasone, count oxygen, awake proning, move the patient.",
+    "<b>Tiring</b> → intubate early and calmly → lung-protective settings → PEEP up → prone ± paralysis.",
+    "<b>Before the move</b> → two IVs or a central line, arterial line, gastric tube, double oxygen, tube clamp ready, handover including infection status."
+   ],
+   "pitfalls": [
+    "<b>Following the 2021 drug figure.</b> The antibodies it lists lost their US authorization, and convalescent plasma, still in its audit list, isn't in Ontario's current recommendations.",
+    "Giving dexamethasone to someone who doesn't need oxygen.",
+    "Using a ventilator with no PEEP. The CPG says a BVM with a PEEP valve is better than a SAVe I.",
+    "Disconnecting without clamping.",
+    "HME alone. It humidifies but doesn't stop virus. You need HEPA or HME-F.",
+    "Early cricothyroidotomy because it's the airway you know. These patients usually have time: use a supraglottic airway or get help.",
+    "Trusting EtCO2 as PaCO2. An EtCO2 of 40 may be a PaCO2 of 60.",
+    "Chasing urine output with fluid once ATN has set in.",
+    "Stopping sedation before the paralytic has worn off.",
+    "<b>The SpO2 goal changes through the document:</b> 88–92% to save oxygen, 88–95% on the ventilator, &gt;92% in the MedCon levels, &gt;93% before flight. Pick one for the task and say it out loud."
+   ],
+   "caf_notes": [
+    "<b>Current Canadian drug guidance:</b> <a href='https://www.ontariohealth.ca/content/dam/ontariohealth/documents/summary-of-recommendations-for-drug-therapy-for-adults-with-covid-19.pdf'>Ontario Health, July 2025</a>. Oxygen needed: dexamethasone 6 mg plus remdesivir. High-flow, ventilated or on pressors: dexamethasone plus baricitinib <b>or</b> tocilizumab. Your province or CAF formulary may differ. Verify locally.",
+    "The phone numbers in this CPG are US lines. Know your own reach-back number for critical care, and test it before you need it.",
+    "Isolation, quarantine and PPE rules have changed since 2021. Follow current CAF force health protection direction.",
+    "The clot prophylaxis doses (enoxaparin 30 mg BID or heparin 7,500 units q8h) are the 2021 US ones. Check your local protocol.",
+    "The skills carry over to influenza, other viral pneumonias and any ARDS patient you have to hold."
+   ],
+   "cards": [
+    {
+     "t": "COVID-19, dexamethasone:<br>Give when: {{c1::patient needs oxygen}}<br>Dose: {{c1::6 mg daily, up to 10 days}}",
+     "x": "No oxygen need = don't give it.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Severe COVID-19 (needs oxygen):<br>Mx now: {{c1::Dexamethasone + remdesivir::2}}",
+     "x": "Ontario Health, July 2025.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Critical COVID-19 (high-flow, ventilated, pressors):<br>Mx now: {{c1::Dexamethasone + baricitinib or tocilizumab}}",
+     "x": "Ontario Health, July 2025.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Day 6 of COVID-19, SpO2 96% at rest, 90% after 3 min walking on the spot.<br>Next: {{c1::Monitor closely, plan evacuation}}",
+     "x": "Failed walk test: &lt;94% or can't finish.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "COVID-19, typical day of crash: {{c1::5–7}}",
+     "x": "From first symptoms.",
+     "tags": []
+    },
+    {
+     "t": "Infectious airway, RSI:<br>Pre-oxygenate: {{c1::passively, 5 min}}<br>Avoid: {{c1::bagging}}<br>Add: {{c1::viral filter}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Ventilated infectious patient, before disconnecting: {{c1::Clamp the ETT}}",
+     "x": "Limits aerosol and lung collapse.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Ventilator filters:<br>HME stops virus? {{c1::No::yes/no}}<br>Use instead: {{c1::HEPA or HME-F}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "ARDS ventilation:<br>Tidal volume: {{c1::6 mL/kg ideal weight}}<br>Plateau: {{c1::&lt;30 cmH2O}}<br>Driving pressure: {{c1::&lt;15 cmH2O}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "ARDS, permissive hypercapnia: OK while pH {{c1::&gt;7.30}}",
+     "x": "This CPG's limit.",
+     "tags": []
+    },
+    {
+     "t": "Oxygen running low, ventilated patient:<br>Mx: {{c1::SpO2 goal 88–92%, more PEEP, sedate ± paralyse, prone::4}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Full D-cylinder at 15 L/min lasts: {{c1::20–30 min}}",
+     "x": "For a move, bring double your estimate.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "ARDS, proning: {{c1::16 h per 24 h}}<br>Have ready: {{c1::push-dose pressor}}",
+     "x": "Secure IV access first.",
+     "tags": []
+    },
+    {
+     "t": "Septic or distributive shock:<br>1st: {{c1::Norepinephrine}}<br>Add: {{c1::vasopressin 0.04 units/min}}",
+     "x": "This CPG adds it above 12 µg/min.",
+     "tags": []
+    },
+    {
+     "t": "Clinical presentation: Ventilated, high PEEP, sudden rise in peak pressure, BP drops.<br>Dx: {{c1::Tension pneumothorax}}",
+     "x": "",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "SpO2 97% on room air, mild cough, day 2. Dexamethasone?",
+     "a": "No, not without an oxygen need",
+     "d": [
+      "Yes, 6 mg daily for 10 days",
+      "Yes, but only if aged over 50 years",
+      "Yes, as a single 6 mg dose"
+     ],
+     "x": "No benefit, possible harm."
+    },
+    {
+     "q": "Needs 2 L/min by nasal prongs, day 6. Which treatment fits current Ontario guidance?",
+     "a": "Dexamethasone and remdesivir",
+     "d": [
+      "Convalescent plasma",
+      "Casirivimab and imdevimab infusion",
+      "Dexamethasone and tocilizumab"
+     ],
+     "x": "Tocilizumab or baricitinib is for new respiratory support."
+    },
+    {
+     "q": "Now ventilated, already on dexamethasone. What do current guidelines add?",
+     "a": "Baricitinib or tocilizumab",
+     "d": [
+      "A second antiviral drug for 5 days",
+      "Higher-dose dexamethasone",
+      "Bamlanivimab or plasma"
+     ],
+     "x": "One or the other."
+    },
+    {
+     "q": "When should you first ask about evacuation?",
+     "a": "When symptoms are progressing",
+     "d": [
+      "When oxygen reaches 4 L/min",
+      "When intubation is being planned",
+      "After a positive PCR result"
+     ],
+     "x": "MedCon 2. It may take more than 24 h."
+    },
+    {
+     "q": "Which walk test result is a fail?",
+     "a": "SpO2 93% at 3 minutes",
+     "d": [
+      "Heart rate 115 at 3 minutes",
+      "SpO2 95% at 3 minutes",
+      "Mild breathlessness, SpO2 96%"
+     ],
+     "x": "Below 94% or unable to finish."
+    },
+    {
+     "q": "Best pre-oxygenation for an infectious patient?",
+     "a": "Passive 100% oxygen, 5 min",
+     "d": [
+      "Bagging at 15 L/min for 1 min",
+      "Nebuliser, then a bag-valve mask",
+      "CPAP by an unfiltered mask, 5 min"
+     ],
+     "x": ""
+    },
+    {
+     "q": "You need to swap ventilators. What comes first?",
+     "a": "Clamp the tube",
+     "d": [
+      "Turn PEEP to zero",
+      "Deflate the cuff",
+      "Suction the airway open"
+     ],
+     "x": "Less aerosol, less collapse."
+    },
+    {
+     "q": "Transport takes 40 minutes at 15 L/min. How many full D-cylinders should you bring?",
+     "a": "Four",
+     "d": [
+      "One",
+      "Two",
+      "Three"
+     ],
+     "x": "About two are needed (20–30 min each). Bring double."
+    },
+    {
+     "q": "Plateau pressure is 34 on 6 mL/kg. Next step?",
+     "a": "Lower the tidal volume",
+     "d": [
+      "Raise PEEP by 5",
+      "Raise the rate to 40",
+      "Accept it if SpO2 is good"
+     ],
+     "x": "1 mL/kg steps. Keep the rate at 35 or below."
+    },
+    {
+     "q": "Only two devices are available. Which is better for severe hypoxia?",
+     "a": "BVM with a PEEP valve",
+     "d": [
+      "SAVe I, no PEEP",
+      "Either, if FiO2 is 100%",
+      "SAVe I with a filter added"
+     ],
+     "x": "You need PEEP."
+    },
+    {
+     "q": "Which filter protects staff from exhaled virus?",
+     "a": "HME-F",
+     "d": [
+      "HME",
+      "Debris filter",
+      "Heated humidifier"
+     ],
+     "x": "Or HEPA."
+    },
+    {
+     "q": "EtCO2 40 in severe ARDS, no blood gas yet. What is the likely PaCO2?",
+     "a": "Possibly much higher",
+     "d": [
+      "Always about 45",
+      "Probably lower",
+      "The same, if the trace is square"
+     ],
+     "x": "The gap widens in sick lungs."
+    },
+    {
+     "q": "Febrile, coughing soldier in a malaria area. What is the minimum test?",
+     "a": "Rapid malaria test",
+     "d": [
+      "Chest X-ray",
+      "COVID-19 PCR",
+      "Respiratory pathogen panel"
+     ],
+     "x": "Don't anchor on COVID."
+    },
+    {
+     "q": "Ventilated patient is oliguric after 1 L of crystalloid. What now?",
+     "a": "Suspect ATN, stop chasing with fluid",
+     "d": [
+      "Give another 2 L over an hour",
+      "Give furosemide every hour until urine flows",
+      "Wait 24 hours and then reassess"
+     ],
+     "x": "Check the Foley, watch potassium, move toward a site with dialysis."
+    }
+   ],
+   "cases": [
+    {
+     "title": "Day six at the outpost",
+     "stem": "A 52-year-old contractor has had cough and fever for 6 days. SpO2 95% at rest. Your outpost has two SAROS units, three D-cylinders, one transport ventilator and one medic. Evacuation takes about 24 hours.",
+     "qa": [
+      [
+       "What quick test tells you more?",
+       "Walk on the spot for 3 minutes. Below 94% or can't finish means higher risk."
+      ],
+      [
+       "They drop to 90%. Do you wait?",
+       "No. It's MedCon 2: request evacuation now, monitor continuously, count oxygen."
+      ],
+      [
+       "Four hours later they need 3 L/min. Treatment?",
+       "Dexamethasone 6 mg. Remdesivir if you can get it. Awake proning if tolerated, and clot prophylaxis."
+      ],
+      [
+       "Oxygen need rises to 6 L/min. How long will your oxygen last?",
+       "SAROS units give 3 L/min each, so two together reach about 5–6 L/min and the cylinders are your only reserve. This is MedCon 4: upgrade the evacuation and call critical care."
+      ],
+      [
+       "What else could it be?",
+       "PE, pneumothorax, MI, bacterial pneumonia, malaria."
+      ]
+     ]
+    },
+    {
+     "title": "Tube, then fly",
+     "stem": "Same patient, now RR 38, exhausted, SpO2 86% on a non-rebreather. The critical care transport team is 3 hours out.",
+     "qa": [
+      [
+       "Who intubates and how?",
+       "The most experienced person, in best PPE, with one assistant. Passive oxygen for 5 min, RSI, video laryngoscope, no bagging if possible."
+      ],
+      [
+       "First pass fails. Next?",
+       "Supraglottic airway with a viral filter, bag with PEEP until oxygenated, then try again."
+      ],
+      [
+       "Starting ventilator settings?",
+       "6 mL/kg ideal weight, PEEP up towards 12 as BP allows, plateau &lt;30, rate ≤35."
+      ],
+      [
+       "SpO2 stays 84%. Options?",
+       "Deeper sedation, paralysis, prone, check for a plug or pneumothorax, call for advice."
+      ],
+      [
+       "MAP is 52 on PEEP 14. What do you do?",
+       "Consider PEEP effect, sedation and pneumothorax. Small fluid bolus if responsive, norepinephrine to MAP 60–65."
+      ],
+      [
+       "The team arrives. How do you swap ventilators?",
+       "Clamp the tube, swap, unclamp, then confirm SpO2 and EtCO2 before they leave."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# COVID-19, Austere",
+    "## Still useful",
+    "- Oxygen planning",
+    "- Clean airway",
+    "- Lung protection",
+    "- Early evacuation",
+    "## Out of date",
+    "- Antibody drugs",
+    "- Convalescent plasma",
+    "- Quarantine and PPE rules",
+    "- Use current guidance",
+    "## Spot the sick",
+    "- Day 5–7",
+    "- Walk test &lt;94%",
+    "- Age &gt;50, heart or lung disease",
+    "## MedCon",
+    "- 1: mild, &gt;94%",
+    "- 2: progressing, ask to move",
+    "- 3: ≤4 L/min",
+    "- 4: &gt;4 L/min",
+    "- 5: ICU or airway",
+    "## Oxygen",
+    "- D-cylinder: 20–30 min at 15 L",
+    "- SAROS: 3 L/min",
+    "- Bring double",
+    "- Goal 88–92%",
+    "## Airway",
+    "- Best PPE",
+    "- Passive oxygen 5 min",
+    "- RSI, video",
+    "- Clamp before disconnecting",
+    "- HEPA or HME-F",
+    "## Ventilator",
+    "- 6 mL/kg",
+    "- Plateau &lt;30, driving &lt;15",
+    "- PEEP up to 12 early",
+    "- Prone 16 h",
+    "## Drugs now",
+    "- Oxygen: dex + remdesivir",
+    "- Critical: dex + baricitinib or tocilizumab",
+    "- Clot prophylaxis",
+    "## Watch for",
+    "- Pneumothorax",
+    "- ATN",
+    "- Myocarditis, arrhythmia",
+    "- Mucous plug"
+   ]
+  }
+ ]
+}
