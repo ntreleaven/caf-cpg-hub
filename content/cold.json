@@ -1,0 +1,943 @@
+{
+ "cluster": {
+  "num": 11,
+  "slug": "cold",
+  "title": "Cold & Hypothermia",
+  "blurb": "Keep trauma patients warm in any climate, thaw frostbite once, and get iloprost started inside the window.",
+  "order": [
+   "ID59",
+   "ID23"
+  ],
+  "compare": [
+   {
+    "title": "Which cold problem is it?",
+    "cols": [
+     "Clues",
+     "Rewarm",
+     "Then"
+    ],
+    "rows": [
+     [
+      "Frostnip",
+      "Pale, numb exposed skin; normal within 30 min",
+      "Shelter, body heat",
+      "Warning sign: fix clothing"
+     ],
+     [
+      "Frostbite, may refreeze",
+      "Hard, white, waxy, numb",
+      "Don't",
+      "Pad, evacuate frozen"
+     ],
+     [
+      "Frostbite, safe to thaw",
+      "Hard, white, waxy, numb",
+      "Bath 37–39°C, ~30 min",
+      "Grade, iloprost ≤72 h, evacuate"
+     ],
+     [
+      "Non-freezing cold injury",
+      "Wet and cold for hours to days, numb, little to see",
+      "Slow, dry, room temperature",
+      "Evacuate if not normal at 1 h"
+     ],
+     [
+      "Cold panniculitis",
+      "Itchy red nodules on cheeks, thighs or buttocks",
+      "Avoid cold",
+      "Settles in weeks"
+     ],
+     [
+      "Trauma-induced hypothermia",
+      "Any trauma casualty, any climate, core &lt;36°C",
+      "Wrap + torso heat + warm blood",
+      "Continuous core temperature"
+     ]
+    ],
+    "note": "More than one can be present. Hypothermia comes first, then frostbite, then NFCI."
+   },
+   {
+    "title": "Frostbite grade to treatment",
+    "cols": [
+     "Cyanosis after thaw",
+     "Amputation risk",
+     "Treatment"
+    ],
+    "rows": [
+     [
+      "Grade 1",
+      "None",
+      "0%",
+      "Supportive care"
+     ],
+     [
+      "Grade 2",
+      "Distal phalanx",
+      "1%",
+      "+ iloprost"
+     ],
+     [
+      "Grade 3a",
+      "Middle phalanx",
+      "31%",
+      "+ iloprost, call about thrombolysis"
+     ],
+     [
+      "Grade 3b",
+      "Proximal phalanx",
+      "67%",
+      "+ iloprost, consider thrombolysis ≤24 h"
+     ],
+     [
+      "Grade 4",
+      "Hand or foot",
+      "98%",
+      "+ iloprost, consider thrombolysis ≤24 h"
+     ]
+    ],
+    "note": "Thumb and great toe have no 3a. Supportive care = aloe, non-adherent dressing, elevation, analgesia, tetanus."
+   }
+  ]
+ },
+ "cpgs": [
+  {
+   "id": "ID59",
+   "slug": "freezing-and-non-freezing-cold-injuries",
+   "title": "Freezing and Non-Freezing Cold Injuries",
+   "date": "19 Nov 2026",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/Freezing_Cold_Injuries_and_Non-Freezing_Cold_Injuries_ID59_19_Nov_26.pdf",
+   "pages": 42,
+   "priority": "core",
+   "why": "Frostbite now has a drug that saves fingers, and a clock that starts when the tissue thaws. You need to thaw it once, grade it, and get iloprost running or the patient moving.",
+   "bottom_line": [
+    "<b>Treat hypothermia and trauma first.</b> Use MHARCH: hypothermia comes straight after massive haemorrhage.",
+    "<b>Could it refreeze? Don't thaw it.</b> Thaw once, when you can keep it thawed.",
+    "<b>Frostbite: rapid rewarming</b> in water at <b>37–39°C</b>, about 30 min, until soft, pliable and flushed.",
+    "<b>Non-freezing cold injury (NFCI): slow, dry, room-temperature rewarming.</b> No warm water, no fires.",
+    "<b>Grade after thawing</b> by how far the cyanosis goes. Write down the time of complete thaw: that's your treatment clock.",
+    "<b>Iloprost</b> for Grades 2–4, within <b>72 h</b> of rewarming. <b>Thrombolysis</b> for severe injury, within <b>24 h</b>.",
+    "<b>Avoid ketamine in frostbite.</b> Use acetaminophen, an NSAID and opioids.",
+    "<b>Don't rub, don't use snow, don't pop blisters.</b> Aloe vera, non-adherent dressing, elevate, tetanus."
+   ],
+   "key_numbers": [
+    [
+     "Frostbite freezes at",
+     "Tissue below −0.55°C"
+    ],
+    [
+     "NFCI risk",
+     "Cold and wet, anywhere below 15°C"
+    ],
+    [
+     "Wind chill −32°C",
+     "Cheek frostbite within 30 min"
+    ],
+    [
+     "Water bath",
+     "37–39°C · about 30 min · until soft and flushed"
+    ],
+    [
+     "Amputation risk by grade",
+     "1: 0% · 2: 1% · 3a: 31% · 3b: 67% · 4: 98%"
+    ],
+    [
+     "Iloprost window",
+     "≤72 h from rewarming"
+    ],
+    [
+     "Iloprost (US label)",
+     "0.5 ng/kg/min, up by 0.5 every 30 min, max 2 · 6 h/day, up to 8 days"
+    ],
+    [
+     "Iloprost (Yukon)",
+     "0.2 µg/mL · max 30 mL/h (40–50 kg), 40 (51–74 kg), 50 (≥75 kg) · 5 days"
+    ],
+    [
+     "Systemic thrombolysis",
+     "≤24 h · alteplase 0.15 mg/kg bolus, then 0.15 mg/kg/h × 6 h (max 100 mg) · or tenecteplase 0.25 mg/kg (max 25 mg)"
+    ],
+    [
+     "After thrombolysis",
+     "Enoxaparin 1 mg/kg BID × 7 days, then aspirin 81 mg × 4 weeks"
+    ],
+    [
+     "Tetanus",
+     "Dirty wound: booster if ≥5 years since the last"
+    ],
+    [
+     "Surgery",
+     "Usually wait 4–6 weeks for the tissue to declare itself"
+    ],
+    [
+     "Return to full duty after severe frostbite",
+     "50–89% can't, or are discharged"
+    ]
+   ],
+   "flow": [
+    "<b>Cold, numb hands or feet</b> → MHARCH → shelter, dry clothes, rings and boots off.",
+    "<b>Hard, pale, waxy, insensate?</b> → frostbite. <b>Soft, wet-cold history, numb for hours, little to see?</b> → NFCI. Both can be present: treat frostbite first.",
+    "<b>Frostbite, may refreeze</b> → pad, don't use the limb, evacuate frozen.",
+    "<b>Frostbite, won't refreeze</b> → pain relief → 37–39°C bath → pat dry → record thaw time and photograph.",
+    "<b>Grade by cyanosis</b> → none: 1 · fingertip segment: 2 · middle segment: 3a · base of the finger: 3b · hand or foot: 4.",
+    "<b>Grade 1</b> → supportive care. <b>Grade 2–4</b> → iloprost and expedited evacuation. <b>Severe and under 24 h</b> → consider adding thrombolysis if there are no contraindications.",
+    "<b>NFCI</b> → slow dry warming, elevate, limit walking → still painful, numb or abnormal pinprick after 1 h → evacuate."
+   ],
+   "pitfalls": [
+    "<b>Refreezing after a thaw</b> costs more tissue than staying frozen a little longer.",
+    "Using a warm bath for NFCI. It worsens pain and swelling.",
+    "Stopping the bath at 30 minutes when the tissue is still hard.",
+    "Grading while it is still frozen. You can't.",
+    "<b>Two iloprost dilutions.</b> The US formula works out to 1 µg/mL and the Yukon mix is 0.2 µg/mL. The same mL/h gives a five-fold different dose. Never swap the rates.",
+    "<b>NSAIDs:</b> scheduled for everyone, but the supply list says to avoid them when thrombolysis is planned. Decide before the first dose.",
+    "<b>Grade 2: the CPG disagrees with itself.</b> The main text says iloprost and expedited evacuation. The Role 1 algorithm keeps Grades 1–2 locally for 48–72 h. Follow the main text.",
+    "<b>Who gets thrombolysis varies too:</b> Grade 3b–4 or a perfusion defect in the drug table, Grade 3–4 in the audit section, Grade 4 only in Whitehorse. Call for advice.",
+    "Mild fever (38–38.5°C) at 12–36 h in NFCI is common. No prophylactic antibiotics."
+   ],
+   "caf_notes": [
+    "<b>Two of the protocols in this guideline are Canadian:</b> Whitehorse General Hospital's algorithm and the Yukon EMS iloprost protocol. For Arctic work, these may be your real referral pathway.",
+    "Whitehorse differs from the JTS table: thrombolysis for Grade 4 only, enoxaparin for 72 h rather than 7 days, and clear blisters debrided or aspirated in hospital.",
+    "<b>Find out who stocks iloprost</b> on your route and how to get it. Canadian availability and approval may differ from the US product. Verify locally.",
+    "Agree on your exercise's refreeze rule, water-bath kit (thermometer or sous-vide) and reporting chain before you deploy north."
+   ],
+   "cards": [
+    {
+     "t": "Frostbite vs NFCI, rewarming:<br>Frostbite: {{c1::rapid, water bath 37–39°C}}<br>NFCI: {{c2::slow, dry, room temperature}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Frostbite, water bath:<br>Temp: {{c1::37–39°C}}<br>Stop when: {{c1::soft, pliable, flushed}}",
+     "x": "Usually about 30 min.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Frostbite that could refreeze:<br>Mx: {{c1::Don't thaw; pad and evacuate}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Fingers hard, white, waxy, no feeling.<br>Dx: {{c1::Deep frostbite}}",
+     "x": "",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Days in wet boots at 4°C, feet numb for hours, skin nearly normal.<br>Dx: {{c1::Non-freezing cold injury}}",
+     "x": "",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Frostbite grade by cyanosis after thaw:<br>None: {{c1::1}}<br>Distal phalanx: {{c1::2}}<br>Middle / proximal phalanx: {{c1::3a / 3b}}<br>Hand or foot: {{c1::4}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Frostbite, amputation risk:<br>Grade 2: {{c1::1%}}<br>Grade 3a: {{c1::31%}}<br>Grade 3b: {{c1::67%}}<br>Grade 4: {{c1::98%}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Frostbite blisters:<br>Clear: {{c1::Grade 2}}<br>Haemorrhagic: {{c1::Grade 3–4}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Iloprost, frostbite:<br>Grades: {{c1::2–4}}<br>Window: {{c1::72 h from rewarming}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Thrombolysis, frostbite:<br>Who: {{c1::severe, Grade 3–4}}<br>Window: {{c1::24 h from rewarming}}",
+     "x": "The CPG's exact cutoff varies. Call for advice.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Iloprost:<br>Class: {{c1::prostacyclin analogue}}<br>Common SEs: {{c2::headache, flushing, tachycardia, nausea::4}}<br>Correct first: {{c2::hypotension}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Frostbite analgesia, avoid: {{c1::Ketamine}}",
+     "x": "Use acetaminophen, NSAID, opioids. Regular NSAIDs are a problem if thrombolysis is planned.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Frostbite blisters in the field:<br>Mx: {{c1::Leave intact}}",
+     "x": "In hospital, clear ones may be aspirated if painful or limiting movement.",
+     "tags": []
+    },
+    {
+     "t": "Frostbite dressing: {{c1::Aloe vera, non-adherent layer, digits wrapped separately, elevate::4}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "NFCI, evacuate if after 1 h of rewarming: {{c1::Ongoing pain or numbness, abnormal pinprick, swelling::3}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "NFCI, neuropathic pain:<br>Mx: {{c1::Amitriptyline or gabapentin}}",
+     "x": "Off label.",
+     "tags": []
+    },
+    {
+     "t": "Severe frostbite, surgery timing: {{c1::Wait 4–6 weeks}}",
+     "x": "Let the tissue demarcate.",
+     "tags": []
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Frozen toes, and a 3-hour walk out at −25°C is the only way home. What do you do?",
+     "a": "Leave them frozen, pad and move",
+     "d": [
+      "Thaw in warm water, then walk out",
+      "Rub with snow until pink",
+      "Thaw one foot and leave the other frozen"
+     ],
+     "x": "Refreezing after a thaw is worse."
+    },
+    {
+     "q": "Correct water temperature for frostbite?",
+     "a": "37–39°C",
+     "d": [
+      "Room temp, 20–25°C",
+      "30–33°C",
+      "42–45°C"
+     ],
+     "x": ""
+    },
+    {
+     "q": "When do you take the hand out of the bath?",
+     "a": "When it is soft, pliable and flushed",
+     "d": [
+      "At exactly 15 minutes",
+      "When pain begins",
+      "When the first clear blisters appear on the fingers"
+     ],
+     "x": "Usually about 30 minutes, longer if deep."
+    },
+    {
+     "q": "Feet wet at 4°C for three days, numb, no blisters, skin soft. How do you rewarm?",
+     "a": "Slowly, dry, at room temperature",
+     "d": [
+      "In a bath at 37–39°C",
+      "In front of a stove",
+      "With chemical heat packs taped directly to both soles"
+     ],
+     "x": "This is NFCI."
+    },
+    {
+     "q": "After thawing, cyanosis covers only the fingertip segments. Grade?",
+     "a": "Grade 2",
+     "d": [
+      "Grade 1",
+      "Grade 3a",
+      "Grade 4"
+     ],
+     "x": "Distal phalanx."
+    },
+    {
+     "q": "Cyanosis reaches the hand after thawing. Amputation risk?",
+     "a": "98%",
+     "d": [
+      "1%",
+      "About 31%",
+      "About 67%"
+     ],
+     "x": "Grade 4."
+    },
+    {
+     "q": "Which blister suggests the deeper injury?",
+     "a": "Haemorrhagic",
+     "d": [
+      "Clear, tense",
+      "Clear, on the fingertip",
+      "Ruptured, clear"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Latest time from rewarming to start iloprost?",
+     "a": "72 h",
+     "d": [
+      "6 h",
+      "24 h",
+      "7 days"
+     ],
+     "x": "Thrombolysis is 24 h."
+    },
+    {
+     "q": "Which casualty most clearly needs thrombolysis considered?",
+     "a": "Grade 4, thawed 10 hours ago",
+     "d": [
+      "Grade 1, thawed 2 hours ago",
+      "Grade 4, thawed 4 days ago",
+      "Grade 3b with a head injury, thawed 5 hours ago"
+     ],
+     "x": "Severe, under 24 h, no contraindication."
+    },
+    {
+     "q": "Which analgesic does this guideline say to avoid in frostbite?",
+     "a": "Ketamine",
+     "d": [
+      "Fentanyl",
+      "Morphine",
+      "Acetaminophen"
+     ],
+     "x": "Its audit criteria check that it wasn't used."
+    },
+    {
+     "q": "You inherit an iloprost bag mixed at 0.2 µg/mL. Your chart gives mL/h for 1 µg/mL. If you use the chart rate?",
+     "a": "One fifth of the dose",
+     "d": [
+      "Five times the intended dose",
+      "The intended dose, just slower",
+      "Twice the dose"
+     ],
+     "x": "Always check the dilution before the rate."
+    },
+    {
+     "q": "Most important thing to check before starting iloprost?",
+     "a": "Blood pressure",
+     "d": [
+      "Serum potassium",
+      "Chest X-ray",
+      "Bone scan result"
+     ],
+     "x": "Correct hypotension first."
+    },
+    {
+     "q": "Clear blisters on a thawed hand at the point of injury. What now?",
+     "a": "Leave intact and dress",
+     "d": [
+      "Aspirate them all",
+      "Deroof and apply silver",
+      "Lance the largest only"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Black fingertips on day 5, dry, no infection. Surgery?",
+     "a": "Usually wait 4–6 weeks",
+     "d": [
+      "Amputate today",
+      "Amputate at 72 hours",
+      "Debride weekly to bleeding tissue"
+     ],
+     "x": "Let the tissue demarcate."
+    }
+   ],
+   "cases": [
+    {
+     "title": "Sled track, minus thirty",
+     "stem": "A soldier's left hand is white, hard and numb to the base of the fingers after a glove was lost. You are in a heated tent. Evacuation is by snowmobile for 2 hours at −30°C, or by helicopter tomorrow morning.",
+     "qa": [
+      [
+       "Do you thaw it now?",
+       "Only if you can keep it thawed: stay in the tent and take the helicopter. If you must leave by snowmobile, keep it frozen and padded."
+      ],
+      [
+       "They stay. How do you thaw it?",
+       "Pain relief first (acetaminophen, NSAID, opioid; no ketamine). Bath at 37–39°C with a thermometer until soft and flushed. Rings off."
+      ],
+      [
+       "What do you write down?",
+       "The time thawing was complete, photos, and how far the cyanosis goes."
+      ],
+      [
+       "Cyanosis reaches the base of three fingers. Grade and plan?",
+       "Grade 3b. Iloprost as early as possible (within 72 h), expedited evacuation, and an urgent call about thrombolysis (within 24 h)."
+      ],
+      [
+       "What else tonight?",
+       "Aloe vera, non-adherent dressing, digits wrapped separately, elevate, tetanus status, watch for hypothermia. No prophylactic antibiotics."
+      ]
+     ]
+    },
+    {
+     "title": "Trench line",
+     "stem": "After four days in a flooded trench at 3°C, an infantry section reports numb feet. The worst has mild swelling, soft pale skin and poor pinprick sensation. No blisters.",
+     "qa": [
+      [
+       "Diagnosis?",
+       "Non-freezing cold injury."
+      ],
+      [
+       "How do you warm the feet?",
+       "Dry them, dry socks, room temperature, elevated. No warm water and no stove."
+      ],
+      [
+       "An hour later pain and numbness persist. Now?",
+       "Evacuate. Discourage walking; pad the feet if it's unavoidable."
+      ],
+      [
+       "Pain relief?",
+       "Acetaminophen and an NSAID. For neuropathic pain, amitriptyline or gabapentin."
+      ],
+      [
+       "Temperature is 38.2°C the next day, feet warm, no cellulitis. Antibiotics?",
+       "No. Mild fever at 12–36 h is common."
+      ],
+      [
+       "When can they go back out?",
+       "Symptom-free with normal light touch and pinprick, then gradual re-exposure."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Cold Injuries",
+    "## First",
+    "- Trauma and hypothermia (MHARCH)",
+    "- Dry clothes, rings off",
+    "- Will it refreeze?",
+    "## Frostbite",
+    "- Hard, white, waxy, numb",
+    "- Bath 37–39°C, ~30 min",
+    "- Soft and flushed = done",
+    "- Record thaw time",
+    "## Grade after thaw",
+    "- 1: no cyanosis, 0%",
+    "- 2: distal phalanx, 1%",
+    "- 3a: middle phalanx, 31%",
+    "- 3b: proximal phalanx, 67%",
+    "- 4: hand or foot, 98%",
+    "## Limb-saving drugs",
+    "- Iloprost: Grade 2–4, ≤72 h",
+    "- Thrombolysis: severe, ≤24 h",
+    "- Fix hypotension first",
+    "- Check the dilution",
+    "## Supportive",
+    "- NSAID, acetaminophen, opioid",
+    "- No ketamine",
+    "- Aloe, non-adherent, elevate",
+    "- Tetanus",
+    "- Leave blisters",
+    "## NFCI",
+    "- Wet and cold, below 15°C",
+    "- Numb, little to see",
+    "- Slow, dry, room air",
+    "- Evacuate if not normal at 1 h",
+    "- Amitriptyline or gabapentin",
+    "## Later",
+    "- Surgery 4–6 weeks",
+    "- Cold sensitivity, chronic pain",
+    "- Graded return to cold"
+   ]
+  },
+  {
+   "id": "ID23",
+   "slug": "hypothermia-prevention-and-treatment",
+   "title": "Hypothermia: Prevention and Treatment",
+   "date": "07 Jun 2023",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/Hypothermia_Prevention_Treatment_07_Jun_2023_ID23.pdf",
+   "pages": 20,
+   "priority": "core",
+   "why": "A bleeding casualty gets cold even in the desert, and cold blood does not clot. Preventing it takes minutes. Rewarming takes hours and most of your team.",
+   "bottom_line": [
+    "<b>Every trauma casualty is at risk, in any climate.</b> Start prevention at the point of injury.",
+    "<b>Trauma grades run warmer than you're used to:</b> mild 34–36, moderate 32–34, severe &lt;32°C.",
+    "<b>Below 32°C, reported trauma mortality is 100%.</b> Hypothermic patients die at about twice the rate of similar warm ones.",
+    "<b>Wrap in layers:</b> ground pad, vapour barrier, heat on the torso, insulation, waterproof shell.",
+    "<b>Heat goes</b> to axillae, then chest, then back. <b>Never directly on skin</b>, and not under a patient lying on it.",
+    "<b>The HPMK has no insulation.</b> It's a short-term fix; add a sleeping bag or wool as soon as you can.",
+    "<b>Warm all blood and fluid</b> to 38–42°C. It stops further cooling but won't rewarm the patient.",
+    "<b>Measure and document</b> temperature and route on arrival and departure. Continuous core monitoring is best."
+   ],
+   "key_numbers": [
+    [
+     "Trauma-induced hypothermia",
+     "Mild 34–36 · moderate 32–34 · severe &lt;32°C"
+    ],
+    [
+     "Shivering stops",
+     "Around 30°C (earlier with sedation or paralysis)"
+    ],
+    [
+     "Fluids and blood",
+     "38–42°C, up to 150 mL/min"
+    ],
+    [
+     "HPMK in the cold",
+     "Patients get cold in under 60 min without added insulation"
+    ],
+    [
+     "Heat blanket life",
+     "8–10 h; replace after 10 h"
+    ],
+    [
+     "Slow start in deep cold",
+     "Below −18°C allow an extra 15–30 min for chemical warmers"
+    ],
+    [
+     "Switch to core temperature",
+     "If oral, axillary or tympanic is &lt;36.1°C (97°F) or &gt;37.8°C (100°F)"
+    ],
+    [
+     "Target",
+     "Keep core above 35.6°C (96°F)"
+    ],
+    [
+     "Ice in the ETT",
+     "Below −29°C (−20°F)"
+    ],
+    [
+     "Afterdrop from walking",
+     "About 0.9°C, for about 30 min"
+    ]
+   ],
+   "flow": [
+    "<b>Point of injury</b> → stop bleeding → off the ground, out of the wind → wet clothes off. Can't? Put a vapour barrier over them.",
+    "<b>Add heat</b> → axillae and front of the torso, a layer between heat and skin → close the wrap.",
+    "<b>Giving blood?</b> → through a warmer, 38°C or more.",
+    "<b>2–4 h</b> → upgrade to an insulated wrap → continuous temperature → skin checks for burns.",
+    "<b>Over 6 h</b> → keep going; new heat blanket after 10 h.",
+    "<b>Moving</b> → wrap must cover the back and seal out rotor wash. Pre-heat the vehicle. Plan how you will reach the tourniquets.",
+    "<b>Role 2/3</b> → warm the room first, strip wet layers, forced air, warm blood, temperature-sensing Foley."
+   ],
+   "pitfalls": [
+    "Thinking hypothermia only happens in winter.",
+    "Relying on a space blanket, one wool blanket or small hand warmers.",
+    "Heat pack on bare skin, or under the back: burns.",
+    "Counting on warm fluids to rewarm. They don't.",
+    "Once shivering stops, passive wrapping isn't enough. The patient needs outside heat.",
+    "<b>Heating a limb below a tourniquet</b> can increase muscle damage. Keep heat off it, but don't pack it in snow. Leaving the limb outside the wrap isn't standard practice.",
+    "Active heat is wrong for one group: heat casualties.",
+    "Trusting a finger SpO2 reading on a cold hand. Treat the patient.",
+    "<b>The CPG gives two cutoffs</b> for switching to a core temperature: below 97°F in the text, below 96°F in the audit section. Use 97."
+   ],
+   "caf_notes": [
+    "<b>This guideline is about trauma-induced hypothermia.</b> It doesn't cover avalanche, cold-water immersion or hypothermic cardiac arrest. For those, use your Canadian protocols and know your ECMO referral centre. Verify locally.",
+    "The usual accidental hypothermia stages (mild 32–35°C) are different. State the actual temperature at handover, not just the grade.",
+    "Check which wrap and which blood warmer you're issued. The CPG notes that one warmer (enFlow) was recalled over aluminium. Verify locally.",
+    "HPMK, Ready-Heat and similar are US kit names. For Arctic exercises, make sure the kit includes real insulation."
+   ],
+   "cards": [
+    {
+     "t": "Trauma-induced hypothermia:<br>Mild: {{c1::34–36°C}}<br>Moderate: {{c1::32–34°C}}<br>Severe: {{c1::&lt;32°C}}",
+     "x": "Warmer cutoffs than accidental hypothermia.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Triad of death: {{c1::Hypothermia, coagulopathy, acidosis::3}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Trauma, core temp &lt;32°C:<br>Reported mortality: {{c1::100%}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Shivering stops at about {{c1::30°C}}<br>After that the patient needs: {{c1::active external heat}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Hypothermia wrap, inside to outside: {{c1::Vapour barrier, insulation, waterproof shell::3}}<br>Plus: {{c1::torso heat and a ground pad::2}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Active heat, order of sites: {{c1::Axillae, chest, back::3}}",
+     "x": "A layer between heat and skin. Not under a supine patient.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "HPMK, main weakness: {{c1::No insulation}}",
+     "x": "In the cold, patients cool in under 60 min. Add a sleeping bag.",
+     "tags": []
+    },
+    {
+     "t": "Can't remove wet clothes:<br>Mx: {{c1::Vapour barrier over them}}",
+     "x": "Leave it on until somewhere warm.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Resuscitation fluid temperature: {{c1::38–42°C}}<br>Rewarms the patient? {{c1::No::yes/no}}",
+     "x": "It only prevents further cooling.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Active warming, contraindication: {{c1::Heat illness}}",
+     "x": "None for trauma-induced hypothermia.",
+     "tags": []
+    },
+    {
+     "t": "Hypothermia + tourniquet:<br>Avoid heating: {{c1::the limb below the tourniquet}}",
+     "x": "And don't pack it in snow or ice.",
+     "tags": []
+    },
+    {
+     "t": "Temperature monitoring:<br>Minimum: {{c1::with each set of vitals}}<br>Better: {{c1::continuous forehead dot}}<br>Best: {{c1::continuous core}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Hypothermic patient walks, then core temp drops:<br>Name: {{c1::Afterdrop}}",
+     "x": "Cold blood returns from the limbs.",
+     "tags": []
+    }
+   ],
+   "quiz": [
+    {
+     "q": "GSW casualty, 35°C ambient, core 33.4°C. Trauma hypothermia grade?",
+     "a": "Moderate",
+     "d": [
+      "Mild",
+      "Severe",
+      "None, because it's hot out"
+     ],
+     "x": "32–34°C."
+    },
+    {
+     "q": "Which statement about warmed blood is right?",
+     "a": "It limits cooling but won't rewarm",
+     "d": [
+      "It rewarms by about 1°C for every unit given",
+      "It's only needed below 32°C",
+      "It should run at 45°C for faster effect"
+     ],
+     "x": "Aim for 38–42°C."
+    },
+    {
+     "q": "First place to put active heat?",
+     "a": "Axillae",
+     "d": [
+      "Groin",
+      "Feet",
+      "Lower back"
+     ],
+     "x": "Then chest, then back."
+    },
+    {
+     "q": "Why isn't an HPMK enough for a 3-hour wait in snow?",
+     "a": "It has no insulation",
+     "d": [
+      "It has no heat source",
+      "It isn't waterproof",
+      "It can't be used with a tourniquet"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Clothes are soaked and you can't take them off in the wind. What do you do?",
+     "a": "Wrap a vapour barrier over them",
+     "d": [
+      "Leave them open to dry",
+      "Put a wool blanket on top and nothing else",
+      "Pour warm saline over them"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Who should not get active warming?",
+     "a": "A runner with exertional heat stroke",
+     "d": [
+      "A burn casualty at 25% TBSA",
+      "A casualty with a head injury in a cold environment",
+      "A shocked casualty with a tourniquet"
+     ],
+     "x": "Heat illness is the only contraindication."
+    },
+    {
+     "q": "Core 29.5°C and no shivering. What does that mean?",
+     "a": "Passive wrapping won't be enough",
+     "d": [
+      "The patient is starting to rewarm",
+      "Sedation has been too heavy",
+      "Active heat is now unsafe to use"
+     ],
+     "x": "They can't make heat, so they need an outside source."
+    },
+    {
+     "q": "Where should heat not go?",
+     "a": "On a limb below a tourniquet",
+     "d": [
+      "Over a shirt on the chest",
+      "In the axillae, over a layer of clothing",
+      "On the front of the torso, over a blanket"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Tympanic temperature 35.8°C on arrival. Next step?",
+     "a": "Take a core temperature",
+     "d": [
+      "Recheck the other ear",
+      "Accept it and document",
+      "Repeat it after two warm units"
+     ],
+     "x": "Below 97°F (36.1°C), confirm with oesophageal or rectal."
+    },
+    {
+     "q": "Best temperature monitoring for a long evacuation?",
+     "a": "Continuous core",
+     "d": [
+      "Hourly tympanic",
+      "Forehead dot",
+      "Skin check by hand"
+     ],
+     "x": "A temperature-sensing Foley works well."
+    },
+    {
+     "q": "Main risk of the wrap during transport?",
+     "a": "Hard to reach the patient",
+     "d": [
+      "Raised intracranial pressure",
+      "Hyperthermia within minutes",
+      "Interference with cockpit systems"
+     ],
+     "x": "Plan access to tourniquets and lines first."
+    },
+    {
+     "q": "Intubated patient outdoors at −35°C. What should you watch for?",
+     "a": "Ice in the tube",
+     "d": [
+      "Cuff rupture from expansion",
+      "Oxygen toxicity",
+      "Rapid rise in end-tidal CO2"
+     ],
+     "x": "Insulate the tube and circuit."
+    }
+   ],
+   "cases": [
+    {
+     "title": "Warm day, cold patient",
+     "stem": "It's 30°C outside. A casualty with bilateral leg amputations arrives after 70 minutes, wrapped in a foil blanket. Tympanic temperature 35.2°C, SBP 78, soaked in blood.",
+     "qa": [
+      [
+       "Is this hypothermia?",
+       "Probably. Confirm with a core temperature because the reading is below 36.1°C."
+      ],
+      [
+       "Core is 33.6°C. Grade and why it matters?",
+       "Moderate. It worsens clotting and acidosis, and mortality is roughly double."
+      ],
+      [
+       "What happens in the first five minutes?",
+       "Tourniquets checked, wet layers off, room heated, forced air on, blood through a warmer at 38–42°C."
+      ],
+      [
+       "Can you rely on the warm blood to rewarm?",
+       "No. It stops further cooling. Active external heat does the rewarming."
+      ],
+      [
+       "You sedate and paralyse. What changes?",
+       "Shivering stops. The patient makes no extra heat, so external warming and continuous core temperature are essential."
+      ]
+     ]
+    },
+    {
+     "title": "Six hours on the ice",
+     "stem": "A vehicle rolls on a winter exercise at −28°C. One casualty has a femur fracture, wet clothing and is shivering. The helicopter is 6 hours away. You have an HPMK, two sleeping bags, a tarp and a foam pad.",
+     "qa": [
+      [
+       "How do you package them?",
+       "Foam pad down, wet clothes off (or vapour barrier over them), heat blanket on the front of the torso and axillae over a layer, sleeping bag, tarp outside."
+      ],
+      [
+       "Why not just the HPMK?",
+       "It has no insulation. In the cold, patients cool within an hour."
+      ],
+      [
+       "The heat blanket is slow to warm. Is it faulty?",
+       "Not necessarily. Allow about 30 extra minutes in deep cold. Keep it dry."
+      ],
+      [
+       "What do you check and how often?",
+       "Temperature with every set of vitals (continuous if you can), skin under the heat, bleeding, limb perfusion."
+      ],
+      [
+       "Shivering stops and they're drowsy. What does it tell you?",
+       "They're getting colder, or shocked. Recheck for bleeding, take a core temperature, add heat, and call for faster evacuation."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Hypothermia in Trauma",
+    "## Why",
+    "- Cold blood doesn't clot",
+    "- Triad of death",
+    "- About 2× mortality",
+    "- &lt;32°C: 100% reported",
+    "## Grades",
+    "- Mild 34–36",
+    "- Moderate 32–34",
+    "- Severe &lt;32",
+    "- Shivering stops ~30",
+    "## Wrap",
+    "- Ground pad",
+    "- Vapour barrier",
+    "- Heat on torso",
+    "- Insulation",
+    "- Waterproof shell",
+    "## Heat",
+    "- Axillae, chest, back",
+    "- Never on bare skin",
+    "- Not below a tourniquet",
+    "- Not in heat illness",
+    "## Fluids",
+    "- 38–42°C",
+    "- Up to 150 mL/min",
+    "- Doesn't rewarm",
+    "## Monitor",
+    "- Minimum: with vitals",
+    "- Better: forehead dot",
+    "- Best: core",
+    "- Document on arrival and departure",
+    "## Over time",
+    "- Now: HPMK, off the ground",
+    "- 2–4 h: insulate",
+    "- &gt;10 h: new heat blanket",
+    "- Role 2/3: warm room, forced air",
+    "## Deep cold",
+    "- Ice in the ETT",
+    "- Slow chemical warmers",
+    "- SpO2 unreliable"
+   ]
+  }
+ ]
+}
