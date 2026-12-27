@@ -1,0 +1,1437 @@
+{
+ "cluster": {
+  "num": 13,
+  "slug": "dental",
+  "title": "Dental",
+  "blurb": "Protect the airway in dental infection, save the knocked-out tooth, and manage a toothache when there is no dentist.",
+  "order": [
+   "DENTAL-1",
+   "DENTAL-2",
+   "DENTAL-3"
+  ],
+  "compare": [
+   {
+    "title": "Injured tooth: what to do",
+    "cols": [
+     "Clues",
+     "Do now",
+     "Splint"
+    ],
+    "rows": [
+     [
+      "Concussion",
+      "Tender, not loose, not moved",
+      "Soft diet",
+      "None"
+     ],
+     [
+      "Subluxation",
+      "Tender and loose, not moved",
+      "Soft diet, chlorhexidine",
+      "Consider 2 weeks"
+     ],
+     [
+      "Extrusion",
+      "Looks long, loose",
+      "Push back gently",
+      "2 weeks"
+     ],
+     [
+      "Lateral luxation",
+      "Pushed sideways, locked",
+      "Disengage, reposition",
+      "2–4 weeks"
+     ],
+     [
+      "Intrusion",
+      "Pushed in, locked",
+      "Dentist repositions; 3–7 mm within 3 weeks",
+      "2–4 weeks"
+     ],
+     [
+      "Avulsion",
+      "Out of the socket",
+      "Replant now, doxycycline, tetanus",
+      "2 weeks"
+     ],
+     [
+      "Broken crown",
+      "Pulp (pink spot) showing or not",
+      "Save the piece, cover it",
+      "None"
+     ],
+     [
+      "Root fracture",
+      "Crown part loose",
+      "Reposition",
+      "4 weeks"
+     ],
+     [
+      "Alveolar fracture",
+      "Several teeth move as a block",
+      "Reduce, check the bite",
+      "4 weeks, or 4–6 semi-rigid"
+     ]
+    ],
+    "note": "Adult teeth. Moved, avulsed and pulp-exposed teeth all need a dentist soon."
+   },
+   {
+    "title": "Who moves, and how fast",
+    "cols": [
+     "Urgent or priority",
+     "Routine"
+    ],
+    "rows": [
+     [
+      "Infection",
+      "Airway threat, deep neck space, necrotizing fasciitis, sepsis",
+      "No better 48–72 h after drainage + antibiotics; osteomyelitis"
+     ],
+     [
+      "Trauma",
+      "Pan-facial or skull base fracture, uncontrolled bleeding, embedded large object",
+      "Displaced jaw fracture for fixation; facial nerve or parotid duct injury"
+     ],
+     [
+      "Teeth",
+      "—",
+      "Root canal needed and not available"
+     ],
+     [
+      "Other",
+      "Eye signs with a facial infection",
+      "Suspected cancer, aggressive cyst"
+     ]
+    ],
+    "note": "Talk provider to provider, send images and records, and secure a doubtful airway before the move."
+   },
+   {
+    "title": "Tooth, joint, muscle or nerve?",
+    "cols": [
+     "Feels like",
+     "Exam",
+     "Block or test"
+    ],
+    "rows": [
+     [
+      "Tooth",
+      "Throbbing, one spot, cold or biting",
+      "Decay, crack, tender to tap",
+      "Dental block stops it"
+     ],
+     [
+      "Jaw joint",
+      "In front of the ear, worse with any movement",
+      "Hard stop, drifts to the sore side, clicks",
+      "Auriculotemporal block helps"
+     ],
+     [
+      "Jaw muscle",
+      "Diffuse ache, worse clenching",
+      "Trigger points, soft end feel",
+      "Trigger-point injection helps"
+     ],
+     [
+      "Trigeminal neuralgia",
+      "Shocks, seconds to 2 min",
+      "Trigger zone, normal sensation",
+      "Refractory period"
+     ],
+     [
+      "Migraine",
+      "Throbbing 4–72 h, nausea, light, sound",
+      "Normal teeth",
+      "Responds to NSAID, triptan"
+     ],
+     [
+      "Cluster",
+      "Eye or temple, 15–180 min, very severe",
+      "Tearing, red eye, ptosis",
+      "High-flow oxygen"
+     ],
+     [
+      "Cardiac",
+      "Jaw ache with exertion",
+      "Normal teeth",
+      "ECG"
+     ]
+    ],
+    "note": "Red flags: thunderclap onset, new neurological signs, fever, weight loss, or worsening trismus without a clicking history."
+   }
+  ]
+ },
+ "cpgs": [
+  {
+   "id": "DENTAL-1",
+   "slug": "dental-and-facial-infection",
+   "title": "Dental and Facial Infection",
+   "priority": "core",
+   "date": "17 Nov 2026",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/Dental_CPG_V1_16-11-26.pdf",
+   "pages": 184,
+   "why": "A bad tooth can close an airway. You need to spot deep-space infection early, plan a difficult intubation, and know which abscess is safe to drain where you are.",
+   "bottom_line": [
+    "<b>Airway first.</b> Voice change, drooling, trouble swallowing or a raised floor of mouth means prepare now.",
+    "<b>True trismus won't open with paralytics.</b> Plan an awake intubation, with a surgical airway ready.",
+    "<b>Safe to treat locally, if you're able:</b> vestibular, buccal and canine spaces. <b>Anything deeper usually needs an operating room.</b>",
+    "<b>Transfer if:</b> toxic, airway symptoms, severe trismus, fever &gt;38.3°C, rapid spread, major comorbidity or a deeper space.",
+    "<b>Source control cures it:</b> drain the pus and treat or remove the tooth. Antibiotics are the add-on.",
+    "<b>While waiting:</b> needle aspiration (18G) of an obvious abscess, broad-spectrum antibiotics, consider dexamethasone 8 mg once.",
+    "<b>Pulpitis alone gets no antibiotics.</b> It's inflammation, so give an NSAID.",
+    "<b>Eye signs or purple skin</b> → think cavernous sinus thrombosis or necrotizing fasciitis. Move urgently."
+   ],
+   "key_numbers": [
+    [
+     "Fever that means transfer",
+     "&gt;38.3°C (101°F)"
+    ],
+    [
+     "Decompression needle",
+     "18G on a 10 or 20 mL syringe"
+    ],
+    [
+     "Dexamethasone",
+     "8 mg, single dose, for airway oedema"
+    ],
+    [
+     "Incision for a vestibular abscess",
+     "1–2 cm, down to bone, #11 or #15 blade"
+    ],
+    [
+     "Drain out",
+     "24–48 h"
+    ],
+    [
+     "Recheck after drainage",
+     "24–48 h"
+    ],
+    [
+     "Amoxicillin (first line)",
+     "500 mg q8h × 3–7 days"
+    ],
+    [
+     "Amoxicillin-clavulanate (refractory)",
+     "875/125 mg q12h × 3–7 days"
+    ],
+    [
+     "Penicillin allergy",
+     "Azithromycin 500 mg, then 250 mg daily days 2–5 · or clindamycin 300 mg q6h × 3–7 days"
+    ],
+    [
+     "Reassess antibiotics",
+     "At 3 days · consider stopping 24 h after systemic symptoms settle"
+    ],
+    [
+     "Cellulitis not improving",
+     "48–72 h after drainage + antibiotics → routine evacuation"
+    ],
+    [
+     "Cavernous sinus thrombosis",
+     "Mortality up to 30%"
+    ]
+   ],
+   "flow": [
+    "<b>Facial swelling or dental infection</b> → voice, swallowing, secretions, floor of mouth, uvula, mouth opening, sepsis signs.",
+    "<b>Airway at risk</b> → sit up, call for help, awake intubation with the neck marked for a surgical airway. In doubt before a flight → secure it first.",
+    "<b>Any transfer criterion</b> → antibiotics + aspirate obvious pus + consider dexamethasone → contrast CT if available → urgent evacuation to surgery.",
+    "<b>Small, fluctuant, beside the tooth, well patient</b> → regional block → incise → blunt dissection → irrigate ± drain → recheck in 24–48 h.",
+    "<b>No fluctuance, no swelling, just tooth pain</b> → pulpitis: NSAID, block, dentist. No antibiotics.",
+    "<b>Everyone</b> → arrange the tooth: root canal or extraction. Without it, the infection comes back."
+   ],
+   "pitfalls": [
+    "<b>Trusting paralytics to open the jaw.</b> Guarding relaxes. True trismus doesn't.",
+    "Sending a patient on a long flight with a borderline airway.",
+    "Antibiotics for toothache with no swelling or systemic signs.",
+    "Injecting local straight into the abscess. It works poorly in acidic tissue and can spread bacteria. Use a regional block.",
+    "Incising where the swelling peaks. Go <b>below</b> it, so gravity drains it.",
+    "<b>Missing the first eye sign:</b> loss of lateral gaze (CN VI) in cavernous sinus thrombosis.",
+    "<b>The document lists different penicillin-allergy options.</b> The infection section gives azithromycin or clindamycin (with a C. difficile warning). The jaw-fracture section gives doxycycline or azithromycin."
+   ],
+   "caf_notes": [
+    "<b>One 184-page document, split here into three pages.</b> The JTS site hosts it, but the authors are mostly US Army Dental Corps dentists, writing for dentists. These pages keep what an emergency physician would use.",
+    "<b>Canadian advice agrees on antibiotics.</b> <a href='https://choosingwiselycanada.org/recommendation/hospital-dentistry'>Choosing Wisely Canada</a> says not to prescribe them for toothache or a localized dental abscess without systemic signs.",
+    "The CPG names no first-choice IV regimen for deep-space infection. Use your theatre or hospital antibiogram. Verify locally.",
+    "Know who covers oral surgery and ENT on your evacuation route before you need them."
+   ],
+   "cards": [
+    {
+     "t": "Facial infection, airway red flags: {{c1::Voice change, drooling, dysphagia, floor-of-mouth swelling::4}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Trismus vs guarding:<br>True trismus: {{c1::firm stop, won't open with paralytics}}<br>Guarding: {{c1::painful, but can open}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Deep-space infection with trismus:<br>Airway Mx: {{c1::Awake intubation, surgical airway ready}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Lower molar pain, now raised tongue, drooling, muffled voice.<br>Dx: {{c1::Ludwig's angina}}",
+     "x": "Submandibular and sublingual spaces, both sides. Urgent evacuation.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Facial spaces treatable locally: {{c1::Vestibular, buccal, canine::3}}",
+     "x": "If you're comfortable and capable. Others usually need an OR.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Facial infection, transfer if:<br>Temp: {{c1::&gt;38.3°C}}<br>Space: {{c1::beyond vestibular, buccal, canine}}",
+     "x": "Also toxic, airway symptoms, severe trismus, rapid spread, major comorbidity.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Facial abscess awaiting transfer:<br>Mx: {{c1::Aspirate (18G), broad-spectrum antibiotics, consider dexamethasone 8 mg::3}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Facial abscess, where to incise: {{c1::Below the swelling}}",
+     "x": "Gravity drains it.",
+     "tags": []
+    },
+    {
+     "t": "Clinical presentation: Midface abscess, now headache, proptosis, can't look laterally.<br>Dx: {{c1::Cavernous sinus thrombosis}}",
+     "x": "Lateral gaze loss is often the first sign.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Cavernous sinus thrombosis, nerves at risk: {{c1::CN 3, 4, 5, 6}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Clinical presentation: Diabetic, fast-spreading neck infection, purple skin, gas on CT.<br>Dx: {{c1::Necrotizing fasciitis}}<br>Mx: {{c1::Immediate surgical debridement}}",
+     "x": "At surgery: brown tissue that doesn't bleed.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Pulpitis (no swelling or fever):<br>Antibiotics: {{c1::No}}<br>Drug of choice: {{c1::NSAID}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Dental infection, antibiotics only if: {{c1::Systemic signs, or abscess with delayed definitive care::2}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Dental infection, antibiotic:<br>First line: {{c1::Amoxicillin 500 mg q8h}}<br>Penicillin allergy: {{c2::Azithromycin or clindamycin}}",
+     "x": "3–7 days (azithromycin 5). Reassess at 3 days.",
+     "tags": []
+    },
+    {
+     "t": "Dental abscess, anaesthesia:<br>Use: {{c1::Regional block}}<br>Avoid: {{c1::Injecting into the abscess}}",
+     "x": "",
+     "tags": []
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Jaw infection, mouth opens 12 mm to a hard stop. What will rocuronium do for the opening?",
+     "a": "Nothing useful",
+     "d": [
+      "Relax it to normal within 60 seconds",
+      "Halve it",
+      "Open it fully if the dose is doubled"
+     ],
+     "x": "True trismus is mechanical."
+    },
+    {
+     "q": "Best airway plan for that patient?",
+     "a": "Awake, with the neck prepped",
+     "d": [
+      "Rapid sequence",
+      "Supraglottic device, then a flight out",
+      "Observe until the saturation falls below 90%"
+     ],
+     "x": "Expect internal swelling too."
+    },
+    {
+     "q": "Which abscess could a capable non-surgeon drain at Role 1?",
+     "a": "Vestibular",
+     "d": [
+      "Temporal",
+      "Retropharyngeal",
+      "Masticator space"
+     ],
+     "x": "Also buccal and canine."
+    },
+    {
+     "q": "Which finding on its own should prompt transfer?",
+     "a": "Temperature of 38.9°C",
+     "d": [
+      "Pain on biting",
+      "Gum swelling beside one tooth",
+      "Pain that woke the patient from sleep"
+     ],
+     "x": "The threshold is 38.3°C."
+    },
+    {
+     "q": "Throbbing molar, lingering cold pain, no swelling, afebrile. Treatment?",
+     "a": "NSAID and a dental visit",
+     "d": [
+      "Oral amoxicillin",
+      "Amoxicillin plus metronidazole until seen",
+      "Single dose of IV ceftriaxone"
+     ],
+     "x": "Pulpitis is inflammation."
+    },
+    {
+     "q": "Evacuation is 5 hours away for a firm submandibular abscess. What can you do now to reduce pressure?",
+     "a": "Aspirate it with an 18G needle",
+     "d": [
+      "Incise the floor of the mouth",
+      "Extract the molar under ketamine",
+      "Apply firm external compression to the neck"
+     ],
+     "x": "Then antibiotics and consider dexamethasone."
+    },
+    {
+     "q": "Dexamethasone dose suggested to reduce airway oedema?",
+     "a": "8 mg once",
+     "d": [
+      "2 mg",
+      "4 mg q6h for 5 days",
+      "40 mg daily for 4 days"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Upper lip abscess, then headache and eye swelling. Which movement fails first?",
+     "a": "Looking outward",
+     "d": [
+      "Looking in",
+      "Raising the upper eyelid",
+      "Closing the eye against resistance"
+     ],
+     "x": "CN VI."
+    },
+    {
+     "q": "At debridement, which finding supports necrotizing fasciitis?",
+     "a": "Brown tissue, no bleeding",
+     "d": [
+      "Bright red tissue that bleeds",
+      "Thick yellow pus in one pocket",
+      "Clear fluid under intact fascia"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Where do you place the skin incision for a facial abscess?",
+     "a": "Below the swelling",
+     "d": [
+      "At its peak",
+      "Directly over the parotid duct",
+      "Above it, to hide the scar in the hairline"
+     ],
+     "x": "Dependent drainage."
+    },
+    {
+     "q": "Local vestibular abscess drained, healthy, afebrile. Routine antibiotics?",
+     "a": "No, recheck in 24–48 h",
+     "d": [
+      "Yes, amoxicillin",
+      "Yes, clindamycin for 10 days",
+      "No, and no follow-up is needed"
+     ],
+     "x": "Unless systemic signs or definitive care is delayed."
+    },
+    {
+     "q": "Why might infiltration fail beside an abscess?",
+     "a": "The tissue is acidic",
+     "d": [
+      "Epinephrine is inactivated by pus",
+      "Swelling moves the nerve deeper",
+      "Bacteria break down lidocaine quickly"
+     ],
+     "x": "Use a regional block."
+    },
+    {
+     "q": "Drained and on antibiotics for 72 h, cellulitis no better, airway fine. Next?",
+     "a": "Routine evacuation",
+     "d": [
+      "Another 7 days of the same drug",
+      "Stop antibiotics and observe",
+      "Repeat the needle aspiration every day for a week"
+     ],
+     "x": "Look for missed pus or an untreated tooth."
+    }
+   ],
+   "cases": [
+    {
+     "title": "The muffled voice",
+     "stem": "A 24-year-old with a week of lower molar pain now has bilateral submandibular swelling. Temperature 38.9°C, HR 118, drooling, voice muffled. Mouth opens one finger. Surgery is 3 hours away by air.",
+     "qa": [
+      [
+       "What's the diagnosis until proven otherwise?",
+       "Ludwig's angina: deep-space infection of both submandibular and sublingual spaces."
+      ],
+      [
+       "One finger of opening. What do you want to know?",
+       "Is it a hard stop (true trismus) or guarding? A hard stop won't open with paralytics."
+      ],
+      [
+       "Do they fly unintubated?",
+       "No. If there's doubt before transfer, secure a definitive airway. Awake technique, neck prepped, most skilled person."
+      ],
+      [
+       "What else goes in before the flight?",
+       "Broad-spectrum antibiotics, dexamethasone 8 mg, 18G aspiration if there's an obvious collection, and fluids for sepsis."
+      ],
+      [
+       "What definitive care do they need?",
+       "OR drainage of every involved space, drains, and removal of the tooth."
+      ]
+     ]
+    },
+    {
+     "title": "The small one",
+     "stem": "A 30-year-old has a pea-sized fluctuant swelling in the gum beside an upper premolar. Afebrile, opens fully, swallowing normally. The dentist is 4 days away.",
+     "qa": [
+      [
+       "Can you treat this here?",
+       "Yes, if you're capable: a vestibular abscess with no red flags."
+      ],
+      [
+       "How do you numb it?",
+       "Regional block away from the abscess. Don't inject into it."
+      ],
+      [
+       "Describe the drainage.",
+       "1–2 cm incision at the lower edge, to bone. Spread with a curved haemostat, irrigate with saline, small drain if the cavity is large."
+      ],
+      [
+       "Antibiotics?",
+       "Reasonable here because definitive care is delayed: amoxicillin 500 mg q8h, reassessed at 3 days. If the tooth could be treated today, no."
+      ],
+      [
+       "What are the return instructions?",
+       "Recheck in 24–48 h. Return at once for fever, voice change, trouble swallowing or a jaw that won't open."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Dental and Facial Infection",
+    "## Airway",
+    "- Voice, drool, swallow",
+    "- Floor of mouth",
+    "- True trismus: hard stop",
+    "- Awake + neck prepped",
+    "## Treat here",
+    "- Vestibular",
+    "- Buccal",
+    "- Canine",
+    "- Well patient only",
+    "## Transfer",
+    "- &gt;38.3°C",
+    "- Toxic or fast",
+    "- Deeper space",
+    "- Severe trismus",
+    "## While waiting",
+    "- 18G aspiration",
+    "- Antibiotics",
+    "- Dexamethasone 8 mg",
+    "- Contrast CT",
+    "## Drain",
+    "- Regional block",
+    "- Below the swelling",
+    "- Blunt dissection",
+    "- Fix the tooth",
+    "## Antibiotics",
+    "- Not for pulpitis",
+    "- Amoxicillin 500 q8h",
+    "- Reassess day 3",
+    "## Don't miss",
+    "- Cavernous sinus: CN VI",
+    "- Nec fasc: brown, no bleeding",
+    "- Mediastinitis"
+   ]
+  },
+  {
+   "id": "DENTAL-2",
+   "slug": "dental-and-facial-trauma",
+   "title": "Dental and Facial Trauma",
+   "priority": "core",
+   "date": "17 Nov 2026",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/Dental_CPG_V1_16-11-26.pdf",
+   "pages": 184,
+   "why": "A knocked-out tooth has about an hour. The rest is knowing which teeth to push back, how long to splint, and which face wounds to leave for the operating room.",
+   "bottom_line": [
+    "<b>Trauma survey first.</b> Head, C-spine, facial fractures and cranial nerves before teeth.",
+    "<b>Avulsed adult tooth: put it back now.</b> Hold the crown, rinse with saline, replant, splint 2 weeks.",
+    "<b>Can't replant? Store it wet:</b> HBSS, saline or milk. After 60 min dry, the ligament cells are dead.",
+    "<b>Moved tooth</b> → reposition and splint. <b>Loose but not moved</b> → consider a splint. <b>Tender only</b> → soft diet.",
+    "<b>Several teeth moving as one block</b> → alveolar fracture. Reduce, check the bite, splint.",
+    "<b>Missing tooth or fragment?</b> Look in the lip, then the chest.",
+    "<b>Never pull a large or protruding object.</b> Pad it, wrap loosely, remove it in the OR.",
+    "<b>Face wounds:</b> irrigate hard, close in layers, aim for definitive closure within 18 h."
+   ],
+   "key_numbers": [
+    [
+     "Avulsed tooth",
+     "≤60 min: cells may survive · &gt;60 min dry: not viable"
+    ],
+    [
+     "Splint: avulsion, extrusion, subluxation",
+     "2 weeks"
+    ],
+    [
+     "Splint: lateral luxation, intrusion",
+     "2–4 weeks"
+    ],
+    [
+     "Splint: root fracture",
+     "4 weeks (up to 4 months if near the gum line)"
+    ],
+    [
+     "Splint: alveolar fracture",
+     "4 weeks flexible, or 4–6 weeks semi-rigid (sections differ)"
+    ],
+    [
+     "Flexible splint material",
+     "Steel wire ≤0.4 mm, or nylon fishing line 0.13–0.25 mm"
+    ],
+    [
+     "Doxycycline after avulsion",
+     "100 mg BID on day 1, then 100 mg daily, days 2–7"
+    ],
+    [
+     "Root canal after avulsion",
+     "Start 7–10 days after replanting, before the splint comes off"
+    ],
+    [
+     "Wound irrigation",
+     "≥7 psi, 500–1,000 mL isotonic fluid"
+    ],
+    [
+     "Definitive closure",
+     "Within 18 h"
+    ],
+    [
+     "Facial skin sutures",
+     "5-0 plain gut or 6-0 Prolene · out at 7–10 days"
+    ],
+    [
+     "Retained foreign body infection",
+     "4% to over 35%"
+    ]
+   ],
+   "flow": [
+    "<b>Facial trauma</b> → ABCs → brain, C-spine, facial bones → cranial nerves (VII especially) → then teeth.",
+    "<b>Count teeth and fragments.</b> Missing? Image the lip and consider a chest film.",
+    "<b>Tooth out</b> → crown only, saline rinse, local, clear the socket, replant slowly, splint 2 weeks, doxycycline, tetanus check.",
+    "<b>Tooth displaced</b> → rinse, reposition gently, suture the gum, splint.",
+    "<b>Block of teeth moves together, bite is off</b> → alveolar fracture: reduce, splint, antibiotics. Complex → OR.",
+    "<b>Embedded object</b> → don't pull: damp gauze, padding ring, loose wrap, imaging, evacuate.",
+    "<b>Laceration</b> → pressure → explore → irrigate → layers. Nerve, duct, eye, ear, nose or tissue loss → moist gauze and refer."
+   ],
+   "pitfalls": [
+    "<b>Scrubbing the root</b> of a fresh avulsed tooth. That strips the cells you're trying to save.",
+    "Leaving the tooth in dry gauze while you do other things.",
+    "<b>Wrapping an embedded object tightly.</b> You should fit 1–2 fingers under the dressing. No elastic bandage.",
+    "Letting skin prep run into the wound. It's toxic to cells.",
+    "Running-locking sutures on the face. They're fine on hair-bearing scalp.",
+    "Epinephrine in tissue with poor supply, like a nearly avulsed ear.",
+    "Missing the vermillion border. Line it up first, then close the rest.",
+    "<b>The document disagrees with itself on alveolar splints:</b> 4–6 weeks semi-rigid in one section, 4 weeks flexible in another. A dentist can decide on removal. Don't take it off before 4 weeks.",
+    "<b>The doxycycline line reads oddly:</b> a “200 mg loading dose” that means 100 mg twice on day 1."
+   ],
+   "caf_notes": [
+    "<b>One 184-page document, split here into three pages.</b> The JTS site hosts it, but the authors are mostly US Army Dental Corps dentists, writing for dentists. These pages keep what an emergency physician would use.",
+    "It covers <b>adult teeth with closed roots</b>. Don't replant baby teeth. That matters for humanitarian care and isn't covered in this guideline.",
+    "Splinting kit is cheap: nylon line, composite, or a thermoplastic wafer softened in warm water. Check what your clinic stocks.",
+    "Penetrating neck trauma isn't covered here."
+   ],
+   "cards": [
+    {
+     "t": "Avulsed adult tooth:<br>Hold by: {{c1::Crown}}<br>Rinse: {{c1::Saline}}<br>Mx: {{c1::Replant now, splint 2 weeks}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Avulsed tooth, storage: {{c1::HBSS, saline, milk::3}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Avulsed tooth, dry time that kills the ligament: {{c1::&gt;60 min}}",
+     "x": "You can still replant. Expect ankylosis.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Avulsed tooth, after replanting:<br>Antibiotic: {{c1::Doxycycline × 7 days}}<br>Also check: {{c1::Tetanus}}<br>Root canal at: {{c2::7–10 days}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Injured tooth:<br>Tender only: {{c1::Concussion}}<br>Tender + loose: {{c1::Subluxation}}<br>Displaced: {{c1::Luxation}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Tooth pushed sideways, locked, doesn't move.<br>Dx: {{c1::Lateral luxation}}<br>Mx: {{c1::Disengage, reposition, splint 2–4 weeks}}",
+     "x": "",
+     "tags": [
+      "vignette"
+     ]
+    },
+    {
+     "t": "Clinical presentation: After a punch, three teeth move as one block and the bite is off.<br>Dx: {{c1::Alveolar fracture}}",
+     "x": "Rule out a jaw fracture.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Alveolar fracture:<br>Mx: {{c1::Reduce, check bite, splint, amoxicillin::4}}<br>Splint time: {{c1::at least 4 weeks}}",
+     "x": "One section says 4, another 4–6. Extend at least 2 sound teeth each side.",
+     "tags": []
+    },
+    {
+     "t": "Root fracture, splint: {{c1::4 weeks}}",
+     "x": "Up to 4 months if close to the gum line.",
+     "tags": []
+    },
+    {
+     "t": "Broken tooth with a lip laceration:<br>Ix: {{c1::Image the lip for fragments}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Large object stuck in the face:<br>Mx: {{c1::Leave in, padding ring, loose wrap, OR::4}}",
+     "x": "No elastic bandage. 1–2 fingers should fit under it.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Facial wound, irrigation:<br>Pressure: {{c1::≥7 psi}}<br>Volume: {{c1::500–1,000 mL}}",
+     "x": "Isotonic. Trimmed 18G cannula on a 20 or 50 mL syringe.",
+     "tags": []
+    },
+    {
+     "t": "Facial laceration, close within: {{c1::18 h}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Lip laceration, first stitch: {{c1::Vermillion border}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Scalp laceration, deep layer to close: {{c1::Galea}}",
+     "x": "2-0 slow-resorbing suture. Skin: staples or running.",
+     "tags": []
+    },
+    {
+     "t": "Facial wound, refer if damaged: {{c1::Facial nerve, parotid duct, eye, ear, nose::5}}",
+     "x": "Moist gauze or tacking sutures until transfer.",
+     "tags": [
+      "#HighYield"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A soldier hands you a front tooth, out for 15 minutes, carried in milk. First move?",
+     "a": "Rinse it and replant it",
+     "d": [
+      "Scrub it with gauze",
+      "Keep it in milk until a dentist arrives",
+      "Soak it in chlorhexidine for 20 minutes"
+     ],
+     "x": "Hold it by the crown."
+    },
+    {
+     "q": "Which part of the tooth can you touch?",
+     "a": "The crown",
+     "d": [
+      "The apex",
+      "The middle of the root",
+      "Any part, if you wear sterile gloves"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Tooth found dry in a pocket after 2 hours. What do you tell the patient?",
+     "a": "It can go back but may fuse to bone",
+     "d": [
+      "It will heal normally with a longer splint of 8 weeks",
+      "It must be thrown away",
+      "It needs no root canal"
+     ],
+     "x": "Ankylosis is unavoidable after delayed replantation."
+    },
+    {
+     "q": "How long do you splint a replanted tooth?",
+     "a": "2 weeks",
+     "d": [
+      "3 days",
+      "6 weeks",
+      "Until the root canal is finished"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Antibiotic the guideline gives after avulsion in an adult?",
+     "a": "Doxycycline",
+     "d": [
+      "Ciprofloxacin",
+      "Cephalexin",
+      "Metronidazole"
+     ],
+     "x": "100 mg BID day 1, then daily to day 7."
+    },
+    {
+     "q": "Tooth is tender and loose but in its normal place. Diagnosis?",
+     "a": "Subluxation",
+     "d": [
+      "Concussion",
+      "Extrusion",
+      "Lateral luxation"
+     ],
+     "x": "Splint is optional, 2 weeks."
+    },
+    {
+     "q": "You wiggle one incisor and its two neighbours move too. What is it?",
+     "a": "Alveolar fracture",
+     "d": [
+      "Root fracture",
+      "Three separate subluxations",
+      "Normal movement after a blow"
+     ],
+     "x": "Check the bite and the jaw."
+    },
+    {
+     "q": "Nylon line and composite aren't available. Which field option does the guideline show?",
+     "a": "Warmed thermoplastic wafer",
+     "d": [
+      "Cyanoacrylate across the gum line",
+      "Tight gauze roll changed each hour",
+      "Cast padding held by an elastic bandage"
+     ],
+     "x": "Heat in warm water or an MRE heater bag. Wear up to 2 weeks."
+    },
+    {
+     "q": "Knife handle protruding from the cheek, airway fine. What do you do?",
+     "a": "Pad around it and wrap loosely",
+     "d": [
+      "Remove it and pack the track",
+      "Cut it flush at skin level",
+      "Wrap it firmly with an elastic bandage to stop movement"
+     ],
+     "x": "Remove it only in the OR."
+    },
+    {
+     "q": "Best irrigation fluid for a facial wound?",
+     "a": "Normal saline",
+     "d": [
+      "Tap water",
+      "Dilute iodine solution",
+      "Hydrogen peroxide"
+     ],
+     "x": "Lactated Ringer's also works. Tap water is a last resort."
+    },
+    {
+     "q": "Which closure should you avoid on the face?",
+     "a": "Running-locking",
+     "d": [
+      "Simple interrupted",
+      "Buried absorbable",
+      "Tissue adhesive for a minor cut"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Nearly avulsed ear. Which local anaesthetic choice is right?",
+     "a": "Plain, no epinephrine",
+     "d": [
+      "2% lidocaine with 1:100,000 epinephrine",
+      "Bupivacaine with 1:200,000 epinephrine",
+      "Articaine with epinephrine"
+     ],
+     "x": "Tenuous blood supply."
+    },
+    {
+     "q": "Deep cheek laceration, and the patient can't puff that cheek. What next?",
+     "a": "Cover it moist and refer",
+     "d": [
+      "Close it in layers",
+      "Explore and tag the nerve yourself",
+      "Glue it, then start amoxicillin-clavulanate"
+     ],
+     "x": "Facial nerve injury needs a surgeon."
+    }
+   ],
+   "cases": [
+    {
+     "title": "Tooth in a glove",
+     "stem": "A vehicle door swings back and hits a 22-year-old in the mouth. They arrive 25 minutes later with a whole upper incisor in a dirty glove. GCS 15, no neck pain, small lip laceration.",
+     "qa": [
+      [
+       "What comes before the tooth?",
+       "ABCs, head and C-spine, jaw and facial bones. Then move fast: the tooth has about 60 minutes."
+      ],
+      [
+       "Walk through replanting it.",
+       "Hold the crown, rinse the root with saline, give local, irrigate the socket, check for a fracture, push it in slowly with light finger pressure."
+      ],
+      [
+       "And then?",
+       "Suture the gum, splint 2 weeks, confirm position on film if you can."
+      ],
+      [
+       "What do you prescribe?",
+       "Doxycycline 100 mg BID on day 1, then 100 mg daily to day 7. Check tetanus. Chlorhexidine 0.12% rinse BID, soft diet, no contact sport for 2 weeks."
+      ],
+      [
+       "What must happen in the next 10 days?",
+       "Root canal started at 7–10 days, before the splint is removed. If you can't, arrange routine evacuation."
+      ]
+     ]
+    },
+    {
+     "title": "Blast face",
+     "stem": "After an explosion, a casualty has a metal rod lodged below the left eye, dozens of small fragments in both cheeks and a 7 cm forehead laceration. Airway is clear, BP 128/80.",
+     "qa": [
+      [
+       "What do you do with the rod?",
+       "Leave it. Damp sterile gauze around it, padding ring, loose wrap with no pressure on the rod. OR removal."
+      ],
+      [
+       "What injuries are you looking for?",
+       "Brain, C-spine, facial fractures, eye, vessels. CT, with contrast if a vessel may be involved."
+      ],
+      [
+       "Do the small fragments come out?",
+       "Remove those that are easy to reach or an infection risk, if you have the skill. The rest can wait."
+      ],
+      [
+       "Antibiotics?",
+       "Early and broad, chosen by what was breached (mouth or skin only). Listed options include amoxicillin-clavulanate, ertapenem or ceftriaxone. Tetanus too."
+      ],
+      [
+       "How do you close the forehead?",
+       "Irrigate 500–1,000 mL at ≥7 psi, 4-0 absorbable deep layer with buried knots, interrupted 6-0 skin. Aim for within 18 h."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Dental and Facial Trauma",
+    "## First",
+    "- ABCs, brain, C-spine",
+    "- Cranial nerves",
+    "- Count the teeth",
+    "- Image the lip",
+    "## Tooth out",
+    "- Crown only",
+    "- Saline rinse",
+    "- Replant ≤60 min",
+    "- Splint 2 weeks",
+    "- Doxycycline 7 d",
+    "## Tooth moved",
+    "- Reposition",
+    "- Extruded: 2 wk",
+    "- Lateral or intruded: 2–4 wk",
+    "- Root fracture: 4 wk",
+    "## Not moved",
+    "- Tender: concussion",
+    "- Loose: subluxation",
+    "- Soft diet 1 week",
+    "## Alveolar fracture",
+    "- Teeth move as a block",
+    "- Bite feels off",
+    "- Splint ≥4 weeks",
+    "## Foreign object",
+    "- Don't pull it",
+    "- Padding ring",
+    "- Loose wrap",
+    "- OR removal",
+    "## Wounds",
+    "- ≥7 psi",
+    "- Close ≤18 h",
+    "- Vermillion first",
+    "- Nerve or duct: refer"
+   ]
+  },
+  {
+   "id": "DENTAL-3",
+   "slug": "toothache-extraction-and-jaw-pain",
+   "title": "Toothache, Extraction and Jaw Pain",
+   "priority": "high",
+   "date": "17 Nov 2026",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/Dental_CPG_V1_16-11-26.pdf",
+   "pages": 184,
+   "why": "Dental problems are about 10–20% of deployed medical visits, and you may be the dentist. Work out whether it's the tooth, numb it well, and know what you shouldn't pull.",
+   "bottom_line": [
+    "<b>Is it the tooth?</b> One spot, one side, set off by cold or biting, and gone with a block means yes (70–80% are).",
+    "<b>Block doesn't help?</b> Think muscle, sinus, nerve, headache or <b>heart</b>.",
+    "<b>Best pills:</b> ibuprofen 400–800 mg plus acetaminophen 650–1,000 mg. No antibiotics for pulpitis.",
+    "<b>Best bridge:</b> repeat long-acting blocks until a dentist can see them.",
+    "<b>Cavity or lost filling:</b> clean, dry, glass ionomer on top.",
+    "<b>Extraction is the last resort:</b> clear indication, right instruments, sterile kit, dentist consulted. Never an impacted tooth.",
+    "<b>No sterile instruments?</b> Don't extract. Boiling disinfects but does not sterilize.",
+    "<b>Jaw suddenly locked after years of clicking?</b> Displaced disc. Treat early."
+   ],
+   "key_numbers": [
+    [
+     "Ibuprofen",
+     "400–800 mg q4–6h, max 3,200 mg/day"
+    ],
+    [
+     "Acetaminophen",
+     "650–1,000 mg q4–6h, max 4,000 mg/day, short term"
+    ],
+    [
+     "Local anaesthetic, rule of thumb",
+     "Max 1 cartridge per 25 lb (11 kg)"
+    ],
+    [
+     "Epinephrine in the local",
+     "Max 0.2 mg · cardiac patient 0.04 mg (about 2 cartridges)"
+    ],
+    [
+     "Extraction: local volume",
+     "Upper: ~4 mL infiltration · lower: 4–6 mL block"
+    ],
+    [
+     "Onset before you start",
+     "10–15 min"
+    ],
+    [
+     "After extraction",
+     "Bite on gauze 30 min · 48 h quarters + 10 days light duty"
+    ],
+    [
+     "Steam sterilization",
+     "132°C × 45 min gravity, + 30 min dry"
+    ],
+    [
+     "Pressure cooker (contingency)",
+     "121°C, 15 psi × 20 min, unwrapped, command approval"
+    ],
+    [
+     "Normal mouth opening",
+     "40–60 mm (3 fingers)"
+    ],
+    [
+     "Trigeminal neuralgia attack",
+     "Seconds to 2 min"
+    ],
+    [
+     "Cluster headache oxygen",
+     "12–15 L/min non-rebreather × 15 min"
+    ]
+   ],
+   "flow": [
+    "<b>“Toothache”</b> → look, tap each tooth, cold test against a neighbour, check for swelling and fever.",
+    "<b>Swelling, fever or trismus</b> → go to the infection page.",
+    "<b>Tooth reproduces the pain</b> → block it. Relief confirms it.",
+    "<b>Brief cold pain</b> → reversible pulpitis: remove decay, cover it. <b>Lingering or spontaneous pain</b> → irreversible: pulpectomy or pulpotomy by a dentist, then root canal.",
+    "<b>No dentist</b> → NSAID + acetaminophen, repeat blocks, temporary filling, routine evacuation. Extract only if waiting is riskier.",
+    "<b>Normal tooth, no relief from the block</b> → press jaw muscles and joint, look in the ear, cranial nerves, headache red flags, <b>ECG if there's any cardiac risk</b>."
+   ],
+   "pitfalls": [
+    "Pulling a healthy tooth because of migraine, muscle pain or trigeminal neuralgia.",
+    "<b>Forgetting angina.</b> Cardiac pain is on the list of toothache mimics.",
+    "Starting before the block works. Wait 10–15 minutes and test.",
+    "Twisting a molar. Rotate only front teeth. Rock the rest cheek to tongue.",
+    "Not accounting for every root fragment. An aspirated one goes to the lung.",
+    "No throat gauze during an extraction.",
+    "<b>Trusting boiled or wiped instruments.</b> Dirty instruments don't sterilize either. Poor cleaning is the commonest failure.",
+    "Lost power mid-cycle means the load isn't sterile. Start again.",
+    "Counting only one drug's cartridges. Add up <b>all</b> the local you give.",
+    "<b>The document gives two elevator hold times:</b> 15–20 seconds in the text and 5–10 seconds in the figures. Slow, steady pressure is the point."
+   ],
+   "caf_notes": [
+    "<b>One 184-page document, split here into three pages.</b> The JTS site hosts it, but the authors are mostly US Army Dental Corps dentists, writing for dentists. These pages keep what an emergency physician would use.",
+    "<b>Suzetrigine</b> is listed for pain. Health Canada accepted it for review in <a href='https://www.biospace.com/press-releases/vertex-announces-new-drug-submission-for-suzetrigine-has-been-accepted-for-review-by-health-canada-for-the-treatment-of-moderate-to-severe-acute-pain-in-adults'>May 2026</a>. I found no approval. Check the Drug Product Database.",
+    "<b>Carbocaine is mepivacaine.</b> The 3% plain version is useful if you want to avoid epinephrine.",
+    "The opioid tablets are US combination products. Use your own formulary and keep courses short.",
+    "Whether a medical officer may extract a tooth is a scope-of-practice question. Settle it with your dental officer before you deploy."
+   ],
+   "cards": [
+    {
+     "t": "Toothache from the tooth: {{c1::One spot, one side, reproducible, gone with a block::4}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Normal tooth, block doesn't help:<br>DDx: {{c1::Muscle, sinus, neuropathic, headache, cardiac::5}}",
+     "x": "Jaw muscle pain is the most common.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Pulpitis, cold pain:<br>Goes quickly: {{c1::Reversible}}<br>Lingers or spontaneous: {{c1::Irreversible}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Irreversible pulpitis:<br>Definitive: {{c1::Root canal}}<br>If not possible: {{c1::Pulpectomy, then pulpotomy}}<br>Last resort: {{c1::Extraction}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Dental pain, first-line combo: {{c1::Ibuprofen + acetaminophen}}",
+     "x": "400–800 mg + 650–1,000 mg. Max 3,200 and 4,000 mg/day.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Dental local anaesthetic, max: {{c1::1 cartridge per 25 lb}}",
+     "x": "About 11 kg. An 80 kg person: about 7.",
+     "tags": []
+    },
+    {
+     "t": "Epinephrine in dental local:<br>Healthy max: {{c1::0.2 mg}}<br>Cardiac max: {{c1::0.04 mg}}",
+     "x": "0.04 mg is about 2 cartridges of 1:100,000.",
+     "tags": []
+    },
+    {
+     "t": "Lost filling, no dentist:<br>Mx: {{c1::Clean, dry, glass ionomer}}",
+     "x": "Sticks to tooth, needs no drill or bonding kit.",
+     "tags": []
+    },
+    {
+     "t": "Extraction, before you start: {{c1::Clear indication, sterile kit, throat gauze, block tested::4}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Extraction, don't attempt: {{c1::Impacted teeth}}",
+     "x": "Stop and refer if the crown snaps too.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Extraction, movement:<br>Molars: {{c1::Rock cheek to tongue}}<br>Front teeth: {{c1::Can rotate}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Boiling instruments 20 min: {{c1::Disinfects, not sterile}}",
+     "x": "Not enough for extraction or surgery.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Pressure-cooker sterilization: {{c1::121°C, 15 psi, 20 min::3}}",
+     "x": "Unwrapped. Contingency only.",
+     "tags": []
+    },
+    {
+     "t": "Clinical presentation: Years of jaw clicking that stopped, now opens 25 mm.<br>Dx: {{c1::Disc displacement without reduction}}",
+     "x": "Acute closed lock. Jaw deviates to the sore side.",
+     "tags": [
+      "vignette"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Shock-like face pain for seconds when shaving.<br>Dx: {{c1::Trigeminal neuralgia}}<br>Mx: {{c1::Carbamazepine}}",
+     "x": "Start 100–200 mg/day. Monitor CBC, liver, sodium.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Severe one-sided eye pain for an hour, tearing, daily for a week.<br>Dx: {{c1::Cluster headache}}<br>Mx: {{c1::High-flow O2, triptan}}",
+     "x": "12–15 L/min for 15 min. Triptan SC or nasal.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Upper molar pain, teeth look normal, and a good block changes nothing. What does it suggest?",
+     "a": "The source is somewhere else",
+     "d": [
+      "Irreversible pulpitis in that same molar",
+      "The block needs more epinephrine",
+      "An abscess that hasn't pointed"
+     ],
+     "x": "Check muscle, sinus, nerve, headache and heart."
+    },
+    {
+     "q": "Most common mimic of toothache?",
+     "a": "Jaw muscle pain",
+     "d": [
+      "Sinusitis",
+      "Trigeminal neuralgia",
+      "Cluster headache"
+     ],
+     "x": "Masticatory or cervical myofascial pain."
+    },
+    {
+     "q": "55-year-old smoker, jaw ache on exertion, normal teeth. Next test?",
+     "a": "ECG",
+     "d": [
+      "Dental radiograph",
+      "Cold test on both sides",
+      "Trial of a night splint"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Cold hurts for a minute after the ice is gone, and pain wakes them. Diagnosis?",
+     "a": "Irreversible pulpitis",
+     "d": [
+      "Reversible pulpitis",
+      "Cracked enamel only",
+      "Normal response to cold"
+     ],
+     "x": "Needs a root canal, or the tooth out."
+    },
+    {
+     "q": "Irreversible pulpitis, dentist in 3 days. Best bridge?",
+     "a": "NSAID, acetaminophen, repeat blocks",
+     "d": [
+      "Amoxicillin and rest until the dentist arrives",
+      "Regular oxycodone on its own",
+      "Extraction today, to save time"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Patient weighs 200 lb. Maximum cartridges by the rule of thumb?",
+     "a": "8",
+     "d": [
+      "4",
+      "12",
+      "16"
+     ],
+     "x": "1 per 25 lb, all drugs combined."
+    },
+    {
+     "q": "Severe coronary disease. How much epinephrine-containing local (1:100,000)?",
+     "a": "About 2 cartridges",
+     "d": [
+      "None in any circumstances",
+      "Up to 6 cartridges",
+      "The same as anyone else, given slowly"
+     ],
+     "x": "0.04 mg. Plain 3% mepivacaine is the alternative."
+    },
+    {
+     "q": "Which tooth should you leave alone?",
+     "a": "Impacted wisdom tooth",
+     "d": [
+      "Loose, infected premolar",
+      "Loose incisor with abscess",
+      "Decayed upper premolar that has no hope of repair"
+     ],
+     "x": "Outside this guideline's scope."
+    },
+    {
+     "q": "The crown snaps off and the root stays. What now?",
+     "a": "Stop and refer",
+     "d": [
+      "Drill it out",
+      "Cut the gum and drill bone",
+      "Pack it with gauze and discharge"
+     ],
+     "x": "Control bleeding and pain first."
+    },
+    {
+     "q": "Only a pot of boiling water is available. Can you extract?",
+     "a": "No, treat pain and evacuate",
+     "d": [
+      "Yes, after boiling for 20 min",
+      "Yes, if you give antibiotics afterwards",
+      "Yes, after an alcohol wipe and a boil"
+     ],
+     "x": "Boiling is disinfection only."
+    },
+    {
+     "q": "Generator fails 30 minutes into a 45-minute steam cycle. What about the load?",
+     "a": "Reprocess all of it",
+     "d": [
+      "Use it as it is",
+      "Use it for non-surgical work",
+      "Accept it if the indicator tape changed"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Mouth opens 25 mm, hard end feel, jaw drifts left, clicking has stopped. Where's the problem?",
+     "a": "Left joint disc",
+     "d": [
+      "Left masseter",
+      "Right joint disc",
+      "Right temporalis tendon"
+     ],
+     "x": "It deviates to the affected side."
+    },
+    {
+     "q": "Electric facial pain for 20 seconds, set off by wind. First-line drug?",
+     "a": "Carbamazepine",
+     "d": [
+      "Ibuprofen",
+      "Amoxicillin",
+      "Indomethacin at bedtime"
+     ],
+     "x": "Refer. Look for a secondary cause."
+    }
+   ],
+   "cases": [
+    {
+     "title": "You are the dentist",
+     "stem": "Remote site, no dentist for 5 days. A 28-year-old, 90 kg, has severe throbbing pain in a lower molar with a large cavity. Cold makes it worse for minutes. No swelling, afebrile, opens fully.",
+     "qa": [
+      [
+       "Diagnosis?",
+       "Irreversible pulpitis. No sign of spreading infection."
+      ],
+      [
+       "What do you give now?",
+       "Ibuprofen 800 mg and acetaminophen 1,000 mg, then an inferior alveolar block. Bupivacaine lasts longest."
+      ],
+      [
+       "How much local is safe?",
+       "About 1 cartridge per 11 kg, so roughly 8 in total, all drugs counted."
+      ],
+      [
+       "Antibiotics?",
+       "No. Give them if fever, swelling or trismus appears."
+      ],
+      [
+       "Would you pull it?",
+       "Not first. Clean the cavity, cover it with glass ionomer, repeat blocks and arrange a dentist. Extract only if waiting is riskier and you have sterile kit and the skill."
+      ]
+     ]
+    },
+    {
+     "title": "Three teeth already gone",
+     "stem": "A 45-year-old has had three upper teeth removed for the same pain. It comes as one-second shocks in the cheek when they shave or chew. The remaining teeth look normal.",
+     "qa": [
+      [
+       "What is it?",
+       "Trigeminal neuralgia: brief, one-sided shocks, a trigger zone and normal teeth."
+      ],
+      [
+       "What does repeated touching of the trigger show?",
+       "A refractory period: after an attack it won't fire again for a while."
+      ],
+      [
+       "Which finding would worry you?",
+       "Sensory loss, both sides affected, or other neurological signs. Think multiple sclerosis or tumour."
+      ],
+      [
+       "Treatment and disposition?",
+       "Evacuate. Carbamazepine from 100–200 mg/day, monitoring blood count, liver function and sodium."
+      ],
+      [
+       "What would have prevented the extractions?",
+       "A diagnostic block, and stopping when the first extraction didn't help."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Toothache, Extraction and Jaw Pain",
+    "## Is it the tooth?",
+    "- One spot, one side",
+    "- Cold or biting",
+    "- Gone with a block",
+    "- 70–80% are",
+    "## Mimics",
+    "- Jaw muscle (top)",
+    "- Sinus",
+    "- Trigeminal neuralgia",
+    "- Migraine, cluster",
+    "- Cardiac",
+    "## Pulpitis",
+    "- Brief: reversible",
+    "- Lingers: irreversible",
+    "- No antibiotics",
+    "- Root canal",
+    "## Numb it",
+    "- 1 cartridge per 11 kg",
+    "- Wait 10–15 min",
+    "- Cardiac: 2 cartridges",
+    "- NSAID first",
+    "## Bridge",
+    "- NSAID + acetaminophen",
+    "- Repeat blocks",
+    "- Glass ionomer",
+    "## Extraction",
+    "- Last resort",
+    "- Not impacted",
+    "- Throat gauze",
+    "- Count fragments",
+    "## Sterile kit",
+    "- 132°C × 45 min",
+    "- Cooker 121°C × 20",
+    "- Boiling isn't sterile",
+    "## Jaw joint",
+    "- Normal 40–60 mm",
+    "- Hard stop: joint",
+    "- Soft stop: muscle",
+    "- Closed lock: act early"
+   ]
+  }
+ ]
+}
