@@ -1,0 +1,887 @@
+{
+ "cluster": {
+  "num": 14,
+  "slug": "documentation",
+  "title": "Documentation",
+  "blurb": "Use the chart as a monitor when you hold a casualty, and know what a trauma team leader has to sign off.",
+  "order": [
+   "ID72",
+   "ID11"
+  ],
+  "compare": [
+   {
+    "title": "Which record, when?",
+    "cols": [
+     "Stage",
+     "Who fills it in",
+     "Due"
+    ],
+    "rows": [
+     [
+      "TCCC card (DD 1380)",
+      "Point of injury",
+      "Anyone giving first care",
+      "Goes with the casualty"
+     ],
+     [
+      "Prolonged care flowsheet",
+      "Card full, evacuation not imminent",
+      "Medic or trained helper",
+      "Goes with the casualty"
+     ],
+     [
+      "Evacuation record (DA 4700)",
+      "Ground or helicopter evacuation",
+      "Transport medic",
+      "72 h after the mission"
+     ],
+     [
+      "Resuscitation record (DD 3019)",
+      "Role 2/3, expected admission",
+      "Nurse: Part 1 · Team leader: H&P",
+      "Before transfer; uploaded by 72 h"
+     ],
+     [
+      "MASCAL/austere record",
+      "Role 2/3 with no scribe",
+      "Whoever is free",
+      "Uploaded by 72 h"
+     ],
+     [
+      "After-action report",
+      "After handoff",
+      "First care provider",
+      "24 h (ID72) or 72 h (ID11)"
+     ],
+     [
+      "Trauma log",
+      "Role 2/3",
+      "Each team",
+      "Weekly"
+     ]
+    ],
+    "note": "Form numbers are American. Find the Canadian equivalents locally."
+   },
+   {
+    "title": "Minimum, better, best",
+    "cols": [
+     "Minimum",
+     "Better",
+     "Best"
+    ],
+    "rows": [
+     [
+      "Charting",
+      "TCCC card",
+      "+ flowsheet",
+      "+ after-action report"
+     ],
+     [
+      "Teleconsult",
+      "Read from the TCCC card",
+      "Flowsheet call script",
+      "Consultation guide + photos of casualty, kit and trends"
+     ],
+     [
+      "Handoff",
+      "Written MIST",
+      "+ flowsheet",
+      "+ dedicated handoff sheet (such as SBAR)"
+     ]
+    ],
+    "note": "If the teleconsult is urgent, call without any of it."
+   },
+   {
+    "title": "Nursing intervals: 2018 flowsheet vs 2025 guideline",
+    "cols": [
+     "2018 (ID72)",
+     "2025 (ID70)"
+    ],
+    "rows": [
+     [
+      "Vitals",
+      "1 h",
+      "Critical 15–30 min · serious but stable 4 h · non-critical 12 h"
+     ],
+     [
+      "Reposition",
+      "2 h",
+      "2 h; critical 1–2 h"
+     ],
+     [
+      "Mouth care",
+      "4 h",
+      "Unconscious 4 h · awake 12 h"
+     ],
+     [
+      "Catheter care",
+      "4 h",
+      "24 h"
+     ],
+     [
+      "Bath",
+      "8 h",
+      "24 h"
+     ],
+     [
+      "Blood tubing",
+      "4 h",
+      "After every 4 units"
+     ],
+     [
+      "IV tubing",
+      "72 h",
+      "Continuous 7 days · intermittent 24 h"
+     ]
+    ],
+    "note": "Use the 2025 column. The 2018 flowsheet is still printed inside ID72."
+   }
+  ]
+ },
+ "cpgs": [
+  {
+   "id": "ID72",
+   "slug": "documentation-in-prolonged-field-care",
+   "title": "Documentation in Prolonged Field Care",
+   "date": "13 Nov 2018",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/Documentation_Prolonged_Field_Care_13_Nov_2018_ID72_v1.1.pdf",
+   "pages": 12,
+   "priority": "core",
+   "why": "When you hold a sick casualty for hours, the chart is a monitor. A trend on paper shows shock before any single set of vitals does, and it is one of the few ICU tools you can fully reproduce in a tent.",
+   "bottom_line": [
+    "<b>Trend, don't just record.</b> After the first injuries, the biggest killer is circulatory shock, and the flowsheet is how you see it coming.",
+    "<b>Four documents:</b> TCCC card, PFC flowsheet, telemedicine guide, handoff report. Then an after-action report (AAR).",
+    "<b>TCCC card (DD 1380) = MIST.</b> It holds up to <b>four</b> sets of vitals.",
+    "<b>Switch to the flowsheet</b> when the card's time blocks are full and evacuation isn't imminent.",
+    "<b>Time everything:</b> injury, arrival, tourniquets, TXA, blood.",
+    "<b>Teach non-medics</b> to take and record vitals, outputs and key findings, so the medic can work and sleep.",
+    "<b>Teleconsult:</b> fill in the script first and send photos. <b>If it's urgent, just call.</b>",
+    "<b>Your job isn't done at the door.</b> It's done when the receiving team understands the patient and can take over."
+   ],
+   "key_numbers": [
+    [
+     "Vitals on the TCCC card",
+     "Up to 4 sets"
+    ],
+    [
+     "AAR and late paperwork",
+     "Within 24 h of handoff (the other guideline, ID11, says 72 h)"
+    ],
+    [
+     "Consultant doesn't answer",
+     "Next number on the PACE plan, or call back in 5–10 min"
+    ],
+    [
+     "Vitals (2018 flowsheet)",
+     "Every 1 h"
+    ],
+    [
+     "Vitals (2025 nursing CPG)",
+     "Critical: 15–30 min until stable · serious but stable: 4 h · non-critical: 12 h"
+    ],
+    [
+     "Reposition",
+     "Every 2 h, 30° each side"
+    ],
+    [
+     "Mouth care, unconscious",
+     "Every 4 h"
+    ],
+    [
+     "First TXA dose",
+     "Under 3 h from injury"
+    ]
+   ],
+   "flow": [
+    "<b>Point of injury</b> → treat life threats first → then the TCCC card: MIST, tourniquet times, vitals.",
+    "<b>Card full, evacuation not imminent</b> → start the PFC flowsheet → plot vitals, urine, fluids, drugs, mental status, pain.",
+    "<b>Page 2</b> → problem list with a plan for each → tourniquet and TXA times → call script.",
+    "<b>Assign a recorder</b> → a trained non-medic can do it → use the checklist so tired people don't skip care.",
+    "<b>Trend going the wrong way?</b> → look for the cause of shock → treat → teleconsult.",
+    "<b>Teleconsult</b> → photos of casualty, kit and trends → say who you are, confirm contact details → the patient → the specific ask → read back the plan.",
+    "<b>Handoff</b> → stable or unstable, better, same or worse → mechanism → injuries and exam → vitals trend and urine → treatments.",
+    "<b>After</b> → AAR within 24 h, using the same name the hospital used."
+   ],
+   "pitfalls": [
+    "Writing vitals down but never reading across the row.",
+    "Holding an urgent call until the form is finished.",
+    "Asking the consultant a vague question. Say exactly what you need: \"help reading this ECG\".",
+    "Not telling the consultant what you have. A photo of your kit list saves minutes.",
+    "<b>Changing the patient's name between sites.</b> If they arrive unknown, keep the first pseudonym all the way along.",
+    "<b>The 2018 nursing reminders are out of date.</b> The <a href='https://jts.health.mil/assets/docs/cpgs/Nursing_Interventions_PCC_08_July_2025_ID70_v1.1.pdf'>2025 JTS nursing guideline (ID70)</a> now says catheter care and bathing every 24 h (not 4 and 8), blood tubing after every 4 units (not every 4 h), and continuous IV tubing every 7 days (not 72 h).",
+    "<b>The checklist says convert tourniquets under 4 h.</b> The <a href='https://books.allogy.com/web/tenant/8/books/1feb44da-e578-4903-bc57-d96b17b97e07/chapter1/index.html'>2026 TCCC tourniquet change</a> says reassess by 2 h, with 2–6 h only for advanced providers who can monitor. A failed conversion doesn't reset the clock."
+   ],
+   "caf_notes": [
+    "I found no public Canadian Armed Forces version of these forms. <b>Ask which casualty card and flowsheet your unit uses</b>, and print spares. Verify locally.",
+    "The <b>teleconsult numbers and email addresses are American.</b> Put your own reach-back numbers on a PACE card before you deploy. Verify locally.",
+    "Agree beforehand which device and network may carry casualty photos. Privacy and operational security rules both apply.",
+    "In a multinational chain, MIST is the shared language. Use it aloud even if the forms differ."
+   ],
+   "cards": [
+    {
+     "t": "MIST: {{c1::Mechanism, Injuries, Signs and symptoms, Treatments::4}}",
+     "x": "The TCCC card is laid out this way.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "TCCC card (DD 1380), sets of vitals: {{c1::Up to 4}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Switch from TCCC card to PFC flowsheet when: {{c1::Card's time blocks are full and evacuation isn't imminent::2}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "PFC, biggest killer after the initial injury: {{c1::Circulatory shock}}",
+     "x": "Trending is how you catch it early.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Always write a time for: {{c1::Injury, arrival, tourniquet, TXA, blood::5}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Held 5 h. HR 92 → 104 → 118, urine 45 → 30 → 15 mL/h, BP unchanged.<br>Dx: {{c1::Early shock (decompensating)}}",
+     "x": "No single set looks dramatic. The trend does.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Urgent teleconsult, form not filled in:<br>Mx: {{c1::Call anyway}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Send before a teleconsult: {{c1::Photos of casualty, kit/capabilities, vital sign trends::3}}",
+     "x": "If there's time and security allows.",
+     "tags": []
+    },
+    {
+     "t": "Teleconsultant doesn't answer:<br>Mx: {{c1::Next number on PACE, or call back in 5–10 min}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Handoff report, order: {{c1::Overall condition, mechanism, injuries and exam, vitals trend and urine, treatments::5}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Handoff, first line: {{c1::Stable or unstable; better, same or worse}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Unknown casualty, name: {{c1::Keep the same pseudonym through every transfer}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "PCC vitals, how often:<br>Critical: {{c1::15–30 min}}<br>Serious but stable: {{c1::4 h}}<br>Non-critical: {{c1::12 h}}",
+     "x": "From the 2025 JTS nursing CPG. The 2018 flowsheet says hourly.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Unconscious casualty, nursing:<br>Reposition: {{c1::every 2 h}}<br>Mouth care: {{c1::every 4 h}}",
+     "x": "",
+     "tags": []
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is the TCCC card's layout?",
+     "a": "MIST",
+     "d": [
+      "SBAR",
+      "MARCH",
+      "SOAP"
+     ],
+     "x": "Mechanism, Injuries, Signs and symptoms, Treatments."
+    },
+    {
+     "q": "When do you move from the TCCC card to the flowsheet?",
+     "a": "Card is full and evacuation isn't imminent",
+     "d": [
+      "As soon as the first tourniquet has been applied",
+      "When the consultant says",
+      "After exactly 6 hours"
+     ],
+     "x": "There's no set hour."
+    },
+    {
+     "q": "Why does the guideline push flowsheets so hard?",
+     "a": "Trends reveal early decompensation",
+     "d": [
+      "They replace the handoff report entirely",
+      "Role 1 law requires them",
+      "They replace re-examination"
+     ],
+     "x": ""
+    },
+    {
+     "q": "HR 92, 104, 118 over three hours. Urine 45, 30, 15 mL/h. BP steady. What does this suggest?",
+     "a": "Early shock",
+     "d": [
+      "Pain only",
+      "Normal recovery",
+      "Excess fluid given"
+     ],
+     "x": "The BP falls late."
+    },
+    {
+     "q": "Your casualty is crashing and the telemedicine script is blank. What do you do?",
+     "a": "Call now without it",
+     "d": [
+      "Complete the script, then call",
+      "Email photos and wait for a reply",
+      "Ask a teammate to fill it in before you call"
+     ],
+     "x": ""
+    },
+    {
+     "q": "You call the consultant and nobody answers. Next?",
+     "a": "Next number on the PACE plan",
+     "d": [
+      "Wait an hour and retry",
+      "Send an email and stand by",
+      "Proceed without any further attempts"
+     ],
+     "x": "Or call back in 5–10 minutes."
+    },
+    {
+     "q": "Which question to a teleconsultant is best?",
+     "a": "\"Help me interpret this ECG\"",
+     "d": [
+      "\"What do you think?\"",
+      "\"Can you take over his care from here?\"",
+      "\"Is there anything I might have forgotten?\""
+     ],
+     "x": "Be specific."
+    },
+    {
+     "q": "What should you photograph for the consultant, besides the casualty?",
+     "a": "Your kit list and the vitals trend",
+     "d": [
+      "The landing site",
+      "Your unit's badge",
+      "The wounded soldier's identity documents"
+     ],
+     "x": "Follow your security and privacy rules."
+    },
+    {
+     "q": "What comes first in the handoff?",
+     "a": "Stable or not, better or worse",
+     "d": [
+      "The full drug list",
+      "Allergies",
+      "Every tourniquet and TXA time in order"
+     ],
+     "x": "Then mechanism, injuries, vitals trend, treatments."
+    },
+    {
+     "q": "The first hospital named your unknown patient \"Trauma Kilo\". Your late report should use:",
+     "a": "Trauma Kilo",
+     "d": [
+      "Your own code name",
+      "Unknown male, adult",
+      "Unknown"
+     ],
+     "x": "One name through the whole chain."
+    },
+    {
+     "q": "A teammate with no medical training offers to help. Best use?",
+     "a": "Teach them to record vitals",
+     "d": [
+      "Keep them away",
+      "Have them titrate the ketamine infusion",
+      "Let them make the telemedicine call alone"
+     ],
+     "x": "It frees the medic for other tasks, and sleep."
+    },
+    {
+     "q": "Current JTS nursing advice: vitals on a critical, unstable casualty?",
+     "a": "Every 15–30 min",
+     "d": [
+      "Every 5 min",
+      "Every 1–2 hours",
+      "Every 4 hours, plus as needed"
+     ],
+     "x": "Until stable. From ID70, 2025."
+    },
+    {
+     "q": "A tourniquet conversion failed at 1.5 h and you re-tightened it. Which time do you track?",
+     "a": "Original application",
+     "d": [
+      "The re-tightening",
+      "Midpoint of the two",
+      "Arrival at your location"
+     ],
+     "x": "A failed attempt doesn't reset the clock. Document both."
+    }
+   ],
+   "cases": [
+    {
+     "title": "Night shift in a farmhouse",
+     "stem": "You and one medic are holding a casualty with a thigh gunshot wound, tourniquet converted to a pressure dressing. Weather has stopped flights until morning. All four vitals columns on the TCCC card are full.",
+     "qa": [
+      [
+       "What do you do with the paperwork?",
+       "Start the PFC flowsheet. The card is full and evacuation isn't imminent. Keep the card with the patient."
+      ],
+      [
+       "What goes on it?",
+       "Vitals, urine and fluids in, drugs with dose, route and time, exam, mental status, pain, a problem list with plans, and the tourniquet and TXA times."
+      ],
+      [
+       "The medic has been awake for 26 hours. What now?",
+       "Train a non-medic to take and chart vitals and outputs, with clear triggers to wake you. Use the checklist."
+      ],
+      [
+       "At 0300: HR 96 → 108 → 121, urine 40 → 25 → 10 mL/h, BP 112/70 unchanged. What does it mean?",
+       "Early shock. Expose and look for bleeding, resuscitate, and call."
+      ],
+      [
+       "The call script is blank. Do you fill it in?",
+       "No. It's urgent, so call now. Say who you are, confirm contact details, give the story and ask for something specific."
+      ]
+     ]
+    },
+    {
+     "title": "Two minutes on the ramp",
+     "stem": "The helicopter is turning. You have two minutes to hand over a ventilated blast casualty you've held for nine hours.",
+     "qa": [
+      [
+       "What's your first sentence?",
+       "The overall state: \"Unstable, but improving since blood.\""
+      ],
+      [
+       "Then?",
+       "Mechanism, injuries and current exam, vitals trend with urine output, and treatments."
+      ],
+      [
+       "What will they miss if you don't say it?",
+       "What they can't see: drugs given and when, TXA, blood, and tourniquet times."
+      ],
+      [
+       "What paper goes along?",
+       "TCCC card and flowsheet, plus a handoff sheet if you have one."
+      ],
+      [
+       "The flowsheet blew away in the rotor wash. Now what?",
+       "Reconstruct it in the AAR within 24 h, under the name the hospital assigned. It can supplement the record."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Prolonged care charting",
+    "## Why",
+    "- Shock is the main killer",
+    "- Trends show it early",
+    "- Next team needs the story",
+    "## TCCC card",
+    "- MIST layout",
+    "- 4 sets of vitals",
+    "- Tourniquet and TXA times",
+    "## Flowsheet",
+    "- Card full, no evacuation",
+    "- Vitals, urine, fluids",
+    "- Drugs: dose, route, time",
+    "- Problem list and plan",
+    "- Nursing checklist",
+    "## Teleconsult",
+    "- Script first, photos",
+    "- Urgent? Just call",
+    "- Confirm contact details",
+    "- One specific ask",
+    "- Read back the plan",
+    "## Handoff",
+    "- Stable? Better or worse?",
+    "- Mechanism",
+    "- Injuries and exam",
+    "- Trend and urine",
+    "- Treatments",
+    "## Afterwards",
+    "- AAR within 24 h",
+    "- Same name or pseudonym",
+    "## Updated since 2018",
+    "- Vitals by severity",
+    "- Catheter care daily",
+    "- Tourniquet: reassess by 2 h"
+   ]
+  },
+  {
+   "id": "ID11",
+   "slug": "documentation-requirements-for-combat-casualty-care",
+   "title": "Documentation Requirements for Combat Casualty Care",
+   "date": "18 Sep 2020",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/Documentation_Requirements_for_Combat_Casualty_Care_18_Sep_2020_ID11.pdf",
+   "pages": 8,
+   "priority": "high",
+   "why": "Every JTS guideline on this site was built from records like yours. As trauma team leader, the history and physical on the resuscitation record is your responsibility by name.",
+   "bottom_line": [
+    "<b>Care comes first.</b> If you can't chart and treat at once, treat, then document as soon as you can, ideally within <b>72 h</b> of injury.",
+    "<b>One form per stage:</b> TCCC card → evacuation record → resuscitation record.",
+    "<b>The trauma team leader makes sure the H&P is complete</b> at Role 2 and Role 3.",
+    "<b>Resuscitation record for every trauma patient you expect to admit</b> who arrives within 72 h of injury, including civilians, contractors, coalition forces and non-battle injuries.",
+    "<b>Nobody free to scribe?</b> Use the mass casualty/austere record. It isn't a routine substitute.",
+    "<b>Time of injury and time of arrival, always.</b> If injury time is an estimate, say so.",
+    "<b>Same name at every role</b>, real or pseudonym.",
+    "<b>Throw nothing away.</b> Photos, writing on skin or dressings, scraps: all of it goes in the record."
+   ],
+   "key_numbers": [
+    [
+     "Most forms due",
+     "Within 72 h (of injury, or of finishing the mission)"
+    ],
+    [
+     "Air evacuation and critical care transport",
+     "Within 7 days of the mission"
+    ],
+    [
+     "Who counts",
+     "Trauma patients seen within 72 h of injury and admitted"
+    ],
+    [
+     "Trauma log",
+     "Weekly, even if it's zero patients (the audit section asks for at least monthly)"
+    ],
+    [
+     "Time format",
+     "Local, 24-hour, hhmm"
+    ],
+    [
+     "Team leader",
+     "Record Part 2: physician H&P"
+    ],
+    [
+     "Trauma nurse",
+     "Record Part 1: nursing flow sheet"
+    ]
+   ],
+   "flow": [
+    "<b>Point of injury</b> → life threats dealt with → TCCC card (DD 1380) → travels with the casualty.",
+    "<b>Ground or helicopter evacuation</b> → evacuation patient care record (DA 4700) and AAR.",
+    "<b>Holding for hours</b> → prolonged field care worksheet.",
+    "<b>Arrival at Role 2 or 3</b> → someone asks for the transport run sheet → injury time, arrival time, name.",
+    "<b>Expect to admit?</b> → resuscitation record (DD 3019). <b>No scribe or mass casualty?</b> → MASCAL/austere record.",
+    "<b>Add the extras that apply</b> → burn flow sheet · C-spine clearance · REBOA/thoracotomy note · MACE 2 · transfusion record.",
+    "<b>Before the patient leaves</b> → sign it, names and times on every page → send it with them. Too late? Send it electronically to the next role.",
+    "<b>End of the week</b> → trauma log."
+   ],
+   "pitfalls": [
+    "Finishing the form while the patient needs you. The guideline is explicit that care wins.",
+    "Leaving the injury time blank because you're unsure. Estimate it and mark it as an estimate.",
+    "Letting the evacuation crew leave without copying the run sheet.",
+    "Skipping the record for local nationals, civilians or a sports injury. They count.",
+    "Using the short mass casualty form for a routine trauma because it's quicker.",
+    "Binning a glove or dressing with times written on it. Photograph it first.",
+    "<b>The two documentation guidelines disagree on the AAR:</b> 24 h after handoff in ID72, 72 h here. Aim for 24.",
+    "<b>Trauma log:</b> weekly in the text, at least monthly in the audit section. Do it weekly."
+   ],
+   "caf_notes": [
+    "<b>The forms, databases and email addresses are American</b> (DD, DA and AF forms, TMDS, the DoD Trauma Registry). Learn the principle, then find the Canadian equivalent. Verify locally.",
+    "Working inside a US-led or NATO facility, you may be asked to use their record. Ask on day one which one, and who uploads it.",
+    "I found no public CAF policy on deployed trauma records or registry submission. Ask your chain of command what must come home with the patient. Verify locally.",
+    "The guideline shows personal identifiers on US forms. Use only the identifiers your own policy allows."
+   ],
+   "cards": [
+    {
+     "t": "Resuscitation record:<br>Team leader ensures: {{c1::H&P (Part 2)}}<br>Trauma nurse ensures: {{c2::nursing flow sheet (Part 1)}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Can't treat and document at once:<br>Mx: {{c1::Treat; document as soon as possible}}",
+     "x": "Preferably within 72 h of injury.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Document by stage:<br>Point of injury: {{c1::TCCC card}}<br>Evacuation: {{c1::evacuation patient care record}}<br>Role 2/3: {{c1::resuscitation record}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Resuscitation record, who: {{c1::Trauma patients expected to be admitted, within 72 h of injury}}",
+     "x": "Includes civilians, coalition and non-battle injuries.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Mass casualty/austere record, use when: {{c1::No one is free to document}}",
+     "x": "Not a replacement for the full record.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Two times every trauma record needs: {{c1::Injury and arrival::2}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Injury time uncertain:<br>Mx: {{c1::Record an estimate and label it as one}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Ambulance crew handing over, ask for: {{c1::Copy of the run sheet}}",
+     "x": "It goes in the patient's record.",
+     "tags": []
+    },
+    {
+     "t": "Times written on skin or a dressing:<br>Mx: {{c1::Photograph and add to the record}}",
+     "x": "No form number needed.",
+     "tags": []
+    },
+    {
+     "t": "Trauma log, how often: {{c1::Weekly, even with zero patients}}",
+     "x": "The audit section accepts monthly.",
+     "tags": []
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Who makes sure the physician H&P is complete at Role 2 or 3?",
+     "a": "Trauma team leader",
+     "d": [
+      "Trauma bay nurse",
+      "Facility commander",
+      "Registry data clerk"
+     ],
+     "x": "That's you."
+    },
+    {
+     "q": "Two of you, one exsanguinating patient, no scribe. What about the chart?",
+     "a": "Treat now, chart afterwards",
+     "d": [
+      "Chart first",
+      "Alternate between care and charting",
+      "Leave the charting to the next facility"
+     ],
+     "x": "Care always takes priority."
+    },
+    {
+     "q": "Which record fits a mass casualty with no spare hands?",
+     "a": "MASCAL/austere record",
+     "d": [
+      "Resuscitation record, DD 3019",
+      "AF 3899 form",
+      "Evacuation patient care record"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Which record is the default for a single trauma at Role 2?",
+     "a": "Resuscitation record",
+     "d": [
+      "MASCAL/austere record",
+      "Second TCCC card",
+      "Prolonged field care worksheet"
+     ],
+     "x": "DD 3019 in the US system."
+    },
+    {
+     "q": "A local civilian with a femur fracture from a car crash needs admission. Trauma record?",
+     "a": "Yes, same as a soldier",
+     "d": [
+      "No, combat only",
+      "No, never",
+      "Only if transferred onward by air"
+     ],
+     "x": "The definition of trauma is deliberately broad."
+    },
+    {
+     "q": "Nobody knows exactly when the injury happened. What do you write?",
+     "a": "Best estimate, marked as one",
+     "d": [
+      "Leave it blank",
+      "The time they arrived at your facility",
+      "The time that the evacuation was requested"
+     ],
+     "x": ""
+    },
+    {
+     "q": "The helicopter medic is about to leave. What paper do you want?",
+     "a": "A copy of the run sheet",
+     "d": [
+      "Their kit checklist",
+      "A signed release for the patient",
+      "Nothing, the verbal report is enough"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Tourniquet time is written on the casualty's forehead. What do you do?",
+     "a": "Photograph it for the record",
+     "d": [
+      "Read it, then wash it",
+      "Ignore it, as it isn't an official form",
+      "Have the medic rewrite it on a proper form"
+     ],
+     "x": "Nothing about care gets discarded."
+    },
+    {
+     "q": "When should most documents reach the trauma system?",
+     "a": "Within 72 h",
+     "d": [
+      "Within 12 h",
+      "Within 14 days",
+      "By the end of the tour"
+     ],
+     "x": "Air evacuation teams have 7 days."
+    },
+    {
+     "q": "No trauma patients this week. What about the log?",
+     "a": "Submit it with zero",
+     "d": [
+      "Skip this week",
+      "Wait for the next patient",
+      "Ask to be taken off the list"
+     ],
+     "x": "Silence looks like missing data."
+    },
+    {
+     "q": "The patient flies out before the record is finished. Now what?",
+     "a": "Finish it and send it on",
+     "d": [
+      "Leave it unfinished",
+      "Hold the aircraft until you've signed",
+      "File an incomplete copy at your own site"
+     ],
+     "x": "Send it electronically to the next role and the trauma system."
+    },
+    {
+     "q": "Which time format does the record use?",
+     "a": "Local, 24-hour",
+     "d": [
+      "Zulu, 24-hour",
+      "Local, with am or pm",
+      "Minutes since the injury"
+     ],
+     "x": "Written hhmm. The TCCC card should say if it's local or Zulu."
+    }
+   ],
+   "cases": [
+    {
+     "title": "Your first Role 2 resus",
+     "stem": "You're team leader at a Role 2 with a nurse, a medic and a surgeon. One casualty arrives by helicopter with a chest wound and a tourniquet. A TCCC card is taped to the vest.",
+     "qa": [
+      [
+       "Who does what on the record?",
+       "A scribe or the nurse fills the nursing flow sheet. You make sure the H&P is complete."
+      ],
+      [
+       "What do you ask the crew for?",
+       "A MIST report and a copy of their run sheet. Keep the TCCC card in the chart."
+      ],
+      [
+       "Which times must be there?",
+       "Injury and arrival, plus the tourniquet, drug and blood times. Local 24-hour time."
+      ],
+      [
+       "The tourniquet time is only written on the skin. Do you need a form?",
+       "No. Photograph it and copy it into the record."
+      ],
+      [
+       "The patient leaves for Role 3 in 40 minutes. What has to happen?",
+       "Finish and sign the record so it travels with them. If you can't, send it electronically as soon as you can."
+      ]
+     ]
+    },
+    {
+     "title": "Nine at once",
+     "stem": "A vehicle strike sends nine casualties to your five-person team: four soldiers, two coalition members, a contractor and two local civilians. Two have no ID.",
+     "qa": [
+      [
+       "Which form?",
+       "The mass casualty/austere record, because nobody can be spared to scribe."
+      ],
+      [
+       "Who gets a record?",
+       "Every trauma patient you expect to admit. Status and nationality don't matter."
+      ],
+      [
+       "What do you do about the two without ID?",
+       "Assign pseudonyms from the theatre policy and make sure every later role uses the same ones."
+      ],
+      [
+       "You transfer six before charting is done. Acceptable?",
+       "Yes, care came first. Complete the records as soon as possible and send them on, within 72 h."
+      ],
+      [
+       "What's left at the end of the week?",
+       "The trauma log: all nine patients, with arrival, discharge and destination."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Documentation requirements",
+    "## Principles",
+    "- Care first, chart after",
+    "- One name throughout",
+    "- Throw nothing away",
+    "## By stage",
+    "- Injury: TCCC card",
+    "- Evacuation: care record",
+    "- Holding: PFC worksheet",
+    "- Role 2/3: resus record",
+    "## Resus record",
+    "- All expected admissions",
+    "- Within 72 h of injury",
+    "- Civilians count too",
+    "- Injury and arrival times",
+    "## Who",
+    "- Team leader: H&P",
+    "- Nurse: flow sheet",
+    "- Receiver: get the run sheet",
+    "## No scribe?",
+    "- MASCAL/austere form",
+    "- Not for routine use",
+    "## Deadlines",
+    "- Most forms: 72 h",
+    "- Air evacuation: 7 days",
+    "- Trauma log: weekly",
+    "## Extras",
+    "- Burn flow sheet",
+    "- C-spine clearance",
+    "- REBOA/thoracotomy",
+    "- MACE 2",
+    "- Transfusion record"
+   ]
+  }
+ ]
+}
