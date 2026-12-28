@@ -150,4 +150,24 @@
 <description>En Route Care: JTS CPG FY26 edition</description>
 <enclosure url="https://ntreleaven.github.io/caf-cpg-hub/audio/enroute/joint-en-route-care-guidelines.m4a" length="20002032" type="audio/mp4"/>
 <guid isPermaLink="false">enroute-ERC-FY26</guid><pubDate>Mon, 28 Dec 2026 01:18:20 -0000</pubDate>
-<link>https://ntreleaven.github.io/caf-cpg-hub/enroute/joint-en-route-care-guidelines.html</link></item></channel></rss>
+<link>https://ntreleaven.github.io/caf-cpg-hub/enroute/joint-en-route-care-guidelines.html</link></item><item><title>En Route Care Patient Packaging</title>
+<description>En Route Care: JTS CPG 21 Aug 2024</description>
+<enclosure url="https://ntreleaven.github.io/caf-cpg-hub/audio/enroute/patient-packaging.m4a" length="9580381" type="audio/mp4"/>
+<guid isPermaLink="false">enroute-ID97</guid><pubDate>Mon, 28 Dec 2026 14:56:59 -0000</pubDate>
+<link>https://ntreleaven.github.io/caf-cpg-hub/enroute/patient-packaging.html</link></item><item><title>Interfacility Transport Between Treatment Facilities</title>
+<description>En Route Care: JTS CPG 12 Dec 2025</description>
+<enclosure url="https://ntreleaven.github.io/caf-cpg-hub/audio/enroute/interfacility-transport.m4a" length="10798906" type="audio/mp4"/>
+<guid isPermaLink="false">enroute-OPG-IFT</guid><pubDate>Mon, 28 Dec 2026 14:56:59 -0000</pubDate>
+<link>https://ntreleaven.github.io/caf-cpg-hub/enroute/interfacility-transport.html</link></item><item><title>Mechanical Ventilation in Critical Care Air Transport</title>
+<description>En Route Care: JTS CPG 10 Mar 2025</description>
+<enclosure url="https://ntreleaven.github.io/caf-cpg-hub/audio/enroute/mechanical-ventilation-air-transport.m4a" length="16422323" type="audio/mp4"/>
+<guid isPermaLink="false">enroute-ID48</guid><pubDate>Mon, 28 Dec 2026 14:56:59 -0000</pubDate>
+<link>https://ntreleaven.github.io/caf-cpg-hub/enroute/mechanical-ventilation-air-transport.html</link></item><item><title>Transcutaneous and Transvenous Pacing</title>
+<description>En Route Care: JTS CPG 26 Jan 2025</description>
+<enclosure url="https://ntreleaven.github.io/caf-cpg-hub/audio/enroute/cardiac-pacing-air-transport.m4a" length="8767233" type="audio/mp4"/>
+<guid isPermaLink="false">enroute-ID50</guid><pubDate>Mon, 28 Dec 2026 14:56:59 -0000</pubDate>
+<link>https://ntreleaven.github.io/caf-cpg-hub/enroute/cardiac-pacing-air-transport.html</link></item><item><title>Negative Pressure Wound Therapy in Flight</title>
+<description>En Route Care: JTS CPG 26 Feb 2025</description>
+<enclosure url="https://ntreleaven.github.io/caf-cpg-hub/audio/enroute/negative-pressure-wound-therapy-air-transport.m4a" length="8253647" type="audio/mp4"/>
+<guid isPermaLink="false">enroute-ID49</guid><pubDate>Mon, 28 Dec 2026 14:56:59 -0000</pubDate>
+<link>https://ntreleaven.github.io/caf-cpg-hub/enroute/negative-pressure-wound-therapy-air-transport.html</link></item></channel></rss>
