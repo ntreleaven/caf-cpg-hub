@@ -1,0 +1,1169 @@
+{
+ "cluster": {
+  "num": 17,
+  "slug": "envenomation",
+  "title": "Envenomation",
+  "blurb": "Treat the syndrome, give the right antivenom early, and know the bites where antivenom comes last.",
+  "order": [
+   "ID81",
+   "ID84"
+  ],
+  "compare": [
+   {
+    "title": "First-line antivenom by region",
+    "cols": [
+     "Product",
+     "Covers",
+     "High / low dose",
+     "Storage"
+    ],
+    "rows": [
+     [
+      "Sub-Saharan Africa",
+      "Polyserp Pan-Africa",
+      "All three",
+      "6 / 3 vials",
+      "Field-stable"
+     ],
+     [
+      "North Africa, Middle East",
+      "Polyserp MENA",
+      "All three",
+      "6 / 3 vials",
+      "Field-stable"
+     ],
+     [
+      "UK, Scandinavia",
+      "ViperaTAb",
+      "European vipers",
+      "2 / 1 vials",
+      "Refrigerate"
+     ],
+     [
+      "Rest of Europe",
+      "Viperfav",
+      "European vipers",
+      "2 / 1 vials",
+      "Refrigerate"
+     ],
+     [
+      "Southeast Asia, neuro",
+      "Thai Red Cross Neuro",
+      "Cobras, kraits",
+      "10 / 5 vials",
+      "Field-stable"
+     ],
+     [
+      "Southeast Asia, bleeding or tissue",
+      "Thai Red Cross Hemato",
+      "Vipers",
+      "10 / 5 vials",
+      "Field-stable"
+     ],
+     [
+      "Papua, Maluku",
+      "CSL Polyvalent",
+      "Neuro and hemo",
+      "3 / 1 vials",
+      "Refrigerate · consider pretreatment"
+     ],
+     [
+      "Mexico, northern Central America",
+      "Inoserp Mexico",
+      "Vipers only",
+      "10 / 5 vials",
+      "Field-stable"
+     ],
+     [
+      "US, Canada",
+      "CroFab or Anavip",
+      "Pit vipers",
+      "Call poison centre",
+      "Fridge / room temp"
+     ]
+    ],
+    "note": "From the April 2026 US guideline. Taiwan, Japan, Korea, eastern China and sea snakes need specific products. Confirm what Canadian forces carry."
+   },
+   {
+    "title": "Which bite or sting is it?",
+    "cols": [
+     "Clues",
+     "First treatment",
+     "Antivenom",
+     "Pressure bandage"
+    ],
+    "rows": [
+     [
+      "Neurotoxic snake",
+      "Ptosis, slurred speech, weak breathing",
+      "Antivenom, airway",
+      "Early",
+      "JTS: no · WHO: selected"
+     ],
+     [
+      "Viper",
+      "Swelling, blisters, oozing",
+      "Antivenom, elevate",
+      "Early",
+      "No"
+     ],
+     [
+      "Widow spider",
+      "Cramps, rigid abdomen, hypertension",
+      "Opioid, benzodiazepine",
+      "Refractory only",
+      "No"
+     ],
+     [
+      "Recluse spider",
+      "Growing ulcer, later hemolysis",
+      "Wound care",
+      "None exists",
+      "No"
+     ],
+     [
+      "Funnel-web spider",
+      "Sweating, twitching, pulmonary edema",
+      "Bandage, antivenom",
+      "Early",
+      "Yes"
+     ],
+     [
+      "Scorpion",
+      "Pain, agitation, hypertension, roving eyes",
+      "Analgesia, benzodiazepine",
+      "Grade 3–4",
+      "No tourniquet"
+     ]
+    ],
+    "note": "Collapse soon after any of them: treat for anaphylaxis."
+   },
+   {
+    "title": "Where the two guidelines differ",
+    "cols": [
+     "Snakebite",
+     "Spider and scorpion"
+    ],
+    "rows": [
+     [
+      "When to give antivenom",
+      "Any signs of envenomation",
+      "Moderate to severe and refractory (funnel-web: early)"
+     ],
+     [
+      "Mild reaction",
+      "Slow or dilute, may continue",
+      "Stop, treat, restart slower"
+     ],
+     [
+      "Epinephrine for anaphylaxis",
+      "0.5 mg IM",
+      "0.3 mg IM"
+     ],
+     [
+      "NSAIDs",
+      "Contraindicated",
+      "Acceptable"
+     ],
+     [
+      "Morphine",
+      "Avoid if possible",
+      "Acceptable"
+     ],
+     [
+      "Observation if well",
+      "Leave at 6 h, rechecks to 48 h",
+      "4–6 h (scorpion)"
+     ],
+     [
+      "Serum sickness",
+      "1–3 weeks",
+      "2 days to 3 weeks"
+     ]
+    ],
+    "note": "Both are 2026 JTS guidelines."
+   }
+  ]
+ },
+ "cpgs": [
+  {
+   "id": "ID81",
+   "slug": "snakebite",
+   "title": "Snakebite Envenomation",
+   "priority": "core",
+   "date": "27 Apr 2026",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/Snakebite_Envenomation_CPG_ID81_26_Apr_2026_v1.1.pdf",
+   "pages": 136,
+   "why": "Antivenom is the treatment, and every hour of delay costs limbs and lives. You treat the syndrome in front of you, so you don't need to know the snake in most of the world. Asia is the main exception.",
+   "bottom_line": [
+    "<b>Treat the patient, not the snake.</b> Look for three syndromes every time: neuro (paralysis), hemo (bleeding), cyto (tissue damage).",
+    "<b>Symptoms → antivenom, IV or IO, now.</b> No symptoms → no antivenom. Evacuation doesn't replace it.",
+    "<b>Dose by severity, not weight.</b> Mild or moderate = low dose. Severe or unstable = high dose, pushed in under 5 min. Children get the adult dose.",
+    "<b>Reassess at 30 min and repeat until it stops getting worse.</b> Call toxicology after 2 high doses.",
+    "<b>Collapse within 30 min of the bite</b> → treat anaphylaxis and envenomation together: epinephrine, fluids, then high-dose antivenom.",
+    "<b>No tourniquet.</b> If one is on and the patient has symptoms, leave it until 30 min after antivenom.",
+    "<b>Don't chase lab values or old swelling.</b> Redose for active bleeding or advancing firm edema.",
+    "<b>Hold for 48 h of control.</b> If signs come back, treat again and restart the clock."
+   ],
+   "key_numbers": [
+    [
+     "What to carry",
+     "2 high doses or 4 low doses, if a stocked hospital is &gt;60 min away by ground"
+    ],
+    [
+     "Africa and Middle East (Polyserp)",
+     "High 6 vials · low 3 vials"
+    ],
+    [
+     "Europe (Viperfav, ViperaTAb)",
+     "High 2 vials · low 1 vial · refrigerated"
+    ],
+    [
+     "Southeast Asia (Thai Red Cross)",
+     "High 10 vials · low 5 vials · separate neuro and hemo products"
+    ],
+    [
+     "Sudden collapse",
+     "At least 6 vials, rapid push"
+    ],
+    [
+     "Single breath count",
+     "Normal about 50 · &lt;20 suggests ventilation (the algorithm says &lt;15)"
+    ],
+    [
+     "Local bleeding that counts as hemotoxic",
+     "&gt;30 min after the bite"
+    ],
+    [
+     "Epinephrine pretreatment",
+     "0.25 mg IM (child 0.01 mg/kg, max 0.25 mg), selected patients"
+    ],
+    [
+     "Epinephrine for anaphylaxis",
+     "0.5 mg IM (child 0.01 mg/kg), lateral thigh, repeat q3–5 min"
+    ],
+    [
+     "Atropine for cholinergic secretions",
+     "0.5 mg IV q5 min (the algorithm says 0.4 mg q3–5 min)"
+    ],
+    [
+     "Neostigmine trial",
+     "Atropine 0.5 mg, then neostigmine 1 mg IV"
+    ],
+    [
+     "Limb elevation in hospital",
+     "≥60°"
+    ],
+    [
+     "Reassess after control",
+     "q30 min × 2 h · hourly to 6 h · then 12, 24 and 48 h"
+    ],
+    [
+     "Bedside clotting test",
+     "2 mL blood, clean dry glass tube, 20 min"
+    ]
+   ],
+   "flow": [
+    "<b>ABCs and crash signs.</b> Rings and boots off, IV or IO in an unbitten limb, circle the bite and write the time.",
+    "<b>Examine for all three:</b> ptosis, speech, swallowing, breath count → oozing, gums, nose → pain edge (dashed line) and firm edema edge (solid line).",
+    "<b>No signs</b> → no antivenom. Recheck q30 min × 2 h, hourly to 6 h, then at 12, 24 and 48 h, staying within 1 h of care.",
+    "<b>Mild or moderate</b> → low dose → recheck at 30 min → repeat if still progressing.",
+    "<b>Severe or unstable</b> → fix life threats → high dose by push → recheck at 30 min → second high dose → toxicology call.",
+    "<b>Reaction</b> → mild: slow or dilute, treat symptoms. Anaphylaxis: pause, epinephrine first, then resume at double the volume and half the rate.",
+    "<b>Controlled</b> → 48 h without progression, repeat bloods, tetanus. Significant bleeding syndrome: 2 weeks of bleeding precautions."
+   ],
+   "pitfalls": [
+    "<b>Waiting for an ID, a lab or an evacuation</b> before giving antivenom to a patient with symptoms.",
+    "<b>Pulling off a tourniquet on arrival.</b> A venom bolus can cause sudden cardiac or respiratory arrest.",
+    "<b>Plasma, platelets or TXA for venom bleeding.</b> The guideline says they don't work. Antivenom does. Give red cells or whole blood for hemorrhagic shock.",
+    "<b>Early fasciotomy.</b> True compartment syndrome is rare. Give antivenom and call toxicology first.",
+    "Test doses, or steroids and antihistamines as pretreatment. They don't prevent reactions.",
+    "NSAIDs. They're contraindicated. Use ketamine, fentanyl or acetaminophen. Morphine can mimic a reaction.",
+    "Following the package insert. The JTS doses replace it, except in the US and Canada.",
+    "Routine antibiotics, cutting, suction or venom extractor kits.",
+    "<b>Buying antivenom locally.</b> Counterfeits are well documented in Asia and Africa."
+   ],
+   "caf_notes": [
+    "<b>The guideline's hotline and supply chain are American.</b> Before you deploy, find out who provides Canadian toxicology advice, which antivenom you'll carry and who holds authority to use it. We found no public Canadian military snakebite policy. Verify locally.",
+    "<b>Foreign antivenoms aren't marketed in Canada.</b> Health Canada's <a href='https://www.canada.ca/en/health-canada/services/drugs-health-products/special-access/drugs.html'>Special Access Program</a> is the civilian route for unmarketed drugs. The military route may differ.",
+    "<b>At home:</b> national poison line 1-844-764-7669 (1-844-POISON-X), Quebec 1-800-463-5060.",
+    "<b>Alberta and Saskatchewan changed product in 2025.</b> Their poison service now recommends Antivipmyn (sold as Anavip in the US) over CroFab: 10 vials, repeat 10 if needed for control. See the <a href='https://cumming.ucalgary.ca/sites/default/files/teams/127/CPT%20Pearl%20Rattlesnake%20Antivenom.pdf'>University of Calgary summary</a>. Other provinces may differ.",
+    "<b>Pressure bandages are a real disagreement.</b> This guideline says no constricting bandages. The <a href='https://www.who.int/teams/control-of-neglected-tropical-diseases/snakebite-envenoming/treatment'>World Health Organization</a> supports pressure immobilization only for neurotoxic snakes that don't cause local swelling. Settle this before deploying to Australia or Papua.",
+    "<b>The guideline is inconsistent in places:</b> atropine dose, the breath-count cut-off, and when recurrence peaks (first 6 h, or 6–24 h). Both versions are shown here."
+   ],
+   "cards": [
+    {
+     "t": "Snakebite, three syndromes: {{c1::Neurotoxic, hemotoxic, cytotoxic::3}}",
+     "x": "Check for all three at every assessment.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Snakebite, antivenom if: {{c1::Any signs of envenomation}}",
+     "x": "Not for a dry bite, whatever the snake.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Antivenom:<br>Route: {{c1::IV or IO}}<br>Child dose: {{c1::Same as adult}}",
+     "x": "Not IM or SC.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Antivenom dose:<br>Mild or moderate: {{c1::Low}}<br>Severe or unstable: {{c1::High}}",
+     "x": "High dose goes in by push in &lt;5 min.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Polyserp (Africa, Middle East):<br>High dose: {{c1::6 vials}}<br>Low dose: {{c1::3 vials}}",
+     "x": "Field-stable. Covers all three syndromes.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Antivenom, first recheck: {{c1::30 min}}",
+     "x": "Repeat if still progressing.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Antivenom, when to call toxicology: {{c1::After 2 high doses without control}}",
+     "x": "Sooner if you can.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Bitten 10 min ago, BP 60/30, swollen lips, confused.<br>Mx: {{c1::Epinephrine, fluids, high-dose antivenom push::3}}",
+     "x": "Sudden collapse syndrome. At least 6 vials.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Snakebite overnight, now ptosis, double vision, trouble swallowing.<br>Syndrome: {{c1::Severe neurotoxic}}",
+     "x": "High dose, and prepare the airway.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Snakebite, early sign of paralysis: {{c1::Ptosis}}",
+     "x": "Paralysis descends.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Single breath count:<br>Normal: {{c1::~50}}<br>May need ventilation: {{c1::&lt;20}}",
+     "x": "The algorithm uses &lt;15.",
+     "tags": []
+    },
+    {
+     "t": "Hemotoxic bite, local clue: {{c1::Oozing &gt;30 min}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Cytotoxic bite, which edema to mark: {{c1::Firm leading edge}}",
+     "x": "Solid line for edema, dashed line for pain.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Snakebite, bleeding stopped but INR still high:<br>Mx: {{c1::Observe, don't redose}}",
+     "x": "Labs can take 6–24+ h. Call toxicology if still abnormal at 24 h.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Venom coagulopathy, ineffective: {{c1::Plasma, platelets, cryoprecipitate, TXA}}",
+     "x": "Antivenom is the treatment.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Snakebite, arrives with tourniquet and symptoms:<br>Remove: {{c1::30 min after antivenom}}",
+     "x": "Risk: sudden venom bolus.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Snakebite, arrives with tourniquet, no symptoms:<br>Mx: {{c1::Loosen 5, 10, 15 s, retightening between}}",
+     "x": "Wait 5, 10, 15 min after each. Antivenom at hand.",
+     "tags": []
+    },
+    {
+     "t": "Antivenom pretreatment:<br>Drug: {{c1::Epinephrine 0.25 mg IM}}<br>For: {{c2::Shock, atopy, past reaction, high-risk product::4}}",
+     "x": "Not steroids or antihistamines.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Anaphylaxis to antivenom:<br>Mx: {{c1::Pause, epinephrine 0.5 mg IM}}<br>Then: {{c1::Resume, double volume, half rate}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Snakebite, analgesia:<br>Use: {{c1::Ketamine, fentanyl}}<br>Avoid: {{c1::NSAIDs}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Snakebite with tense limb:<br>First line: {{c1::Antivenom, not fasciotomy}}",
+     "x": "Elevate ≥60°.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Snakebite, disposition:<br>Had symptoms: {{c1::Hold until 48 h controlled}}<br>Never symptoms: {{c1::Leave at 6 h, stay within 1 h}}",
+     "x": "Recheck at 12, 24, 48 h.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Antivenom 10 days ago, now rash, fever, joint pain.<br>Dx: {{c1::Serum sickness}}<br>Mx: {{c1::Antihistamines ± oral steroids}}",
+     "x": "1–3 weeks after.",
+     "tags": [
+      "vignette"
+     ]
+    },
+    {
+     "t": "Venom sprayed in the eye:<br>Mx: {{c1::Irrigate ≥15 min}}<br>Avoid: {{c1::Antivenom, topical steroids}}",
+     "x": "Check there was no bite. Fluorescein.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Bedside clotting test: {{c1::2 mL, glass tube, 20 min}}",
+     "x": "No solid clot = coagulopathy.",
+     "tags": []
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Patient says a black mamba bit them 20 minutes ago. Exam is normal. Antivenom?",
+     "a": "No, start serial reassessment",
+     "d": [
+      "Yes, a high dose straight away",
+      "Yes, a low dose as a precaution",
+      "No, and discharge if well after 1 hour"
+     ],
+     "x": "Treat signs, not the reported species."
+    },
+    {
+     "q": "Bite to the ankle. Firm edema has passed the knee but not the hip, with no systemic signs. Which dose?",
+     "a": "Low dose, recheck at 30 min",
+     "d": [
+      "High dose by rapid push",
+      "No dose until clotting results return",
+      "Half a low dose, because it is a limb"
+     ],
+     "x": "This is moderate cytotoxic."
+    },
+    {
+     "q": "An 18 kg child has the same bite and severity as an adult. How many vials?",
+     "a": "The same number",
+     "d": [
+      "Half as many",
+      "Scaled by weight in kilograms",
+      "The same, but by the IM route"
+     ],
+     "x": "Venom load sets the dose. Use a smaller fluid volume."
+    },
+    {
+     "q": "Bitten 15 minutes ago, now BP 65/40 with facial swelling. What goes in first?",
+     "a": "Epinephrine IM",
+     "d": [
+      "Antivenom by 30-minute infusion",
+      "Methylprednisolone and diphenhydramine",
+      "Two units of plasma"
+     ],
+     "x": "Then high-dose antivenom by push straight after."
+    },
+    {
+     "q": "Bleeding stopped 40 minutes after antivenom. INR is still 6 at 3 hours. Next step?",
+     "a": "Keep watching, no more vials",
+     "d": [
+      "Repeat the high dose",
+      "Give plasma to correct it",
+      "Give TXA 2 g and repeat the INR in an hour"
+     ],
+     "x": "Labs lag by 6–24 h or more."
+    },
+    {
+     "q": "A symptomatic patient arrives with a tight tourniquet. When does it come off?",
+     "a": "30 minutes after antivenom",
+     "d": [
+      "At the door, before anything else",
+      "Once the clotting tests are normal",
+      "After 5 minutes of high-flow oxygen"
+     ],
+     "x": "Keep resuscitation equipment beside you."
+    },
+    {
+     "q": "Which pretreatment actually lowers the rate of early reactions?",
+     "a": "IM epinephrine",
+     "d": [
+      "IV hydrocortisone",
+      "IV diphenhydramine",
+      "A small intradermal test dose"
+     ],
+     "x": "0.25 mg IM, for selected patients."
+    },
+    {
+     "q": "Which patient should be pretreated?",
+     "a": "Asthma, needs antivenom now",
+     "d": [
+      "Healthy 20-year-old, mild swelling",
+      "Dry bite, no signs, worried",
+      "Any patient over 70 with hypertension"
+     ],
+     "x": "Atopy raises the risk. Age &gt;70 and hypertension are relative contraindications."
+    },
+    {
+     "q": "Anaphylaxis halfway through the infusion. It resolves, but paralysis is still progressing. Now what?",
+     "a": "Restart, more dilute and slower",
+     "d": [
+      "Stop antivenom for good",
+      "Restart at the original rate",
+      "Switch to IM antivenom in the other thigh"
+     ],
+     "x": "Double the volume, halve the rate."
+    },
+    {
+     "q": "Best analgesic for a painful viper bite?",
+     "a": "Fentanyl",
+     "d": [
+      "Ketorolac",
+      "Ibuprofen",
+      "High-dose morphine"
+     ],
+     "x": "NSAIDs are contraindicated. Morphine releases histamine."
+    },
+    {
+     "q": "The calf is tense 4 hours after a bite. What comes first?",
+     "a": "More antivenom, elevate, call toxicology",
+     "d": [
+      "Four-compartment fasciotomy",
+      "Ice packs and a firm compression wrap",
+      "Mannitol, then fasciotomy if there is no response"
+     ],
+     "x": "True compartment syndrome is rare."
+    },
+    {
+     "q": "Middle Eastern cobra bite with ptosis and weakness, no secretions. Which adjunct might buy time?",
+     "a": "Atropine, then neostigmine",
+     "d": [
+      "Pralidoxime",
+      "Edrophonium with propranolol",
+      "Sugammadex, repeated every 4 hours"
+     ],
+     "x": "If there's no response, don't repeat it."
+    },
+    {
+     "q": "Swelling restarts 30 hours after control. What happens to the 48-hour clock?",
+     "a": "It restarts once control is regained",
+     "d": [
+      "It continues",
+      "It extends by 6 hours",
+      "It no longer matters once a second dose is given"
+     ],
+     "x": "Give more antivenom first."
+    },
+    {
+     "q": "Where are you most likely to need the snake's identity to choose antivenom?",
+     "a": "Taiwan",
+     "d": [
+      "Kenya",
+      "Iraq",
+      "Northern Germany"
+     ],
+     "x": "Many East Asian products are narrow-spectrum."
+    },
+    {
+     "q": "Spitting cobra venom in both eyes, no bite. Treatment?",
+     "a": "Irrigate for at least 15 minutes",
+     "d": [
+      "Topical dexamethasone",
+      "Low-dose antivenom IV",
+      "Diluted antivenom drops, then an eye patch"
+     ],
+     "x": "Then fluorescein and antibiotic drops if the cornea is injured."
+    }
+   ],
+   "cases": [
+    {
+     "title": "Four hours from help",
+     "stem": "Sahel, Role 1. A soldier was bitten on the foot 50 minutes ago. The bite is still oozing and their gums are bleeding. Firm swelling is at mid-calf. HR 104, BP 118/70. You carry 12 vials of Polyserp Pan-Africa. Evacuation is 4 hours away.",
+     "qa": [
+      [
+       "Which syndromes, and how severe?",
+       "Hemotoxic and cytotoxic. Gum bleeding without internal bleeding is moderate."
+      ],
+      [
+       "First dose?",
+       "Low dose, 3 vials IV, now. Don't wait for evacuation."
+      ],
+      [
+       "What do you mark on the leg?",
+       "Circle the bite with the time. Dashed line at the edge of pain, solid line at the edge of firm edema."
+      ],
+      [
+       "At 30 minutes the gums still ooze. Next?",
+       "Another 3 vials. Then recheck at 60 minutes, as the bleeding algorithm sets out."
+      ],
+      [
+       "They vomit blood. What changes?",
+       "Now severe: high dose, 6 vials by push. Give whole blood if in hemorrhagic shock."
+      ],
+      [
+       "What must you confirm before the flight?",
+       "That the receiving hospital holds the right antivenom, or that it can come to you."
+      ]
+     ]
+    },
+    {
+     "title": "A tourniquet and a droopy eyelid",
+     "stem": "A contractor in Djibouti arrives 90 minutes after a hand bite with a tight cord above the elbow. They have ptosis and slurred speech, and count to 14 in one breath.",
+     "qa": [
+      [
+       "Does the cord come off?",
+       "Not yet. They have symptoms, so antivenom comes first."
+      ],
+      [
+       "Dose?",
+       "High dose. For Polyserp that's 6 vials by push."
+      ],
+      [
+       "Airway plan?",
+       "A count of 14 suggests they'll need ventilation. Monitor EtCO₂, suction, prepare to intubate."
+      ],
+      [
+       "When do you release the cord?",
+       "30 minutes after antivenom, with resuscitation equipment and more antivenom ready."
+      ],
+      [
+       "No improvement after two high doses?",
+       "Reversal is unlikely. Intubate if needed, evacuate for prolonged ventilation and call toxicology."
+      ]
+     ]
+    },
+    {
+     "title": "Hives at vial four",
+     "stem": "A patient with asthma is receiving antivenom for a viper bite. They develop hives and nausea. BP is normal and the chest is clear.",
+     "qa": [
+      [
+       "Stop the antivenom?",
+       "No need. Double the volume or halve the rate, and give an antihistamine and an antiemetic."
+      ],
+      [
+       "Five minutes later they wheeze and BP is 78/40. Now?",
+       "Pause it. Epinephrine 0.5 mg IM in the thigh, then a 1–2 L fluid bolus. Repeat epinephrine q3–5 min."
+      ],
+      [
+       "Reaction settles and swelling is still advancing. Restart?",
+       "Yes. Double the volume, half the rate."
+      ],
+      [
+       "What could you have done beforehand?",
+       "Epinephrine 0.25 mg IM, because asthma is a reason to pretreat."
+      ],
+      [
+       "What do you warn them about at discharge?",
+       "Serum sickness in 1–3 weeks: rash, fever, flu-like symptoms."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Snakebite",
+    "## Neuro",
+    "- Ptosis first",
+    "- Speech, swallow, breathe",
+    "- Breath count &lt;20",
+    "- Prepare airway",
+    "## Hemo",
+    "- Oozing &gt;30 min",
+    "- Gums, gut, brain",
+    "- No plasma or TXA",
+    "- Glass tube 20 min",
+    "## Cyto",
+    "- Firm edema edge",
+    "- Pain edge",
+    "- Blisters",
+    "- Avoid fasciotomy",
+    "## Collapse &lt;30 min",
+    "- Epinephrine",
+    "- Fluids",
+    "- ≥6 vials push",
+    "## Antivenom",
+    "- IV or IO",
+    "- Mild: low dose",
+    "- Severe: high dose",
+    "- Recheck 30 min",
+    "- 2 high: call",
+    "## Reactions",
+    "- Mild: slow, dilute",
+    "- Severe: pause, epi",
+    "- Resume half rate",
+    "- Serum sickness 1–3 wk",
+    "## Tourniquet",
+    "- Symptoms: antivenom first",
+    "- Wait 30 min",
+    "- None: stepwise",
+    "## Disposition",
+    "- Symptoms: 48 h",
+    "- Dry bite: 6 h",
+    "- Recurrence: restart"
+   ]
+  },
+  {
+   "id": "ID84",
+   "slug": "spider-and-scorpion",
+   "title": "Spider and Scorpion Envenomation",
+   "priority": "high",
+   "date": "21 Jul 2026",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/Spider_and_Scorpion_Envenomation_21_Jul_2026_ID84_v1.pdf",
+   "pages": 21,
+   "why": "Most of these need analgesia and tetanus cover. Your job is to spot the few that kill: anaphylaxis, severe scorpion stings and funnel-web bites. The approach to antivenom is close to the opposite of snakebite.",
+   "bottom_line": [
+    "<b>Anaphylaxis is the first threat.</b> Treat it as usual. It isn't a reason for antivenom.",
+    "<b>Pain control and benzodiazepines come first.</b> Antivenom is for moderate to severe signs that don't respond.",
+    "<b>The exception is funnel-web (Australia):</b> pressure bandage now, antivenom early, bandage off only once antivenom is ready.",
+    "<b>Widow:</b> cramps spreading to the trunk, rigid abdomen, hypertension. Painful, rarely fatal.",
+    "<b>Recluse:</b> an ulcer that grows over 1–2 weeks. No antivenom and no early excision.",
+    "<b>Scorpion:</b> a catecholamine storm. Watch for pulmonary edema. Most deaths are in children under 10.",
+    "<b>Grade 3 or 4 scorpion sting</b> → antivenom, airway and pressors, early evacuation.",
+    "<b>Everyone gets tetanus cover. No preventive antibiotics.</b>"
+   ],
+   "key_numbers": [
+    [
+     "Widow, onset",
+     "15–60 min · lasts hours to days"
+    ],
+    [
+     "Widow antivenom",
+     "1 vial (2.5 mL) IV · second dose at 15–30 min if needed · monitor 4 h"
+    ],
+    [
+     "Recluse, ulcer matures",
+     "1–2 weeks"
+    ],
+    [
+     "Systemic loxoscelism",
+     "24–72 h after the bite"
+    ],
+    [
+     "Funnel-web antivenom",
+     "2 vials · 4 if pulmonary edema or drowsy · repeat q15 min"
+    ],
+    [
+     "Scorpion, observe",
+     "4–6 h"
+    ],
+    [
+     "Scorpion, fatality",
+     "0.27–0.52%"
+    ],
+    [
+     "Centruroides antivenom (US, Mexico)",
+     "3 vials in 50 mL saline over 10 min"
+    ],
+    [
+     "Epinephrine for severe reaction",
+     "0.3 mg IM (child 0.15 mg). The snakebite guideline uses 0.5 mg"
+    ],
+    [
+     "Serum sickness",
+     "2 days to 3 weeks"
+    ]
+   ],
+   "flow": [
+    "<b>Anaphylaxis?</b> → epinephrine, fluids, airway.",
+    "<b>Bitten in Australia by a large dark spider, or any funnel-web signs</b> → pressure bandage, immobilize, move to antivenom.",
+    "<b>Cramps and rigid abdomen</b> → widow: opioid + benzodiazepine → refractory: antivenom or evacuate.",
+    "<b>Expanding necrotic ulcer</b> → recluse: wound care, bloods and urine → admit if systemic.",
+    "<b>Scorpion, local pain only</b> → analgesia, tetanus, observe 4–6 h.",
+    "<b>Scorpion, agitated, hypertensive</b> → generous benzodiazepines, ECG. Vasodilator only if severe and refractory.",
+    "<b>Scorpion, pulmonary edema, shock, cranial nerve signs or seizures</b> → antivenom, ventilate, norepinephrine or epinephrine."
+   ],
+   "pitfalls": [
+    "<b>Operating on a widow bite.</b> The rigid abdomen can pass for peritonitis.",
+    "<b>Calling every abscess a spider bite.</b> Staph is often the real cause.",
+    "<b>Under-dosing benzodiazepines</b> in scorpion stings.",
+    "Phenytoin, levetracetam or valproate for scorpion seizures. They don't treat the cause.",
+    "Early excision, dapsone or steroid injection for a recluse ulcer.",
+    "Tourniquet, cautery or incision for a scorpion sting.",
+    "Giving widow antivenom to a patient with asthma whose symptoms are manageable. Fatal anaphylaxis has happened.",
+    "Taking off a funnel-web bandage before antivenom is ready."
+   ],
+   "caf_notes": [
+    "<b>Canada has two widow species, along the southern border.</b> <a href='https://experts.mcmaster.ca/scholarly-works/1957415'>A national review</a> found only 5 bites treated with antivenom from 2009 to 2015, all in British Columbia. It was obtained through Health Canada's Special Access Program.",
+    "<b>Call before you need it:</b> 1-844-764-7669, or 1-800-463-5060 in Quebec. Current widow antivenom stock wasn't confirmed. Verify locally.",
+    "<b>Evidence for widow antivenom is weak.</b> In an <a href='https://pubmed.ncbi.nlm.nih.gov/24999282/'>Australian trial of 224 redback bites</a>, adding it to standard analgesia didn't significantly improve pain or systemic effects. That's a related species and a different product.",
+    "<b>Funnel-web dosing varies in Australia.</b> <a href='https://aci.health.nsw.gov.au/networks/eci/clinical/tools/snake-spider-bite'>New South Wales</a> starts with 2 vials IV for anyone with symptoms. Ask local toxicology about more.",
+    "<b>For severe reactions, this guideline lists diphenhydramine and methylprednisolone beside epinephrine.</b> Give epinephrine first, as the snakebite guideline says.",
+    "The 2026 update says no clinical content changed since 2021."
+   ],
+   "cards": [
+    {
+     "t": "Spider bite or scorpion sting, most dangerous early effect: {{c1::Anaphylaxis}}",
+     "x": "Not an indication for antivenom.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Spider bite or scorpion sting:<br>Tetanus cover: {{c1::Yes}}<br>Preventive antibiotics: {{c1::No}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Bitten in a woodshed, now severe cramps, rigid abdomen, sweating, BP 190/110.<br>Dx: {{c1::Widow spider bite}}<br>Mx: {{c1::Opioids + benzodiazepine}}",
+     "x": "Can mimic peritonitis.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Widow antivenom if: {{c1::Severe pain refractory to analgesia}}",
+     "x": "1 vial IV. Avoid in asthma if manageable.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Painful bite, purple centre, pale rim, ulcer growing for a week.<br>Dx: {{c1::Recluse spider bite}}",
+     "x": "Loxosceles.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Recluse bite, avoid: {{c1::Early excision, steroid injection, dapsone::3}}",
+     "x": "No antivenom. Repair after several weeks.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Systemic loxoscelism:<br>Onset: {{c1::24–72 h}}<br>Key danger: {{c1::Hemolysis}}",
+     "x": "Also rhabdomyolysis, DIC, renal failure. Children most at risk.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Funnel-web bite, first aid: {{c1::Pressure bandage + immobilization}}",
+     "x": "Leave on until antivenom is ready.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Funnel-web antivenom:<br>Signs present: {{c1::2 vials}}<br>Pulmonary edema or drowsy: {{c1::4 vials}}",
+     "x": "Repeat q15 min until better.",
+     "tags": []
+    },
+    {
+     "t": "Tarantula hairs:<br>Skin: {{c1::Adhesive tape}}<br>Eye: {{c1::Irrigate}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Scorpion sting, mechanism: {{c1::Catecholamine storm}}",
+     "x": "Sodium channels stay open. Sympathetic signs dominate.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Scorpion sting, agitation or hypertension:<br>First line: {{c1::Benzodiazepines}}",
+     "x": "Don't under-dose.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Scorpion sting, grade 3: {{c1::Pulmonary edema, shock, or neuromuscular signs::3}}",
+     "x": "Mx: antivenom + support.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Child stung in Arizona, roving eyes, tongue twitching.<br>Dx: {{c1::Centruroides sting}}<br>Mx: {{c1::Antivenom, benzodiazepines}}",
+     "x": "Watch the airway.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Scorpion sting, shock:<br>Pressor: {{c1::Norepinephrine or epinephrine}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Scorpion sting, observe: {{c1::4–6 h}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Scorpion of Iraq and Iran with skin necrosis: {{c1::Hemiscorpius lepturus}}",
+     "x": "Check for hemolysis, DIC, renal failure.",
+     "tags": []
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Hives, wheeze and hypotension 5 minutes after a scorpion sting. Treatment?",
+     "a": "Epinephrine IM",
+     "d": [
+      "Scorpion antivenom",
+      "Labetalol and midazolam",
+      "IV diphenhydramine alone"
+     ],
+     "x": "Anaphylaxis isn't an indication for antivenom."
+    },
+    {
+     "q": "Severe cramps, board-like abdomen, normal lactate, small red spots on the thigh. What do you give first?",
+     "a": "Opioid and benzodiazepine",
+     "d": [
+      "Widow antivenom",
+      "Broad-spectrum antibiotics and laparotomy",
+      "Calcium gluconate, repeated until the pain settles"
+     ],
+     "x": "Widow bite."
+    },
+    {
+     "q": "Why hold widow antivenom in a patient with asthma and controlled pain?",
+     "a": "Risk of fatal anaphylaxis",
+     "d": [
+      "It triggers bronchorrhea",
+      "It only works in the first hour",
+      "It interacts with inhaled steroids"
+     ],
+     "x": "The bite itself is rarely fatal."
+    },
+    {
+     "q": "Recluse ulcer on day 3, 2 cm, afebrile, normal urine. Plan?",
+     "a": "Wound care and review",
+     "d": [
+      "Excise it now with a 1 cm margin",
+      "Dapsone and prednisone",
+      "Inject the edge with corticosteroid"
+     ],
+     "x": "Repair, if needed, comes weeks later."
+    },
+    {
+     "q": "Two days after a suspected recluse bite: fever, dark urine, falling hemoglobin. What's happening?",
+     "a": "Systemic loxoscelism",
+     "d": [
+      "Serum sickness",
+      "Tetanus",
+      "Expected local progression"
+     ],
+     "x": "Hemolysis. Admit, fluids, transfuse if needed."
+    },
+    {
+     "q": "Which bite needs a firm pressure bandage?",
+     "a": "Funnel-web spider",
+     "d": [
+      "Widow spider",
+      "Recluse spider",
+      "Death-stalker scorpion"
+     ],
+     "x": "It slows lymphatic spread."
+    },
+    {
+     "q": "Funnel-web bite: sweating, frothy sputum, drowsy. Initial antivenom?",
+     "a": "4 vials, repeat in 15 min",
+     "d": [
+      "1 vial, repeat in 24 h",
+      "2 vials IM, no repeat",
+      "None until the chest X-ray is reported"
+     ],
+     "x": "2 vials if there are signs but no edema or drowsiness."
+    },
+    {
+     "q": "Scorpion sting, BP 210/120, very agitated. First drug?",
+     "a": "Midazolam",
+     "d": [
+      "Labetalol",
+      "Nitroprusside",
+      "Hydralazine, then phentolamine"
+     ],
+     "x": "Vasodilators only if severe and refractory."
+    },
+    {
+     "q": "Why does severe scorpion envenomation cause pulmonary edema?",
+     "a": "Failing heart and leaky vessels",
+     "d": [
+      "Fluid overload alone",
+      "Aspiration of saliva",
+      "Direct necrosis of the alveoli by venom"
+     ],
+     "x": "Both cardiogenic and non-cardiogenic."
+    },
+    {
+     "q": "Scorpion sting with seizures. Which drug is least likely to help?",
+     "a": "Levetiracetam",
+     "d": [
+      "Propofol infusion",
+      "Midazolam",
+      "Phenobarbital"
+     ],
+     "x": "It doesn't treat the underlying toxidrome."
+    },
+    {
+     "q": "Healthy adult, scorpion sting, local pain only. Disposition?",
+     "a": "Observe 4–6 h, then release",
+     "d": [
+      "Admit for 48 h",
+      "Release at once with antibiotics",
+      "Give antivenom and observe overnight"
+     ],
+     "x": "Grade 1."
+    },
+    {
+     "q": "Who dies most often from scorpion stings?",
+     "a": "Children under 10",
+     "d": [
+      "Adults over 65",
+      "Pregnant patients",
+      "Adults stung more than once"
+     ],
+     "x": "Smaller body mass."
+    }
+   ],
+   "cases": [
+    {
+     "title": "The rigid abdomen",
+     "stem": "A 24-year-old wakes in a tent with severe abdominal cramps an hour after a pinprick on the thigh. They are sweating and restless. BP 184/108, HR 118. The abdomen is rigid but not focally tender. Two small red dots on the thigh.",
+     "qa": [
+      [
+       "Leading diagnosis?",
+       "Widow spider bite. Keep a surgical abdomen in mind and re-examine."
+      ],
+      [
+       "Treatment?",
+       "Opioid plus a benzodiazepine. This often settles the blood pressure too."
+      ],
+      [
+       "Antibiotics?",
+       "No. Check tetanus."
+      ],
+      [
+       "Still 9/10 after good doses. Options?",
+       "Antivenom, 1 vial IV with epinephrine at the bedside, or evacuate. Weigh asthma and the risk of anaphylaxis."
+      ],
+      [
+       "How long to watch after antivenom?",
+       "At least 4 hours, with hourly vitals."
+      ]
+     ]
+    },
+    {
+     "title": "Sting in the boot",
+     "stem": "Iraq. A soldier is stung while putting on a boot. Within an hour they are agitated and drooling. BP 200/115. Then SpO₂ falls to 86% with crackles on both sides.",
+     "qa": [
+      [
+       "What grade?",
+       "Grade 3: pulmonary edema."
+      ],
+      [
+       "What would you have given for the agitation and hypertension?",
+       "Benzodiazepines, in generous doses."
+      ],
+      [
+       "Treatment now?",
+       "Antivenom if available, plus non-invasive or invasive ventilation."
+      ],
+      [
+       "BP drops to 74/40. What next?",
+       "Norepinephrine or epinephrine. ECG and troponin for cardiac injury."
+      ],
+      [
+       "Which local scorpion behaves differently?",
+       "Hemiscorpius lepturus: skin necrosis, hemolysis, DIC and renal failure."
+      ],
+      [
+       "Must be at the bedside before antivenom?",
+       "Epinephrine, an antihistamine and a steroid."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Spiders and Scorpions",
+    "## Everyone",
+    "- Anaphylaxis first",
+    "- Tetanus",
+    "- No antibiotics",
+    "- Analgesia",
+    "## Widow",
+    "- Cramps, rigid belly",
+    "- Hypertension",
+    "- Opioid + benzo",
+    "- Antivenom last",
+    "## Recluse",
+    "- Ulcer 1–2 weeks",
+    "- No early excision",
+    "- 24–72 h: hemolysis",
+    "- No antivenom",
+    "## Funnel-web",
+    "- Australia",
+    "- Pressure bandage",
+    "- 2 or 4 vials",
+    "- Repeat q15 min",
+    "## Scorpion",
+    "- Catecholamine storm",
+    "- Benzos first",
+    "- Pulmonary edema",
+    "- Observe 4–6 h",
+    "## Scorpion grades",
+    "- 1: local",
+    "- 2: autonomic",
+    "- 3: edema, shock, nerve",
+    "- 4: multi-organ",
+    "## Antivenom",
+    "- Refractory only",
+    "- Epinephrine ready",
+    "- Stop if reaction",
+    "- Watch 4 h"
+   ]
+  }
+ ]
+}
