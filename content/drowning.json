@@ -1,0 +1,585 @@
+{
+ "cluster": {
+  "num": 15,
+  "slug": "drowning",
+  "title": "Drowning",
+  "blurb": "Breaths first, grade the lungs, look for the bleed, and leave the PEEP alone for two days.",
+  "order": [
+   "ID64"
+  ],
+  "compare": [
+   {
+    "title": "Drowning grade to disposition",
+    "cols": [
+     "Findings",
+     "Mortality",
+     "Do",
+     "Where"
+    ],
+    "rows": [
+     [
+      "Rescue",
+      "No cough, clear lungs",
+      "0%",
+      "Nothing",
+      "Release if well"
+     ],
+     [
+      "Grade 1",
+      "Cough, clear lungs",
+      "0%",
+      "Usually no oxygen",
+      "Observe"
+     ],
+     [
+      "Grade 2",
+      "Some crackles",
+      "1%",
+      "Low-flow oxygen, warm",
+      "Observe 4–6 h"
+     ],
+     [
+      "Grade 3",
+      "Pulmonary edema",
+      "4–5%",
+      "High-flow oxygen or tube",
+      "ICU"
+     ],
+     [
+      "Grade 4",
+      "Edema + shock",
+      "18–22%",
+      "+ fluid, pressor, look for bleeding",
+      "ICU"
+     ],
+     [
+      "Grade 5",
+      "Apnea, pulse",
+      "31–44%",
+      "Ventilate, then treat as Grade 4",
+      "ICU"
+     ],
+     [
+      "Grade 6",
+      "Apnea, no pulse",
+      "88–93%",
+      "CPR, breaths first",
+      "ICU"
+     ]
+    ],
+    "note": "Anyone who needed even rescue breaths goes to hospital, however well they look."
+   },
+   {
+    "title": "Short of breath after the water",
+    "cols": [
+     "Clue",
+     "Treatment"
+    ],
+    "rows": [
+     [
+      "Drowning",
+      "Airway went under or was splashed",
+      "Oxygen, PEEP, by grade"
+     ],
+     [
+      "SIPE",
+      "Hard cold swim, head up, pink froth",
+      "Rest, oxygen, CPAP; ± beta-2 agonist or diuretic"
+     ],
+     [
+      "Arterial gas embolism",
+      "Diver, collapse or neuro signs on surfacing",
+      "Oxygen, hyperbaric chamber"
+     ],
+     [
+      "Chest trauma",
+      "Blast, rollover, fall",
+      "FAST, CXR, treat the injury"
+     ]
+    ]
+   },
+   {
+    "title": "When to stop",
+    "cols": [
+     "JTS (2025)",
+     "Wilderness Medical Society (2024)"
+    ],
+    "rows": [
+     [
+      "Submersion",
+      "Over 60 min",
+      "Over 30 min above 6°C · over 90 min below 6°C"
+     ],
+     [
+      "CPR, warm patient",
+      "30 min without ROSC",
+      "25 min continuous CPR"
+     ],
+     [
+      "CPR, cold patient",
+      "Rewarm to 30–34°C, then asystole &gt;20 min",
+      "Not covered in the summary I read"
+     ]
+    ],
+    "note": "Tactical risk can end a resuscitation sooner."
+   }
+  ]
+ },
+ "cpgs": [
+  {
+   "id": "ID64",
+   "slug": "drowning-management",
+   "title": "Drowning Management",
+   "date": "17 Mar 2025",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/Drowning_Management_17_Mar_2025_ID64_v1.1.pdf",
+   "pages": 29,
+   "priority": "core",
+   "why": "Drowning is a breathing problem that becomes a cardiac arrest. Air fixes most of it, and early. In a military casualty, the harder question is what else happened: a blast, a rollover, a bleed.",
+   "bottom_line": [
+    "<b>Ventilate first.</b> Not breathing: <b>5 rescue breaths</b>, then 30:2. Many with a pulse need only the breaths.",
+    "<b>AED is a side job.</b> Under <b>6%</b> have a shockable rhythm. Never let it interrupt breaths and compressions.",
+    "<b>No Heimlich, no head-down draining.</b> They cause vomiting and aspiration.",
+    "<b>Tube early if obtunded.</b> Supraglottic airways are discouraged: stiff lungs, poor seal.",
+    "<b>Grade by lungs, pressure and pulse.</b> Grades 1–2: observe 4–6 h. Grades 3–6: ICU.",
+    "<b>Hypotensive drowning casualty = trauma until proven otherwise.</b> FAST for everyone.",
+    "<b>Ventilated: hold the PEEP for 48 h.</b> Surfactant needs that long to recover.",
+    "<b>No routine</b> antibiotics, bicarbonate, ICP monitor or cooling. Do prevent fever."
+   ],
+   "key_numbers": [
+    [
+     "First breaths",
+     "5, then 30:2"
+    ],
+    [
+     "Oxygen, breathing patient",
+     "15 L/min non-rebreather · target SpO2 92–96% (ear or forehead probe)"
+    ],
+    [
+     "Shockable rhythm",
+     "&lt;6%"
+    ],
+    [
+     "Mortality by grade",
+     "1: 0% · 2: 1% · 3: 4–5% · 4: 18–22% · 5: 31–44% · 6: 88–93%"
+    ],
+    [
+     "Death or severe brain injury by time under",
+     "0–5 min: 10% · 6–10: 56% · 11–25: 88% · &gt;25: nearly 100%"
+    ],
+    [
+     "Stop rescue",
+     "Under water &gt;60 min"
+    ],
+    [
+     "Stop CPR",
+     "Warm: 30 min without ROSC · Cold: rewarm to 30–34°C, then asystole &gt;20 min"
+    ],
+    [
+     "Hypothermia (this CPG)",
+     "Mild 34–35 · moderate 30–34 · severe &lt;30°C"
+    ],
+    [
+     "Below 30°C",
+     "Withhold ACLS drugs · active internal rewarming · consider ECMO"
+    ],
+    [
+     "Warmed IV fluid",
+     "43°C"
+    ],
+    [
+     "Ventilator",
+     "6 mL/kg predicted weight · plateau &lt;30 · driving pressure &lt;15 cmH2O"
+    ],
+    [
+     "PEEP",
+     "Same level for 48 h before weaning"
+    ],
+    [
+     "Perfusion",
+     "MAP &gt;65 mmHg"
+    ],
+    [
+     "Vomiting",
+     "65% after rescue breaths · 88% after compressions"
+    ]
+   ],
+   "flow": [
+    "<b>Get them out safely</b> → reach, throw, row, tow, and go in only as a last resort. No compressions in the water.",
+    "<b>Lay flat</b>, head and feet level, parallel to the shore → responsive?",
+    "<b>Not breathing</b> → 5 breaths → check pulse → pulse present: keep ventilating (Grade 5) · none: CPR 30:2 (Grade 6).",
+    "<b>Breathing</b> → 15 L/min oxygen → recovery position if drowsy → early CPAP or PEEP if wet lungs.",
+    "<b>Listen</b> → cough only: 1 · some crackles: 2 · pulmonary edema: 3 · edema and shock: 4.",
+    "<b>Core temperature</b> → dry, insulate → below 30°C, hold drugs and rewarm from inside.",
+    "<b>Why did they drown?</b> → trauma, seizure, arrhythmia, alcohol, gas embolism (diver).",
+    "<b>ED</b> → CXR for everyone, ECG, gas, glucose, FAST → unconscious: CT head and neck, pelvis X-ray → still hypotensive: CT torso.",
+    "<b>Grade 1–2</b> → observe 4–6 h. <b>Grade 3–6</b> → ICU."
+   ],
+   "pitfalls": [
+    "Compression-only CPR. The problem is oxygen.",
+    "Calling asystole early in a cold patient.",
+    "Collaring everyone. Neck injury is rare (0.009%). Protect the neck for diving, falls or boat crashes.",
+    "Weaning a ventilated patient on day one because the gas looks good. The edema comes back.",
+    "Overfilling. They're often volume-responsive, but the lungs are leaking.",
+    "Saying \"near drowning\", \"dry drowning\" or \"secondary drowning\". It's fatal or non-fatal drowning.",
+    "<b>When to stop differs by source.</b> The <a href='https://wms.imiscloud.com/magazine/1503/2024-Drowning-Summary/default.aspx'>2024 Wilderness Medical Society summary</a> says submersion over 30 min in water above 6°C, over 90 min in water below 6°C, or 25 min of CPR. This guideline says 60 min under water and 30 min of CPR.",
+    "<b>The guideline disagrees with itself on glucose:</b> 80–140 mg/dL (4.4–7.8 mmol/L) before hospital, 140–180 (7.8–10) in ICU. The ICU range is the one with a trial behind it (NICE-SUGAR).",
+    "<b>Grade 2 observation:</b> 4–6 h in the text, &lt;6 to 48 h in the flowchart. Six hours, then reassess.",
+    "<b>Likely typo:</b> the shivering chart says acetaminophen \"65 mg\" every 8 h for small or cirrhotic patients. Don't use that number."
+   ],
+   "caf_notes": [
+    "<b>Five breaths or two?</b> This guideline uses 5; standard North American CPR courses start with 2. Either way, breaths come first. Follow your local protocol. Verify locally.",
+    "The <a href='https://newsroom.heart.org/news/updated-guidance-reaffirms-cpr-with-breaths-essential-for-cardiac-arrest-following-drowning'>2024 AHA/AAP update</a> agrees on the essentials: breaths with compressions, an AED that never delays CPR, and hospital for anyone who needed even rescue breaths.",
+    "<b>Cold-water arrest:</b> know your ECMO centre and call early. The guideline gives no selection criteria. The <a href='https://pubmed.ncbi.nlm.nih.gov/29481910/'>HOPE score</a> predicts survival after ECMO rewarming. Verify your centre's criteria locally.",
+    "The hyperbaric contacts are American. Find your nearest Canadian or allied chamber before any dive operation. Verify locally.",
+    "Hypothermia cutoffs here differ from the JTS trauma guideline (severe is &lt;30°C here, &lt;32°C there). Hand over the number, not the label."
+   ],
+   "cards": [
+    {
+     "t": "Drowning, not breathing:<br>First: {{c1::5 rescue breaths}}<br>Then: {{c1::30:2 CPR if no pulse}}",
+     "x": "Standard North American courses start with 2 breaths. Breaths first either way.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Drowning arrest, usual rhythms: {{c1::Asystole, PEA::2}}",
+     "x": "Under 6% are shockable.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Drowning, AED:<br>{{c1::Only if it doesn't delay breaths and compressions}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Drowning, manoeuvres to avoid: {{c1::Heimlich, abdominal thrusts, head-down position::3}}",
+     "x": "They cause vomiting and aspiration.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Drowning, obtunded:<br>Airway: {{c1::Early intubation}}<br>Discouraged: {{c1::supraglottic airway}}",
+     "x": "High airway pressures break the seal.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Drowning grades:<br>1: {{c1::Cough}}<br>2: {{c1::Some crackles}}<br>3: {{c1::Pulmonary edema}}<br>4: {{c1::Edema + shock}}<br>5: {{c1::Apnea, pulse}}<br>6: {{c1::Apnea, no pulse}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Drowning disposition:<br>Grades 1–2: {{c1::observe 4–6 h}}<br>Grades 3–6: {{c1::ICU}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Drowning mortality:<br>Grade 4: {{c1::~20%}}<br>Grade 5: {{c1::31–44%}}<br>Grade 6: {{c1::~90%}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Clinical presentation: Pulled from a rolled vehicle in a canal. Lungs wet, BP 78/40.<br>Next: {{c1::FAST, look for bleeding}}",
+     "x": "Shock can be Grade 4 drowning, but rule out hemorrhage.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Scuba diver surfaces and collapses unconscious.<br>Dx: {{c1::Arterial gas embolism}}<br>Mx: {{c1::Call the hyperbaric chamber}}",
+     "x": "",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Hard cold-water swim, never went under. Cough, pink froth, low SpO2.<br>Dx: {{c1::Swimming-induced pulmonary edema (SIPE)}}<br>Mx: {{c1::Rest, oxygen, CPAP; beta-2 agonist or diuretic if severe}}",
+     "x": "Usually settles in 24–48 h.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Stop CPR, drowning:<br>Warm: {{c1::30 min without ROSC}}<br>Cold: {{c1::rewarmed to 30–34°C and asystole &gt;20 min}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Submersion time when rescue becomes recovery: {{c1::&gt;60 min}}",
+     "x": "WMS 2024 uses 30 min above 6°C and 90 min below.",
+     "tags": []
+    },
+    {
+     "t": "Core temp &lt;30°C in arrest:<br>Hold: {{c1::ACLS drugs}}<br>Rewarm: {{c1::from inside; consider ECMO}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Drowning, ventilated: keep PEEP for {{c1::48 h}} because {{c1::surfactant needs time to recover}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Drowning, NOT routine: {{c1::Antibiotics, bicarbonate, cooling, ICP monitor::4}}",
+     "x": "Antibiotics only for heavily contaminated water or real infection.",
+     "tags": [
+      "#HighYield"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Unconscious, not breathing, just pulled from a lake. First action?",
+     "a": "5 rescue breaths",
+     "d": [
+      "Attach AED",
+      "30 chest compressions",
+      "Abdominal thrusts to clear the water"
+     ],
+     "x": "Hypoxia is the cause."
+    },
+    {
+     "q": "After five breaths there's a strong pulse but no breathing. What next?",
+     "a": "Keep ventilating",
+     "d": [
+      "Start CPR",
+      "Give epinephrine and reassess",
+      "Turn head-down to drain the lungs"
+     ],
+     "x": "Grade 5. It often reverses in fewer than 10 breaths."
+    },
+    {
+     "q": "How often is the rhythm shockable in a drowning arrest?",
+     "a": "Under 6%",
+     "d": [
+      "About 1 in 4",
+      "Half",
+      "Most, if water is cold"
+     ],
+     "x": "Asystole and PEA dominate."
+    },
+    {
+     "q": "Drowsy, wet lungs, vomiting. Which airway?",
+     "a": "Early intubation",
+     "d": [
+      "Laryngeal mask",
+      "Nasal airway, then wait",
+      "Prolonged bag-mask ventilation"
+     ],
+     "x": "By someone skilled."
+    },
+    {
+     "q": "Alert, coughing, crackles at both bases, SpO2 95% on 2 L. Plan?",
+     "a": "Observe 4–6 hours",
+     "d": [
+      "ICU bed",
+      "Discharge from the beach",
+      "Intubate and hold PEEP for 48 h"
+     ],
+     "x": "Grade 2, about 1% mortality."
+    },
+    {
+     "q": "Foamy pulmonary edema, BP 118/70, breathing. What grade?",
+     "a": "Grade 3",
+     "d": [
+      "Grade 2",
+      "Grade 4, severe",
+      "Grade 5"
+     ],
+     "x": "Shock would make it 4."
+    },
+    {
+     "q": "Pulled from a flooded vehicle after a rollover, BP 80/45. What must you rule out?",
+     "a": "Hemorrhage",
+     "d": [
+      "Hyponatremia",
+      "Hemolysis",
+      "Sepsis from dirty water"
+     ],
+     "x": "FAST, then CT if hypotension persists."
+    },
+    {
+     "q": "Core temperature 27°C, asystole, 35 minutes of CPR. Now?",
+     "a": "Continue and rewarm",
+     "d": [
+      "Stop CPR",
+      "Declare death at 45 minutes",
+      "Give epinephrine every 3 min"
+     ],
+     "x": "Rewarm to 30–34°C first."
+    },
+    {
+     "q": "Intubated yesterday, gas is excellent at 20 hours. Extubate?",
+     "a": "No, hold PEEP to 48 h",
+     "d": [
+      "Yes",
+      "Yes, straight to nasal cannula",
+      "No, keep sedated for 7 days"
+     ],
+     "x": "Early weaning brings the edema back."
+    },
+    {
+     "q": "Ventilated after a freshwater drowning, no fever. Antibiotics?",
+     "a": "None for now",
+     "d": [
+      "Yes",
+      "Ceftriaxone for 5 days",
+      "Piperacillin-tazobactam for lake water"
+     ],
+     "x": "Only for heavy contamination or signs of infection."
+    },
+    {
+     "q": "When do you protect the cervical spine?",
+     "a": "After a dive, fall or boat crash",
+     "d": [
+      "Always",
+      "Any unconscious drowning casualty",
+      "Only when they report midline neck pain"
+     ],
+     "x": "Otherwise it only delays ventilation."
+    },
+    {
+     "q": "Combat swimmer, two hours in cold water, head always up. Pink froth, SpO2 86%. Diagnosis?",
+     "a": "SIPE",
+     "d": [
+      "ARDS from sepsis",
+      "Grade 3 drowning",
+      "Pulmonary embolism"
+     ],
+     "x": "Oxygen, rest, CPAP."
+    },
+    {
+     "q": "Which temperature plan after ROSC?",
+     "a": "Prevent fever",
+     "d": [
+      "33°C for 24 hours",
+      "36°C for 24 hours, then rewarm",
+      "Let the patient reach 38.5°C"
+     ],
+     "x": "No targeted cooling."
+    },
+    {
+     "q": "Where do you put the SpO2 probe on a cold patient?",
+     "a": "Ear or forehead",
+     "d": [
+      "Toe",
+      "Index finger",
+      "Whichever finger is pinkest"
+     ],
+     "x": "Finger readings lag and fail."
+    }
+   ],
+   "cases": [
+    {
+     "title": "Vehicle in the canal",
+     "stem": "An armoured vehicle rolls into a canal at night. A soldier is brought up after about 4 minutes under water: unresponsive, not breathing.",
+     "qa": [
+      [
+       "First step on the bank?",
+       "Lay flat, open the airway with a jaw thrust (rollover, so protect the neck), and give 5 breaths."
+      ],
+      [
+       "There's a pulse at 50. What now?",
+       "Keep ventilating with oxygen. Respiratory arrest often reverses within about 10 breaths."
+      ],
+      [
+       "They start breathing, with foam at the mouth and BP 82/50. Grade?",
+       "Treat as Grade 4: high-flow oxygen, early intubation and PEEP, careful fluid. But don't assume the shock is from drowning."
+      ],
+      [
+       "What else could it be?",
+       "Bleeding. FAST now, pelvis X-ray, CT head and neck because they were unconscious, CT torso if hypotension persists."
+      ],
+      [
+       "Ventilator plan?",
+       "6 mL/kg, plateau &lt;30, driving pressure &lt;15, SpO2 92–96%, PEEP held for 48 h, MAP &gt;65. No prophylactic antibiotics."
+      ]
+     ]
+    },
+    {
+     "title": "Through the ice",
+     "stem": "On a northern exercise a member falls through the ice and is recovered after 25 minutes, submerged for part of it. Core temperature is 26°C, in asystole.",
+     "qa": [
+      [
+       "Do you start CPR?",
+       "Yes. Under 60 minutes with no obvious signs of death. Breaths first, and handle gently."
+      ],
+      [
+       "Epinephrine?",
+       "Not yet. This guideline withholds ACLS drugs until core temperature is above 30°C."
+      ],
+      [
+       "How do you rewarm?",
+       "Dry and insulate now, then active internal rewarming. Call the ECMO centre early."
+      ],
+      [
+       "CPR has gone 30 minutes. Stop?",
+       "No. The 30-minute rule is for warm patients. Rewarm to 30–34°C, then stop if asystole lasts more than 20 minutes."
+      ],
+      [
+       "What do you tell the team about the odds?",
+       "Poor after long submersion: 88% death or severe brain injury at 11–25 min. But cold survivors exist, the lowest at 13.7°C."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Drowning",
+    "## Rescue",
+    "- Reach, throw, row, tow, go",
+    "- Breaths in water only if trained",
+    "- Over 60 min: recovery",
+    "## Resuscitate",
+    "- 5 breaths, then 30:2",
+    "- AED never delays CPR",
+    "- No Heimlich or head-down",
+    "- Intubate early, avoid supraglottic",
+    "## Grade",
+    "- 1 cough, 0%",
+    "- 2 crackles, 1%",
+    "- 3 edema, 4–5%",
+    "- 4 + shock, 18–22%",
+    "- 5 apnea, 31–44%",
+    "- 6 no pulse, 88–93%",
+    "## Why did it happen?",
+    "- Trauma, bleeding",
+    "- Seizure, arrhythmia, alcohol",
+    "- Diver: gas embolism",
+    "## Cold",
+    "- Under 30°C: hold drugs",
+    "- Rewarm from inside, ECMO",
+    "- Stop: warm + asystole 20 min",
+    "## ICU",
+    "- PEEP 48 h",
+    "- 6 mL/kg, plateau under 30",
+    "- MAP over 65",
+    "- Prevent fever, stop shivering",
+    "- No routine antibiotics",
+    "## SIPE",
+    "- Hard cold swim, no aspiration",
+    "- Pink froth, hypoxia",
+    "- Rest, oxygen, CPAP",
+    "- 24–48 h"
+   ]
+  }
+ ]
+}
