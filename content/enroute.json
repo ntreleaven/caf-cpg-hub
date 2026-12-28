@@ -1,0 +1,2672 @@
+{
+ "cluster": {
+  "num": 16,
+  "slug": "enroute",
+  "title": "En Route Care",
+  "blurb": "Fix it before you move, take two to three times what you need, and hand over what they can't see.",
+  "order": [
+   "ERC-FY26",
+   "ID97",
+   "OPG-IFT",
+   "ID48",
+   "ID50",
+   "ID49",
+   "ID47"
+  ],
+  "compare": [
+   {
+    "title": "Ready to move? Transfer goals",
+    "cols": [
+     "Goal",
+     "If not met"
+    ],
+    "rows": [
+     [
+      "Circulation",
+      "HR 50–120, SBP &gt;90, MAP &gt;60 (TBI: SBP &gt;110)",
+      "Blood, calcium, find the bleed"
+     ],
+     [
+      "Oxygen and CO2",
+      "SpO2 &gt;94%, EtCO2 35–45 (TBI 38–42)",
+      "Secure airway, adjust ventilator"
+     ],
+     [
+      "Temperature",
+      "Over 35°C",
+      "Active warming, warm cabin"
+     ],
+     [
+      "Perfusion",
+      "Lactate &lt;2.5, base deficit &lt;6, urine &gt;50 mL/h",
+      "Keep resuscitating"
+     ],
+     [
+      "Blood",
+      "Hb &gt;70 g/L, platelets &gt;50, INR &lt;2.0",
+      "Products, and take some with you"
+     ],
+     [
+      "Still not met, must go",
+      "",
+      "Physician-led critical care team, documented reason and risk plan"
+     ]
+    ],
+    "note": "Based on the Dec 2025 Interfacility Transport guideline. TBI figures are from the Joint En Route Care Guidelines."
+   },
+   {
+    "title": "In-flight emergencies: first moves",
+    "cols": [
+     "Think of",
+     "Do now"
+    ],
+    "rows": [
+     [
+      "Ventilated, sudden low SpO2",
+      "DOPE",
+      "Disconnect, bag with 100% and PEEP"
+     ],
+     [
+      "High pressure alarm, low BP",
+      "Tension pneumothorax",
+      "Check the drain, decompress, then the other side"
+     ],
+     [
+      "Pacer stops firing",
+      "Interference, battery, lead",
+      "Asynchronous mode above native rate; external pacing ready"
+     ],
+     [
+      "Pacer spikes, no pulse",
+      "Lost capture",
+      "Raise output, check leads, pace externally"
+     ],
+     [
+      "Canister fills with blood",
+      "Vessel or repair failure",
+      "Press, suction off, tourniquet, pack, divert"
+     ],
+     [
+      "Open abdomen loses seal",
+      "Evisceration risk",
+      "Patch, paralyse, don't remove"
+     ],
+     [
+      "Pupil blows",
+      "Herniation",
+      "3% saline 250 mL, head up, EtCO2 30–35 briefly if the OR is close"
+     ]
+    ]
+   },
+   {
+    "title": "Where the guidelines disagree",
+    "cols": [
+     "Joint En Route Care",
+     "Other guideline",
+     "Suggested approach"
+    ],
+    "rows": [
+     [
+      "SpO2 target",
+      "90–96% (92–96% in packaging)",
+      "Transfer &gt;94%; ventilation 93–99%",
+      "Over 94% satisfies most, except in shortage"
+     ],
+     [
+      "Tourniquet conversion limit",
+      "4 h (circulation) and 6 h (wounds)",
+      "",
+      "Use 4 h without labs and monitoring"
+     ],
+     [
+      "Suction dressing comes off",
+      "Occlusive cover, don't replace",
+      "Wet-to-dry for simple wounds; checklist says stow the pump",
+      "Agree with the surgeon first"
+     ],
+     [
+      "Chest drain valve",
+      "Required on every flight",
+      "RCAF talk: not required in line",
+      "Verify locally"
+     ],
+     [
+      "Hemoglobin for flight",
+      "Over 100 g/L in severe TBI",
+      "Transfer &gt;70 g/L; RCAF talk &gt;80 for critical care",
+      "Aim higher at altitude or in TBI"
+     ]
+    ],
+    "note": "The suggested approach is this site's, not a guideline's. Verify locally."
+   }
+  ]
+ },
+ "cpgs": [
+  {
+   "id": "ERC-FY26",
+   "slug": "joint-en-route-care-guidelines",
+   "title": "Joint En Route Care Guidelines",
+   "date": "FY26 edition",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/CoERCCC%20Guidelines%20FY26.pdf",
+   "pages": 58,
+   "priority": "core",
+   "why": "This is the whole transport phase in one document: MARCH-PAWS, adapted for a moving, noisy, cramped platform. Most of it is trauma care you already know. What changes is what you must do before you leave.",
+   "bottom_line": [
+    "<b>Do it before you move.</b> Airway, lines, escharotomy, catheter, tourniquet conversion.",
+    "<b>Reassess every 5–15 min</b> with MARCH-PAWS, and after every move.",
+    "<b>Loose tourniquet 2–3 inches above</b> any wound converted to a pressure dressing.",
+    "<b>Desaturating on the ventilator?</b> Disconnect, bag with PEEP and 100% oxygen, then DOPE.",
+    "<b>Calculate oxygen</b>, and add 2 hours for delays.",
+    "<b>Zone 1 REBOA never flies inflated.</b> Zone 3 only for a short, planned move.",
+    "<b>TBI:</b> SBP &gt;110, SpO2 &gt;93%, EtCO2 38–42, head up 30°.",
+    "<b>Hand over what can't be seen:</b> drugs, doses, times, blood given."
+   ],
+   "key_numbers": [
+    [
+     "Reassess",
+     "Every 5–15 min"
+    ],
+    [
+     "Access before moving",
+     "2 IVs (18 g or larger) or IO, flushed"
+    ],
+    [
+     "TXA",
+     "2 g IV/IO if within 3 h of injury"
+    ],
+    [
+     "Calcium",
+     "1 g calcium chloride or 3 g gluconate after the first unit, then every 4 units"
+    ],
+    [
+     "SBP target",
+     "100 mmHg · TBI &gt;110"
+    ],
+    [
+     "Tourniquet",
+     "Convert by 2 h · over 4 h, only with monitoring, labs and hyperkalemia treatment"
+    ],
+    [
+     "REBOA zone 3",
+     "Under 30 min, maximum 60"
+    ],
+    [
+     "Warmed blood or fluid",
+     "38°C at over 150 mL/min"
+    ],
+    [
+     "Cuff pressure",
+     "20–30 cmH2O"
+    ],
+    [
+     "Oxygen cylinder",
+     "psi × factor: D 0.16 · E 0.28 · M 1.56 · H 3.14"
+    ],
+    [
+     "Liquid oxygen",
+     "1 L = 860 L of gas"
+    ],
+    [
+     "Raised ICP",
+     "3% saline 250 mL over 10 min (or 23.4% 30 mL over 15 min)"
+    ],
+    [
+     "Herniation",
+     "EtCO2 30–35 for under 20 min, only as a bridge to the OR"
+    ],
+    [
+     "Severe TBI seizure prevention",
+     "Levetiracetam 1500 mg, then 1000 mg every 12 h"
+    ],
+    [
+     "Crush",
+     "2 L, then 1 L/h; urine 100–200 mL/h"
+    ],
+    [
+     "Push-dose epinephrine",
+     "10 mcg/mL; 1–2 mL every 3–5 min, SBP &gt;90"
+    ],
+    [
+     "Norepinephrine",
+     "0.1–1 mcg/kg/min; add vasopressin 0.03 units/min at about 0.25–0.5"
+    ]
+   ],
+   "flow": [
+    "<b>Before the platform arrives</b> → full MARCH-PAWS, roll the patient, label wounds, do the procedures.",
+    "<b>Bleeding</b> → convert tourniquets if safe → loose one above → blood, calcium, TXA.",
+    "<b>Airway</b> → secure it now if it might fail → tube depth, cuff pressure, EtCO2 waveform.",
+    "<b>Oxygen</b> → flow (or minute volume) × minutes, plus 2 h → count the cylinders.",
+    "<b>Load</b> → worst side toward you → patient and equipment strapped separately.",
+    "<b>En route</b> → reassess every 5–15 min → recheck anything air-filled on the way up and down.",
+    "<b>Deterioration</b> → restart MARCH-PAWS → on a ventilator: disconnect, bag, DOPE.",
+    "<b>Arrival</b> → MIST, walk through every intervention together, hand over the invisible ones."
+   ],
+   "pitfalls": [
+    "Saving a procedure for the aircraft. There's no room, light or quiet.",
+    "Listening for alarms. You won't hear them, so put the screens where you can see them.",
+    "Paralysing without sedation.",
+    "Hooking a damaged chest drain straight to suction. Keep it below the chest and improvise a collector.",
+    "Pushing a dislodged chest tube back in. Cover the site and watch for tension.",
+    "Trusting low EtCO2 in shock. It may be perfusion, not ventilation.",
+    "Giving calcium and bicarbonate through the same line.",
+    "<b>The guideline disagrees with itself on tourniquets:</b> the circulation section warns against removal after 4 h, the wounds section allows conversion up to 6 h. Use the stricter one.",
+    "<b>SpO2 target varies by section:</b> 92–96% (packaging), 90–96% (breathing), over 93% (TBI).",
+    "<b>Don't use the Appendix J drip chart as printed.</b> The propofol high-dose rate (0.128 mL/min) should be 0.64 mL/min for 6.4 mg/min. The midazolam bag volumes don't match a 5 mg in 500 mL mix either. Recalculate.",
+    "<b>Sodium target of 155–160 in severe TBI is high.</b> Agree the target with neurosurgery."
+   ],
+   "caf_notes": [
+    "This is US doctrine. CASEVAC, MEDEVAC and tier names may not match Canadian roles or scopes. Verify locally.",
+    "<b>Chest drains:</b> this guideline requires a one-way valve on every flight. A <a href='https://deptmedicine.utoronto.ca/sites/default/files/inline-files/UofT%20AE%20in%20RCAF%20Nov%2022.pdf'>2022 RCAF flight surgeon talk</a> says a Heimlich valve isn't required in line, only if the drainage system is removed. Verify locally.",
+    "The same talk says a patient is <b>unfit to fly for 24 h after a chest tube comes out</b>. It gives the speaker's views, not CAF policy. Verify locally.",
+    "Hydroxocobalamin, OTFC fentanyl and whole blood depend on what your kit carries. Verify locally.",
+    "For procedure-level detail, the <a href='https://jts.health.mil/assets/docs/cpgs/US_Army_Aeromedical_Evacuation_Standard_Medical_Operating_Guidelines_26NOV2025.pdf'>US Army flight protocol book (Nov 2025)</a> is linked but not summarized here. It's 239 pages of US flight paramedic protocols."
+   ],
+   "cards": [
+    {
+     "t": "En route care, reassess: {{c1::every 5–15 min, and after every move}}",
+     "x": "Use MARCH-PAWS.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Do BEFORE transport: {{c1::Airway, lines, catheter, escharotomy, tourniquet conversion::5}}",
+     "x": "Space and motion make them hard later.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Wound converted from tourniquet to pressure dressing, before moving:<br>{{c1::Loose tourniquet 2–3 inches above}}",
+     "x": "Fast control if it re-bleeds.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Ventilated patient desaturates in flight:<br>1st: {{c1::Disconnect and bag (PEEP valve, 100% O2)}}<br>Then: {{c1::DOPE}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "DOPE: {{c1::Displacement, Obstruction, Pneumothorax, Equipment}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "REBOA in transport:<br>Zone 1: {{c1::never inflated}}<br>Zone 3: {{c1::rarely; &lt;30 min, max 60}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Oxygen planning:<br>Cylinder litres = {{c1::psi × tank factor}}<br>Extra time to add: {{c1::2 h}}",
+     "x": "D = 0.16, E = 0.28.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "1 L liquid oxygen = {{c1::860 L}} gas",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "TBI en route:<br>SBP: {{c1::&gt;110}}<br>SpO2: {{c1::&gt;93%}}<br>EtCO2: {{c1::38–42}}<br>Head: {{c1::up 30°}}",
+     "x": "One episode of SBP &lt;90 or SpO2 &lt;90% doubles mortality.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Raised ICP en route: {{c1::3% saline 250 mL over 10 min}}",
+     "x": "Alternative: 23.4%, 30 mL over 15 min.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Calcium with blood:<br>Dose: {{c1::1 g chloride or 3 g gluconate}}<br>When: {{c1::after unit 1, then every 4}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Handover, say first: {{c1::what they can't see (drugs, doses, times)}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Air-filled devices to recheck on climb and descent: {{c1::ETT cuff, air splints, inflatable pelvic or junctional devices::3}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Ventilated, in flight. High-pressure alarm, SpO2 falling, BP falling, one side not moving.<br>Dx: {{c1::Tension pneumothorax}}<br>Mx: {{c1::Decompress}}",
+     "x": "Bag first, then DOPE.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "How often do you reassess a casualty in transport?",
+     "a": "Every 5–15 minutes",
+     "d": [
+      "Hourly",
+      "Every 30 minutes if stable",
+      "Only when the monitor alarms"
+     ],
+     "x": "And after every move."
+    },
+    {
+     "q": "A leg tourniquet was converted to a pressure dressing. What do you add before a rough drive?",
+     "a": "A loose tourniquet above it",
+     "d": [
+      "Nothing",
+      "A second pressure dressing over the top",
+      "Re-tighten the original tourniquet"
+     ],
+     "x": "2–3 inches above, not blocking venous outflow."
+    },
+    {
+     "q": "Ventilated patient drops to 84% in the helicopter. First move?",
+     "a": "Disconnect and bag",
+     "d": [
+      "Raise PEEP",
+      "Call the receiving hospital",
+      "Repeat the arterial gas and wait"
+     ],
+     "x": "Then work through DOPE."
+    },
+    {
+     "q": "Which patient must not travel with the balloon inflated?",
+     "a": "Zone 1 REBOA",
+     "d": [
+      "Zone 3 REBOA",
+      "Zone 3 REBOA, 10-minute flight",
+      "Zone 3 REBOA, planned with the surgeon"
+     ],
+     "x": "Visceral ischemia is too costly."
+    },
+    {
+     "q": "A D cylinder at 2,200 psi holds how much oxygen?",
+     "a": "About 350 L",
+     "d": [
+      "About 2,200 L",
+      "70 L",
+      "About 620 L"
+     ],
+     "x": "2,200 × 0.16 = 352 L."
+    },
+    {
+     "q": "Flight time is 1 hour. How many hours of oxygen do you plan?",
+     "a": "3 hours",
+     "d": [
+      "1 hour",
+      "90 minutes",
+      "6 hours, no matter the flow"
+     ],
+     "x": "One hour each side for delays."
+    },
+    {
+     "q": "What SBP do you defend in severe TBI?",
+     "a": "Above 110",
+     "d": [
+      "Above 90",
+      "Above 80 until bleeding stops",
+      "Above 160"
+     ],
+     "x": "Blood or plasma before pressors."
+    },
+    {
+     "q": "When is brief hyperventilation acceptable?",
+     "a": "Herniation, with the OR close",
+     "d": [
+      "Any GCS under 8",
+      "Any raised ICP during the flight",
+      "Never"
+     ],
+     "x": "EtCO2 30–35 for under 20 minutes."
+    },
+    {
+     "q": "Chest tube slides out in flight. What do you do?",
+     "a": "Cover the site, watch for tension",
+     "d": [
+      "Push it back in",
+      "Advance it with a sterile glove on",
+      "Clamp it"
+     ],
+     "x": "Decompress if tension develops."
+    },
+    {
+     "q": "Why might EtCO2 read low in a bleeding casualty?",
+     "a": "Poor perfusion",
+     "d": [
+      "Fever",
+      "Too little ventilation",
+      "Bicarbonate infusion or tourniquet release"
+     ],
+     "x": "Check the pulse after a sudden drop."
+    },
+    {
+     "q": "Pulseless polytrauma casualty during evacuation. What must be done early?",
+     "a": "Bilateral chest decompression",
+     "d": [
+      "Atropine",
+      "Vasopressin infusion",
+      "Zone 1 REBOA before any other step"
+     ],
+     "x": "Tension is reversible."
+    },
+    {
+     "q": "Norepinephrine is at 0.4 mcg/kg/min and MAP is 58. Best next drug?",
+     "a": "Vasopressin",
+     "d": [
+      "Phenylephrine",
+      "Dopamine infusion",
+      "More norepinephrine, up to 1 mcg/kg/min"
+     ],
+     "x": "Fixed at 0.03 units/min."
+    },
+    {
+     "q": "Which item leads a good handover?",
+     "a": "Drugs given and when",
+     "d": [
+      "Splints applied",
+      "The dressings on each limb",
+      "Full mission timeline with grid references"
+     ],
+     "x": "They can see the splint."
+    }
+   ],
+   "cases": [
+    {
+     "title": "Two hours by helicopter",
+     "stem": "Blast casualty after damage control surgery at Role 2. Intubated, leg tourniquet converted to a pressure dressing 40 minutes ago, one chest tube. Minute volume 8 L. Flight time 2 hours.",
+     "qa": [
+      [
+       "What do you check before leaving?",
+       "MARCH-PAWS, roll, tube depth and cuff pressure, EtCO2 waveform, chest tube sutured and draining, two working lines, temperature."
+      ],
+      [
+       "What goes on the leg?",
+       "A loose tourniquet 2–3 inches above the wound."
+      ],
+      [
+       "How much oxygen?",
+       "Plan 4 hours (2 + 2 for delays): 8 L × 240 min = 1,920 L. That's 5.5 D cylinders at 352 L each, so take 6."
+      ],
+      [
+       "Halfway, the pressure alarm sounds and SpO2 falls to 82%. What now?",
+       "Disconnect, bag with PEEP and 100% oxygen, then DOPE: tube depth, suction, chest, equipment."
+      ],
+      [
+       "The left chest isn't moving and BP is 70. Next?",
+       "Tension until proven otherwise. Check the drain, then finger or needle decompression."
+      ]
+     ]
+    },
+    {
+     "title": "Blown pupil in the back",
+     "stem": "Severe TBI, intubated, 25 minutes from a neurosurgeon. Heart rate falls to 48, BP rises to 190/80, and the left pupil dilates.",
+     "qa": [
+      [
+       "What's happening?",
+       "Impending herniation."
+      ],
+      [
+       "What do you give?",
+       "3% saline 250 mL over 10 minutes. Repeat the hypertonic bolus for herniation."
+      ],
+      [
+       "Hyperventilate?",
+       "Yes, briefly: EtCO2 30–35 for under 20 minutes, because the OR is close. Otherwise it raises mortality."
+      ],
+      [
+       "What else can you fix right now?",
+       "Head up 30°, loosen the collar, sedation and analgesia, SpO2 over 93%, SBP over 110."
+      ],
+      [
+       "What do you tell the receiving team?",
+       "The time the pupil changed, GCS trend, doses given, and what they need ready: CT and OR."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Joint En Route Care",
+    "## Before moving",
+    "- Procedures done now",
+    "- Roll, label wounds",
+    "- Two lines, flushed",
+    "- Oxygen plus 2 h",
+    "## Bleeding",
+    "- Loose tourniquet above",
+    "- Blood, calcium, TXA",
+    "- Zone 1 REBOA: never inflated",
+    "## Airway and breathing",
+    "- Cuff 20–30 cmH2O",
+    "- EtCO2 waveform",
+    "- Desat: bag, then DOPE",
+    "## Circulation",
+    "- SBP 100, TBI over 110",
+    "- Crush: urine 100–200 mL/h",
+    "- Pressor: norepi, vasopressin, epi",
+    "## Head",
+    "- Head up 30°",
+    "- EtCO2 38–42",
+    "- 3% saline 250 mL",
+    "- Hyperventilate only as a bridge",
+    "## Platform",
+    "- Air: cold, hypoxia, gas expands",
+    "- Ground: worst side toward you",
+    "- Sea: waterproof, off the deck",
+    "## Handover",
+    "- MIST",
+    "- Drugs, doses, times",
+    "- Walk through every device"
+   ]
+  },
+  {
+   "id": "ID97",
+   "slug": "patient-packaging",
+   "title": "En Route Care Patient Packaging",
+   "date": "21 Aug 2024",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/En_Route_Care_Patient_Packaging_21_Aug_2024_ID97_v1.2.pdf",
+   "pages": 16,
+   "priority": "core",
+   "why": "A well-packaged patient is boring to transport. This guideline is a checklist for getting there: what to do now, what to take with you, and how to lay it all out.",
+   "bottom_line": [
+    "<b>Plan for 2–3 times the expected transport time.</b>",
+    "<b>Three concerns:</b> safety, access, organization.",
+    "<b>Sort the work:</b> Do Now, Take With, En Route.",
+    "<b>Nothing rests on the patient.</b> Monitors go on the litter, on their own straps.",
+    "<b>At least 2 straps</b> for the patient.",
+    "<b>Eyes, ears, warmth</b> for everyone, including intubated patients.",
+    "<b>A difficult airway on the ground is worse in the air.</b> Fix it first.",
+    "<b>Every device needs a backup.</b> If suction fails, you have a manual one."
+   ],
+   "key_numbers": [
+    [
+     "Transport time",
+     "Plan 2–3× (2 h trip = 4–6 h of supplies)"
+    ],
+    [
+     "Consumables",
+     "At least 2× the trip"
+    ],
+    [
+     "Sedation, analgesia, paralytic",
+     "3× the travel time"
+    ],
+    [
+     "Patient straps",
+     "At least 2"
+    ],
+    [
+     "IV access",
+     "At least 2, flushed"
+    ],
+    [
+     "Litter team",
+     "4 people, directed by a medic"
+    ],
+    [
+     "Transport ventilator",
+     "On it 20–30 min before flight"
+    ],
+    [
+     "Blood gas",
+     "15 min after settings change, and within 30 min of flight"
+    ],
+    [
+     "Head injury",
+     "Neuro exam before sedation; head up 30–45°"
+    ]
+   ],
+   "flow": [
+    "<b>Request arrives</b> → 9-line and MIST → can your team manage this number and acuity?",
+    "<b>Take report</b> → MARCH order → your questions → then theirs.",
+    "<b>Examine</b> → roll, junctions, perineum, lungs, pulses marked.",
+    "<b>Do Now</b> → every MARCH problem that can't wait.",
+    "<b>Validate</b> → transfer goals met? If not, optimize or document the risk.",
+    "<b>Take With</b> → for each device ask: what if it fails?",
+    "<b>Package</b> → strap patient, strap kit separately, secure tubing, one marked drug port.",
+    "<b>En Route plan</b> → who does what, vitals rhythm, how you'll document."
+   ],
+   "pitfalls": [
+    "Using the patient's straps to hold the monitor.",
+    "Counting only the flight. Include the drive from the landing zone.",
+    "Arriving with high oxygen needs you could have weaned on the ground.",
+    "Skipping ear protection because the patient is sedated.",
+    "Taking report beside running engines without pointing at each wound.",
+    "Assuming the aircraft can charge your batteries.",
+    "<b>Suction dressings:</b> the checklist here says \"wound vacuum disconnected and stowed\". The air transport wound therapy guideline says keep suction continuous. Ask the surgeon, and don't leave it off by default.",
+    "<b>Pelvic binders:</b> the appendix says to place a binder or junctional tourniquet for all chest and abdominal injuries. That's broader than usual practice. Use your trauma judgement."
+   ],
+   "caf_notes": [
+    "The forms here are American (DD 1380, DA 4700). Use your unit's record. Verify locally.",
+    "<b>Hearing, eye and head protection for the patient</b> should be on your own packing list. The <a href='https://deptmedicine.utoronto.ca/sites/default/files/inline-files/UofT%20AE%20in%20RCAF%20Nov%2022.pdf'>2022 RCAF flight surgeon talk</a> also stresses secretions: cabin humidity can fall below 5% after 2 h.",
+    "That talk recommends anti-nausea treatment before flight for all patients, with suction ready.",
+    "Check which monitors, ventilators and pumps are cleared for Canadian aircraft before you plan to bring them. Verify locally."
+   ],
+   "cards": [
+    {
+     "t": "Transport supplies, plan for: {{c1::2–3 times the expected time}}",
+     "x": "2 h trip = 4–6 h.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Packaging plan, 3 lists: {{c1::Do Now, Take With, En Route::3}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Packaging, 3 groups of concern: {{c1::Safety, access, organization::3}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Packaging rules:<br>Patient straps: {{c1::at least 2}}<br>Equipment: {{c1::own straps, on the litter, never on the patient}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Every transport patient gets: {{c1::Eye protection, ear protection, warmth::3}}",
+     "x": "Intubated patients too.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Sedation, analgesia and paralytic to carry: {{c1::3× travel time}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Before flight, ventilated:<br>On transport ventilator: {{c1::20–30 min}}<br>Last blood gas: {{c1::within 30 min}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Handover beside a running helicopter: {{c1::point to each wound, receiver confirms}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Head injury, before sedating for transport: {{c1::GCS, pupils, neuro exam}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Inhalation burn, hoarse voice, SpO2 97%, 90-minute flight.<br>Mx: {{c1::Intubate before leaving}}",
+     "x": "A difficult airway won't be easier in the air.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The trip is expected to take 2 hours. How many hours do you plan for?",
+     "a": "4–6",
+     "d": [
+      "2",
+      "2.5",
+      "8–12, always"
+     ],
+     "x": "Two to three times."
+    },
+    {
+     "q": "Where does the monitor go?",
+     "a": "Strapped to the litter",
+     "d": [
+      "Between the legs",
+      "On the chest, where everyone can see it",
+      "Under the patient's straps"
+     ],
+     "x": "Nothing rests on the patient."
+    },
+    {
+     "q": "Which question builds the \"Take With\" list?",
+     "a": "What if this fails?",
+     "d": [
+      "Who is the receiving surgeon?",
+      "What was the mechanism?",
+      "How long has the tourniquet been on?"
+     ],
+     "x": "Ask it for each device."
+    },
+    {
+     "q": "Handover beside running engines. Best technique?",
+     "a": "Point to each wound",
+     "d": [
+      "Shout the MIST",
+      "Hand over the paper and leave quickly",
+      "Do it later by radio"
+     ],
+     "x": "With confirmation from the receiver."
+    },
+    {
+     "q": "Intubated and deeply sedated. Ear protection?",
+     "a": "Yes",
+     "d": [
+      "No",
+      "Only if flight exceeds 2 hours",
+      "Only if they're lightly sedated"
+     ],
+     "x": "Hearing loss doesn't need consciousness."
+    },
+    {
+     "q": "How long should the patient be on the transport ventilator before flight?",
+     "a": "20–30 minutes",
+     "d": [
+      "5 minutes",
+      "Switch once airborne",
+      "At least 4 hours"
+     ],
+     "x": "Then a gas to prove it works."
+    },
+    {
+     "q": "Who should move a NATO litter?",
+     "a": "Four people, medic directing",
+     "d": [
+      "Two people",
+      "Two people and a wheeled carrier",
+      "Three, with the strongest at the head"
+     ],
+     "x": ""
+    },
+    {
+     "q": "What's the best use of time before the team arrives?",
+     "a": "Slow, complex interventions",
+     "d": [
+      "Vital signs",
+      "Finding the patient's boots",
+      "Repeating the full secondary survey twice"
+     ],
+     "x": "Do them while you have space."
+    },
+    {
+     "q": "How should drugs be given in transit?",
+     "a": "One marked, reachable port",
+     "d": [
+      "Any free port",
+      "Through the blood line",
+      "Fresh IM injections for each dose"
+     ],
+     "x": "Agreed with the whole team."
+    },
+    {
+     "q": "Why wean FiO2 on the ground?",
+     "a": "To stretch the oxygen supply",
+     "d": [
+      "Prevents fires",
+      "Prevents barotrauma at altitude",
+      "It speeds up extubation later"
+     ],
+     "x": "In a controlled setting."
+    },
+    {
+     "q": "The suction unit's battery may not last. What do you need?",
+     "a": "Manual suction",
+     "d": [
+      "A shorter flight plan",
+      "Nothing",
+      "Permission to use aircraft power"
+     ],
+     "x": "Every device has a backup."
+    }
+   ],
+   "cases": [
+    {
+     "title": "Ten minutes to wheels up",
+     "stem": "Laparotomy and femur fixation at Role 2. Ventilated on FiO2 0.8, one 20 g IV, abdominal suction dressing, monitor lying on the thighs. The helicopter is ten minutes out for a 45-minute flight.",
+     "qa": [
+      [
+       "What goes on the Do Now list?",
+       "Second IV, ventilator changeover, wean FiO2 if possible, roll and check pulses, gastric tube."
+      ],
+      [
+       "What's wrong with the monitor?",
+       "It's resting on the patient. Mount it to the litter on its own strap where all can see it."
+      ],
+      [
+       "How much supply for 45 minutes?",
+       "At least 2–3 times: about 1.5 to 2.25 hours, plus the road leg at the far end."
+      ],
+      [
+       "The checklist says stow the wound vacuum. Do you?",
+       "Not automatically. It's an open abdomen. Ask the surgeon and plan continuous suction."
+      ],
+      [
+       "What do you say to the crew?",
+       "Heat on, any altitude restriction, patient position, how you'll talk in flight."
+      ]
+     ]
+    },
+    {
+     "title": "Report on a hot pad",
+     "stem": "You're picking up a casualty with engines running. The sending medic shouts a report you can't hear.",
+     "qa": [
+      [
+       "What do you do?",
+       "Have them point to each wound and each tourniquet. You confirm each one by touch."
+      ],
+      [
+       "What can't you see?",
+       "Drugs, doses, times and blood products. Get these in writing or on the card."
+      ],
+      [
+       "What do you check before lifting off?",
+       "MARCH, tourniquets still tight, straps, tubing free, eyes and ears covered, warmth."
+      ],
+      [
+       "How could this have gone better?",
+       "Agree an intercom or headset in advance, and take report away from the aircraft."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Patient packaging",
+    "## Plan",
+    "- 2–3 times the trip",
+    "- Sedation 3 times",
+    "- Include the road legs",
+    "## Do Now",
+    "- MARCH problems",
+    "- Secure the airway",
+    "- Second IV",
+    "- Wean FiO2",
+    "## Take With",
+    "- What if it fails?",
+    "- Spare batteries",
+    "- Manual suction, bag-mask",
+    "- Next-step drugs",
+    "## Package",
+    "- 2 straps on patient",
+    "- Kit on its own straps",
+    "- Nothing on the patient",
+    "- One marked drug port",
+    "- Eyes, ears, warmth",
+    "## Ventilated",
+    "- 20–30 min on transport vent",
+    "- Gas within 30 min",
+    "- Cuff by manometer",
+    "## En Route",
+    "- Roles assigned",
+    "- Vitals rhythm",
+    "- Document as you go"
+   ]
+  },
+  {
+   "id": "OPG-IFT",
+   "slug": "interfacility-transport",
+   "title": "Interfacility Transport Between Treatment Facilities",
+   "date": "12 Dec 2025",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/Interfacility_Transport_CoERCCC_OPG.pdf",
+   "pages": 19,
+   "priority": "core",
+   "why": "You decide who moves, when, and with whom. This replaces the 2018 guideline and gives you the physiological goals for transfer and what to do when you can't meet them.",
+   "bottom_line": [
+    "<b>Transport is a medical intervention.</b> It has risks and benefits. Decide on purpose.",
+    "<b>Control, resuscitate, anticipate, package.</b> In that order, before leaving.",
+    "<b>11 goals</b> define \"ready\". Learn the ones in the table.",
+    "<b>Goals not met?</b> High-risk move: intensivist-led team, documented reason, documented risk plan.",
+    "<b>Match the team to the patient</b>, now and as they might be mid-flight.",
+    "<b>If the right level isn't available, go higher</b>, not lower.",
+    "<b>The clinician sets precedence and timing.</b> The coordination cell finds the platform.",
+    "<b>Say what the words mean.</b> \"Urgent\" and \"priority\" differ between helicopter and Air Force systems."
+   ],
+   "key_numbers": [
+    [
+     "Heart rate",
+     "50–120"
+    ],
+    [
+     "Pressure (no TBI)",
+     "SBP &gt;90, MAP &gt;60"
+    ],
+    [
+     "Raised ICP or CPP concern",
+     "MAP 80–110"
+    ],
+    [
+     "SpO2 · EtCO2",
+     "Over 94% · 35–45 mmHg"
+    ],
+    [
+     "Temperature",
+     "Over 35°C"
+    ],
+    [
+     "Urine",
+     "Over 50 mL/h"
+    ],
+    [
+     "Hemoglobin",
+     "Over 70 g/L (7.0 g/dL)"
+    ],
+    [
+     "Platelets · INR",
+     "Over 50 · under 2.0"
+    ],
+    [
+     "Base deficit · lactate",
+     "Under 6 · under 2.5 mmol/L"
+    ],
+    [
+     "Urgent / Priority / Routine: helicopter or ground",
+     "1 h / 4 h / 24 h"
+    ],
+    [
+     "Urgent / Priority / Routine: US Air Force AE",
+     "Immediate / 24 h / 72 h"
+    ],
+    [
+     "Critical care flight paramedics vs basic EMTs",
+     "66% lower risk of death at 48 h"
+    ]
+   ],
+   "flow": [
+    "<b>Does moving help?</b> → what can they get there that you can't give here?",
+    "<b>Control injuries</b> → bleeding, spine, compartments.",
+    "<b>Resuscitate</b> → check the 11 goals.",
+    "<b>Goals met</b> → standard move. <b>Not met</b> → high-risk move.",
+    "<b>High risk</b> → optimize → recheck packaging → intensivist-led team → document why and how you'll reduce risk → call their physician and the medical director.",
+    "<b>Pick the level</b> → basic, advanced or critical care.",
+    "<b>Send the request</b> → 9-line plus the clinical detail it lacks.",
+    "<b>Launch</b> → use the sending facility's oxygen until the last safe moment."
+   ],
+   "pitfalls": [
+    "Starting something new in flight. New or complex treatments en route are discouraged.",
+    "Accepting \"we can manage\" from a team without the skills or kit. Then there's no capability.",
+    "Relying on the 9-line alone. It carries precedence, not enough clinical detail.",
+    "Assuming one helicopter ride. In a large war, expect several ground legs.",
+    "Forgetting patient movement items: ventilator, pumps, monitor, wound suction.",
+    "Treating the goals as a hard stop. If the surgery they need is elsewhere, moving may be the resuscitation.",
+    "<b>TBI:</b> the goals table excludes TBI from SBP &gt;90. Use SBP &gt;110 from the Joint En Route Care Guidelines."
+   ],
+   "caf_notes": [
+    "<b>The time standards here are American.</b> Confirm the precedence categories used by your theatre and by Canadian aeromedical evacuation. Verify locally.",
+    "<b>Hemoglobin at altitude:</b> the <a href='https://deptmedicine.utoronto.ca/sites/default/files/inline-files/UofT%20AE%20in%20RCAF%20Nov%2022.pdf'>2022 RCAF flight surgeon talk</a> suggests over 80 g/L for critical care patients at a normal cabin altitude, higher than the 70 here. Verify locally.",
+    "It lists an RCAF critical care team as a flight nurse and medical technician, 1–2 critical care nurses, and a critical care medical officer. Verify the current team locally.",
+    "The patient evacuation coordination cell and TRAC2ES are US systems. Know who validates and tasks your moves. Verify locally."
+   ],
+   "cards": [
+    {
+     "t": "Before interfacility transport, 4 steps: {{c1::Control injuries, resuscitate, anticipate deterioration, package::4}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Transfer goals, hemodynamics (no TBI):<br>HR: {{c1::50–120}}<br>SBP: {{c1::&gt;90}}<br>MAP: {{c1::&gt;60}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Transfer goals, labs:<br>Hb: {{c1::&gt;70 g/L}}<br>Platelets: {{c1::&gt;50}}<br>INR: {{c1::&lt;2.0}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Transfer goals, perfusion:<br>Lactate: {{c1::&lt;2.5}}<br>Base deficit: {{c1::&lt;6}}<br>Urine: {{c1::&gt;50 mL/h}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Transfer goals:<br>Temp: {{c1::&gt;35°C}}<br>SpO2: {{c1::&gt;94%}}<br>EtCO2: {{c1::35–45}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Goals not met but must move: {{c1::Intensivist-led team + document the reason and risk plan}}",
+     "x": "High-risk move.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "En route care levels:<br>Basic: {{c1::EMT}}<br>Advanced: {{c1::paramedic}}<br>Critical care: {{c1::physician-led critical care team}}",
+     "x": "Critical care = high chance of life-threatening deterioration en route.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Requested transport level unavailable: {{c1::send a higher level}}",
+     "x": "If impossible, weigh a lower level against delay with the commander.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Urgent / Priority / Routine:<br>Helicopter or ground: {{c1::1 h / 4 h / 24 h}}<br>US Air Force AE: {{c1::immediate / 24 h / 72 h}}",
+     "x": "Confirm which system you're speaking to.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "9-line, line 3: {{c1::Number of patients by precedence}}<br>Line 5: {{c1::Litter or ambulatory}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Clinical presentation: Role 2, packed pelvis, out of blood. HR 135, lactate 6. Surgeon and blood 30 min away.<br>Plan: {{c1::Move now as high-risk, best team available}}",
+     "x": "The missing capability is the reason to go. Document it.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which lactate meets the transfer goal?",
+     "a": "2.1 mmol/L",
+     "d": [
+      "2.8 mmol/L",
+      "4.0 mmol/L if falling",
+      "Any, if SBP is over 90"
+     ],
+     "x": "Under 2.5."
+    },
+    {
+     "q": "Lowest hemoglobin that meets the goal?",
+     "a": "Just over 70 g/L",
+     "d": [
+      "Just over 60 g/L",
+      "Just over 90 g/L",
+      "100 g/L in every flying patient"
+     ],
+     "x": "An RCAF talk suggests over 80 at altitude."
+    },
+    {
+     "q": "Core temperature 34.2°C, all else normal. Ready?",
+     "a": "No, rewarm first",
+     "d": [
+      "Yes",
+      "Yes, if flight is under an hour",
+      "No, cancel the transfer"
+     ],
+     "x": "The goal is above 35°C."
+    },
+    {
+     "q": "Goals not met, but only the next facility can operate. What do you do?",
+     "a": "Move as high-risk",
+     "d": [
+      "Wait",
+      "Wait until all 11 goals are met",
+      "Send with a basic crew to save time"
+     ],
+     "x": "Best team, documented reason and risk plan."
+    },
+    {
+     "q": "Ventilated on two pressors. Which transport level?",
+     "a": "Critical care",
+     "d": [
+      "Basic",
+      "Advanced, plus an extra medic",
+      "Any, if flight is under 20 minutes"
+     ],
+     "x": "High risk of deterioration."
+    },
+    {
+     "q": "The requested team level isn't available. First choice?",
+     "a": "Send a higher level",
+     "d": [
+      "Send lower",
+      "Delay until tomorrow",
+      "Let the pilot decide"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Who sets precedence and timing?",
+     "a": "Senior clinician with the patient",
+     "d": [
+      "The pilot",
+      "The evacuation coordination cell",
+      "The receiving hospital's bed manager"
+     ],
+     "x": "The cell matches team and platform."
+    },
+    {
+     "q": "\"Priority\" to a helicopter unit means evacuation within:",
+     "a": "4 hours",
+     "d": [
+      "1 hour",
+      "24 hours",
+      "72 hours"
+     ],
+     "x": "In the US Air Force system it's 24 hours."
+    },
+    {
+     "q": "Whose online medical direction comes first?",
+     "a": "Transferring physician",
+     "d": [
+      "Receiving physician",
+      "Transport unit medical director",
+      "Theatre surgeon's office on call"
+     ],
+     "x": "Then receiving, then transport unit."
+    },
+    {
+     "q": "When should you start a new, complex treatment?",
+     "a": "Before departure",
+     "d": [
+      "At cruise",
+      "Once the aircraft levels off",
+      "During the final approach"
+     ],
+     "x": "New interventions en route are discouraged."
+    },
+    {
+     "q": "Whose oxygen do you use while waiting to leave?",
+     "a": "The sending facility's",
+     "d": [
+      "The aircraft's",
+      "The transport team's portable cylinder",
+      "None until loaded"
+     ],
+     "x": "The onboard supply can't be refilled."
+    },
+    {
+     "q": "What does a 9-line lack for a sick transfer?",
+     "a": "Clinical detail",
+     "d": [
+      "Grid location",
+      "Number of patients",
+      "Special equipment needed"
+     ],
+     "x": "Add MIST and current status."
+    }
+   ],
+   "cases": [
+    {
+     "title": "Out of blood at Role 2",
+     "stem": "Pelvic and abdominal injuries, packed at Role 2. HR 130, SBP 88, lactate 5.8, temperature 34.6°C, INR 2.3. You've used your last unit. Role 3 is 35 minutes by air.",
+     "qa": [
+      [
+       "Which goals are missed?",
+       "Heart rate, SBP, lactate, temperature, INR."
+      ],
+      [
+       "Do you wait?",
+       "No. What they need isn't here. Limited capability is the reason to move."
+      ],
+      [
+       "What makes it a proper high-risk move?",
+       "Optimize what you can, recheck packaging, take a physician-led critical care team, document why and the risk plan, call the receiving and transport physicians."
+      ],
+      [
+       "What do you ask for on the platform?",
+       "Blood on board, warming, ventilator, pressors."
+      ],
+      [
+       "Which precedence?",
+       "Urgent-surgical in the helicopter system. Say \"within an hour\" out loud, because the word means different things elsewhere."
+      ]
+     ]
+    },
+    {
+     "title": "The available crew",
+     "stem": "A stable post-op patient, ventilated, FiO2 0.5, on norepinephrine 0.08. The coordination cell offers a ground ambulance with an EMT, leaving now, or a critical care team in 3 hours.",
+     "qa": [
+      [
+       "What level does this patient need?",
+       "Critical care: two supported organ systems."
+      ],
+      [
+       "Does stability change that?",
+       "No. The question is what might happen en route and who could manage it."
+      ],
+      [
+       "What are your options?",
+       "Wait for the critical care team, or add a physician or critical care nurse and equipment to the ambulance."
+      ],
+      [
+       "Who decides?",
+       "The transferring clinician and operational commander weigh a lower-capability move against delay. Write it down."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Interfacility transport",
+    "## Decide",
+    "- Transport is an intervention",
+    "- What's there that isn't here?",
+    "## Prepare",
+    "- Control injuries",
+    "- Resuscitate",
+    "- Anticipate",
+    "- Package",
+    "## Goals",
+    "- HR 50–120, SBP over 90",
+    "- SpO2 over 94%, EtCO2 35–45",
+    "- Temp over 35°C",
+    "- Hb over 70, plt over 50, INR under 2",
+    "- Lactate under 2.5, BD under 6",
+    "- Urine over 50 mL/h",
+    "## High-risk move",
+    "- Optimize",
+    "- Intensivist-led team",
+    "- Document reason and plan",
+    "- Call both physicians",
+    "## Team level",
+    "- Basic: EMT",
+    "- Advanced: paramedic",
+    "- Critical care: physician-led",
+    "- Not available: go higher",
+    "## Precedence",
+    "- Rotary: 1, 4, 24 h",
+    "- US Air Force: now, 24, 72 h"
+   ]
+  },
+  {
+   "id": "ID48",
+   "slug": "mechanical-ventilation-air-transport",
+   "title": "Mechanical Ventilation in Critical Care Air Transport",
+   "date": "10 Mar 2025",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/Mechanical_Ventilation_CCATT_10_MAR_2025.pdf",
+   "pages": 17,
+   "priority": "core",
+   "why": "Altitude takes away oxygen and expands trapped gas, just when you have the fewest options. The plan is lung protection, with room left on every dial.",
+   "bottom_line": [
+    "<b>Lung protection for most patients</b>, even without ARDS: 6 mL/kg predicted weight.",
+    "<b>Leave 20% headroom</b> on PEEP, FiO2 and minute ventilation for altitude.",
+    "<b>PEEP over 14 or FiO2 over 70%</b>: stop and weigh the risk.",
+    "<b>Don't extubate or pull a chest tube</b> just before flight.",
+    "<b>PEEP 10 or more:</b> clamp the tube when switching circuits. Never clamp a wire-reinforced tube.",
+    "<b>Change CO2 with rate</b>, not tidal volume.",
+    "<b>Accept pH down to 7.25</b> to protect the lung. Not in TBI.",
+    "<b>Severe desaturation:</b> bag with 100% oxygen and PEEP, then DOPE."
+   ],
+   "key_numbers": [
+    [
+     "Tidal volume",
+     "6 mL/kg predicted weight (range 4–8)"
+    ],
+    [
+     "Predicted weight",
+     "50 (men) or 45.5 (women) + 2.3 × (inches − 60)"
+    ],
+    [
+     "Plateau · driving pressure · peak",
+     "≤30 · &lt;15 · ≤40 cmH2O"
+    ],
+    [
+     "Rate",
+     "12–32"
+    ],
+    [
+     "SpO2",
+     "93–99%"
+    ],
+    [
+     "Starting FiO2 and PEEP",
+     "Healthy lungs: 60% and 5 · hypoxic: 100% and 10–15"
+    ],
+    [
+     "PEEP takes effect",
+     "Up: 30–60 min · down: immediately"
+    ],
+    [
+     "Call ECMO if",
+     "Plateau &gt;32 · peak &gt;40 · FiO2 &gt;60% · PEEP &gt;14 · pH &lt;7.25 · P/F &lt;150"
+    ],
+    [
+     "Cuff pressure",
+     "20–30 cmH2O: before leaving, at cruise, on descent, after landing"
+    ],
+    [
+     "Alarms",
+     "High 1.5 × peak · low 0.5 × peak"
+    ],
+    [
+     "EtCO2 in CPR",
+     "Over 10, ideally 20 mmHg"
+    ],
+    [
+     "Chest X-ray",
+     "Repeat if over 12 h old or if things changed"
+    ],
+    [
+     "Marginal oxygenation",
+     "FiO2 up 20% just before takeoff"
+    ]
+   ],
+   "flow": [
+    "<b>Fit to fly?</b> → settings, trend, pH, brain, crew skill, flight length.",
+    "<b>Over PEEP 14 / FiO2 70%, or rising support</b> → early ECMO call, altitude restriction, or wait.",
+    "<b>Switch early</b> → match current settings → clamp if PEEP ≥10 → blood gas on the transport ventilator.",
+    "<b>Prepare</b> → tube depth against X-ray, gastric tube open, HME, head up 30°, EtCO2, chest tubes stay.",
+    "<b>Climb</b> → recheck cuff → raise FiO2 or PEEP early.",
+    "<b>Slow desaturation</b> → step up the PEEP/FiO2 table.",
+    "<b>Fast desaturation</b> → 100% → bag → tube, suction, chest, equipment.",
+    "<b>High CO2</b> → new rate = current rate × EtCO2 ÷ 40."
+   ],
+   "pitfalls": [
+    "Using actual body weight for tidal volume.",
+    "Raising PEEP and leaving peak pressure alone in pressure control on the Zoll 731. It doesn't compensate, so tidal volume falls.",
+    "Checking the cuff by squeezing the pilot balloon.",
+    "Putting saline in the cuff. This guideline says air.",
+    "Expecting a PEEP change to work in 5 minutes.",
+    "Turning down a fast rate in metabolic acidosis. They need it.",
+    "Ignoring the other side. Bilateral pneumothorax is common in trauma.",
+    "Routine recruitment manoeuvres. Risk usually outweighs benefit. Stop if BP falls.",
+    "<b>Conflicts between sources:</b> SpO2 is 93–99% here and 90–96% in the Joint Guidelines. Cuff is 20–30 in the text but 25–35 in the troubleshooting table. Use 20–30.",
+    "<b>Oxygen appendix:</b> the guideline warns its own table is for the old LTV 1000. Use the method in the Joint Guidelines."
+   ],
+   "caf_notes": [
+    "The ECMO line is a US military number. Know your Canadian ECMO centre and strategic evacuation contacts. Verify locally.",
+    "Settings and quirks here are for the Zoll 731. Check which transport ventilator your team carries, and whether it compensates for altitude. Verify locally.",
+    "<b>Chest tubes:</b> a <a href='https://deptmedicine.utoronto.ca/sites/default/files/inline-files/UofT%20AE%20in%20RCAF%20Nov%2022.pdf'>2022 RCAF flight surgeon talk</a> advises a chest X-ray before flight, no prophylactic tubes, and no flying for 24 h after removal. Verify locally.",
+    "It also warns that cabin humidity falls below 5% after 2 h, so expect thick secretions and use the HME."
+   ],
+   "cards": [
+    {
+     "t": "Air transport ventilation:<br>VT: {{c1::6 mL/kg predicted weight}}<br>Plateau: {{c1::≤30}}<br>Driving pressure: {{c1::&lt;15}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Ventilator reserve needed before flight: {{c1::~20% on every setting}}",
+     "x": "Altitude raises needs.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Weigh the risk of flying when:<br>PEEP {{c1::&gt;14}}<br>FiO2 {{c1::&gt;70%}}",
+     "x": "Not an absolute stop.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Just before flight, do NOT: {{c1::extubate, remove chest tubes::2}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Switching ventilators, PEEP ≥10: {{c1::clamp the ETT}}<br>Except: {{c1::wire-reinforced tubes}}",
+     "x": "Prevents de-recruitment.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "To change PaCO2, adjust {{c1::rate}}",
+     "x": "Not VT above 8 mL/kg.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Permissive hypercapnia:<br>Lowest pH: {{c1::7.25}}<br>Avoid in: {{c1::TBI}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "PEEP effect:<br>Increase: {{c1::30–60 min}}<br>Decrease: {{c1::immediate}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "ETT cuff in flight:<br>Pressure: {{c1::20–30 cmH2O}}<br>Climb: {{c1::rises}}<br>Descent: {{c1::falls}}",
+     "x": "Check before leaving, at cruise, on descent, after landing.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Call ECMO early:<br>Plateau {{c1::&gt;32}}<br>P/F {{c1::&lt;150}}<br>pH {{c1::&lt;7.25}}",
+     "x": "Also peak &gt;40, FiO2 &gt;60%, PEEP &gt;14.",
+     "tags": []
+    },
+    {
+     "t": "High EtCO2, new rate = {{c1::current rate × EtCO2 ÷ 40}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Pressure control in flight. Tidal volume drifts down, SpO2 falls, pressures unchanged.<br>Think: {{c1::Pneumothorax or falling compliance}}",
+     "x": "In volume control, peak pressure would rise instead.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Man, 70 inches (178 cm), 110 kg, contused lungs. Starting tidal volume?",
+     "a": "440 mL",
+     "d": [
+      "660 mL",
+      "880 mL",
+      "220 mL, then titrate"
+     ],
+     "x": "Predicted weight 73 kg × 6."
+    },
+    {
+     "q": "FiO2 85%, PEEP 16, both rising since morning. Flight in 2 hours. Best step?",
+     "a": "Early ECMO consult",
+     "d": [
+      "Go now",
+      "Extubate to high-flow oxygen",
+      "Proceed, but add a 20% oxygen reserve"
+     ],
+     "x": "Rising support is worse than stable high support."
+    },
+    {
+     "q": "Extubation criteria met an hour before a 7-hour flight. Do you?",
+     "a": "Keep the tube in",
+     "d": [
+      "Extubate",
+      "Extubate to a non-rebreather",
+      "Extubate if chest X-ray is clear"
+     ],
+     "x": "Altitude and pain put them at risk."
+    },
+    {
+     "q": "Switching circuits on PEEP 14. What prevents collapse?",
+     "a": "Clamping the tube",
+     "d": [
+      "Suctioning first",
+      "Pre-oxygenating for a minute",
+      "Raising tidal volume to 10 mL/kg"
+     ],
+     "x": "Padded clamp. Not on a wire-reinforced tube."
+    },
+    {
+     "q": "pH 7.28, PaCO2 58, plateau 30, no head injury. What do you do?",
+     "a": "Accept it",
+     "d": [
+      "Raise VT to 9 mL/kg",
+      "Give bicarbonate",
+      "Raise driving pressure to 20"
+     ],
+     "x": "Down to 7.25 is acceptable."
+    },
+    {
+     "q": "Same gas in a patient with severe TBI. Now?",
+     "a": "Raise the rate",
+     "d": [
+      "Accept it",
+      "Give bicarbonate",
+      "Lower the tidal volume to 4 mL/kg"
+     ],
+     "x": "Control CO2 in TBI."
+    },
+    {
+     "q": "You raise PEEP from 8 to 10. When do you judge it?",
+     "a": "30–60 minutes",
+     "d": [
+      "One minute",
+      "5 minutes",
+      "At the next scheduled gas, 6 h"
+     ],
+     "x": ""
+    },
+    {
+     "q": "What happens to the cuff as you climb?",
+     "a": "Pressure rises",
+     "d": [
+      "Pressure falls",
+      "No change below 10,000 feet",
+      "It deflates unless filled with saline"
+     ],
+     "x": "Measure it."
+    },
+    {
+     "q": "EtCO2 60 at a rate of 16. What new rate does the formula give?",
+     "a": "24",
+     "d": [
+      "20",
+      "32",
+      "12, with larger breaths"
+     ],
+     "x": "16 × 60 ÷ 40."
+    },
+    {
+     "q": "Sudden SpO2 of 70% at altitude. First?",
+     "a": "Bag with 100% oxygen",
+     "d": [
+      "Raise PEEP",
+      "Repeat the chest ultrasound",
+      "Recruit at 40 cmH2O for 40 s"
+     ],
+     "x": "Then tube, suction, chest, equipment."
+    },
+    {
+     "q": "Which patient lies flat?",
+     "a": "One with a specific reason",
+     "d": [
+      "All ventilated patients",
+      "Every head injury",
+      "Nobody, under any circumstances"
+     ],
+     "x": "Everyone else: head up at least 30°."
+    },
+    {
+     "q": "High-pressure alarm: peak baseline is 24. Where do you set it?",
+     "a": "36",
+     "d": [
+      "26",
+      "30",
+      "60, to prevent false alarms"
+     ],
+     "x": "1.5 × baseline."
+    },
+    {
+     "q": "Fast breathing with severe metabolic acidosis, EtCO2 24. What do you do?",
+     "a": "Leave the rate alone",
+     "d": [
+      "Paralyse",
+      "Set the rate to 12",
+      "Aim for an EtCO2 of 40 before takeoff"
+     ],
+     "x": "It's compensation. Get a gas and expert advice."
+    }
+   ],
+   "cases": [
+    {
+     "title": "Six hours to Germany",
+     "stem": "Blast lung, 178 cm, ventilated for two days. FiO2 0.6, PEEP 12, plateau 29, pH 7.31, settings stable for 18 hours. Right chest tube in place, X-ray 20 hours old.",
+     "qa": [
+      [
+       "Safe to fly?",
+       "Reasonable, with care. Stable settings help. There's limited room, so consider an altitude restriction and call ECMO for advice."
+      ],
+      [
+       "What needs doing before leaving?",
+       "New chest X-ray (over 12 hours old), early switch to the transport ventilator, gas on it, gastric tube, cuff pressure, HME, head up."
+      ],
+      [
+       "The surgeon offers to remove the chest tube. Your answer?",
+       "Leave it. Residual air can expand, and pressures may go up."
+      ],
+      [
+       "How do you switch ventilators?",
+       "Match settings and clamp the tube, because PEEP is 12."
+      ],
+      [
+       "At cruise SpO2 drifts to 90%. What do you do?",
+       "Check cuff and supply, then step up the PEEP/FiO2 table. Allow 30–60 minutes for PEEP."
+      ]
+     ]
+    },
+    {
+     "title": "Alarm over the ocean",
+     "stem": "Volume control. Peak pressure jumps from 26 to 48. SpO2 is 78% and falling. BP 84/50.",
+     "qa": [
+      [
+       "First move?",
+       "Off the ventilator, bag with 100% oxygen and a PEEP valve."
+      ],
+      [
+       "It's hard to bag. What next?",
+       "Tube depth and EtCO2, then pass a suction catheter."
+      ],
+      [
+       "Suction passes easily. What's likely?",
+       "Pneumothorax. Check existing chest tubes, ultrasound the lungs, decompress."
+      ],
+      [
+       "No improvement. What have you forgotten?",
+       "The other side."
+      ],
+      [
+       "Once settled, what would you change?",
+       "New gas, reset alarms, check tidal volume and plateau, update the receiving team."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Ventilation in flight",
+    "## Fit to fly?",
+    "- PEEP over 14, FiO2 over 70%: think",
+    "- Stable beats rising",
+    "- Call ECMO early",
+    "## Before",
+    "- Switch early, get a gas",
+    "- Clamp if PEEP 10 or more",
+    "- Keep tube and chest drains",
+    "- Gastric tube, HME, head up",
+    "## Settings",
+    "- 6 mL/kg predicted",
+    "- Plateau 30, driving 15",
+    "- Rate 12–32",
+    "- SpO2 93–99%",
+    "## Altitude",
+    "- Less oxygen",
+    "- Gas expands",
+    "- Recheck cuff",
+    "- 20% headroom",
+    "## CO2",
+    "- Change the rate",
+    "- pH down to 7.25",
+    "- Not in TBI",
+    "## Trouble",
+    "- 100%, bag, PEEP",
+    "- DOPE",
+    "- Both sides of the chest"
+   ]
+  },
+  {
+   "id": "ID50",
+   "slug": "cardiac-pacing-air-transport",
+   "title": "Transcutaneous and Transvenous Pacing",
+   "date": "26 Jan 2025",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/TVTCP_CCATT_26_Jan_2025.pdf",
+   "pages": 12,
+   "priority": "high",
+   "why": "You may rarely pace, but when you do it matters within seconds. In flight there are two added problems: vibration dislodges wires, and aircraft electronics can fool the pacemaker.",
+   "bottom_line": [
+    "<b>Unstable bradycardia:</b> try drugs, but don't wait for them. Pace.",
+    "<b>Anterior-posterior pads</b> capture at lower current.",
+    "<b>Capture means a pulse</b>, not a spike on the screen.",
+    "<b>70 mA, up by 10</b> until capture, then 5–10 mA above.",
+    "<b>Needed external pacing? Get a transvenous wire</b>, ideally within 24 h and before flight.",
+    "<b>Every wire travels with pads on</b>, a pacing device and spare batteries.",
+    "<b>VVI is the default in flight.</b> With interference, switch to VOO or DOO.",
+    "<b>Asynchronous rate must exceed the patient's own</b>, or you risk R-on-T."
+   ],
+   "key_numbers": [
+    [
+     "External rate",
+     "30 above native, usually 60–80"
+    ],
+    [
+     "External current",
+     "Start 70 mA, up by 10 · then 5–10 above capture"
+    ],
+    [
+     "Pads",
+     "Change every 24 h"
+    ],
+    [
+     "Cost of losing AV synchrony",
+     "About 20% of cardiac output"
+    ],
+    [
+     "Transvenous wire",
+     "Within 24 h if externally paced"
+    ],
+    [
+     "Wire route",
+     "Right internal jugular or left subclavian, tip in RV apex"
+    ],
+    [
+     "Failure to pace",
+     "Raise to 20 mA atrial, 25 mA ventricular"
+    ],
+    [
+     "Emergency button (Medtronic 5388)",
+     "DOO at 80/min, 20 mA atrial, 25 mA ventricular"
+    ],
+    [
+     "Epicardial wires",
+     "Atrial exit right · ventricular exit left"
+    ]
+   ],
+   "flow": [
+    "<b>Slow and unstable</b> → atropine if quick → pads on now.",
+    "<b>Pace</b> → analgesia and sedation if possible → rate 60–80 → 70 mA, up by 10 → spike with a wide QRS → <b>feel a pulse</b>.",
+    "<b>Hold</b> → 5–10 mA above threshold → chronotrope infusion ready.",
+    "<b>Before flight</b> → transvenous wire, chest X-ray, 12-lead, wire depth recorded, electrolytes fixed, arterial line.",
+    "<b>After every move</b> → connections, depth, electrical and mechanical capture.",
+    "<b>Loses capture</b> → external pacing ready → connections → battery → raise output.",
+    "<b>Pacer goes silent near electronics</b> → interference → asynchronous mode, rate above native.",
+    "<b>Can't fix it</b> → chronotrope, cardiology call, divert."
+   ],
+   "pitfalls": [
+    "Trusting the monitor's heart rate. It can count spikes.",
+    "Flying hours on external pacing in an awake patient. Consider intubation or a wire first.",
+    "Changing the wire dressing in flight. Do it before.",
+    "Forgetting reversible causes: potassium, hypoxia, acidosis, hypothermia, drugs, organophosphates.",
+    "<b>Sensitivity runs backwards:</b> a lower mV number makes the pacer sense more. Oversensing (pacer goes silent): raise the mV number. Undersensing (spikes in the wrong place): lower it.",
+    "The guideline says to \"increase sensitivity\" for oversensing but \"decrease sensitivity\" for failure to pace. Read both as: raise the mV number."
+   ],
+   "caf_notes": [
+    "The guideline gives no atropine dose. Current North American teaching is 1 mg IV every 3–5 min, maximum 3 mg.",
+    "The cardiology hotline is American. Know your own on-call cardiology route. Verify locally.",
+    "The Medtronic 5388 is one device. Find out which pacer box you'd be handed, and practise its emergency button. Verify locally.",
+    "Air transport teams here don't place transvenous wires. Ask who can at your Role 2 or 3. Verify locally."
+   ],
+   "cards": [
+    {
+     "t": "External pacing:<br>Rate: {{c1::60–80 (30 above native)}}<br>Current: {{c1::70 mA, up by 10}}<br>After capture: {{c1::+5–10 mA}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Pacing, how to confirm it works: {{c1::Feel a pulse (or arterial waveform)}}",
+     "x": "Spikes alone prove nothing.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Pad position with lower capture current: {{c1::Anterior-posterior}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Patient needed external pacing. Before flight: {{c1::Transvenous wire}}",
+     "x": "Ideally within 24 h.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Every patient with a pacing wire flies with: {{c1::External pads on, pacing device, spare batteries::3}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Pacing mode in flight:<br>Default: {{c1::VVI}}<br>Interference: {{c1::VOO or DOO}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Asynchronous pacing, rate must be {{c1::above the patient's own}}<br>Risk: {{c1::R-on-T, VT/VF}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Pacing codes:<br>1st letter: {{c1::paced}}<br>2nd: {{c1::sensed}}<br>3rd: {{c1::response}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Epicardial wires:<br>Patient's right: {{c1::atrial}}<br>Patient's left: {{c1::ventricular}}",
+     "x": "",
+     "tags": []
+    },
+    {
+     "t": "Clinical presentation: VVI-paced. Aircraft electronics on, pacing stops, BP falls.<br>Dx: {{c1::Electromagnetic interference (oversensing)}}<br>Mx: {{c1::Switch to VOO/DOO, rate above native}}",
+     "x": "",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Heart rate 28, BP 70/40, confused. Atropine isn't at hand. What do you do?",
+     "a": "Start external pacing",
+     "d": [
+      "Wait for atropine",
+      "Give 500 mL crystalloid and reassess",
+      "Arrange a transvenous wire first"
+     ],
+     "x": "Don't delay for drugs."
+    },
+    {
+     "q": "Every spike has a wide QRS at 90 mA. What next?",
+     "a": "Feel for a pulse",
+     "d": [
+      "Lower to 70 mA",
+      "Stop sedation",
+      "Turn the current up to maximum"
+     ],
+     "x": "Electrical isn't mechanical."
+    },
+    {
+     "q": "Capture occurs at 90 mA. Where do you set it?",
+     "a": "95–100 mA",
+     "d": [
+      "90 mA",
+      "140 mA",
+      "Lowest setting that shows spikes"
+     ],
+     "x": "5–10 above threshold."
+    },
+    {
+     "q": "Which pad position needs less current?",
+     "a": "Front and back",
+     "d": [
+      "Right chest and left side",
+      "Both on the right side",
+      "It makes no difference"
+     ],
+     "x": "Anterior-posterior."
+    },
+    {
+     "q": "Inferior MI, needed external pacing overnight, now stable. Flight tomorrow. What's needed?",
+     "a": "Transvenous wire",
+     "d": [
+      "Nothing",
+      "Oral theophylline",
+      "External pads and repeated sedation"
+     ],
+     "x": "Before transport."
+    },
+    {
+     "q": "What must be on a patient with a working transvenous wire?",
+     "a": "External pads",
+     "d": [
+      "A magnet",
+      "A second central line in the groin",
+      "A permanent pacemaker card"
+     ],
+     "x": "The wire may move."
+    },
+    {
+     "q": "Pacer stops firing when avionics switch on. Why?",
+     "a": "It senses interference",
+     "d": [
+      "The battery died",
+      "The lead has perforated",
+      "The threshold has risen overnight"
+     ],
+     "x": "It thinks the heart is beating."
+    },
+    {
+     "q": "Going to VOO: native rate is 70. Which rate is safest?",
+     "a": "80",
+     "d": [
+      "40",
+      "60",
+      "70, exactly matched"
+     ],
+     "x": "Above native, to avoid R-on-T."
+    },
+    {
+     "q": "Spikes are present but there's no pulse with them. First pacer change?",
+     "a": "Raise the output",
+     "d": [
+      "Raise the rate",
+      "Switch from VOO to VVI",
+      "Lower the output and wait"
+     ],
+     "x": "Failure to capture. Check connections too."
+    },
+    {
+     "q": "Loss of AV synchrony costs roughly how much cardiac output?",
+     "a": "20%",
+     "d": [
+      "2%",
+      "50%",
+      "75% in most patients"
+     ],
+     "x": "Usually tolerated unless the LV is poor."
+    },
+    {
+     "q": "Which fault might make a pacer spike on top of native beats?",
+     "a": "Undersensing",
+     "d": [
+      "Oversensing",
+      "Low battery only",
+      "Loss of capture"
+     ],
+     "x": "Lower the mV number."
+    },
+    {
+     "q": "External pacing worked, now fails. Potassium 3.9, pads 30 hours old. What do you try?",
+     "a": "New, dry pads",
+     "d": [
+      "Stop pacing",
+      "Give calcium",
+      "Flip the monitor to asynchronous mode"
+     ],
+     "x": "Change every 24 h."
+    }
+   ],
+   "cases": [
+    {
+     "title": "Heart block at Role 2",
+     "stem": "A 52-year-old contractor with an inferior STEMI develops complete heart block: HR 32, BP 74/40, drowsy.",
+     "qa": [
+      [
+       "What first?",
+       "Pads on, front and back. Atropine if it's right there."
+      ],
+      [
+       "How do you set the pacer?",
+       "Rate 70, 70 mA, up by 10 until capture. Feel a pulse. Then 5–10 mA more."
+      ],
+      [
+       "They're grimacing with each beat. What do you give?",
+       "Small doses of fentanyl and midazolam, watching pressure and breathing."
+      ],
+      [
+       "Evacuation is in 5 hours. What do you arrange?",
+       "Transvenous wire, chest X-ray, 12-lead, electrolytes, arterial line, chronotrope infusion, spare box or batteries."
+      ],
+      [
+       "Do the external pads come off?",
+       "No. They stay on for the flight."
+      ]
+     ]
+    },
+    {
+     "title": "The pacer goes quiet",
+     "stem": "In flight with a VVI transvenous wire at 70. The trace turns to noise, there are no spikes, and the arterial line shows a rate of 30.",
+     "qa": [
+      [
+       "Is this VF?",
+       "Check the patient and the arterial line. There's a pulse at 30, so the trace is interference."
+      ],
+      [
+       "What went wrong?",
+       "The pacer sensed the noise as heartbeats and stopped firing."
+      ],
+      [
+       "What do you do?",
+       "Switch to asynchronous (VOO or DOO) at a rate above native. On a Medtronic 5388, the emergency button does it."
+      ],
+      [
+       "While you do that?",
+       "Someone gets external pacing ready."
+      ],
+      [
+       "What if spikes return without a pulse?",
+       "Loss of capture: raise output, check connections and wire depth, pace externally, consider diverting."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Pacing in transport",
+    "## External",
+    "- Pads front and back",
+    "- 60–80, start 70 mA",
+    "- Feel a pulse",
+    "- 5–10 mA above",
+    "- Sedate",
+    "## Transvenous",
+    "- Within 24 h",
+    "- X-ray, 12-lead, depth",
+    "- Pads stay on",
+    "- Spare box or batteries",
+    "## Modes",
+    "- VVI default",
+    "- VOO or DOO for interference",
+    "- Rate above native",
+    "## Trouble",
+    "- No spikes: battery, leads, oversensing",
+    "- Spikes, no pulse: raise output",
+    "- Spikes on beats: undersensing",
+    "## Reversible causes",
+    "- Potassium, acidosis, hypoxia",
+    "- Cold",
+    "- Drugs, organophosphates",
+    "- Ischemia, blunt chest trauma"
+   ]
+  },
+  {
+   "id": "ID49",
+   "slug": "negative-pressure-wound-therapy-air-transport",
+   "title": "Negative Pressure Wound Therapy in Flight",
+   "date": "26 Feb 2025",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/NPWT_CCATT_26_Feb_2025.pdf",
+   "pages": 18,
+   "priority": "high",
+   "why": "Most evacuated surgical patients have a suction dressing. The usual trouble is a leak. The dangerous ones are bleeding and an open abdomen that comes undone.",
+   "bottom_line": [
+    "<b>Know what's under it.</b> Fascia closed is a nuisance if it fails. Fascia open is an evisceration.",
+    "<b>−125 mmHg, continuous.</b> Skin graft: −75.",
+    "<b>Leaks start at the edges.</b> Clean, dry, shave, stick, patch.",
+    "<b>Open abdomen or chest: repair, never remove</b> in flight.",
+    "<b>Canister fills with blood?</b> Suction off, press, call for help.",
+    "<b>Limb bleeding with shock:</b> tourniquet 2–3 inches above, pack, divert.",
+    "<b>Never directly on a vascular repair.</b>",
+    "<b>Agree the failure plan with the surgeon</b> before you leave."
+   ],
+   "key_numbers": [
+    [
+     "Standard setting",
+     "−125 mmHg continuous"
+    ],
+    [
+     "Over a skin graft",
+     "−75 mmHg continuous"
+    ],
+    [
+     "Dressing life",
+     "24–72 h"
+    ],
+    [
+     "KCI Freedom canister",
+     "300 mL, single use, pump stops when full"
+    ],
+    [
+     "Canisters needed",
+     "Hourly output over the last 24 h × trip"
+    ],
+    [
+     "Check output and limb pulses",
+     "Hourly"
+    ],
+    [
+     "Tourniquet for wound bleeding",
+     "2–3 inches above, aim for under 2 h"
+    ],
+    [
+     "Bladder pressure",
+     "Over 20 mmHg suggests compartment syndrome, even with an open abdomen"
+    ]
+   ],
+   "flow": [
+    "<b>Before</b> → what's underneath? any vascular repair? → seal check → canisters → repair kit → failure plan.",
+    "<b>Alarm: blocked</b> → canister full? clamp? clot?",
+    "<b>Alarm: leak</b> → pump, canister, tubing first → press along the edges → patch.",
+    "<b>Can't find the leak</b> → cover the lot with a large adhesive sheet. Not all the way round a limb.",
+    "<b>Can't fix it</b> → closed fascia or soft tissue: wet-to-dry, count the sponges out. Open abdomen or chest: keep repairing.",
+    "<b>Pump dead</b> → Zoll 330 at the same settings.",
+    "<b>Heavy bleeding, limb</b> → press, suction off, tourniquet, pack, blood, divert.",
+    "<b>Heavy bleeding, groin or armpit</b> → press → if it doesn't stop: remove, pack, press, divert."
+   ],
+   "pitfalls": [
+    "Listening for a hiss in flight. Check for it before you leave.",
+    "Joining an infected wound to a clean one with a Y-connector.",
+    "Assuming low output means no bleeding. An open abdomen can hide it.",
+    "Assuming an open abdomen can't develop compartment syndrome.",
+    "Turning suction down for a small bleed, then not looking under the sponge.",
+    "Reaching for a junctional tourniquet when a hand is available. Manual pressure may be more reliable.",
+    "<b>Conflicts between sources:</b> the Joint Guidelines say if the device comes off, cover with an occlusive dressing and don't replace it. This guideline prefers wet-to-dry for simple wounds. The packaging checklist says stow the vacuum. Settle it with the surgeon before leaving."
+   ],
+   "caf_notes": [
+    "The KCI VAC Freedom is the only device this guideline names as flight-approved, and that's a US approval. Check what's cleared for Canadian aircraft. Verify locally.",
+    "The guideline allows a Zoll 330 as backup. Check whether you carry it. Verify locally.",
+    "Coalition Role 2s often improvise with towels, film and drains. Ask what was used and how many pieces are inside."
+   ],
+   "cards": [
+    {
+     "t": "Suction dressing settings:<br>Most wounds: {{c1::−125 mmHg continuous}}<br>Skin graft: {{c1::−75}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Abdominal suction dressing, first question: {{c1::Is the fascia open or closed?}}",
+     "x": "Open: failure can mean evisceration.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Suction dressing fails in flight:<br>Fascia closed or soft tissue: {{c1::wet-to-dry}}<br>Open abdomen or chest: {{c1::repair, don't remove}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Commonest suction dressing problem in flight: {{c1::Leak at the edge}}<br>Find it: {{c1::press along the edge}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Bright blood filling the canister, 3 immediate steps: {{c1::Press, suction off, call for help::3}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Suction dressing contraindicated directly over: {{c1::Vascular repair}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Open abdomen, still possible: {{c1::Compartment syndrome, hidden bleeding::2}}",
+     "x": "Bladder pressure &gt;20 mmHg.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Open abdomen dressing failing in flight, drug that helps: {{c1::Paralytic}}",
+     "x": "Lowers evisceration risk.",
+     "tags": []
+    },
+    {
+     "t": "Removed a suction dressing: always {{c1::count and record the sponges}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Thigh wound over a covered femoral graft. Canister fills with red blood, HR 140, BP 75/40.<br>Mx: {{c1::Pressure, tourniquet 2–3 inches above, pack, blood, divert}}",
+     "x": "Assume graft failure.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What's the usual pressure setting?",
+     "a": "−125 mmHg",
+     "d": [
+      "−25 mmHg",
+      "−75 mmHg",
+      "−200 mmHg intermittent"
+     ],
+     "x": "−75 is for skin grafts."
+    },
+    {
+     "q": "Midline abdominal dressing. What must you know before flying?",
+     "a": "Whether the fascia is open",
+     "d": [
+      "The incision length",
+      "The brand of adhesive film",
+      "How many layers of suture were used"
+     ],
+     "x": "It decides what failure means."
+    },
+    {
+     "q": "Leak alarm on an open abdomen. What do you do?",
+     "a": "Patch and keep it on",
+     "d": [
+      "Remove it and pack with wet gauze",
+      "Turn off the pump",
+      "Replace the whole dressing in flight"
+     ],
+     "x": "Never remove it in flight."
+    },
+    {
+     "q": "Blocked-tube alarm. What do you check first?",
+     "a": "The canister",
+     "d": [
+      "The wound edge",
+      "The patient's INR",
+      "The sponge under the film"
+     ],
+     "x": "Full, or not seated."
+    },
+    {
+     "q": "Output is 50 mL/h and the mission is 10 hours. How many 300 mL canisters at minimum?",
+     "a": "2",
+     "d": [
+      "1",
+      "5",
+      "8, one per hour"
+     ],
+     "x": "500 mL. Take spares too."
+    },
+    {
+     "q": "Red blood fills the canister from a calf wound. BP 80/50. After pressure, what's next?",
+     "a": "Tourniquet",
+     "d": [
+      "Higher suction",
+      "Lower the suction to −75",
+      "Elastic wrap and recheck in 30 min"
+     ],
+     "x": "2–3 inches above, then pack."
+    },
+    {
+     "q": "Groin wound bleeding, stopped by hand pressure. What now?",
+     "a": "Hold and call surgery",
+     "d": [
+      "Remove the dressing at once",
+      "Resume suction",
+      "Fit a junctional tourniquet and release"
+     ],
+     "x": "Pressure works, so keep it."
+    },
+    {
+     "q": "Open abdomen, urine falling, peak pressure rising. What do you measure?",
+     "a": "Bladder pressure",
+     "d": [
+      "CVP",
+      "Canister output over 6 hours",
+      "Troponin"
+     ],
+     "x": "Over 20 mmHg is worrying."
+    },
+    {
+     "q": "Two wounds, one infected. Can they share a pump by Y-connector?",
+     "a": "No",
+     "d": [
+      "Yes",
+      "Yes, at −75 mmHg",
+      "Yes, if the infected one is downstream"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Commercial pump dies at altitude. Best substitute?",
+     "a": "Zoll 330 suction",
+     "d": [
+      "Hand suction",
+      "Leave it sealed without suction",
+      "A chest drain on water seal"
+     ],
+     "x": "Same settings, continuous."
+    },
+    {
+     "q": "Leak not found after a full search. Next?",
+     "a": "Cover it all with film",
+     "d": [
+      "Turn suction off",
+      "Wrap film around the whole limb",
+      "Remove the sponge for a closer look"
+     ],
+     "x": "Never circumferential."
+    },
+    {
+     "q": "New bleeding under a dressing near an arterial repair. What does it suggest?",
+     "a": "Repair failure",
+     "d": [
+      "Normal healing",
+      "Too little suction",
+      "Minor ooze from granulation"
+     ],
+     "x": "An emergency."
+    }
+   ],
+   "cases": [
+    {
+     "title": "Open abdomen, four hours to go",
+     "stem": "Temporary abdominal closure after damage control laparotomy. One hour into flight the leak alarm sounds and the dressing has gone soft.",
+     "qa": [
+      [
+       "Why is this urgent?",
+       "The fascia is open. Losing the seal can mean evisceration."
+      ],
+      [
+       "Where do you look?",
+       "Pump, canister and tubing first, then press along the edges, especially skin folds."
+      ],
+      [
+       "You find a lifted edge. How do you fix it?",
+       "Clean, dry, remove hair, benzoin, patch."
+      ],
+      [
+       "It keeps failing. What else helps?",
+       "Cover it with a large film sheet, use higher suction, deepen sedation and paralyse. Don't remove it."
+      ],
+      [
+       "The canister is dry but HR is climbing. What worries you?",
+       "Hidden abdominal bleeding or compartment syndrome. Follow hemodynamics, ultrasound and bladder pressure."
+      ]
+     ]
+    },
+    {
+     "title": "Red canister",
+     "stem": "Large thigh wound, suction dressing, femoral repair covered with muscle. The canister fills with bright blood in two minutes. HR 142, BP 72/40.",
+     "qa": [
+      [
+       "First three actions?",
+       "Press hard over the dressing, turn suction off, call the team."
+      ],
+      [
+       "Then?",
+       "Tourniquet 2–3 inches above. Remove the dressing and pack with hemostatic gauze."
+      ],
+      [
+       "Resuscitation?",
+       "Blood, not crystalloid. Start before shock deepens."
+      ],
+      [
+       "The aircraft commander asks what you need. What do you say?",
+       "Divert to the nearest surgeon."
+      ],
+      [
+       "When can the tourniquet come off?",
+       "Decide with the sending surgeon. Aim for under 2 hours."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Suction dressings in flight",
+    "## Before",
+    "- Fascia open or closed?",
+    "- Vascular repair?",
+    "- Seal, canisters, repair kit",
+    "- Failure plan with surgeon",
+    "## Settings",
+    "- −125 continuous",
+    "- Graft −75",
+    "- Hourly output and pulses",
+    "## Leak",
+    "- Pump, canister, tubing",
+    "- Press the edges",
+    "- Clean, dry, stick, patch",
+    "- Cover it all",
+    "## Can't fix",
+    "- Closed: wet-to-dry, count sponges",
+    "- Open: keep repairing, paralyse",
+    "## Bleeding",
+    "- Press, suction off, help",
+    "- Limb: tourniquet, pack",
+    "- Groin: hand pressure, pack",
+    "- Blood, divert",
+    "## Open abdomen",
+    "- Hidden bleeding",
+    "- Compartment syndrome"
+   ]
+  },
+  {
+   "id": "ID47",
+   "slug": "i-stat-blood-analyzer",
+   "title": "i-STAT Portable Blood Analyzer in Austere Locations",
+   "date": "26 Feb 2025 (update 2 Nov 2026)",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/i-STAT_Portable_CCATT_Final_26_FEB_2025_v1.pdf",
+   "pages": 17,
+   "priority": "awareness",
+   "why": "You'll act on its numbers, so know when not to believe them. Heat, bubbles, delay and a bad draw cause most false results.",
+   "bottom_line": [
+    "<b>Protect it from heat.</b> Over 30°C, don't trust the cartridge.",
+    "<b>Cartridge out of the fridge?</b> It never goes back. CG8+ lasts 2 months at room temperature.",
+    "<b>Gas, pH and calcium within 10 minutes.</b> Everything else within 30.",
+    "<b>Expel bubbles.</b> Don't draw above a running IV.",
+    "<b>*** means failed.</b> Repeat with a new cartridge.",
+    "<b>Surprising result?</b> Repeat it, or compare with a real lab."
+   ],
+   "key_numbers": [
+    [
+     "Fridge",
+     "2–8°C. Don't freeze"
+    ],
+    [
+     "Room temperature",
+     "18–30°C: CG8+ up to 2 months, controls 5 days"
+    ],
+    [
+     "Analyzer works at",
+     "16–30°C"
+    ],
+    [
+     "Warm up before use",
+     "5 min for one cartridge, 1 h for a box"
+    ],
+    [
+     "Run sample within",
+     "10 min: gases, pH, calcium · 30 min: the rest"
+    ],
+    [
+     "Tourniquet for the draw",
+     "Under 1 min"
+    ],
+    [
+     "Results",
+     "2–4 min in the procedure (10 min or less overall)"
+    ],
+    [
+     "External simulator",
+     "Before a mission, then every 8 h"
+    ],
+    [
+     "Falsely high creatinine",
+     "Acetaminophen, creatine: up 0.20–0.25 mg/dL (18–22 µmol/L)"
+    ]
+   ],
+   "flow": [
+    "<b>Before the mission</b> → simulator pass → software in date → cartridges cool, dated and controlled.",
+    "<b>Pick the cartridge</b> → lactate: CG4+ · creatinine: CHEM8+ · electrolytes with hemoglobin: CG8+ or EG7+.",
+    "<b>Draw</b> → away from the IV, no bubbles, mix, run it now.",
+    "<b>Load</b> → hold the edges, fill to the mark, close from the edge.",
+    "<b>***</b> → new cartridge → fresh sample → service the device.",
+    "<b>\"Temperature out of range\"</b> → cold: inside your flight suit · hot: on an ice pack, kept dry, about 5 min."
+   ],
+   "pitfalls": [
+    "Leaving cartridges in a vehicle or in direct sun.",
+    "Correcting future results by the gap you saw against the hospital lab. There's no basis for it.",
+    "Pressing over the sample well when closing. It can burst.",
+    "Using EC8+ cartridges in a patient on propofol.",
+    "Trusting an analyzer that failed the simulator twice.",
+    "<b>Calcium:</b> in 2020 the maker <a href='https://www.globalpointofcare.abbott/ca/en/lp/apoc/istat-urgent-product-notification-cg8-and-eg7-ous.html'>warned</a> that some CG8+ and EG7+ lots stored at room temperature could read ionized calcium high, and shortened storage time. The 2-month limit was later restored for newer lots. Check notices for your lots."
+   ],
+   "caf_notes": [
+    "The guideline has users enter Social Security digits as IDs. Use your unit's identifier.",
+    "Set units to SI if your team thinks in mmol/L and g/L. Verify locally.",
+    "<b>Room-temperature limits come from the box.</b> The 2-month figure is only an example for CG8+.",
+    "Ask who runs quality control on your analyzers and where the spare cartridges are kept. Verify locally."
+   ],
+   "cards": [
+    {
+     "t": "i-STAT cartridge:<br>Which has lactate? {{c1::CG4+}}<br>Which has creatinine? {{c1::CHEM8+}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "i-STAT, run within:<br>Gases, pH, calcium: {{c1::10 min}}<br>Others: {{c1::30 min}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "i-STAT cartridges, temperature never above {{c1::30°C}}<br>Once warmed: {{c1::never back in the fridge}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "i-STAT shows ***: {{c1::Failed quality check, repeat with a new cartridge}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "i-STAT, falsely raised creatinine: {{c1::Acetaminophen, creatine::2}}",
+     "x": "",
+     "tags": []
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The screen shows *** for potassium. What do you do?",
+     "a": "Repeat with a new cartridge",
+     "d": [
+      "Treat as high",
+      "Assume it's normal",
+      "Add the last known value to the chart"
+     ],
+     "x": "It failed its internal check."
+    },
+    {
+     "q": "Which cartridge gives lactate?",
+     "a": "CG4+",
+     "d": [
+      "CHEM8+",
+      "CG8+",
+      "EG7+, if the sample is arterial"
+     ],
+     "x": ""
+    },
+    {
+     "q": "Blood gas drawn 25 minutes ago in a capped syringe. Run it?",
+     "a": "No, redraw",
+     "d": [
+      "Yes",
+      "Yes, after warming it",
+      "Yes, but ignore the pH"
+     ],
+     "x": "10 minutes for gases, pH and calcium."
+    },
+    {
+     "q": "Cartridges sat in a 45°C vehicle all day. Best choice?",
+     "a": "Use a different supply",
+     "d": [
+      "Cool them and use",
+      "Refrigerate for 24 h, then use",
+      "Use for sodium only"
+     ],
+     "x": "If forced to use one, record it and doubt it."
+    },
+    {
+     "q": "Potassium 7.1, well patient, normal ECG, difficult draw. First thought?",
+     "a": "Hemolysis",
+     "d": [
+      "Crush syndrome",
+      "Renal failure",
+      "Analyzer software has expired"
+     ],
+     "x": "Repeat with a clean draw."
+    },
+    {
+     "q": "i-STAT and hospital sodium differ by 5. What now?",
+     "a": "Investigate the device",
+     "d": [
+      "Subtract 5 from now on",
+      "Ignore it",
+      "Average the two for each result"
+     ],
+     "x": "The gap won't be constant."
+    },
+    {
+     "q": "Device reads \"temperature out of range\" in an Arctic tent. Fix?",
+     "a": "Warm it inside your clothing",
+     "d": [
+      "Restart it",
+      "Hold it over the stove for 5 min",
+      "Run the simulator until it passes"
+     ],
+     "x": "It works at 16–30°C."
+    }
+   ],
+   "cases": [
+    {
+     "title": "A number that doesn't fit",
+     "stem": "Role 2, 41°C outside. After 4 units of blood you run a CG8+ on a sample drawn from the arm with the transfusion. Potassium 6.9, hemoglobin 58 g/L, calcium 0.8. ECG is normal and the patient looks better.",
+     "qa": [
+      [
+       "Do you believe it?",
+       "Not yet. It was drawn from the arm with the transfusion running."
+      ],
+      [
+       "What do you do?",
+       "Fresh sample from the other arm or the arterial line, no bubbles, run at once."
+      ],
+      [
+       "What about the heat?",
+       "Check where the cartridges were stored. Above 30°C, results are unreliable."
+      ],
+      [
+       "Do you hold calcium while you wait?",
+       "No. After 4 units it's due under transfusion guidance anyway."
+      ]
+     ]
+    },
+    {
+     "title": "Pre-mission check",
+     "stem": "You're taking over an analyzer for a night transfer. The external simulator reads FAIL.",
+     "qa": [
+      [
+       "Next step?",
+       "Run it again with the same simulator."
+      ],
+      [
+       "It fails again. Now?",
+       "Try the simulator on a second analyzer. An analyzer that fails twice comes out of service."
+      ],
+      [
+       "What else do you check?",
+       "Software date, cartridge dates, storage temperature, whether controls were run on this lot."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# i-STAT",
+    "## Storage",
+    "- Fridge 2–8°C",
+    "- Never over 30°C",
+    "- Never back in the fridge",
+    "## Cartridges",
+    "- CG4+: lactate, gas",
+    "- CHEM8+: creatinine, glucose",
+    "- CG8+: electrolytes, Hb",
+    "- EG7+: gas, electrolytes, Hb",
+    "## Sample",
+    "- Not above an IV",
+    "- No bubbles",
+    "- 10 min gases, 30 min rest",
+    "## Doubt it when",
+    "- *** shown",
+    "- Hot cartridge",
+    "- Hard draw",
+    "- It doesn't fit the patient",
+    "## Quality",
+    "- Simulator before mission",
+    "- Controls per lot",
+    "- Software twice a year"
+   ]
+  }
+ ]
+}
