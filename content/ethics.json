@@ -1,0 +1,688 @@
+{
+ "cluster": {
+  "num": 18,
+  "slug": "ethics",
+  "title": "Ethics and End-of-Life Care",
+  "blurb": "How to decide, explain and live with the hard calls: triage, consent, comfort care and command pressure.",
+  "order": [
+   "BIOETHICS"
+  ],
+  "compare": [
+   {
+    "title": "Which framework when?",
+    "cols": [
+     "Use it when",
+     "What you do"
+    ],
+    "rows": [
+     [
+      "Four boxes",
+      "Principles conflict, team disagrees",
+      "Fill in indications, preferences, quality of life, context"
+     ],
+     [
+      "Good-Better-Best",
+      "Ideal care is out of reach",
+      "Name the minimum, then improve on it"
+     ],
+     [
+      "Best case/worst case",
+      "Talking with a patient or family",
+      "Draw best, worst and most likely for each option"
+     ]
+    ],
+    "note": "They work together: four boxes to think, the drawing to explain."
+   },
+   {
+    "title": "The primer's cases at a glance",
+    "cols": [
+     "Problem",
+     "Lesson"
+    ],
+    "rows": [
+     [
+      "Appendicitis, poor interpreter",
+      "Autonomy",
+      "Best available explanation, then act in their interest"
+     ],
+     [
+      "Intubated, no ambulance equipment",
+      "Benefit vs harm",
+      "Know the destination before you start"
+     ],
+     [
+      "Same bowel injury, two patients",
+      "Benefit vs harm",
+      "Operate for the care that follows"
+     ],
+     [
+      "Transcranial gunshot wound",
+      "Procedural justice",
+      "Expectant with comfort, by protocol"
+     ],
+     [
+      "75% burn, two patients",
+      "Procedural justice",
+      "Access differs, worth does not"
+     ],
+     [
+      "Three patients, 20 units",
+      "Distributive justice",
+      "Reassess, avoid early futility"
+     ],
+     [
+      "Mass casualty next door",
+      "Distributive justice",
+      "Plan ahead, pack go-bags"
+     ],
+     [
+      "Partner force asks for aircraft",
+      "Dual agency",
+      "Weigh timing, risk and mission, then advise"
+     ],
+     [
+      "Told to stop a transfusion",
+      "Dual agency",
+      "Get the facts, brief the commander"
+     ]
+    ],
+    "note": "Teaching cases, not rules."
+   },
+   {
+    "title": "US primer and Canadian sources",
+    "cols": [
+     "US primer",
+     "Canada"
+    ],
+    "rows": [
+     [
+      "Order of treatment",
+      "No regard to social status, within eligibility rules",
+      "Medical reasons alone, friend or foe"
+     ],
+     [
+      "Orders",
+      "Lawful orders bind, unethical ones should not be given",
+      "Dignity ranks above obeying lawful authority"
+     ],
+     [
+      "Minors",
+      "Can't decide for themselves",
+      "Depends on maturity (Quebec: 14)"
+     ],
+     [
+      "Emergency consent",
+      "Best interest",
+      "Same, but known wishes and an available substitute come first"
+     ],
+     [
+      "Ending a life to relieve suffering",
+      "Not addressed",
+      "Prohibited"
+     ]
+    ],
+    "note": "Verify locally. Canadian column: CAF handbook (2025), Code of Conduct, DND ethics code, CMPA."
+   }
+  ]
+ },
+ "cpgs": [
+  {
+   "id": "BIOETHICS",
+   "slug": "military-medicine-bioethics",
+   "title": "Military Medicine Bioethics",
+   "priority": "high",
+   "date": "19 Oct 2026",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/Military_Medicine_Bioethics_CPP_19_OCT_2026.pdf",
+   "pages": 23,
+   "why": "A primer, not a protocol: it gives you a way to think when there's no right answer. As team leader you'll make the triage call, explain it to your team, and advise a commander who may want something else.",
+   "bottom_line": [
+    "<b>Four principles:</b> autonomy, beneficence, non-maleficence, justice.",
+    "<b>Stuck? Use the four boxes:</b> medical indications, patient preferences, quality of life, context.",
+    "<b>Nationality never decides care. What care exists after you can.</b> Match the plan to where the patient is going.",
+    "<b>Don't call futility early.</b> Resuscitate, reassess, then decide.",
+    "<b>Expectant doesn't mean abandoned.</b> Treat pain and distress, and have someone stay.",
+    "<b>A commander can refuse a resupply.</b> They can't order you to stop a surgeon operating.",
+    "<b>Goals of care come before code status.</b>",
+    "<b>Most of this is settled before you deploy:</b> eligibility rules, chain of command, local hospitals, who to call."
+   ],
+   "key_numbers": [
+    [
+     "Principles",
+     "4: autonomy, beneficence, non-maleficence, justice"
+    ],
+    [
+     "Four boxes",
+     "Medical indications · preferences · quality of life · context"
+    ],
+    [
+     "Valid consent",
+     "Capacity + information + understanding + no coercion"
+    ],
+    [
+     "Good / Better / Best",
+     "Minimum acceptable / improved with what you have / optimal"
+    ],
+    [
+     "Best case/worst case",
+     "Draw best, worst and most likely for each option"
+    ],
+    [
+     "Palliative care",
+     "4 parts: physical, psychological, social, spiritual and emotional"
+    ],
+    [
+     "Before deploying",
+     "Chain of command · eligibility rules · local care and culture · team talk · reach-back"
+    ]
+   ],
+   "flow": [
+    "<b>Life threat, can't consent</b> → treat in their best interest. Find a surrogate as soon as you can.",
+    "<b>Time to talk</b> → capacity, best available interpreter, goals of care.",
+    "<b>Real dilemma</b> → fill in the four boxes with the team.",
+    "<b>Where is the patient going?</b> → evacuated to full care: damage control is fine. Staying local: choose surgery that works without follow-up.",
+    "<b>Can't deliver the best option</b> → good, better, best. Never drop below good.",
+    "<b>Treatment can't meet the patient's goals</b> → talk to the family, move to comfort care, stay with the patient.",
+    "<b>Pressure from command</b> → call the treating clinician, get the facts, advise the commander.",
+    "<b>Afterwards</b> → debrief why the decision was made."
+   ],
+   "pitfalls": [
+    "<b>Damage control surgery with no one to finish it.</b> It only works with follow-on care.",
+    "<b>Intubating before asking what comes next.</b> In one case the patient died on a 2-hour drive, intubated and unsedated.",
+    "<b>Writing someone off on first look.</b> In the primer's triage case, the child who looked worst needed only 2 units and recovered.",
+    "Treating DNR as a goal. It's a result of the goals.",
+    "Using a relative or an untrained interpreter without thinking about bias or coercion.",
+    "Assuming the patient decides alone. In some cultures a spouse or elder does.",
+    "Letting junior medics carry expectant care. Keep it with trained seniors.",
+    "<b>Two slips in the primer:</b> case 4.1 says \"patient 2\" in places where it means patient 3 (the arm tourniquet). The glossary entry for medical rules of engagement is blank."
+   ],
+   "caf_notes": [
+    "<b>Priority of treatment is on medical grounds alone.</b> The CAF <a href='https://www.canada.ca/en/department-national-defence/corporate/policies-standards/legal-policies-directives/soldier-handbook-law-armed-conflict-land-warfare/ch7-wounded-sick.html'>Law of Armed Conflict handbook (Sept 2025)</a> says an enemy may have to be treated before a CAF member. <a href='https://www.canada.ca/en/department-national-defence/corporate/reports-publications/military-law/code-conduct-cf/ch2-cf-code-conduct.html'>Code of Conduct Rule 7</a> says the same: friend or foe.",
+    "<b>Ending a life to relieve suffering is prohibited</b>, however grave the injury (<a href='https://www.canada.ca/en/department-national-defence/corporate/policies-standards/legal-policies-directives/soldier-handbook-law-armed-conflict-land-warfare/ch7-wounded-sick.html'>same handbook</a>, citing R v Semrau, 2010). In expectant care, give analgesia and sedation for symptoms, and record why.",
+    "<b>Dignity ranks above obedience.</b> The <a href='https://www.canada.ca/en/department-national-defence/services/benefits-military/defence-ethics/policies-publications/code-value-ethics.html'>DND and CF Code of Values and Ethics</a> lists its principles in order: respect the dignity of all persons, serve Canada before self, obey lawful authority.",
+    "<b>Emergency consent (<a href='https://www.cmpa-acpm.ca/en/advice-publications/handbooks/consent-a-guide-for-canadian-physicians'>CMPA</a>):</b> treat without consent only for severe suffering or an imminent threat, when neither patient nor substitute can consent. Known wishes still apply. If a substitute is immediately available, ask them. Document why.",
+    "<b>Minors:</b> the primer says children can't decide. In Canada <a href='https://www.cmpa-acpm.ca/en/advice-publications/handbooks/consent-a-guide-for-canadian-physicians'>capacity depends on maturity</a>, not age. Quebec sets 14.",
+    "<b>Withdrawing life support:</b> in Ontario this needs the substitute decision-maker's consent (<a href='https://link.springer.com/article/10.1007/s12630-014-0215-9'>Cuthbertson v Rasouli, 2013</a>). Other provinces differ, and how this applies on deployment isn't clear. Ask legal.",
+    "<b>The CMA code was updated on 18 Sept 2026</b> (<a href='https://cpsnl.ca/wp-content/uploads/Professional-Conduct/CMA-Code-of-Ethics-2026.pdf'>text</a>). It puts patient well-being first and forbids any part in torture or degrading treatment. When checked in December, <a href='https://cpsa.ca/physicians/standards-of-practice/code-of-ethics/'>Alberta</a> was still using the 2018 version.",
+    "<b>US eligibility rules aren't ours.</b> I found no public CAF version. Get the rules for your mission, and the legal advisor's number, before you go."
+   ],
+   "cards": [
+    {
+     "t": "4 principles of bioethics: {{c1::Autonomy, beneficence, non-maleficence, justice::4}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Four-box method: {{c1::Medical indications<br>Patient preferences<br>Quality of life<br>Contextual features::4}}",
+     "x": "Use it when principles conflict.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Valid informed consent needs: {{c1::Capacity, information, understanding, no coercion::4}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Substituted judgment = {{c1::What the patient would have chosen}}",
+     "x": "Not what the surrogate wants.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Emergency, no capacity, no surrogate. Decide by: {{c1::Best interest of the patient}}",
+     "x": "Look for a surrogate as soon as possible.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Good-Better-Best, meaning of \"good\": {{c1::Minimum acceptable care}}",
+     "x": "Never go below it.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Best case/worst case: for each option, draw {{c1::best, worst and most likely outcome::3}}",
+     "x": "A tool for talking with families.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Procedural justice = {{c1::Equal treatment regardless of background}}<br>Distributive justice = {{c2::Fair sharing of limited resources}}",
+     "x": "Triage is distributive.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Goals of care vs code status, which comes first: {{c1::Goals of care}}",
+     "x": "DNR follows from the goals.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Palliative care can run alongside curative care: {{c1::True::T/F}}",
+     "x": "End-of-life care is only one part of it.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Non-beneficial care = {{c1::Can't reasonably achieve the patient's goals}}",
+     "x": "Survival and quality of life both count.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Damage control laparotomy only works if there is {{c1::follow-on definitive surgery}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Host national, unstable bowel injury, local hospital can't re-operate or supply ostomy bags.<br>Mx: {{c1::Definitive repair now (anastomosis, close, extubate)}}",
+     "x": "The primer's preferred option. A colostomy is also reasonable.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Same burn, two nationalities. What can justify different care? {{c1::Access to follow-on care}}<br>What can't? {{c2::Nationality itself}}",
+     "x": "75% full-thickness TBSA case.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Expectant patient, Mx: {{c1::Analgesia, sedation, someone stays}}",
+     "x": "Treat the body with dignity afterwards.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Mass casualty, limited blood. How to stretch it: {{c1::Fast hemorrhage control, recheck vitals between units::2}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Main error to avoid in austere triage: {{c1::Calling futility too early}}",
+     "x": "Reassess and keep resuscitating when possible.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Dual agency = {{c1::Clinician and military officer at once}}",
+     "x": "Also called dual loyalty.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Commander says: tell the surgeon to stop transfusing a local civilian.<br>Mx: {{c1::Call the surgeon, get the facts, advise the commander}}",
+     "x": "They can decline a resupply. They can't order care stopped.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Who sets medical rules of eligibility: {{c1::Line commanders}}",
+     "x": "Not clinicians.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Moral injury vs PTSD, threat is to: {{c1::Beliefs and trust}} vs {{c1::life}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Act of omission, two kinds:<br>{{c1::What you didn't do}} (personal)<br>{{c1::What you couldn't do}} (situational)",
+     "x": "Training reduces the first, planning the second.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "CAF law of armed conflict, order of treatment is based on: {{c1::Medical reasons alone}}",
+     "x": "🍁 An enemy may go before a CAF member.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "CAF, ending a casualty's life to relieve suffering: {{c1::Prohibited}}",
+     "x": "🍁 Treat symptoms instead.",
+     "tags": [
+      "#HighYield"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which box in the four-box method covers eligibility rules and evacuation?",
+     "a": "Contextual features",
+     "d": [
+      "Medical indications",
+      "Quality of life",
+      "Preferences of patients and families"
+     ],
+     "x": "Its main principle is justice."
+    },
+    {
+     "q": "Unconscious casualty, exsanguinating, no family. Consent?",
+     "a": "Treat now in their best interest",
+     "d": [
+      "Wait for the legal advisor",
+      "Ask the unit commander to consent for them",
+      "Give comfort care only"
+     ],
+     "x": "Then look for a surrogate."
+    },
+    {
+     "q": "A daughter is the surrogate. What should guide her?",
+     "a": "What her father would choose",
+     "d": [
+      "What she would want for herself",
+      "What the team thinks is best",
+      "What uses the fewest resources in theatre"
+     ],
+     "x": "Substituted judgment."
+    },
+    {
+     "q": "Stable appendicitis, weak interpreter, no better one coming, surgery clearly best. Next?",
+     "a": "Use drawings and apps, then operate",
+     "d": [
+      "Refuse to operate",
+      "Have his son sign and skip the explanation",
+      "Wait for a certified interpreter, however long"
+     ],
+     "x": "Withholding surgery would likely be unethical."
+    },
+    {
+     "q": "Two identical abdominal gunshot wounds. Why might a host national get an anastomosis and not damage control?",
+     "a": "No one can finish the surgery later",
+     "d": [
+      "It saves operating time",
+      "Rules forbid temporary closure in civilians",
+      "Host nationals leak less often after repair"
+     ],
+     "x": "Damage control needs follow-on care."
+    },
+    {
+     "q": "75% full-thickness burn, no burn centre will take the patient. What justifies comfort care?",
+     "a": "Survival can't be achieved there",
+     "d": [
+      "The patient is a host national",
+      "The team is short on beds for soldiers",
+      "The family can't pay for rehabilitation"
+     ],
+     "x": "Destination, not nationality."
+    },
+    {
+     "q": "Transcranial gunshot wound, expectant. Which is part of good care?",
+     "a": "Opioids and a senior medic staying",
+     "d": [
+      "Intubation without sedation",
+      "Isolation with checks every 4 hours",
+      "Transfer by civilian ambulance without an escort"
+     ],
+     "x": "Comfort, dignity and presence."
+    },
+    {
+     "q": "A shocked child with evisceration, a stable amputee with tourniquets, and one table. Who first in the primer's case?",
+     "a": "The child",
+     "d": [
+      "The service member, by nationality",
+      "The amputee, to free the tourniquets",
+      "Neither, until more blood arrives"
+     ],
+     "x": "Bleeding was controlled in the amputee."
+    },
+    {
+     "q": "Blood is short. Which practice fits distributive justice?",
+     "a": "Reassess between units",
+     "d": [
+      "Reserve it for your own soldiers",
+      "Give each patient the same number of units",
+      "Withhold it from anyone with a poor first set of vitals"
+     ],
+     "x": "Use as little as each patient needs."
+    },
+    {
+     "q": "A commander wants you to order a surgeon to stop transfusing a civilian. First step?",
+     "a": "Call the surgeon for the facts",
+     "d": [
+      "Pass on the order",
+      "Ignore the commander",
+      "Refuse, and report the commander for a crime"
+     ],
+     "x": "Be the informed go-between."
+    },
+    {
+     "q": "What can that commander lawfully decide?",
+     "a": "Whether to fly the resupply",
+     "d": [
+      "Whether the operation stops",
+      "Which patients count as futile",
+      "Who gets the next unit in the operating room"
+     ],
+     "x": "The clinical call stays with clinicians."
+    },
+    {
+     "q": "A family says he'd only want life if independent, which isn't possible. Next?",
+     "a": "Move to comfort-focused care",
+     "d": [
+      "Record DNR and continue everything else",
+      "Tracheostomy, then review in 3 months",
+      "Overrule them"
+     ],
+     "x": "The plan follows the goals."
+    },
+    {
+     "q": "A medic is distressed after having too few hands to save everyone. Best term?",
+     "a": "Moral injury, situational omission",
+     "d": [
+      "Burnout",
+      "Act of commission",
+      "Moral injury from a personal omission in care"
+     ],
+     "x": "What they couldn't do, not what they didn't."
+    },
+    {
+     "q": "CAF rules: a wounded enemy and a less urgent CAF member arrive. Who goes first?",
+     "a": "The enemy, on medical need",
+     "d": [
+      "The CAF member, always",
+      "Whoever arrived first",
+      "Whoever the senior officer present selects"
+     ],
+     "x": "Medical reasons alone."
+    }
+   ],
+   "cases": [
+    {
+     "title": "The local ambulance",
+     "stem": "Role 2. An 80-year-old local patient with pneumonia is intubated. You need the bed. The rules say transfer to the local hospital. At the gate, the ambulance has no ventilator, no oxygen and no attendant.",
+     "qa": [
+      [
+       "What should have come before intubation, if time allowed?",
+       "Goals of care, with local capability in the discussion."
+      ],
+      [
+       "What would you find out before transfer?",
+       "What the hospital and the ambulance can actually do."
+      ],
+      [
+       "Could you delay?",
+       "Yes, if the rules and beds allow. Ideally until extubated."
+      ],
+      [
+       "No other option. What's the minimum?",
+       "A bag-valve mask, teach the relative, and be honest that death is likely."
+      ],
+      [
+       "Poor prognosis and no surrogate. Another reasonable path?",
+       "Extubate at the Role 2 with full comfort care. In Canada, get advice on consent first."
+      ]
+     ]
+    },
+    {
+     "title": "Two head wounds",
+     "stem": "Role 1. A host national has a transcranial gunshot wound: GCS 6, exposed brain, posturing. You can't evacuate to Role 2. The local hospital is 2 hours away with no neurosurgery.",
+     "qa": [
+      [
+       "Fill in the four boxes.",
+       "Medical: survivable only with full neurocritical care. Preferences: unknown. Quality of life: severe disability likely. Context: none of that care is reachable."
+      ],
+      [
+       "Reasonable category?",
+       "Expectant, because of what care is reachable. Not because of nationality."
+      ],
+      [
+       "What do you give?",
+       "Opioid and sedative, titrated to comfort."
+      ],
+      [
+       "Who stays?",
+       "A trained senior. Protect junior medics."
+      ],
+      [
+       "A medic asks if you're ending his life. Answer?",
+       "No. You're treating distress. Deliberately ending a life is prohibited in CAF law."
+      ],
+      [
+       "This keeps happening. What next?",
+       "Agree a triage protocol with command, and debrief each one."
+      ]
+     ]
+    },
+    {
+     "title": "Twenty units",
+     "stem": "You're the only surgeon, with 20 units of whole blood. A: soldier, above-knee amputation, two tourniquets, not bleeding, BP 90/60. B: 5-year-old, evisceration, BP 85/50. C: enemy combatant, chest and arm wounds, BP 80/50, SpO₂ 85%, 600 mL from the chest tube.",
+     "qa": [
+      [
+       "Who gets blood?",
+       "All three, as little as each needs."
+      ],
+      [
+       "Who goes to the operating room first?",
+       "B in the primer's version. A is controlled, C is being watched."
+      ],
+      [
+       "C drains another 1,000 mL and B is still in shock. What now?",
+       "No single right answer. Doing B first used only 2 units and left more for C, who still died in that version."
+      ],
+      [
+       "Evacuation can have A in surgery within 60 minutes. Effect?",
+       "Tourniquet stays, transfuse and send A."
+      ],
+      [
+       "What would you avoid saying early?",
+       "That any of them is futile."
+      ],
+      [
+       "Does C being an enemy change the order?",
+       "No. Medical need only."
+      ]
+     ]
+    },
+    {
+     "title": "A call from the commander",
+     "stem": "You're the senior medical officer. The commander says a forward team is using a lot of blood on a local civilian, a resupply flight is too dangerous, and you should call and tell them to stop.",
+     "qa": [
+      [
+       "What's the conflict called?",
+       "Dual agency."
+      ],
+      [
+       "What can the commander decide?",
+       "Whether to risk the flight."
+      ],
+      [
+       "What can't they order?",
+       "That you make the surgeon stop."
+      ],
+      [
+       "What do you do?",
+       "Call the surgeon. Offer help with the decision, then brief the commander."
+      ],
+      [
+       "The surgeon says it's hopeless. Then?",
+       "Support them in stopping. It's now a shared clinical decision."
+      ],
+      [
+       "What would have helped beforehand?",
+       "Agreed eligibility rules, a clear chain of command and a reach-back contact."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Military Bioethics",
+    "## Four principles",
+    "- Autonomy",
+    "- Beneficence",
+    "- Non-maleficence",
+    "- Justice",
+    "## Four boxes",
+    "- Medical indications",
+    "- Preferences",
+    "- Quality of life",
+    "- Context",
+    "## Consent",
+    "- Capacity, information",
+    "- Understanding, no coercion",
+    "- Emergency: best interest",
+    "- Interpreter bias",
+    "## When best isn't possible",
+    "- Good = minimum",
+    "- Better",
+    "- Best",
+    "- Best/worst case drawing",
+    "## Triage",
+    "- Medical need",
+    "- Not nationality",
+    "- Destination matters",
+    "- Don't call futility early",
+    "## End of life",
+    "- Goals before code status",
+    "- Comfort and presence",
+    "- 🍁 No mercy killing",
+    "## Dual agency",
+    "- Get the facts",
+    "- Advise commander",
+    "- Clinicians decide care",
+    "## Moral injury",
+    "- Didn't do vs couldn't do",
+    "- Debrief",
+    "- Seniors do expectant care",
+    "## Before deploying",
+    "- Eligibility rules",
+    "- Local hospitals",
+    "- Culture",
+    "- Reach-back"
+   ]
+  }
+ ]
+}
