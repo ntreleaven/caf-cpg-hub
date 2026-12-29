@@ -1,0 +1,1441 @@
+{
+ "cluster": {
+  "num": 24,
+  "slug": "mental-health",
+  "title": "Mental Health",
+  "blurb": "Agitation, psychosis, suicide risk and evacuation. Combat stress, sleep and burnout. Working with human remains. The 245-page guideline is split into two study pages.",
+  "order": [
+   "PHCOE-MH1",
+   "PHCOE-MH2",
+   "FRAME-HR"
+  ],
+  "compare": [
+   {
+    "title": "Why is this person acting strangely?",
+    "cols": [
+     "Clues",
+     "First move"
+    ],
+    "rows": [
+     [
+      "<b>Medical cause</b>",
+      "Sudden, abnormal vitals, focal signs, visual hallucinations",
+      "Vitals, glucose, SpO₂, head injury check"
+     ],
+     [
+      "<b>Alcohol withdrawal</b>",
+      "Tremor, sweating, fast heart, hours to days after last drink",
+      "Monitor, get advice, watch for seizures"
+     ],
+     [
+      "<b>Primary psychosis</b>",
+      "Late teens to early 30s, voices, fixed false beliefs",
+      "Disarm, quiet room, don't argue"
+     ],
+     [
+      "<b>Mania</b>",
+      "Little sleep, fast speech, big plans, for a week",
+      "Disarm, quiet room, evacuate"
+     ],
+     [
+      "<b>Stress reaction</b>",
+      "Right after a real threat, stops functioning",
+      "iCOVER"
+     ],
+     [
+      "<b>Panic attack</b>",
+      "No threat, 20–30 min, fear of dying",
+      "Exclude cardiac, slow breathing"
+     ],
+     [
+      "<b>Serotonin syndrome</b>",
+      "Sweating, dilated pupils, diarrhea, on an antidepressant",
+      "Stop all serotonergic drugs, evacuate"
+     ]
+    ],
+    "note": "Always look for a medical cause first."
+   },
+   {
+    "title": "Which drug for agitation?",
+    "cols": [
+     "Dose in the guideline",
+     "Use it when",
+     "Watch for"
+    ],
+    "rows": [
+     [
+      "<b>Hydroxyzine</b>",
+      "None given",
+      "Mild, no psychosis",
+      "Sedation. Canada: max 100 mg a day, QT"
+     ],
+     [
+      "<b>Olanzapine ODT</b>",
+      "5 mg",
+      "Severe or psychotic, first line",
+      "Check other drugs on board"
+     ],
+     [
+      "<b>Haloperidol</b>",
+      "5 mg IM",
+      "Refuses the tablet",
+      "Dystonia, restlessness"
+     ],
+     [
+      "<b>Diphenhydramine</b>",
+      "25 mg IM",
+      "With haloperidol",
+      "Sedation"
+     ],
+     [
+      "<b>Lorazepam</b>",
+      "2 mg IM",
+      "Optional add-on to haloperidol",
+      "Not with alcohol or opioids. Never alongside IM olanzapine"
+     ],
+     [
+      "<b>Midazolam, ketamine</b>",
+      "None given",
+      "Not recommended here for psychiatric use",
+      "Respiratory arrest, disinhibition, dissociation"
+     ]
+    ],
+    "note": "US guidance. Verify doses and stock locally."
+   },
+   {
+    "title": "How risky, and what do I do?",
+    "cols": [
+     "Low acute risk",
+     "High acute risk"
+    ],
+    "rows": [
+     [
+      "Thoughts",
+      "Occasional",
+      "Persistent, intrusive"
+     ],
+     [
+      "Plan or intent",
+      "None",
+      "Yes, or a recent attempt"
+     ],
+     [
+      "Weapons and pills",
+      "Safety plan",
+      "Remove now"
+     ],
+     [
+      "Supervision",
+      "Regular check-ins",
+      "Constant, one-on-one"
+     ],
+     [
+      "Duty",
+      "Usually continues",
+      "Limited duty"
+     ],
+     [
+      "Next step",
+      "Support, chaplain, telehealth",
+      "Urgent evacuation"
+     ]
+    ],
+    "note": "The guideline uses a similar split for homicide risk, plus warning the possible victim through command."
+   },
+   {
+    "title": "Stay or go?",
+    "cols": [
+     "Usual plan"
+    ],
+    "rows": [
+     [
+      "Psychosis or mania",
+      "Evacuate"
+     ],
+     [
+      "High suicide risk or attempt",
+      "Evacuate"
+     ],
+     [
+      "Severe substance dependence",
+      "Stabilize, then evacuate"
+     ],
+     [
+      "Depression that's worsening or stops them working",
+      "Strongly consider evacuation"
+     ],
+     [
+      "Combat stress reaction",
+      "Stay near the unit"
+     ],
+     [
+      "Panic attack",
+      "Stay, with telehealth if it recurs"
+     ],
+     [
+      "Relationship or home stress",
+      "Stay, with support and problem solving"
+     ]
+    ],
+    "note": "In the CAF, refer to health care if a stress reaction hasn't settled by 48–72 hours."
+   },
+   {
+    "title": "Looking after the team",
+    "cols": [
+     "Before",
+     "During",
+     "After"
+    ],
+    "rows": [
+     [
+      "<b>Mass casualty event</b>",
+      "Rehearse, include mental health casualties",
+      "iCOVER, track people",
+      "Rest, meals, review"
+     ],
+     [
+      "<b>Sleep loss</b>",
+      "Bank up to 10 h a night",
+      "Nap, 200 mg caffeine, double-check at 0200–0400",
+      "Up to 10 h a night, 14 h if severe"
+     ],
+     [
+      "<b>Human remains</b>",
+      "Brief, assign roles",
+      "1 h on, 15 min off, cover face and hands",
+      "Ritual, thanks, stay connected"
+     ]
+    ],
+    "note": ""
+   }
+  ]
+ },
+ "cpgs": [
+  {
+   "id": "PHCOE-MH1",
+   "slug": "acute-mental-health-emergencies",
+   "title": "Mental Health Emergencies Far Forward",
+   "priority": "high",
+   "date": "26 Mar 2026",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/Mental_Health_Mar_2026.pdf",
+   "pages": 245,
+   "why": "There may be no psychiatrist within a day's flight. You'll be the one deciding whether agitation is a head injury or psychosis, who loses their weapon, what goes in the syringe, and who gets evacuated.",
+   "bottom_line": [
+    "<b>Weapon first.</b> Secure it before you start the interview.",
+    "<b>Agitation is a symptom.</b> Look for head injury, hypoxia, infection, toxins, withdrawal and electrolytes.",
+    "<b>Talk, then tablet, then needle, then restraint.</b> Physical restraint is the last resort.",
+    "<b>Olanzapine ODT 5 mg</b> is first line for severe agitation or psychosis. Haloperidol 5 mg IM is second.",
+    "<b>Avoid midazolam if alcohol or opioids are on board.</b> It can cause respiratory arrest.",
+    "<b>Ask about suicide directly.</b> Asking doesn't cause it. High risk is never left alone.",
+    "<b>No drug treats acute suicide or homicide risk.</b> Drugs only treat the agitation around it.",
+    "<b>Evacuate</b> psychosis, mania, high suicide risk and severe substance dependence."
+   ],
+   "key_numbers": [
+    [
+     "Olanzapine ODT",
+     "5 mg by mouth, first line"
+    ],
+    [
+     "Haloperidol",
+     "5 mg IM, second line"
+    ],
+    [
+     "Diphenhydramine with haloperidol",
+     "25 mg IM"
+    ],
+    [
+     "Lorazepam, optional add-on to haloperidol",
+     "2 mg IM"
+    ],
+    [
+     "Alcohol withdrawal starts",
+     "Several hours after the last drink"
+    ],
+    [
+     "Withdrawal hallucinations",
+     "From 12 h"
+    ],
+    [
+     "Delirium tremens",
+     "Usually 48–96 h, can last 2 weeks"
+    ],
+    [
+     "Monitor intoxication or withdrawal",
+     "24–48 h, or until symptoms stop"
+    ],
+    [
+     "Mania",
+     "About 1 week, most of the day"
+    ],
+    [
+     "Hypomania",
+     "4 full days or more"
+    ],
+    [
+     "Major depression",
+     "5 or more symptoms for 2 weeks"
+    ],
+    [
+     "Need evacuation while deployed",
+     "About 0.47% (roughly 5 in 1,000)"
+    ]
+   ],
+   "flow": [
+    "<b>Make it safe</b> → weapon secured, quiet room, one person talking.",
+    "<b>Look for a medical cause</b> → vitals, glucose, SpO₂, head injury, focal signs, toxins, withdrawal.",
+    "<b>Talk them down</b> → short sentences, repeat, offer choices, set limits.",
+    "<b>Ask about harm</b> → suicide, homicide, plan, intent, past attempts.",
+    "<b>Still severely agitated or psychotic?</b> → olanzapine ODT 5 mg.",
+    "<b>Refuses the tablet?</b> → haloperidol 5 mg IM, with diphenhydramine 25 mg IM if needed.",
+    "<b>Still dangerous?</b> → trained staff only, physical restraint, keep talking.",
+    "<b>Call telehealth, tell command, plan evacuation</b> → one-on-one watch until handover."
+   ],
+   "pitfalls": [
+    "Calling it psychiatric before checking for head injury, hypoxia or infection.",
+    "Treating visual or tactile hallucinations as schizophrenia. Think medical cause or alcohol withdrawal.",
+    "Arguing with a delusion.",
+    "Reaching for ketamine or midazolam because they're in the bag. Ketamine can cause dissociation, midazolam disinhibition.",
+    "Giving IM olanzapine and an injected benzodiazepine together.",
+    "Missing non-beverage alcohol. Antifreeze looks like drunkenness, then causes acidosis and renal failure.",
+    "Leaving a high-risk patient alone, even for a minute.",
+    "Sending medical staff to disarm a homicidal person. That's a job for security or military police.",
+    "Stopping only the antidepressant in serotonin syndrome. Stop every serotonergic drug, including pain, nausea and migraine medicines."
+   ],
+   "caf_notes": [
+    "<b>Verify locally:</b> this is US guidance and calls itself optional. US rules on duty to warn, command notification and deployment waivers don't apply to Canadians.",
+    "<b>Suicide:</b> the CAF teaches ACE: Ask, Care, Escort. Ask about \"suicide\" or \"killing yourself\", not \"hurting yourself\". Don't promise confidentiality when someone is at risk. <a href='https://www.canada.ca/en/department-national-defence/corporate/reports-publications/health/suicide-prevention-intervention-guide-caf-leadership.html'>CAF leadership guide, 2024</a>.",
+    "<b>Who assesses risk:</b> CAF leaders aren't asked to rate the risk. A qualified health care provider does that, which on deployment may be you (<a href='https://www.canada.ca/en/department-national-defence/corporate/reports-publications/health/suicide-prevention-intervention-guide-caf-leadership.html'>same guide</a>).",
+    "<b>Phone help:</b> CFMAP 1-800-268-7708, any hour (<a href='https://www.canada.ca/en/department-national-defence/services/benefits-military/health-support/mental-health/frequently-asked-questions.html'>CAF</a>). In Canada, call or text 9-8-8. Check that both work from your theatre before you need them.",
+    "<b>Olanzapine:</b> the Canadian label advises against IM olanzapine with an injected benzodiazepine because of deaths. Wait at least 1 hour after the IM olanzapine (<a href='https://pdf.hres.ca/dpd_pm/00057094.PDF'>monograph</a>). The US guideline doesn't extend that warning to the ODT.",
+    "<b>Lorazepam strength:</b> the US formulary lists 2 mg/mL. The injection marketed in Canada is 4 mg/mL, so 2 mg is 0.5 mL. Read the vial.",
+    "<b>Hydroxyzine:</b> the guideline gives no dose. Health Canada caps adults at 100 mg a day because of QT risk (<a href='https://www.canada.ca/en/health-canada/services/drugs-health-products/medeffect-canada/safety-reviews/summary-safety-review-hydroxyzine-atarax-generics-potential-risk-abnormal-heart.html'>safety review</a>).",
+    "<b>Gap in the guideline:</b> it gives no benzodiazepine dosing for alcohol withdrawal. Use your own protocol and get advice early."
+   ],
+   "cards": [
+    {
+     "t": "Armed and agitated, first step: {{c1::Secure the weapon}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Agitation, medical causes: {{c1::Head injury, hypoxia, infection, toxins, electrolytes, seizure, withdrawal::7}}",
+     "x": "Blank stare + agitation can be non-convulsive seizure.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Agitation ladder:<br>1. {{c1::Verbal de-escalation}}<br>2. {{c2::Medication}}<br>3. {{c3::Physical restraint}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Severe agitation or psychosis:<br>1st line: {{c1::Olanzapine ODT 5 mg}}<br>2nd line: {{c2::Haloperidol 5 mg IM}}",
+     "x": "± diphenhydramine 25 mg IM. Lorazepam 2 mg IM can be added to haloperidol.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Mild agitation, no psychosis, Rx: {{c1::Hydroxyzine}}",
+     "x": "Sedating. Canadian adult max 100 mg/day (QT).",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Midazolam + alcohol or opioids, risk: {{c1::Respiratory arrest}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "IM olanzapine, wait before an injected benzodiazepine: {{c1::≥1 h}}",
+     "x": "Excess sedation, cardiorespiratory depression, deaths.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Alcohol withdrawal timing:<br>Hallucinations: {{c1::From 12 h}}<br>Delirium tremens: {{c2::48–96 h}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Hallucination type:<br>Primary psychosis: {{c1::Auditory}}<br>Medical or withdrawal: {{c2::Visual, tactile}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Looks drunk, then acidosis and renal failure. No alcohol on base.<br>Think: {{c1::Antifreeze (ethylene glycol)}}",
+     "x": "Non-beverage alcohol. Smell can help identify it.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Clinical presentation: On an antidepressant, new agitation, sweating, dilated pupils, diarrhea.<br>Think: {{c1::Serotonin syndrome}}<br>Mx: {{c2::Stop all serotonergic drugs, evacuate}}",
+     "x": "Severe: high fever, seizures, arrhythmia.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Minimum duration:<br>Mania: {{c1::1 week}}<br>Hypomania: {{c2::4 days}}<br>Major depression: {{c3::2 weeks}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "C-SSRS high-risk answers: {{c1::Intent, plan, preparation or attempt::3}}",
+     "x": "The past-attempt question is always asked.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Acute high suicide risk, Mx: {{c1::Remove lethal means, never alone, evacuate::3}}",
+     "x": "No drug treats acute suicide risk.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Mental health conditions to evacuate: {{c1::Psychosis, mania, high suicide risk, severe substance dependence::4}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Sedated psychiatric patient in transport, monitor: {{c1::Breathing + pulse oximetry}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A soldier with a rifle is shouting and pacing in your tent. What comes first?",
+     "a": "Get the weapon secured",
+     "d": [
+      "Give haloperidol 5 mg IM right away",
+      "Start a full mental status exam",
+      "Apply restraints with two medics"
+     ],
+     "x": "Ask politely, with an ordinary reason. If they refuse, call military police or the chain of command."
+    },
+    {
+     "q": "Which finding points to a medical cause of psychosis?",
+     "a": "New visual hallucinations at age 45",
+     "d": [
+      "Hearing voices since age 20",
+      "A brother with schizophrenia",
+      "Slow social withdrawal over the past 6 months"
+     ],
+     "x": "Primary psychosis usually starts between the late teens and early 30s, with voices."
+    },
+    {
+     "q": "Severe agitation with psychosis. Talking hasn't worked. What's first line?",
+     "a": "Olanzapine ODT 5 mg",
+     "d": [
+      "Ketamine IM",
+      "Midazolam 10 mg IM",
+      "Haloperidol 5 mg IM with lorazepam"
+     ],
+     "x": "It works fast and needs no add-on drug."
+    },
+    {
+     "q": "They refuse the tablet. What next?",
+     "a": "Haloperidol 5 mg IM",
+     "d": [
+      "Quetiapine 25 mg by mouth",
+      "Physical restraint until they agree",
+      "Diazepam 5 mg"
+     ],
+     "x": "Diphenhydramine 25 mg IM can go with it."
+    },
+    {
+     "q": "An agitated soldier smells of alcohol. Why hold the midazolam?",
+     "a": "It could stop their breathing",
+     "d": [
+      "It takes hours to work",
+      "It raises the blood pressure",
+      "It would hide the signs of alcohol withdrawal"
+     ],
+     "x": "Alcohol or opioids plus a benzodiazepine can cause respiratory arrest."
+    },
+    {
+     "q": "When does delirium tremens usually begin?",
+     "a": "48–96 h after the last drink",
+     "d": [
+      "4–8 h after the last drink",
+      "12–24 h after the last drink",
+      "5–7 days after the last drink"
+     ],
+     "x": "It can last up to 2 weeks."
+    },
+    {
+     "q": "Who's at high acute risk of suicide?",
+     "a": "Persistent thoughts, with a plan and intent",
+     "d": [
+      "Passing thoughts and no plan",
+      "Wishes they were asleep, denies any intent",
+      "Low mood after a breakup, with no thoughts of death"
+     ],
+     "x": "A recent attempt also means high risk."
+    },
+    {
+     "q": "You suspect suicidal thoughts. How should you ask?",
+     "a": "\"Are you thinking about killing yourself?\"",
+     "d": [
+      "\"You're not going to do anything stupid, are you?\"",
+      "\"Are you going to hurt yourself?\"",
+      "Don't ask, because it may plant the idea"
+     ],
+     "x": "Asking directly doesn't raise the risk. CAF guidance prefers the plain words."
+    },
+    {
+     "q": "What drug treats acute suicide risk?",
+     "a": "None. Treat agitation if present",
+     "d": [
+      "Sertraline 50 mg",
+      "Lorazepam 2 mg every 6 hours",
+      "Olanzapine ODT 5 mg nightly until evacuation"
+     ],
+     "x": "Safety and support are the treatment."
+    },
+    {
+     "q": "Who should confront an armed, homicidal soldier?",
+     "a": "Military police or security",
+     "d": [
+      "The most senior medic",
+      "Whichever medical officer is on duty",
+      "Their closest friend"
+     ],
+     "x": "Command should name who does this before it happens."
+    },
+    {
+     "q": "What marks mania rather than hypomania?",
+     "a": "Lasts a week and impairs function",
+     "d": [
+      "Lasts 4 days, still working well",
+      "Happens only with alcohol",
+      "Always includes hallucinations and paranoid delusions"
+     ],
+     "x": "Hypomania is at least 4 days, without major impairment."
+    },
+    {
+     "q": "Before a psychiatric evacuation, how do you check the patient understands?",
+     "a": "Have them explain the plan back",
+     "d": [
+      "Have them sign the transfer form",
+      "Give the details to their commander",
+      "Ask \"Do you understand?\" and note a clear yes"
+     ],
+     "x": "Do the same back-brief with the receiving provider."
+    }
+   ],
+   "cases": [
+    {
+     "title": "\"He's gone crazy\"",
+     "stem": "Two soldiers drag in a 22-year-old corporal who is shouting, swinging and not making sense. He has a sidearm. They say he was fine at breakfast. There was a vehicle rollover this morning, but he said he was okay.",
+     "qa": [
+      [
+       "What are your first two moves?",
+       "Secure the sidearm. Then move him to a quiet space with one person talking."
+      ],
+      [
+       "Why is this medical until proven otherwise?",
+       "It came on suddenly after a rollover. Think head injury first, then hypoxia, seizure, toxins and electrolytes."
+      ],
+      [
+       "What do you check?",
+       "Vitals, SpO₂, glucose, pupils, focal signs and scalp. Ask his friends about alcohol, drugs and supplements."
+      ],
+      [
+       "He won't settle and you can't examine him. What do you give?",
+       "Olanzapine ODT 5 mg, or haloperidol 5 mg IM if he refuses. Watch his breathing and SpO₂."
+      ],
+      [
+       "Why not midazolam?",
+       "It can disinhibit him, and with alcohol or opioids it can stop his breathing. It also clouds the neuro exam."
+      ]
+     ]
+    },
+    {
+     "title": "The quiet sergeant",
+     "stem": "A sergeant's section brings them to you. Their marriage is ending, they've been giving away gear, and last night they asked a friend how to sign out extra ammunition. They say, \"I'm fine, just tired.\"",
+     "qa": [
+      [
+       "What do you ask?",
+       "\"Are you thinking about killing yourself?\" Then ask about method, plan, intent, preparation and past attempts."
+      ],
+      [
+       "They admit to a plan with their rifle. What's the risk level?",
+       "High. They have a plan, intent and preparation."
+      ],
+      [
+       "What do you do in the next 10 minutes?",
+       "Remove the rifle, ammunition, medications and blades. Consider laces, belt and cords. Assign constant one-on-one watch."
+      ],
+      [
+       "Is there a medication for this?",
+       "Not for the suicide risk. Treat severe agitation only if it's there."
+      ],
+      [
+       "They ask you to keep it secret. What do you say?",
+       "Don't promise that. Say you'll share only what's needed to keep them safe."
+      ],
+      [
+       "What's next?",
+       "Telehealth if available, tell command what they need to know, and arrange urgent evacuation with a named receiving provider."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Mental Health Emergencies",
+    "## Safety",
+    "- Weapon first",
+    "- Quiet room, one voice",
+    "- Never leave high risk alone",
+    "## Is it medical?",
+    "- Head injury, hypoxia, glucose",
+    "- Infection, toxins, seizure",
+    "- Visual / tactile hallucinations",
+    "## Agitation",
+    "- Talk",
+    "- Olanzapine ODT 5 mg",
+    "- Haloperidol 5 mg IM",
+    "- Restraint last",
+    "## Avoid",
+    "- Midazolam + alcohol / opioids",
+    "- IM olanzapine + injected benzo",
+    "## Suicide",
+    "- Ask directly",
+    "- Plan / intent / attempt = high",
+    "- Remove means, one-on-one",
+    "## Substances",
+    "- Hallucinations from 12 h",
+    "- DTs 48–96 h",
+    "- Antifreeze",
+    "- Naloxone wears off",
+    "## Evacuate",
+    "- Psychosis, mania",
+    "- High suicide risk",
+    "- Severe dependence",
+    "- Back-brief everyone"
+   ]
+  },
+  {
+   "id": "PHCOE-MH2",
+   "slug": "combat-stress-sleep-mascal",
+   "title": "Combat Stress, Sleep and Mass Casualty Recovery",
+   "priority": "high",
+   "date": "26 Mar 2026",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/Mental_Health_Mar_2026.pdf",
+   "pages": 245,
+   "why": "Someone on your trauma team will freeze. You need to bring them back in under a minute, know when it's more than stress, and run a sleep plan so your team, and you, can still think on day 5.",
+   "bottom_line": [
+    "<b>A stress reaction isn't a mental illness.</b> Most people recover, and most go back to work.",
+    "<b>iCOVER</b> takes under 60 seconds and anyone trained can do it.",
+    "<b>Rule out injury first.</b> A frozen soldier may have a head or gunshot wound.",
+    "<b>Treat close, early and simply</b>, and say you expect them to recover (PIES).",
+    "<b>Use the 5 Rs:</b> reassure, rest, replenish, restore confidence, return to duty.",
+    "<b>Plan for 8 hours of sleep per 24.</b> Tired people can't judge how impaired they are.",
+    "<b>Caffeine keeps you awake, not sharp.</b> Only sleep fixes sleep loss.",
+    "<b>Burnout is a system problem.</b> Fixing the workload works better than telling people to cope."
+   ],
+   "key_numbers": [
+    [
+     "iCOVER",
+     "6 steps, under 60 s"
+    ],
+    [
+     "Have a stress reaction while deployed",
+     "Nearly 20%"
+    ],
+    [
+     "Stress reaction lasts",
+     "0–48 h"
+    ],
+    [
+     "Panic attack lasts",
+     "20–30 min"
+    ],
+    [
+     "Tactical breathing",
+     "In 4, hold 4, out 4, repeat 5 times"
+    ],
+    [
+     "Sleep to plan for",
+     "8 h per 24 h"
+    ],
+    [
+     "If sleep must be split",
+     "4 × 2 h or 2 × 4 h"
+    ],
+    [
+     "Impairment starts",
+     "16–24 h awake, like a BAC of 0.05–0.10%"
+    ],
+    [
+     "Circadian low",
+     "0200–0400"
+    ],
+    [
+     "Caffeine",
+     "200 mg on waking, 200 mg 4 h later"
+    ],
+    [
+     "Last caffeine",
+     "At least 6 h before sleep"
+    ],
+    [
+     "Sleep banking",
+     "Up to 10 h a night, several days to a week before"
+    ],
+    [
+     "Recovery sleep",
+     "Up to 10 h a night, 14 h in severe cases"
+    ]
+   ],
+   "flow": [
+    "<b>Someone stops functioning</b> → check for injury first.",
+    "<b>Connect</b> → eye contact, voice, squeeze their arm.",
+    "<b>Offer commitment</b> → \"I'm right here. You're not alone.\"",
+    "<b>Verify facts</b> → two or three simple questions.",
+    "<b>Establish order</b> → what happened, what's happening, what's next.",
+    "<b>Request action</b> → one simple job.",
+    "<b>No response?</b> → restart the steps, move them out of danger, get help.",
+    "<b>After the event</b> → 5 Rs near the unit. Not back to duty by 48–72 h, or any risk of harm: health care assessment."
+   ],
+   "pitfalls": [
+    "Labelling a normal stress reaction as a disorder.",
+    "Evacuating too soon. Each step rearward makes return to duty less likely.",
+    "Yelling or getting emotional during iCOVER. Be calm, clear and firm.",
+    "Calling chest pain a panic attack without thinking about the heart.",
+    "Believing \"I only need 5 hours\". Fewer than 3% of people naturally need 6 hours or less.",
+    "Using caffeine to replace sleep, or taking it within 6 hours of bed.",
+    "Putting complex tasks on the 0200–0400 stretch without a second check.",
+    "Forgetting the medical team after a mass casualty event.",
+    "Giving benzodiazepines for stress without thinking about sedation. The guideline says they're contraindicated in PTSD."
+   ],
+   "caf_notes": [
+    "<b>Verify locally:</b> US programs, forms and command rules in this guideline don't apply directly to the CAF.",
+    "<b>Same principles:</b> the CAF Road to Mental Readiness handbook also uses PIES and the 5 Rs (<a href='https://www.canada.ca/content/dam/dnd-mdn/documents/health/road-to-mental-readiness/r2mr-aide-memoire.pdf'>R2MR aide-memoire</a>).",
+    "<b>When to refer:</b> R2MR says support in the unit for the first 48–72 hours. Refer if they still can't return to duty, or straight away for any risk of harm (<a href='https://www.canada.ca/content/dam/dnd-mdn/documents/health/road-to-mental-readiness/r2mr-aide-memoire.pdf'>R2MR</a>).",
+    "<b>Shared language:</b> the CAF continuum runs green (healthy), yellow (reacting), orange (injured), red (ill). It was updated in 2025 (<a href='https://www.canada.ca/en/department-national-defence/maple-leaf/defence/2025/07/enhanced-mental-health.html'>CAF</a>).",
+    "<b>After a bad event:</b> R2MR uses the Ad hoc Incident Review: acknowledge and listen, inform, respond. Don't force anyone to talk (<a href='https://www.canada.ca/content/dam/dnd-mdn/documents/health/road-to-mental-readiness/r2mr-aide-memoire.pdf'>R2MR</a>).",
+    "<b>Confidential help:</b> CFMAP 1-800-268-7708 offers up to 8 sessions. The chain of command isn't told, except where law, ethics or a risk of harm requires it (<a href='https://www.canada.ca/en/department-national-defence/corporate/policies-standards/canadian-forces-military-personnel-instructions/canadian-forces-member-assistance-program.html'>CAF instruction</a>).",
+    "<b>iCOVER:</b> it needs a 90-minute course. Check whether your team can get it, or an equivalent, in pre-deployment training."
+   ],
+   "cards": [
+    {
+     "t": "Combat stress principles (PIES): {{c1::Proximity, immediacy, expectancy, simplicity::4}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "The 5 Rs for stress: {{c1::Reassure, rest, replenish, restore confidence, return to duty::5}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Teammate freezes under fire, Mx: {{c1::iCOVER}}",
+     "x": "Under 60 s. Rule out injury first.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "iCOVER steps: {{c1::Identify, connect, offer commitment, verify facts, establish order, request action::6}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "iCOVER, no response: {{c1::Move to safety, restart, get help::3}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Duration:<br>Acute stress reaction: {{c1::0–48 h}}<br>Panic attack: {{c2::20–30 min}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Trigger:<br>Acute stress reaction: {{c1::Real external threat}}<br>Panic attack: {{c2::Own body sensations}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Grounding, 3-3-3 rule: {{c1::Name 3 things you see, 3 you hear, move 3 body parts}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Tactical breathing: {{c1::In 4, hold 4, out 4 (× 5)}}",
+     "x": "Hand on the belly. Chest stays still.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Not back to duty after stress reaction, CAF refers at: {{c1::48–72 h}}",
+     "x": "Immediately if any risk of harm.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Operational sleep target: {{c1::8 h per 24 h}}",
+     "x": "Split: 4 × 2 h or 2 × 4 h beats 1-h naps.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "16–24 h awake impairs like a BAC of: {{c1::0.05–0.10%}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Highest error risk overnight: {{c1::0200–0400}}",
+     "x": "Circadian low.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Caffeine on ops: {{c1::200 mg on waking, repeat at 4 h}}",
+     "x": "None within 6 h of sleep. Max 400 mg/day.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Before planned sleep loss: {{c1::Sleep banking}}",
+     "x": "Up to 10 h a night for several days to a week.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Burnout triad: {{c1::Emotional exhaustion, cynicism, low sense of contribution::3}}",
+     "x": "Best fix: change the system.",
+     "tags": [
+      "#HighYield"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Your medic freezes during a mass casualty event. What do you check first?",
+     "a": "Whether they've been injured",
+     "d": [
+      "Whether they have a psychiatric history",
+      "How long they've been awake",
+      "Whether a chaplain is available to talk with them"
+     ],
+     "x": "The \"I\" in iCOVER includes ruling out a physical cause."
+    },
+    {
+     "q": "Which question fits the \"verify facts\" step?",
+     "a": "\"What's our mission?\"",
+     "d": [
+      "\"How are you feeling?\"",
+      "\"Why did you stop working?\"",
+      "\"Do you want to go home after this?\""
+     ],
+     "x": "Simple facts get the thinking brain working again."
+    },
+    {
+     "q": "How do you finish iCOVER?",
+     "a": "Give them one simple task",
+     "d": [
+      "Send them to the rear",
+      "Have them describe what upset them",
+      "Tell them to take the rest of the shift off"
+     ],
+     "x": "Purposeful action restores function."
+    },
+    {
+     "q": "Which tone works best for iCOVER?",
+     "a": "Clear and authoritative",
+     "d": [
+      "Loud and urgent",
+      "Soft and sympathetic",
+      "Emotional, to match how they feel"
+     ],
+     "x": "Yelling or strong emotion adds load to an overloaded brain."
+    },
+    {
+     "q": "A soldier in the dining hall has a pounding heart and fear of dying for 20 minutes. There's no threat. What fits best?",
+     "a": "A panic attack, after a cardiac check",
+     "d": [
+      "Acute stress reaction to combat",
+      "Early delirium tremens",
+      "Post-traumatic stress disorder with a flashback"
+     ],
+     "x": "Panic starts with body sensations. Still rule out heart attack and arrhythmia."
+    },
+    {
+     "q": "Where should a simple combat stress reaction be treated?",
+     "a": "Close to the unit",
+     "d": [
+      "At a Role 3 hospital",
+      "In their home country",
+      "In a psychiatric ward, away from their team"
+     ],
+     "x": "Proximity and expectancy help people return to duty."
+    },
+    {
+     "q": "A captain says they've adapted to 5 hours of sleep. What do you say?",
+     "a": "They probably can't feel the impairment",
+     "d": [
+      "That's fine if they feel alert",
+      "A daily 20-minute nap makes up for it",
+      "Adding 200 mg of caffeine restores normal thinking"
+     ],
+     "x": "Fewer than 3% of people naturally need 6 hours or less."
+    },
+    {
+     "q": "Your team can't get 8 hours straight. What's the best split?",
+     "a": "Two blocks of 4 hours",
+     "d": [
+      "Eight 1-hour naps",
+      "One 4-hour block plus caffeine",
+      "Naps of varying length through the day and night"
+     ],
+     "x": "A sleep cycle takes 90–120 minutes, so longer blocks work better."
+    },
+    {
+     "q": "You plan to sleep at 2200. When's your last caffeine?",
+     "a": "1600",
+     "d": [
+      "1800",
+      "2000",
+      "2100, if it's under 100 mg"
+     ],
+     "x": "Stop at least 6 hours before sleep."
+    },
+    {
+     "q": "Heavy night operations start in a week. What helps now?",
+     "a": "Bank up to 10 hours a night",
+     "d": [
+      "Practise staying up all night",
+      "Cut to 6 hours to adapt early",
+      "Start caffeine every 4 hours to build up tolerance"
+     ],
+     "x": "Banking softens sleep loss but doesn't cancel it."
+    },
+    {
+     "q": "What works best against burnout in your team?",
+     "a": "Fixing workload and processes",
+     "d": [
+      "A resilience lecture",
+      "Asking people to exercise more",
+      "A reminder that self-care is each person's own duty"
+     ],
+     "x": "Self-care and buddy care help, but system change works best."
+    },
+    {
+     "q": "Where should the dead go during a mass casualty event?",
+     "a": "A set space outside the treatment area",
+     "d": [
+      "The far end of the triage tent",
+      "Beside the expectant patients",
+      "Wherever there's room, since the morgue is likely full"
+     ],
+     "x": "Plan it ahead, and make it reachable for commanders and friends."
+    }
+   ],
+   "cases": [
+    {
+     "title": "The frozen medic",
+     "stem": "Six casualties arrive at once. One of your medics is standing still with a tourniquet in hand, staring. They don't answer when you call their name.",
+     "qa": [
+      [
+       "What do you rule out?",
+       "Injury. Look for a head wound or bleeding, and think about blast exposure."
+      ],
+      [
+       "They're not hurt. What do you do?",
+       "iCOVER. Get eye contact and say, \"Squeeze my hand. I'm right here with you.\""
+      ],
+      [
+       "What next?",
+       "Ask two or three facts: \"Where are we? What's our job?\" Then say what happened, what's happening and what's next."
+      ],
+      [
+       "How do you finish?",
+       "Give one simple task: \"Put that tourniquet on this leg.\""
+      ],
+      [
+       "It doesn't work. Now what?",
+       "Move them out of the way, try the steps again, and ask a teammate to stay with them."
+      ],
+      [
+       "What about tomorrow?",
+       "The 5 Rs, close to the team. In the CAF, refer if they aren't back at work by 48–72 hours."
+      ]
+     ]
+    },
+    {
+     "title": "Day 5, everyone is slow",
+     "stem": "Your team has slept about 4 hours a night for 5 days. There was a near-miss with a drug dose at 0300. The team lead says everyone feels fine and wants more coffee.",
+     "qa": [
+      [
+       "Why don't you trust \"fine\"?",
+       "People who are short on sleep are poor judges of their own performance."
+      ],
+      [
+       "Why 0300?",
+       "It's the circadian low, 0200–0400, when errors peak."
+      ],
+      [
+       "What's the immediate fix?",
+       "Protected sleep in long blocks: 8 hours per 24, or 2 × 4 hours. Make it dark, quiet and cool."
+      ],
+      [
+       "What about tonight's shift?",
+       "Nap before it, keep tasks simple, and double-check every drug between 0200 and 0400."
+      ],
+      [
+       "How should they use caffeine?",
+       "200 mg on waking and 200 mg 4 hours later. None within 6 hours of sleep."
+      ],
+      [
+       "How long will recovery take?",
+       "Several nights of up to 10 hours, or up to 14 hours after severe loss."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Stress, Sleep + MASCAL",
+    "## Stress reaction",
+    "- Normal, not illness",
+    "- 0–48 h",
+    "- Rule out injury",
+    "## iCOVER (&lt;60 s)",
+    "- Identify",
+    "- Connect",
+    "- Offer commitment",
+    "- Verify facts",
+    "- Establish order",
+    "- Request action",
+    "## Aftercare",
+    "- PIES",
+    "- 5 Rs",
+    "- Refer at 48–72 h (CAF)",
+    "## Panic attack",
+    "- 20–30 min",
+    "- Own body sensations",
+    "- Exclude cardiac",
+    "## Sleep",
+    "- 8 h per 24 h",
+    "- 2 × 4 h or 4 × 2 h",
+    "- Low point 0200–0400",
+    "- Bank before, recover after",
+    "## Caffeine",
+    "- 200 mg, repeat at 4 h",
+    "- Stop 6 h before sleep",
+    "## MASCAL",
+    "- Rehearse",
+    "- Mental health casualties too",
+    "- Space for the dead",
+    "- Look after the team",
+    "## Burnout",
+    "- Fix the system first"
+   ]
+  },
+  {
+   "id": "FRAME-HR",
+   "slug": "working-with-human-remains",
+   "title": "Working with Human Remains (FRAME)",
+   "priority": "medium",
+   "date": "18 Jun 2025",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/frame_mental_skills_with_human_remains_18JUN25.pdf",
+   "pages": 75,
+   "why": "After a mass casualty event, your team will handle the dead, and most have never been taught how. A short brief from you beforehand makes it easier to do, and easier to leave behind.",
+   "bottom_line": [
+    "<b>Three phases:</b> before (prepare), during (stay anchored), after (recover).",
+    "<b>No surprises.</b> Tell people what they'll see, smell and hear.",
+    "<b>Limit exposure.</b> Only those with a task should see the remains.",
+    "<b>Avoid looking at the face and hands.</b> Cover them if you can.",
+    "<b>Keep jobs separate.</b> Whoever handles remains shouldn't sort personal effects.",
+    "<b>Respect and distance together.</b> Say \"remains\", use numbers, never take souvenirs.",
+    "<b>Break early.</b> About 1 hour on, 15 minutes off.",
+    "<b>Let memories fade on their own.</b> Trying to block them makes them stronger."
+   ],
+   "key_numbers": [
+    [
+     "Phases",
+     "3: before, during, after"
+    ],
+    [
+     "Skills during the task",
+     "4: exposure, attention, activation, sustainment"
+    ],
+    [
+     "Work and rest",
+     "1 h on, 15 min off"
+    ],
+    [
+     "Skills after the task",
+     "4: close out, recognize, connect, accept"
+    ],
+    [
+     "Closing ritual, example",
+     "5 deliberate breaths"
+    ],
+    [
+     "Take a break when",
+     "Approaching red, before black"
+    ],
+    [
+     "Bystander steps",
+     "6"
+    ],
+    [
+     "Course length",
+     "120 min, about 90 without exercises"
+    ]
+   ],
+   "flow": [
+    "<b>Get the details</b> → how many, whose, condition, children, families nearby, hazards.",
+    "<b>Clear the site</b> → booby traps, unexploded ordnance, unstable structures, protective gear.",
+    "<b>Brief the team</b> → what to expect, why it matters, roles and breaks.",
+    "<b>Set the perimeter</b> → screens and covers, task-only access.",
+    "<b>Work in pairs</b> → steady task focus, feel your feet, one person tracks time.",
+    "<b>Someone near red?</b> → stop, step away, back only when in control.",
+    "<b>Close out</b> → wash, change, short ritual or reflection.",
+    "<b>Follow up</b> → thank people, talk is optional, watch for withdrawal."
+   ],
+   "pitfalls": [
+    "Reading letters or looking at photos on the dead.",
+    "Using a common scent to mask the smell. It can bring the memory back later.",
+    "Using sight, sound or smell for grounding here. Use your feet on the floor.",
+    "Drinking or eating before cleaning your hands.",
+    "Pushing through when overwhelmed.",
+    "Forcing people to talk in an after-action review.",
+    "Taking on the family's grief when it isn't your job.",
+    "Judging someone for feeling nothing, or for feeling too much.",
+    "Jokes about the dead or about teammates."
+   ],
+   "caf_notes": [
+    "<b>Verify locally:</b> this is a US and Norwegian training module, not CAF policy. I didn't find a public CAF equivalent, so ask who handles mortuary affairs on your deployment.",
+    "<b>Before you deploy, ask:</b> who identifies and moves remains, where they're held, and who speaks to families and media.",
+    "<b>It fits R2MR:</b> self-talk and tactical breathing are already in the CAF's \"Big Four\", along with goal setting and visualization (<a href='https://www.canada.ca/content/dam/dnd-mdn/documents/health/road-to-mental-readiness/r2mr-aide-memoire.pdf'>R2MR aide-memoire</a>).",
+    "<b>Colours differ:</b> FRAME uses Cooper's colours (white, yellow, orange, red, black) for how activated you are right now. The CAF continuum (green to red) is about mental health over time (<a href='https://www.canada.ca/content/dam/dnd-mdn/documents/health/road-to-mental-readiness/r2mr-aide-memoire.pdf'>R2MR</a>).",
+    "<b>If memories or distress don't fade:</b> see your medical clinic or chaplain, or call CFMAP at 1-800-268-7708 (<a href='https://www.canada.ca/en/department-national-defence/services/benefits-military/health-support/mental-health/frequently-asked-questions.html'>CAF</a>)."
+   ],
+   "cards": [
+    {
+     "t": "Human remains, 4 skills during the task: {{c1::Exposure, attention, activation, sustainment::4}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Handling remains, avoid looking at: {{c1::Face, hands::2}}",
+     "x": "Cover them. They break your psychological distance.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Handling remains, keep these jobs separate: {{c1::Remains and personal effects}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Remains work-rest cycle: {{c1::1 h on, 15 min off}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Grounding while handling remains: {{c1::Feel your feet}}",
+     "x": "Using other senses pulls focus to the remains.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Masking odour, avoid: {{c1::Scents you'll meet again}}",
+     "x": "The smell can trigger the memory later.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Before a remains task, brief on: {{c1::What to expect, hazards, roles, breaks, why it matters::5}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Best pairing for a remains task: {{c1::Experienced + inexperienced}}",
+     "x": "Volunteers tend to do better.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "After a remains task: {{c1::Close out, recognize, connect, accept::4}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Unwanted sensory memories, Mx: {{c1::Let them come and go}}",
+     "x": "Suppressing them makes them stronger.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "After-action review, don't: {{c1::Force anyone to talk}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Teammate handling remains goes pale and quiet, says they're \"near red\".<br>Mx: {{c1::Break now, back only when in control}}",
+     "x": "Don't wait for black.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What's the main goal of briefing the team before a remains task?",
+     "a": "Remove avoidable surprises",
+     "d": [
+      "Find out who's likely to cope badly",
+      "Toughen people with graphic photos",
+      "Get signed consent from every member of the team"
+     ],
+     "x": "Unexpected details are often what sticks."
+    },
+    {
+     "q": "Who should sort the letters and photos found with the dead?",
+     "a": "Someone who hasn't handled the remains",
+     "d": [
+      "Whoever finds them first",
+      "The most experienced remains handler",
+      "The remains team, once the bodies are covered"
+     ],
+     "x": "Personal details make the remains a person again."
+    },
+    {
+     "q": "Which parts should be covered first?",
+     "a": "Head and hands",
+     "d": [
+      "Chest and abdomen",
+      "Any open wounds",
+      "Feet and identity tags"
+     ],
+     "x": "Faces and hands break the distance people need."
+    },
+    {
+     "q": "Which grounding method fits this task?",
+     "a": "Feel your feet on the ground",
+     "d": [
+      "Name five things you can smell",
+      "Name three things you can see",
+      "Focus closely on the sounds around you"
+     ],
+     "x": "The other senses pull attention back to the remains."
+    },
+    {
+     "q": "What's a reasonable work and rest plan?",
+     "a": "1 hour on, 15 minutes off",
+     "d": [
+      "4 hours on, 1 hour off",
+      "Work until someone asks to stop",
+      "Keep going until done, then rest for a full day"
+     ],
+     "x": "Agree on it before you start."
+    },
+    {
+     "q": "How should you refer to the remains?",
+     "a": "\"Remains number 1\"",
+     "d": [
+      "\"The guy in the blue shirt\"",
+      "By name, if you know it",
+      "By rank, unit and likely cause of death"
+     ],
+     "x": "Numbers keep some distance while staying respectful."
+    },
+    {
+     "q": "A teammate wants cologne under their mask. What's the concern?",
+     "a": "That scent could trigger memories later",
+     "d": [
+      "It doesn't block any odour",
+      "It's disrespectful to the dead",
+      "It damages the mask and exposes them to infection"
+     ],
+     "x": "If you mask the smell, pick a scent they won't meet at home."
+    },
+    {
+     "q": "A teammate keeps smelling the site at dinner, 3 days later. What do you advise?",
+     "a": "Notice it and let it pass",
+     "d": [
+      "Try hard not to think about it",
+      "Avoid eating meat from now on",
+      "Describe it in detail to the whole team every night"
+     ],
+     "x": "Fighting it makes it louder. Get help if it persists."
+    },
+    {
+     "q": "Relatives are grieving nearby. You're assigned to the remains. What do you do?",
+     "a": "Stay on task and stay respectful",
+     "d": [
+      "Stop work to comfort them",
+      "Ask them to help identify remains",
+      "Explain in detail how each person died"
+     ],
+     "x": "Someone else, such as a chaplain, should support them."
+    },
+    {
+     "q": "Which humour can help?",
+     "a": "\"At least it isn't raining\"",
+     "d": [
+      "A joke about the remains",
+      "Teasing the newest member",
+      "A prank to lighten the mood for everyone"
+     ],
+     "x": "Never at the expense of the dead or the team."
+    }
+   ],
+   "cases": [
+    {
+     "title": "The village tomorrow",
+     "stem": "Your team will recover remains tomorrow outside a village where the victims' families live. Two members are brand new. The commander asks if you have any medical advice.",
+     "qa": [
+      [
+       "What do you want to know?",
+       "How many, whose, what condition, any children, how they died, hazards, and whether families will be there."
+      ],
+      [
+       "What do you tell the team tonight?",
+       "What they'll see and smell, why it matters, their roles, the break plan, and to hydrate and sleep."
+      ],
+      [
+       "How do you assign people?",
+       "Pairs, one experienced with one new. Separate people for remains, personal effects, families and timekeeping. Use volunteers if you can."
+      ],
+      [
+       "What do you set up on site?",
+       "A cleared, safe site with screens, covers, gloves, masks, and a clean spot to wash, drink and eat."
+      ],
+      [
+       "Who deals with the families?",
+       "One assigned person, with a chaplain if available. Everyone else stays on task."
+      ]
+     ]
+    },
+    {
+     "title": "Two weeks later",
+     "stem": "A medic from the recovery team says the smell comes back whenever the kitchen grills meat. They're skipping meals and leaving the room. They say, \"The whole world is rotten.\"",
+     "qa": [
+      [
+       "Is this expected?",
+       "Yes, early on. Sensory memories are common and usually fade."
+      ],
+      [
+       "What's making it worse?",
+       "Avoiding and fighting it. That tends to strengthen the memory."
+      ],
+      [
+       "What do you suggest?",
+       "Let it come and go without judging it. Eat regularly, sleep, and stay with friends."
+      ],
+      [
+       "How do you answer \"the whole world is rotten\"?",
+       "\"There are awful things in the world.\" It accepts the feeling without agreeing that everything is bad."
+      ],
+      [
+       "When do you worry?",
+       "If it's not fading, they can't eat, sleep or work, or there's any thought of self-harm. Ask directly, and arrange care."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Human Remains (FRAME)",
+    "## Before",
+    "- Get the details",
+    "- Clear hazards",
+    "- Brief: no surprises",
+    "- Separate roles",
+    "- Respect + distance",
+    "## Exposure",
+    "- Perimeter, screens",
+    "- Cover face + hands",
+    "- Careful with scents",
+    "## Attention",
+    "- What's my role?",
+    "- Self-talk",
+    "## Activation",
+    "- Cooper's colours",
+    "- Feel your feet",
+    "- Kind humour",
+    "## Sustainment",
+    "- 1 h on, 15 min off",
+    "- Clean hands, then water + food",
+    "- Pairs",
+    "## Families",
+    "- One assigned person",
+    "- Chaplain",
+    "## After",
+    "- Close out: ritual",
+    "- Recognize: say thanks",
+    "- Connect: don't force talk",
+    "- Accept: let memories fade"
+   ]
+  }
+ ]
+}
