@@ -281,6 +281,7 @@
     "<b>Ask what your Role 2 stocks:</b> Dakin's solution, negative pressure kits, and X-ray for a retained sponge check.",
     "<b>I found no public CAF guideline</b> on war wound debridement. Confirm with CAF Health Services which one applies."
    ],
+   "audio_note": "<b>The numbers match the guideline. Three corrections:</b> (1) The hosts say to cut the 'entire length' of the limb. The guideline means extending the wound <b>in line with</b> the limb, as far as needed to see every layer. (2) They call three of four fungal risk factors a 'mathematical tipping point'. The guideline gives it only as a trigger for Dakin's. (3) Debriding within 24 hours before a flight is best practice 'when possible', not an absolute bar to flying. The boat analogy and some of the mechanisms are the hosts' own.",
    "cards": [
     {
      "t": "War wound treatment:<br>Mainstay: {{c1::Sharp debridement}}<br>Adjunct: {{c2::Irrigation}}",
@@ -708,6 +709,7 @@
     "<b>Set up the photo link early.</b> Confirm which secure system you may use to send wound photos.",
     "<b>Scope of practice:</b> ask which of these steps your medics are trained and authorized to do. I found no public CAF version of this guideline."
    ],
+   "audio_note": "<b>The doses match the guideline. Four corrections:</b> (1) The 90-minute limit is for <b>total tourniquet time</b>, not the whole debridement. (2) In the case summary, tetanus protection means <b>vaccine</b>, plus 250 units of immune globulin (Canadian dose) only if the vaccine history is unknown or incomplete. (3) They call the printed Dakin's recipe unsafe. The arithmetic problem is that following it gives a solution about ten times <b>weaker</b> than intended. (4) 'About 8 psi' is what that syringe and catheter deliver, not an exact target. The guideline's range is 6–15 psi.",
    "cards": [
     {
      "t": "Doubtful muscle:<br>Can recheck in 24–48 h: {{c1::Keep it}}<br>Only one chance: {{c1::Remove it}}",
