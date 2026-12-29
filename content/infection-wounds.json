@@ -1,0 +1,1045 @@
+{
+ "cluster": {
+  "num": 23,
+  "slug": "infection-wounds",
+  "title": "Infection: War Wounds",
+  "blurb": "Debridement, irrigation, dressings and closure, in the operating room and in the field. Infection prevention, fungal infection, sepsis and ventilator pneumonia are in the antibiotics cluster.",
+  "order": [
+   "ID31",
+   "ID62"
+  ],
+  "compare": [
+   {
+    "title": "How much do you cut?",
+    "cols": [
+     "Someone can look again",
+     "This is the only look"
+    ],
+    "rows": [
+     [
+      "Setting",
+      "Surgical team, or evacuation soon",
+      "No evacuation, few supplies"
+     ],
+     [
+      "Clearly dead tissue",
+      "Remove",
+      "Remove"
+     ],
+     [
+      "Doubtful tissue",
+      "Keep it and recheck in 24–48 h",
+      "Remove it"
+     ],
+     [
+      "Dressing",
+      "Vacuum or wet-to-dry",
+      "Bulky and dry, left 4–7 days"
+     ],
+     [
+      "Antibiotics",
+      "Usually 24 h (see the infection guideline)",
+      "5 days or until closure"
+     ],
+     [
+      "Closure",
+      "At definitive care",
+      "Day 4–7 if clean"
+     ]
+    ],
+    "note": "The second column is the Red Cross method described in ID62."
+   },
+   {
+    "title": "Which dressing?",
+    "cols": [
+     "Use it for",
+     "Change",
+     "Avoid when"
+    ],
+    "rows": [
+     [
+      "<b>Wet-to-dry</b>",
+      "Most open wounds",
+      "Every 12–24 h",
+      "The change can't be done on time"
+     ],
+     [
+      "<b>Dry-to-wet</b>",
+      "Heavily draining wounds",
+      "As above",
+      "The wound is dry"
+     ],
+     [
+      "<b>Negative pressure</b>",
+      "Large, clean, dry wounds",
+      "Every 2–3 days, daily if infected (ID62)",
+      "Bleeding, exposed vessels touching foam, CSF leak, high fungal risk"
+     ],
+     [
+      "<b>Dakin's wet-to-dry</b>",
+      "3 of 4 fungal risk factors, or infected wounds",
+      "Every 12–24 h",
+      "Clean, healing wounds: it may harm healthy cells"
+     ],
+     [
+      "<b>Bulky dry</b>",
+      "One-time debridement",
+      "4–7 days",
+      "Any sign of infection"
+     ],
+     [
+      "<b>Sugar or honey</b>",
+      "Infected, very few supplies",
+      "Daily",
+      "Better options exist"
+     ]
+    ],
+    "note": "ID31 wants no pus under a vacuum dressing. ID62 allows it on infected wounds with daily changes and debridement."
+   },
+   {
+    "title": "Can I close it?",
+    "cols": [
+     "Answer",
+     "Limit"
+    ],
+    "rows": [
+     [
+      "Battle wound, trunk or limb",
+      "No",
+      "Leave open until definitive care"
+     ],
+     [
+      "Clean cut, little damage, no tension",
+      "Yes",
+      "Under 12 h"
+     ],
+     [
+      "Face or scalp",
+      "Often yes, after cleaning",
+      "Up to 24 h. Defer if surgery is under 24 h away"
+     ],
+     [
+      "Puncture",
+      "No",
+      "Let it drain"
+     ],
+     [
+      "Animal bite",
+      "Usually no",
+      "Consider rabies"
+     ],
+     [
+      "Late or dirty laceration",
+      "Delayed closure",
+      "After 3–7 days of care, if clean"
+     ],
+     [
+      "Infected after closure",
+      "Reopen",
+      "Debride and treat 7–10 days"
+     ]
+    ]
+   },
+   {
+    "title": "Where the JTS guidelines disagree",
+    "cols": [
+     "ID62 (2017)",
+     "ID31 (2021)",
+     "ID24 (Nov 2026)"
+    ],
+    "rows": [
+     [
+      "Prevention antibiotic",
+      "Moxifloxacin, clindamycin, cefazolin or ertapenem",
+      "Single dose, typically cefazolin",
+      "Cefadroxil, cephalexin or cefazolin. Ceftriaxone if delayed and can't swallow"
+     ],
+     [
+      "Usual duration",
+      "24 h",
+      "Single dose",
+      "24 h for most wounds"
+     ],
+     [
+      "Additives in irrigation",
+      "Dakin's or sterile fluid is best. Iodine doesn't help",
+      "No proven benefit, except Dakin's for fungal risk",
+      "None for minor wounds, but also lists chlorhexidine, dilute Betadine or Dakin's before surgery"
+     ],
+     [
+      "Penetrating eye injury",
+      "Moxifloxacin 400 mg daily",
+      "Not covered",
+      "Levofloxacin 750 mg daily"
+     ],
+     [
+      "Tetanus globulin, dirty wound",
+      "500 units",
+      "Refers to ID24",
+      "500 units (Canada: 250)"
+     ]
+    ],
+    "note": "For antibiotics, use the newest one. Verify locally."
+   }
+  ]
+ },
+ "cpgs": [
+  {
+   "id": "ID31",
+   "slug": "war-wounds-debridement-irrigation",
+   "title": "War Wounds: Debridement and Irrigation",
+   "priority": "high",
+   "date": "27 Sep 2021 (marked interim)",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/War_Wounds_Debridement_and_Irrigation_27_Sep_2021_ID31.pdf",
+   "pages": 14,
+   "why": "You probably won't hold the scalpel, but you'll give the antibiotic and tetanus shot, spot the wound at risk of fungal infection, time the flight around the next washout, and stop someone from closing a wound too early.",
+   "bottom_line": [
+    "<b>Cut first, rinse second.</b> Sharp debridement is the treatment. Irrigation never replaces it.",
+    "<b>Leave war wounds open.</b> No closure at the first washout or in the first 48 hours. Many facial wounds are the exception.",
+    "<b>The wound will look worse tomorrow.</b> Tissue that looks alive can die over 24–72 hours.",
+    "<b>Look again every 24 hours</b> until everything left is clearly alive.",
+    "<b>Low pressure is enough.</b> Bulb syringe or gravity. Saline, sterile water and potable tap water work equally well.",
+    "<b>Three fungal risk factors?</b> Switch irrigation and dressings to Dakin's solution.",
+    "<b>Fit the flight to the wound.</b> Debride within 24 hours before the patient moves.",
+    "<b>Write down what's still in there</b> and what still needs debriding. Then tell the next surgeon directly."
+   ],
+   "key_numbers": [
+    [
+     "Late tissue death",
+     "24–72 h after injury"
+    ],
+    [
+     "No closure",
+     "First washout or first 48 h"
+    ],
+    [
+     "Repeat inspection",
+     "Every 24 h until all tissue is viable, then 2 days or more apart"
+    ],
+    [
+     "Irrigation, small wound",
+     "1–3 L"
+    ],
+    [
+     "Irrigation, moderate wound",
+     "4–8 L"
+    ],
+    [
+     "Irrigation, large or heavily contaminated",
+     "9 L or more"
+    ],
+    [
+     "Wet-to-dry change",
+     "Every 12–24 h"
+    ],
+    [
+     "Negative pressure dressing",
+     "125 mmHg default, up to 72 h"
+    ],
+    [
+     "Fungal risk → Dakin's",
+     "3 of 4 factors at first debridement"
+    ],
+    [
+     "Massive transfusion as a fungal risk",
+     ">20 units in 24 h"
+    ],
+    [
+     "Debridement before a flight",
+     "Within 24 h"
+    ],
+    [
+     "Vancomycin powder 1 g (tibia trial, 980 patients)",
+     "Deep infection down 33% (relative)"
+    ]
+   ],
+   "flow": [
+    "<b>On arrival</b> → antibiotic and tetanus. Check what was done, and what was left inside, at the last stop.",
+    "<b>Came from a forward role in the first 24 h?</b> → urgent operative re-exploration of all wounds. CT first can show debris and gas.",
+    "<b>Open it up</b> → along the limb, or along Langer's lines on the trunk. See every layer.",
+    "<b>Debride</b> → remove dead skin, fat, fascia, muscle and bone. Keep doubtful tissue if someone will look again tomorrow.",
+    "<b>Irrigate</b> → 1–3, 4–8 or 9+ L by size and contamination.",
+    "<b>Count fungal risk factors</b> → 3 of 4: Dakin's irrigation and Dakin's wet-to-dry dressings.",
+    "<b>Dress it open</b> → wet-to-dry, or negative pressure if it's dry of blood and pus.",
+    "<b>Look again in 24 h</b> → repeat until stable, then plan closure at definitive care."
+   ],
+   "pitfalls": [
+    "<b>Closing a wound that looks clean.</b> Necrotizing infection under a closed wound often can't be seen until late.",
+    "<b>Judging by the entry hole.</b> A tumbling bullet leaves a small entry and a wide path of damage.",
+    "<b>Treating irrigation as debridement.</b> Water doesn't remove dead tissue.",
+    "<b>Pulse lavage.</b> No better outcomes, and more cost, weight and space.",
+    "<b>Iodine, bacitracin or antibiotics in the fluid.</b> This guideline finds no proven benefit.",
+    "<b>Negative pressure on a bleeding or infected wound.</b> Clot under the film or dark bloody output means back to the operating room.",
+    "<b>An isolated piece of foam.</b> If suction doesn't reach it, bacteria grow. Blast amputation stumps are the classic place.",
+    "<b>Trusting the sponge scanner.</b> Combat Gauze and older sponges have no tag. Get an X-ray.",
+    "<b>Letting the flight set the surgery.</b> It should be the other way around."
+   ],
+   "caf_notes": [
+    "<b>Tetanus globulin dose differs.</b> The <a href='https://www.canada.ca/en/public-health/services/publications/healthy-living/canadian-immunization-guide-part-4-active-vaccines/page-22-tetanus-toxoid.html'>Canadian Immunization Guide</a> uses 250 units for anyone 7 or older. The JTS chart lists 500 units for contaminated war wounds.",
+    "<b>Canadian booster rule:</b> with 3 or more past doses, boost after 5 years for dirty or major wounds and after 10 years for clean, minor ones. If there are fewer than 3 doses or the history is unknown, give vaccine and globulin for anything beyond a clean, minor wound.",
+    "<b>Use the newer antibiotic table.</b> This 2021 guideline says a single dose, typically cefazolin. The <a href='https://jts.health.mil/assets/docs/cpgs/Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf'>JTS infection guideline (Nov 2026)</a> gives choices by injury and usually 24 hours. It's covered in the <a href='https://ntreleaven.github.io/caf-cpg-hub/antibiotics/index.html'>antibiotics cluster</a> on this site.",
+    "<b>Ask what your Role 2 stocks:</b> Dakin's solution, negative pressure kits, and X-ray for a retained sponge check.",
+    "<b>I found no public CAF guideline</b> on war wound debridement. Confirm with CAF Health Services which one applies."
+   ],
+   "cards": [
+    {
+     "t": "War wound treatment:<br>Mainstay: {{c1::Sharp debridement}}<br>Adjunct: {{c2::Irrigation}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "War wound, don't close before: {{c1::48 h}}",
+     "x": "And never at the first washout. Many facial wounds are the exception.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Viable-looking tissue can still die over: {{c1::24–72 h}}",
+     "x": "Microvascular thrombosis and ischemia after cavitation.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Repeat wound inspection in the OR: {{c1::Every 24 h}}",
+     "x": "Until all nonviable tissue is gone. Then 2 days or more apart.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Irrigation volume:<br>Small: {{c1::1–3 L}}<br>Moderate: {{c2::4–8 L}}<br>Large or dirty: {{c3::≥9 L}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Preferred irrigation methods: {{c1::Bulb syringe, gravity::2}}",
+     "x": "Pulse lavage: no better outcomes.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Irrigation fluids that work equally well: {{c1::Saline, sterile water, potable tap water::3}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Wound extension incision:<br>Limb: {{c1::Longitudinal}}<br>Trunk: {{c1::Along Langer's lines}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Fungal risk factors at first debridement: {{c1::Dismounted blast, above-knee amputation, perineal/GU/rectal injury, >20 units in 24 h::4}}",
+     "x": "3 of 4: switch to Dakin's.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "≥3 fungal risk factors, Mx: {{c1::Dakin's irrigation + Dakin's wet-to-dry dressings}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Low-risk wound, new necrosis after 2 consecutive debridements.<br>Think: {{c1::Invasive fungal infection}}",
+     "x": "Also: amputation level creeping upward.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Negative pressure dressing needs: {{c1::Hemostasis, no pus::2}}",
+     "x": "125 mmHg default. Up to 72 h.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clot under the vacuum film or dark bloody output: {{c1::Return to the OR}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Before a long evacuation flight: {{c1::Debridement within 24 h}}",
+     "x": "The wound can't be checked in the air.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Transfer handover, wound: {{c1::Debridement done, debridement still needed, material left inside::3}}",
+     "x": "Surgeon to surgeon.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Sponge count skipped, before closing: {{c1::X-ray}}",
+     "x": "Combat Gauze won't show on a sponge scanner.",
+     "tags": [
+      "#HighYield"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What's the main treatment for a war wound?",
+     "a": "Sharp surgical debridement",
+     "d": [
+      "High-volume pulse lavage",
+      "Broad-spectrum antibiotics for 7 days",
+      "Early closure"
+     ],
+     "x": "Irrigation and antibiotics support it. They don't replace it."
+    },
+    {
+     "q": "A thigh gunshot wound looks clean after the first washout. What next?",
+     "a": "Leave it open and look again in 24 h",
+     "d": [
+      "Close it over a drain",
+      "Close the skin and leave the fascia open for drainage",
+      "Leave it open for 5 days, no recheck"
+     ],
+     "x": "Damaged tissue can die over 24–72 hours."
+    },
+    {
+     "q": "How much fluid for a large, heavily contaminated wound?",
+     "a": "9 L or more",
+     "d": [
+      "1–3 L",
+      "4–8 L",
+      "Until 3 L runs clear"
+     ],
+     "x": "Bacterial load falls as volume goes up."
+    },
+    {
+     "q": "You're out of sterile saline. What can you irrigate with?",
+     "a": "Potable tap water",
+     "d": [
+      "Saline with bacitracin only",
+      "Full-strength hydrogen peroxide",
+      "Nothing until resupply comes"
+     ],
+     "x": "Saline, sterile water and potable water perform about the same."
+    },
+    {
+     "q": "Which fungal risk pattern should trigger Dakin's solution?",
+     "a": "Any 3 of the 4 risk factors",
+     "d": [
+      "Any single risk factor",
+      "All 4 risk factors plus a positive culture",
+      "Only a positive tissue culture"
+     ],
+     "x": "Dismounted blast, above-knee amputation, perineal injury, more than 20 units."
+    },
+    {
+     "q": "Which wound is suitable for a negative pressure dressing?",
+     "a": "A dry, clean calf wound",
+     "d": [
+      "A wound that's still oozing",
+      "A wound with visible pus in its base",
+      "A facial wound leaking CSF"
+     ],
+     "x": "It needs hemostasis and no purulence."
+    },
+    {
+     "q": "A vacuum dressing fills with dark bloody fluid. What do you do?",
+     "a": "Return to the operating room",
+     "d": [
+      "Raise the suction to 200 mmHg",
+      "Change the canister and reassess tomorrow",
+      "Switch to intermittent suction"
+     ],
+     "x": "This suggests bleeding or clot in the wound."
+    },
+    {
+     "q": "A flight leaves in 30 hours. When should the wound be debrided?",
+     "a": "Within 24 h before departure",
+     "d": [
+      "On arrival at the next hospital",
+      "Right now, whatever the departure time is",
+      "Only if it smells or drains"
+     ],
+     "x": "The wound can't be inspected during a long flight."
+    },
+    {
+     "q": "Why does this guideline avoid routine pulse lavage?",
+     "a": "No outcome benefit, with extra cost and weight",
+     "d": [
+      "It needs sterile water, which is rarely available",
+      "It can't deliver more than 3 L in total",
+      "It always causes bleeding"
+     ],
+     "x": "Bulb syringe and gravity are preferred."
+    },
+    {
+     "q": "A sponge count was skipped during an emergency. How do you clear the cavity before closing?",
+     "a": "X-ray, ideally read with radiology",
+     "d": [
+      "Sponge scanner alone",
+      "Finger sweep by two different surgeons in turn",
+      "Repeat count of the sponges left on the table"
+     ],
+     "x": "Untagged sponges and Combat Gauze are missed by scanners."
+    },
+    {
+     "q": "Which war wound may often be closed primarily?",
+     "a": "A debrided facial laceration",
+     "d": [
+      "A below-knee amputation stump",
+      "A through-and-through thigh wound",
+      "A buttock fragment wound with a clean base"
+     ],
+     "x": "Good blood supply makes facial infection less common."
+    },
+    {
+     "q": "What does this guideline say about antibiotic powder at each washout?",
+     "a": "Not enough evidence for routine use",
+     "d": [
+      "Use 1 g in every open fracture",
+      "Harmful, so never use it in any wound",
+      "Use it only without a vacuum dressing"
+     ],
+     "x": "The trial put it in just before closure, and excluded fractures without soft tissue cover."
+    }
+   ],
+   "cases": [
+    {
+     "title": "The tidy thigh wound",
+     "stem": "A soldier arrives at your Role 2 four hours after a rifle wound to the thigh. The entry is 1 cm and the exit is 6 cm. Pulses are normal and the X-ray shows no fracture. A colleague wants to wash it out, close it and send them on tonight's flight.",
+     "qa": [
+      [
+       "What do you give now?",
+       "An antibiotic (typically cefazolin) and tetanus vaccine. Add tetanus immune globulin if the vaccine history is unclear."
+      ],
+      [
+       "Is closing it reasonable?",
+       "No. The bullet tumbled and the cavity is much wider than the holes. Tissue will keep dying for 24–72 hours."
+      ],
+      [
+       "What should surgery do?",
+       "Extend along the limb, remove what's clearly dead, keep doubtful muscle, irrigate and leave it open."
+      ],
+      [
+       "How much irrigation?",
+       "4–8 L for a moderate wound, or 9 L or more if it's heavily contaminated."
+      ],
+      [
+       "Can they fly tonight?",
+       "From the wound's side, yes, if the debridement was done within 24 hours before departure and the receiving team knows another look is due."
+      ]
+     ]
+    },
+    {
+     "title": "Day 3, more dead muscle",
+     "stem": "A dismounted blast casualty arrives from another Role 2. They had a below-knee amputation that was revised to through-knee yesterday. Today there's new dead muscle again. They've had 14 units of blood and have no perineal wound.",
+     "qa": [
+      [
+       "Did they meet the first-look fungal criteria?",
+       "No. Dismounted blast is the only one of the four."
+      ],
+      [
+       "Why worry now?",
+       "The amputation level is climbing and necrosis keeps coming back after two debridements."
+      ],
+      [
+       "What changes today?",
+       "High-volume Dakin's irrigation and Dakin's wet-to-dry dressings. Send tissue and follow the JTS fungal guideline."
+      ],
+      [
+       "Someone suggests a vacuum dressing. Your view?",
+       "Not now. The JTS fungal guideline says to avoid early negative pressure in these wounds."
+      ],
+      [
+       "What must the transfer note say?",
+       "What was debrided, what still needs it, and any packing left inside."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# War Wounds (ID31)",
+    "## On arrival",
+    "- Antibiotic + tetanus",
+    "- Read the last operative note",
+    "- CT for debris and gas",
+    "## Debride",
+    "- Sharp, by layer",
+    "- Limb: longitudinal",
+    "- Trunk: Langer's lines",
+    "- Keep doubtful tissue if rechecking",
+    "## Irrigate",
+    "- 1–3 / 4–8 / 9+ L",
+    "- Bulb or gravity",
+    "- Potable water is fine",
+    "## Fungal risk",
+    "- Dismounted blast",
+    "- Above-knee amputation",
+    "- Perineal / GU / rectal",
+    "- &gt;20 units in 24 h",
+    "- 3 of 4 → Dakin's",
+    "## Dress",
+    "- Leave open",
+    "- Wet-to-dry every 12–24 h",
+    "- Vacuum 125 mmHg, ≤72 h",
+    "## Look again",
+    "- Every 24 h until viable",
+    "- Within 24 h before flight",
+    "- Close at definitive care",
+    "## Don't leave things behind",
+    "- Document packing",
+    "- Surgeon to surgeon",
+    "- X-ray before closing"
+   ]
+  },
+  {
+   "id": "ID62",
+   "slug": "wound-management-prolonged-field-care",
+   "title": "Acute Traumatic Wound Management in Prolonged Field Care",
+   "priority": "high",
+   "date": "24 Jul 2017",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/Wound_Management_PFC_24_Jul_2017_ID62.pdf",
+   "pages": 25,
+   "why": "When evacuation is days away, a medic may be doing the wound care and calling you for advice. You need to know what they can safely cut, what to leave alone, when to close, and which numbers in this 2017 document are out of date.",
+   "bottom_line": [
+    "<b>Ask one question first: can someone look again in 24–48 hours?</b> It decides how much tissue comes out.",
+    "<b>If yes, keep doubtful tissue</b> and re-examine. <b>If no, take it all out once</b>, pack it with a bulky dressing and leave it 4–7 days.",
+    "<b>Use the four Cs:</b> colour, contraction, consistency, circulation. Bleeding is the best sign. Colour is the worst.",
+    "<b>Only cut what you can control</b> with pressure or a tourniquet. Have blood ready for a large wound.",
+    "<b>The cleanest water you have is good enough.</b> Boil it for 3 minutes if it isn't potable, then cool it.",
+    "<b>When in doubt, leave it open.</b> Clean, low-tension lacerations can be closed within 12 hours, or 24 for the face and scalp.",
+    "<b>Infected?</b> Open it, debride it, change dressings once or twice a day, and treat for 7–10 days.",
+    "<b>Send photos early.</b> A remote surgeon can judge tissue from a good picture."
+   ],
+   "key_numbers": [
+    [
+     "Lidocaine maximum",
+     "3 mg/kg plain · 7 mg/kg with epinephrine"
+    ],
+    [
+     "Buffered lidocaine",
+     "9 mL lidocaine : 1 mL bicarbonate"
+    ],
+    [
+     "Irrigation",
+     "1–3 L · 4–8 L · 9 L or more"
+    ],
+    [
+     "Irrigation pressure",
+     "6–15 psi. A 35 mL syringe and 19 G catheter gives about 8"
+    ],
+    [
+     "Boil nonpotable water",
+     "At least 3 min"
+    ],
+    [
+     "Tourniquet for debridement",
+     "Under 90 min total"
+    ],
+    [
+     "Watch for bleeding afterward",
+     "At least 1 h"
+    ],
+    [
+     "One-time debridement: bulky dressing",
+     "Leave 4–7 days, antibiotics 5 days or until closure"
+    ],
+    [
+     "Primary closure window",
+     "<12 h · 24 h for face or scalp"
+    ],
+    [
+     "Negative pressure",
+     "75–125 mmHg, change every 2–3 days (daily if infected)"
+    ],
+    [
+     "Infected wound antibiotics",
+     "7–10 days"
+    ],
+    [
+     "Suture removal",
+     "Face 4–5 · scalp 7 · chest and limbs 10–14 · back and joints 14–21 days"
+    ],
+    [
+     "Not healed",
+     "By 2 weeks: look for infection, poor blood flow, poor nutrition"
+    ]
+   ],
+   "flow": [
+    "<b>Plan</b> → photos and a call. Agree on the evacuation time and how many looks you'll get.",
+    "<b>Pain control</b> → local or nerve block, ketamine if needed.",
+    "<b>Bleeding control first</b> → tourniquet above a large limb wound. Have blood available.",
+    "<b>Irrigate</b> → by size, with the cleanest water you have.",
+    "<b>Debride</b> → can recheck in 24–48 h: keep doubtful tissue. Can't recheck: remove it.",
+    "<b>Dress</b> → vacuum, or wet-to-dry once or twice a day, or one bulky dry dressing for 4–7 days.",
+    "<b>Antibiotic and tetanus</b> → use the current JTS infection guideline.",
+    "<b>Reassess</b> → clean: delayed closure at 3–7 days. Infected: reopen, debride, treat."
+   ],
+   "pitfalls": [
+    "<b>Judging muscle by colour.</b> Bruised muscle can be dark and alive.",
+    "<b>Being too gentle when it's your only chance.</b> Dead tissue left under a dressing for 5 days feeds infection.",
+    "<b>Wetting a wet-to-dry dressing before removing it.</b> That loses the debridement.",
+    "<b>Closing punctures and most bites.</b> Let them drain and heal on their own.",
+    "<b>Probing a chest wound.</b> You can create a pneumothorax. A chest tube goes through a separate clean incision.",
+    "<b>Pulling out fragments.</b> Most metal can stay. Leave anything stuck in a vital structure or the eye.",
+    "<b>Ultrasound on a possible open globe.</b> Contraindicated. Shield it, with nothing underneath.",
+    "<b>Copying the Dakin's recipe without checking.</b> 5 mL of 5.25% bleach in 1 L already makes about 0.026%. The guideline calls that half-strength and says to dilute it 1:10 again, which gives about 0.003%. Ask pharmacy for a verified recipe.",
+    "<b>Copying the formaldehyde recipe.</b> A 5 mg tablet in 100 mL is 0.005%, not the 5% stated. Use steam or dry heat, or call for advice."
+   ],
+   "caf_notes": [
+    "<b>The antibiotics here are from 2017.</b> The <a href='https://jts.health.mil/assets/docs/cpgs/Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf'>JTS infection guideline (Nov 2026)</a> now recommends cefadroxil 1 g by mouth, or ceftriaxone 2 g if the patient can't swallow, when surgery is delayed. For a penetrating eye injury it lists levofloxacin 750 mg daily first, with moxifloxacin 400 mg as the alternative.",
+    "<b>Tetanus globulin:</b> the <a href='https://www.canada.ca/en/public-health/services/publications/healthy-living/canadian-immunization-guide-part-4-active-vaccines/page-22-tetanus-toxoid.html'>Canadian dose</a> is 250 units from age 7 up. This guideline lists 500 units for contaminated wounds.",
+    "<b>Rabies:</b> in Canada, immune globulin comes through public health, which should be consulted about each possible exposure. See the <a href='https://www.canada.ca/en/public-health/services/publications/healthy-living/canadian-immunization-guide-part-4-active-vaccines/page-18-rabies-vaccine.html'>Canadian Immunization Guide</a>. Before deploying, ask how you'd get it overseas.",
+    "<b>Set up the photo link early.</b> Confirm which secure system you may use to send wound photos.",
+    "<b>Scope of practice:</b> ask which of these steps your medics are trained and authorized to do. I found no public CAF version of this guideline."
+   ],
+   "cards": [
+    {
+     "t": "Doubtful muscle:<br>Can recheck in 24–48 h: {{c1::Keep it}}<br>Only one chance: {{c1::Remove it}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Muscle viability, the four Cs: {{c1::Colour, contraction, consistency, circulation::4}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Muscle viability:<br>Best sign: {{c1::Bleeds with minor trauma}}<br>Least reliable: {{c1::Colour}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Lidocaine maximum:<br>Plain: {{c1::3 mg/kg}}<br>With epinephrine: {{c1::7 mg/kg}}",
+     "x": "1% = 10 mg/mL.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Field irrigation, small wound: {{c1::35 mL syringe + 19 G catheter}}",
+     "x": "About 8 psi. Over 15 psi damages tissue.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Only nonpotable water for irrigation: {{c1::Boil ≥3 min, then cool}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Don't debride an area larger than you can: {{c1::Control with pressure or a tourniquet}}",
+     "x": "Then watch for bleeding for at least 1 h.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Bone fragments:<br>Loose: {{c1::Remove}}<br>Attached to muscle: {{c1::Leave}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "One-time debridement (Red Cross method), dressing: {{c1::Bulky and dry, left 4–7 days}}",
+     "x": "Antibiotics for 5 days or until closure.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Bulky dressing removed on day 5:<br>Clean: {{c1::Stuck on, ammonia-like smell}}<br>Infected: {{c1::Slides off on pus, foul smell}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clean laceration, primary closure within: {{c1::12 h}}<br>Face or scalp: {{c1::24 h}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Wet-to-dry dressing removal: {{c1::Don't moisten it}}",
+     "x": "Pulling it off dry does the debriding.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Closed wound, day 3, more pain, redness and pus.<br>Mx: {{c1::Reopen, debride, antibiotics 7–10 days::3}}",
+     "x": "Dressings once or twice a day.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Infected wound, no supplies left. Dressing: {{c1::Sugar or honey, daily}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Suspected open globe:<br>Do: {{c1::Rigid shield, antibiotic, head up::3}}<br>Don't: {{c2::Pad underneath, ultrasound::2}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Suture removal, days:<br>Face: {{c1::4–5}}<br>Scalp: {{c2::7}}<br>Limbs: {{c3::10–14}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "You can recheck the wound tomorrow. What about muscle that might be alive?",
+     "a": "Leave it and look again",
+     "d": [
+      "Remove it all now",
+      "Remove it only if the colour is dark",
+      "Cover it with a skin flap"
+     ],
+     "x": "With repeat looks every 24–48 hours, keep doubtful tissue."
+    },
+    {
+     "q": "There's no evacuation and only one chance to operate. What about doubtful muscle?",
+     "a": "Remove it with the dead tissue",
+     "d": [
+      "Leave it and close the skin",
+      "Leave it under a vacuum for two weeks",
+      "Inject antibiotic into it"
+     ],
+     "x": "Under a dressing for 4–7 days, dead tissue feeds infection."
+    },
+    {
+     "q": "Which finding best shows that muscle is alive?",
+     "a": "It bleeds with minor trauma",
+     "d": [
+      "It's the same red as healthy muscle nearby",
+      "It feels soft and breaks apart",
+      "It's warm"
+     ],
+     "x": "Circulation is the best sign. Colour is the least reliable."
+    },
+    {
+     "q": "What's the maximum dose of plain lidocaine in this guideline?",
+     "a": "3 mg/kg",
+     "d": [
+      "1 mg/kg",
+      "7 mg/kg",
+      "10 mg/kg"
+     ],
+     "x": "7 mg/kg is the limit with epinephrine."
+    },
+    {
+     "q": "A medic has only river water. How should they prepare it for irrigation?",
+     "a": "Boil for 3 min, then cool it",
+     "d": [
+      "Filter it through gauze",
+      "Add iodine and use it straight away",
+      "Don't irrigate at all"
+     ],
+     "x": "Use the cleanest water available, cooled to body temperature."
+    },
+    {
+     "q": "A medic wants to debride a large thigh wound. What's the first priority?",
+     "a": "A bleeding control plan",
+     "d": [
+      "A wound culture",
+      "Starting a vacuum dressing",
+      "A full sterile field with gowns and drapes"
+     ],
+     "x": "Large debridements bleed. Use a tourniquet and have blood ready."
+    },
+    {
+     "q": "Which wound could be closed right away?",
+     "a": "A clean 6 h forearm cut, no tension",
+     "d": [
+      "A clean 18 h forearm cut, no tension",
+      "A 2 h dog bite puncture to the hand",
+      "A fragment wound with some skin loss"
+     ],
+     "x": "The limit is 12 hours, or 24 for the face and scalp."
+    },
+    {
+     "q": "On day 5 the bulky dressing is stuck on, stained and smells of ammonia. What does that mean?",
+     "a": "Clean and ready to close",
+     "d": [
+      "Pseudomonas infection",
+      "It should have been changed daily",
+      "Gas gangrene until proven otherwise"
+     ],
+     "x": "An infected dressing slides off on a layer of pus."
+    },
+    {
+     "q": "How should a wet-to-dry dressing come off?",
+     "a": "Dry, without moistening it",
+     "d": [
+      "Soaked in saline first",
+      "Under running tap water",
+      "Cut out in layers and left partly in place"
+     ],
+     "x": "Pulling it off dry debrides the wound."
+    },
+    {
+     "q": "A closed wound is red, painful and draining pus. What comes first?",
+     "a": "Open the wound and debride it",
+     "d": [
+      "Oral antibiotics and recheck in 3 days",
+      "Needle aspiration through the sutures",
+      "A vacuum dressing over the closed skin"
+     ],
+     "x": "Closed infected wounds must be reopened."
+    },
+    {
+     "q": "Which action is wrong in a suspected open globe?",
+     "a": "Bedside eye ultrasound",
+     "d": [
+      "Rigid eye shield",
+      "Ondansetron for nausea",
+      "Raising the head of the stretcher"
+     ],
+     "x": "Ultrasound is contraindicated."
+    },
+    {
+     "q": "A chest wall wound may enter the chest. How should a medic clean it?",
+     "a": "Debride minimally and don't probe",
+     "d": [
+      "Explore with a finger to find the depth",
+      "Irrigate deeply with 9 L under pressure",
+      "Put the chest tube through the wound"
+     ],
+     "x": "Probing can cause a pneumothorax. Tubes go through clean skin."
+    }
+   ],
+   "cases": [
+    {
+     "title": "Four days from surgery",
+     "stem": "A medic calls from a remote post. A partner force soldier has a 10-hour-old fragment wound to the calf, 8 cm long and full of dirt. The foot is warm with a pulse. Evacuation isn't possible for at least 4 days, and supplies allow only one proper debridement.",
+     "qa": [
+      [
+       "What do you want before advising?",
+       "Photos or video, neurovascular exam, vaccine history, supplies, blood availability and the medic's training."
+      ],
+      [
+       "How much tissue should come out?",
+       "Everything dead and everything doubtful. There won't be a second look at 24–48 hours."
+      ],
+      [
+       "How do you keep it safe?",
+       "Pain control, tourniquet under 90 minutes, only cut what can be controlled, then watch for bleeding for at least an hour."
+      ],
+      [
+       "What dressing?",
+       "Bulky, dry and absorbent. Leave it 4–7 days if there are no signs of infection."
+      ],
+      [
+       "Antibiotics and tetanus?",
+       "Antibiotics for 5 days or until closure with this method. Give tetanus vaccine, plus immune globulin if the history is unknown."
+      ],
+      [
+       "Would the plan change if a helicopter came tomorrow?",
+       "Yes. Keep doubtful tissue and let surgery look again within 24–48 hours."
+      ]
+     ]
+    },
+    {
+     "title": "The dressing slides off",
+     "stem": "It's day 5 after a one-time debridement of a forearm wound. The dressing slides off without sticking. The surface is dull and greyish-red with a foul smell. The patient has a temperature of 38.7°C and a heart rate of 112. Evacuation is still uncertain.",
+     "qa": [
+      [
+       "What does the dressing tell you?",
+       "It's infected. A clean one sticks and smells of ammonia. Pus makes it slide off."
+      ],
+      [
+       "What's the plan for closure?",
+       "None today. Debride again, and delay closure or let it heal on its own."
+      ],
+      [
+       "Antibiotics?",
+       "Treat for 7–10 days with a broad-spectrum drug, different from the prevention drug if possible. Get specialist advice."
+      ],
+      [
+       "Which dressings, and how often?",
+       "Once or twice a day. Dakin's wet-to-dry can help. Sugar or honey daily if supplies are gone."
+      ],
+      [
+       "When do you push harder for evacuation?",
+       "Now. Fever and tachycardia suggest a systemic infection, and severe wound infection can cost the limb or the life."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Wounds in Prolonged Care (ID62)",
+    "## Plan",
+    "- When can they leave?",
+    "- How many looks?",
+    "- Photos + remote surgeon",
+    "## Pain",
+    "- Local, block, ketamine",
+    "- Lidocaine 3 or 7 mg/kg",
+    "## Irrigate",
+    "- Cleanest water available",
+    "- Boil 3 min if nonpotable",
+    "- 1–3 / 4–8 / 9+ L",
+    "- 6–15 psi",
+    "## Debride",
+    "- Four Cs",
+    "- Recheck possible: keep doubtful",
+    "- One chance: remove doubtful",
+    "- Tourniquet &lt;90 min",
+    "## Dress",
+    "- Vacuum 75–125 mmHg",
+    "- Wet-to-dry 1–2 × a day",
+    "- Bulky dry 4–7 days",
+    "## Close",
+    "- &lt;12 h, clean, low tension",
+    "- Face / scalp: 24 h",
+    "- Delayed: 3–7 days",
+    "- Doubt → leave open",
+    "## Infected",
+    "- Reopen + debride",
+    "- 7–10 days",
+    "- Dakin's, honey or sugar",
+    "## Special",
+    "- Open globe: shield, no ultrasound",
+    "- Bites: leave open",
+    "- Chest: don't probe"
+   ]
+  }
+ ]
+}
