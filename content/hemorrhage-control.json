@@ -243,6 +243,7 @@
     "<b>Canadian input:</b> a Canadian Forces surgeon is listed among the guideline's previous contributors.",
     "<b>I found no public CAF guideline</b> for this injury pattern. Confirm with CAF Health Services which one your Role 2 follows."
    ],
+   "audio_note": "<b>The numbers match the guideline.</b> One detail is missing: the guideline's goal is to start clot prevention within 24 hours, once clotting recovers. '45 units' is an average across 385 US casualties, not a requirement for every patient.",
    "cards": [
     {
      "t": "Dismounted complex blast injury, typical pattern: {{c1::Both legs amputated, pelvic/perineal wounds, often an arm::3}}",
@@ -679,6 +680,7 @@
     "<b>A Canadian bleeding score:</b> <a href='https://www.canjsurg.ca/content/63/5/E422'>CAN-BLEED</a>, from Ottawa, uses blood pressure, exam, lactate, FAST and CT. A score of 2 or more was 97.7% sensitive for needing a major bleeding intervention. It hasn't been tested in deployed care.",
     "<b>I found no national Canadian or public CAF guideline</b> on bleeding pelvic fractures. Practise the packing steps with your deployed surgeon."
    ],
+   "audio_note": "<b>The numbers match the guideline.</b> Most of the explanations of why things work are the hosts' own. Three lines are too strong: a binder at the waist forcing the pelvis open, bleeding out 'in seconds', and packs past 48 hours 'virtually guaranteeing' infection. The 13% refers to anterior-posterior compression injuries only, not all pelvic X-rays.",
    "cards": [
     {
      "t": "Pelvic binder goes over the: {{c1::Greater trochanters}}",
