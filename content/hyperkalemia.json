@@ -288,6 +288,7 @@
     "<b>Improvised peritoneal dialysis has been done in theatre.</b> <a href='https://pubmed.ncbi.nlm.nih.gov/20453775/'>Four cases</a> from Iraq and Afghanistan used chest or abdominal drains, even after laparotomy, and it corrected fluid, acid and electrolytes. Two recovered, one died, one was lost to follow-up. Three current or retired Canadian medical officers contributed to this guideline.",
     "<b>I found no public CAF source</b> on which dialysis machine, if any, deploys. Ask before you go, and ask where the nearest one is."
    ],
+   "audio_note": "<b>The doses and thresholds match the guideline.</b> Three corrections. The hosts say calcium chloride may <i>only</i> go through a central line, but the guideline says central is <i>preferred</i>. They say high potassium lowers the heart cell's resting potential, but it brings it closer to firing (less negative). And the blood flow is <b>200 to 400 mL/min</b>, in case that line is hard to hear. Much of the other physiology is the hosts' own teaching.",
    "cards": [
     {
      "t": "Hyperkalemia with ECG changes, first drug: {{c1::IV calcium}}",
