@@ -213,6 +213,7 @@
  "cpgs": [
   {
    "id": "PHCOE-MH1",
+   "audio_note": "<b>The doses and times match the guideline. Three corrections:</b> (1) The hosts give only the 1-hour wait between IM olanzapine and an injected benzodiazepine. The Canadian label goes further and <b>doesn't recommend the combination</b>. (2) They say the tablet is first line because of that wait. The guideline's reason is that it works fast and needs no added drug. (3) The idea that evacuation reinforces the stress response is the hosts' wording. The guideline says that evacuated people are less likely to return to duty.",
    "slug": "acute-mental-health-emergencies",
    "title": "Mental Health Emergencies Far Forward",
    "priority": "high",
@@ -643,6 +644,7 @@
   },
   {
    "id": "PHCOE-MH2",
+   "audio_note": "<b>The numbers match the guideline. Three corrections:</b> (1) The cardiac check is for a suspected <b>panic attack</b>. For a frozen teammate, check quickly for injury and start iCOVER. (2) A panic attack usually lasts 20–30 minutes, not 'exactly'. (3) Benzodiazepines aren't banned for acute stress. The guideline says they work quickly, but to weigh the sedation. The caffeine mechanism is the hosts' own.",
    "slug": "combat-stress-sleep-mascal",
    "title": "Combat Stress, Sleep and Mass Casualty Recovery",
    "priority": "high",
@@ -1082,6 +1084,7 @@
   },
   {
    "id": "FRAME-HR",
+   "audio_note": "<b>The steps match the guide. Three corrections:</b> (1) The hosts call orange 'the working state'. The guide only says that activation rises from white to black, and to take a break as you approach red. (2) One hour on, 15 minutes off is an example to use <b>if possible</b>, not a strict rule. (3) A common scent <b>can</b> bring the memory back. The guide doesn't call the link permanent. The brain mechanisms are the hosts' own.",
    "slug": "working-with-human-remains",
    "title": "Working with Human Remains (FRAME)",
    "priority": "medium",
