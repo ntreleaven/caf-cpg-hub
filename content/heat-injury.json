@@ -283,6 +283,7 @@
     "<b>Units:</b> the McMahon score uses US units. Creatinine 1.4 mg/dL ≈ 124 µmol/L and 2.2 ≈ 194. Calcium 7.5 mg/dL ≈ 1.87 mmol/L. Phosphate 5.4 mg/dL ≈ 1.74 mmol/L.",
     "<b>Return to duty:</b> the US profiles don't map onto CAF rules. Use the stages as clinical guidance and write CAF medical employment limitations."
    ],
+   "audio_note": "<b>The numbers match the guideline.</b> Much of the explanation (why myoglobin clears early, why calcium rebounds, how each drug harms the kidney) is the hosts' own teaching, not quoted from it. They call the three to four week build-up fixed, but the guideline says it <i>may</i> take that long. The Canadian points are from this site, not the US guideline.",
    "cards": [
     {
      "t": "Exertional rhabdo, Dx: {{c1::Severe muscle symptoms, recent exertion, CK ≥5,000::3}}",
@@ -733,6 +734,7 @@
     "<b>CAF policy</b> is <a href='https://www.canada.ca/en/department-national-defence/corporate/policies-standards/defence-administrative-orders-directives/5000-series/5021/5021-2-heat-stress.html'>DAOD 5021-2, Heat Stress</a>. It requires removal from activity and first aid, but gives no clinical targets. I found no public CAF clinical protocol.",
     "<b>Newer critical care guideline:</b> the <a href='https://pubmed.ncbi.nlm.nih.gov/39982186/'>Society of Critical Care Medicine (2025)</a> agrees. Active cooling, immersion first where available, and no drugs to lower the temperature."
    ],
+   "audio_note": "<b>The numbers match the guideline.</b> Three things to know. The hosts blame shivering when the temperature climbs early in cooling, but the guideline's explanation is narrowed blood vessels sending warm blood to the core. If one line about drinking too much water sounds like <i>hyper</i>natremia, it should be <b>hypo</b>natremia, low sodium. And warm ice sheets trap heat, but 'cook your patient' is the hosts' exaggeration.",
    "cards": [
     {
      "t": "Exertional heat stroke, Dx: {{c1::≥40°C + CNS dysfunction}}",

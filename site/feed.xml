@@ -190,4 +190,12 @@
 <description>Genitourinary: JTS CPG 29 Mar 2024 (v1.2)</description>
 <enclosure url="https://ntreleaven.github.io/caf-cpg-hub/audio/genitourinary/genitourinary-injury.m4a" length="8391967" type="audio/mp4"/>
 <guid isPermaLink="false">genitourinary-ID42</guid><pubDate>Tue, 29 Dec 2026 15:54:28 -0000</pubDate>
-<link>https://ntreleaven.github.io/caf-cpg-hub/genitourinary/genitourinary-injury.html</link></item></channel></rss>
+<link>https://ntreleaven.github.io/caf-cpg-hub/genitourinary/genitourinary-injury.html</link></item><item><title>Exertional Rhabdomyolysis</title>
+<description>Heat Injury: JTS CPG Sep 2025</description>
+<enclosure url="https://ntreleaven.github.io/caf-cpg-hub/audio/heat-injury/exertional-rhabdomyolysis.m4a" length="15257360" type="audio/mp4"/>
+<guid isPermaLink="false">heat-injury-ER</guid><pubDate>Tue, 29 Dec 2026 16:31:36 -0000</pubDate>
+<link>https://ntreleaven.github.io/caf-cpg-hub/heat-injury/exertional-rhabdomyolysis.html</link></item><item><title>Exertional Heat Illness</title>
+<description>Heat Injury: JTS CPG Jun 2024 (reposted Aug 2025)</description>
+<enclosure url="https://ntreleaven.github.io/caf-cpg-hub/audio/heat-injury/exertional-heat-illness.m4a" length="15142527" type="audio/mp4"/>
+<guid isPermaLink="false">heat-injury-EHI</guid><pubDate>Tue, 29 Dec 2026 16:31:37 -0000</pubDate>
+<link>https://ntreleaven.github.io/caf-cpg-hub/heat-injury/exertional-heat-illness.html</link></item></channel></rss>
