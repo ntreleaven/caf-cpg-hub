@@ -1,0 +1,1017 @@
+{
+ "cluster": {
+  "num": 21,
+  "slug": "hemorrhage-control",
+  "title": "Hemorrhage Control",
+  "blurb": "Bleeding a limb tourniquet can’t reach: blast amputations and the broken pelvis. Thoracotomy and REBOA are in Chest & Aortic Occlusion.",
+  "order": [
+   "ID22",
+   "ID34"
+  ],
+  "compare": [
+   {
+    "title": "Bleeding you can’t put a tourniquet on",
+    "cols": [
+     "Stops",
+     "Needs",
+     "Watch for"
+    ],
+    "rows": [
+     [
+      "Pelvic binder",
+      "Venous pelvic bleeding",
+      "Anyone, seconds",
+      "Too high, skin after 6 h"
+     ],
+     [
+      "Junctional tourniquet",
+      "Groin (common femoral)",
+      "Practice to place it well",
+      "Not effective if poorly placed"
+     ],
+     [
+      "Abdominal aortic tourniquet",
+      "Below the aortic bifurcation",
+      "Pain control or intubation",
+      "Bowel injury"
+     ],
+     [
+      "Zone 3 REBOA",
+      "Pelvis, groin, high thigh",
+      "Trained provider + surgeon ready",
+      "Ischemia, injured femoral site"
+     ],
+     [
+      "Preperitoneal packing",
+      "Pelvic veins and bone",
+      "Operating room",
+      "Out by 48 h"
+     ],
+     [
+      "Embolization",
+      "Pelvic arteries",
+      "Interventional radiology",
+      "Rarely available forward"
+     ]
+    ],
+    "note": "Slowing the trip to the operating room is the shared risk."
+   },
+   {
+    "title": "Hypotensive with an unstable pelvis",
+    "cols": [
+     "FAST positive",
+     "FAST negative"
+    ],
+    "rows": [
+     [
+      "First move",
+      "Laparotomy",
+      "Keep giving blood, go to the operating room"
+     ],
+     [
+      "Pelvis",
+      "Pack through a separate low incision",
+      "Pack, or embolize if available"
+     ],
+     [
+      "Stabilize",
+      "External fixator, binder if you can’t",
+      "External fixator, binder if you can’t"
+     ],
+     [
+      "Trap",
+      "Cutting into the pelvic hematoma",
+      "Believing the FAST rules out bleeding"
+     ]
+    ],
+    "note": "Both start with whole blood, binder, and chest and pelvic X-rays."
+   },
+   {
+    "title": "Internal iliac arteries: what each source says",
+    "cols": [
+     "Advice"
+    ],
+    "rows": [
+     [
+      "Blast guideline text",
+      "Temporary control, restore flow, avoid tying off both"
+     ],
+     [
+      "Pelvic guideline text",
+      "Temporary occlusion. Both tied only in extreme cases"
+     ],
+     [
+      "Pelvic guideline pathway",
+      "Lists tying off both if bleeding continues"
+     ]
+    ],
+    "note": "The safest reading: clamp or loop first, tie off both only to save a life."
+   },
+   {
+    "title": "Clock",
+    "cols": [
+     "Limit"
+    ],
+    "rows": [
+     [
+      "Transfusion and bleeding control",
+      "Within 40 min"
+     ],
+     [
+      "16 units of whole blood ready",
+      "First 60 min"
+     ],
+     [
+      "Binder skin check",
+      "Every 12 h once past 6 h"
+     ],
+     [
+      "Second debridement",
+      "Within 24 h"
+     ],
+     [
+      "Binder off",
+      "24 h if possible"
+     ],
+     [
+      "Shunt to repair",
+      "12–24 h"
+     ],
+     [
+      "Pelvic packs out",
+      "24–48 h"
+     ]
+    ]
+   }
+  ]
+ },
+ "cpgs": [
+  {
+   "id": "ID22",
+   "slug": "high-bilateral-amputations-blast",
+   "title": "High Bilateral Amputations and Dismounted Blast Injury",
+   "priority": "high",
+   "date": "05 Aug 2024 (v1.2; metrics updated Apr 2026)",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/High_Bilateral_Amputations_Dismounted_Complex_Blast_Injury_05_Aug_2024_ID22_v1.2.pdf",
+   "pages": 20,
+   "why": "This patient bleeds to death in minutes and can empty your blood supply in an hour. You decide the order: blood before tube, tourniquets checked again and again, and when one casualty is more than your team can carry.",
+   "bottom_line": [
+    "<b>Blood before the airway.</b> Intubating an empty heart causes arrest. Start with a nasal airway and assisted breaths.",
+    "<b>8 units of whole blood per above-knee amputation.</b> Two legs means 16 units ready for the first hour.",
+    "<b>No crystalloid.</b> Activate massive transfusion and the walking blood bank early.",
+    "<b>Recheck every tourniquet</b> as the pressure comes up. They usually need tightening.",
+    "<b>Too high for a tourniquet?</b> Junctional tourniquet, or Zone 3 REBOA if trained. Don't delay the operating room.",
+    "<b>Bind the pelvis</b> on arrival, then swap to an external fixator in the operating room.",
+    "<b>First operation: stop bleeding, clean, get out.</b> No wound vacuum, rarely a colostomy.",
+    "<b>Second look within 24 hours.</b> Scope the rectum before leaving the operating room if the perineum is hit."
+   ],
+   "key_numbers": [
+    [
+     "Whole blood",
+     "8 units per above-knee amputation"
+    ],
+    [
+     "Both legs, first 60 min",
+     "16 whole blood, or 16 red cells + 16 plasma + 3 platelets"
+    ],
+    [
+     "Average use",
+     "45 units in 24 h (385 casualties, 2010–2021)"
+    ],
+    [
+     "Massive / ultra-massive",
+     ">10 / >20 units in 24 h"
+    ],
+    [
+     "Bleeding control and transfusion",
+     "Within 40 min"
+    ],
+    [
+     "IV access",
+     "16 gauge or larger, or 8.5 Fr central line above the diaphragm"
+    ],
+    [
+     "Irrigation",
+     "9 L per limb"
+    ],
+    [
+     "Second debridement",
+     "Within 24 h, then about every 24 h for the first 72 h"
+    ],
+    [
+     "Arterial shunt → repair",
+     "12–24 h"
+    ],
+    [
+     "Fungal infection risk",
+     "3 of 4 factors"
+    ],
+    [
+     "Clots with leg amputation",
+     "DVT 11.2% · PE 13.7%"
+    ],
+    [
+     "Clot prevention",
+     "As soon as clotting recovers, goal within 24 h"
+    ]
+   ],
+   "flow": [
+    "<b>Before arrival</b> → warm whole blood on the rapid infuser. Call the walking blood bank.",
+    "<b>T: Tourniquets</b> on every injured limb, binder on the pelvis.",
+    "<b>A: Access.</b> The fastest large line, neck or uninjured arm. Don't rely on the IO alone.",
+    "<b>R: Resuscitate</b> with blood. Keep warm. Retighten tourniquets.",
+    "<b>O: Operate.</b> Control vessels as far down the limb as you can, stabilize the pelvis, debride.",
+    "<b>T: Temporize.</b> Shunt, leave the abdomen open, pack.",
+    "<b>Arrested on arrival?</b> → CPR + central line + blood. Ultrasound the chest. Thoracotomy only once blood is running.",
+    "<b>After</b> → CT head to pelvis, clot prevention, back to the operating room within 24 h."
+   ],
+   "pitfalls": [
+    "<b>Tubing first.</b> Confusion is usually blood loss. Sedation and positive pressure can stop the heart.",
+    "<b>Dry stumps look controlled.</b> They may just have no pressure. Expect bleeding once blood goes in.",
+    "<b>Trusting the IO.</b> They often fall out in transport.",
+    "<b>Releasing a tourniquet without warning anesthesia.</b> Have blood, calcium and bicarbonate ready, and be prepared to hyperventilate.",
+    "<b>Tying off the internal iliacs.</b> Clamp or loop them for a while, then restore flow. Ligation leads to necrosis and fungal infection.",
+    "<b>Wound vacuum at the first operation.</b> It can increase bleeding and hide it.",
+    "<b>A guillotine amputation.</b> Keep length, skin and muscle.",
+    "<b>A normal rectal exam or CT.</b> Neither rules out a rectal injury.",
+    "<b>Broad antibiotics by reflex.</b> This guideline wants a first-generation cephalosporin. The JTS pelvic guideline's supply list includes broad-spectrum drugs for open fractures. Follow the JTS infection guideline."
+   ],
+   "caf_notes": [
+    "<b>The CAF has a Canadian whole blood supply.</b> <a href='https://engage.blood.ca/whole-blood/faqs'>Canadian Blood Services</a> has provided low-titre group O whole blood since October 2022. It's leukocyte-reduced and kept at 1–6°C for up to 21 days. Titre cutoff: under 1/128.",
+    "<b>Do the math before you deploy.</b> One bilateral above-knee casualty needs 16 units in the first hour. Ask how many your site holds and how fast the walking blood bank can start.",
+    "<b>Don't assume REBOA skills.</b> In a <a href='https://www.traumacanada.org/wp-content/uploads/2021/10/Trauma-2021.pdf'>2021 survey</a>, only 6 of 22 Canadian level 1 trauma centres had a REBOA program. Your surgeon may never have placed one.",
+    "<b>Canadian input:</b> a Canadian Forces surgeon is listed among the guideline's previous contributors.",
+    "<b>I found no public CAF guideline</b> for this injury pattern. Confirm with CAF Health Services which one your Role 2 follows."
+   ],
+   "cards": [
+    {
+     "t": "Dismounted complex blast injury, typical pattern: {{c1::Both legs amputated, pelvic/perineal wounds, often an arm::3}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Both legs gone above the knee, drowsy, no radial pulse, airway clear.<br>First: {{c1::Blood}}<br>Not yet: {{c1::Intubation}}",
+     "x": "Positive pressure on an empty heart causes arrest.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Whole blood to prepare, per above-knee amputation: {{c1::8 units}}",
+     "x": "Both legs: 16 in the first hour.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Bilateral high amputations, crystalloid? {{c1::None}}",
+     "x": "Whole blood, or balanced components.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Best resuscitation line: {{c1::The one placed fastest}}",
+     "x": "Large bore, neck or uninjured arm. IOs fall out.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Blood pressure rising after transfusion, recheck: {{c1::Every tourniquet}}",
+     "x": "Usually need tightening.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Bleeding too high for a limb tourniquet, options: {{c1::Junctional tourniquet, abdominal aortic tourniquet, Zone 3 REBOA::3}}",
+     "x": "None should delay the operating room.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Blast amputee arrives with CPR in progress.<br>Presumed cause: {{c1::Hemorrhage}}<br>Mx: {{c1::Blood through a central line, continue CPR}}",
+     "x": "Blood must be running before thoracotomy.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Tourniquet coming down, anesthesia needs: {{c1::Blood, calcium, bicarbonate::3}}",
+     "x": "Plus hyperventilation for the acid load.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "First operation, avoid: {{c1::Wound vacuum, routine colostomy, guillotine amputation::3}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Internal iliac bleeding, preferred control: {{c1::Temporary clamp or loop}}",
+     "x": "Bilateral ligation: necrosis, fungal infection.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Iliac or common femoral vein injury: {{c1::Shunt or repair}}",
+     "x": "Don't ligate if avoidable.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Blast wounds to the perineum, before leaving the OR: {{c1::Proctoscopy}}",
+     "x": "Rectal exam and CT can miss it.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Blast wounds, second debridement within: {{c1::24 h}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Invasive fungal infection, risk factors: {{c1::Dismounted blast, above-knee amputation, perineal injury, >20 units in 24 h::4}}",
+     "x": "3 of 4: switch to Dakin's, daily OR.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "First antibiotic for blast amputation: {{c1::First-generation cephalosporin}}",
+     "x": "Debridement matters more.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "🍁 Whole blood for the CAF comes from: {{c1::Canadian Blood Services}}",
+     "x": "Low-titre group O, stored up to 21 days.",
+     "tags": [
+      "#HighYield"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Bilateral above-knee amputations, drowsy, breathing, systolic 60. What comes first?",
+     "a": "Whole blood through a large line",
+     "d": [
+      "Rapid sequence intubation with ketamine",
+      "2 L of warm crystalloid",
+      "CT head to pelvis"
+     ],
+     "x": "Intubating before filling the heart causes arrest."
+    },
+    {
+     "q": "How much whole blood should be ready for the first hour?",
+     "a": "About 16 units",
+     "d": [
+      "About 8 units",
+      "About 4 units",
+      "45 to 50 units"
+     ],
+     "x": "8 per above-knee amputation."
+    },
+    {
+     "q": "After 6 units, the pressure is 95 and the dressings are soaking. What do you check first?",
+     "a": "All the tourniquets",
+     "d": [
+      "The coagulation panel",
+      "The core temperature",
+      "The central line position"
+     ],
+     "x": "They loosen in effect as pressure returns."
+    },
+    {
+     "q": "Bleeding from the groin, above any tourniquet. The surgeon is 3 minutes away. Best bridge?",
+     "a": "A junctional tourniquet",
+     "d": [
+      "A second CAT on the stump",
+      "Zone 1 REBOA by an untrained provider",
+      "Blind clamping"
+     ],
+     "x": "It compresses the common femoral vessels."
+    },
+    {
+     "q": "A blast amputee arrives in cardiac arrest. Which step must come before thoracotomy?",
+     "a": "Start transfusing blood",
+     "d": [
+      "Bilateral chest X-ray",
+      "Two rounds of epinephrine",
+      "Endotracheal intubation and ventilation"
+     ],
+     "x": "The heart is empty."
+    },
+    {
+     "q": "What's the best dressing at the end of the first operation?",
+     "a": "Gauze soaked in Dakin's",
+     "d": [
+      "A negative pressure dressing",
+      "Primary closure",
+      "Occlusive film"
+     ],
+     "x": "Vacuum can increase and hide bleeding."
+    },
+    {
+     "q": "No rectal injury found, abdomen clean. Should they get a colostomy tonight?",
+     "a": "No, rarely needed at first",
+     "d": [
+      "Yes, for every perineal wound",
+      "Yes, if there's a pelvic fracture",
+      "Yes, once a fecal tube has failed"
+     ],
+     "x": "Reserve for rectal injury or very high suspicion."
+    },
+    {
+     "q": "Fragments in the buttock. Digital exam and CT are normal. What's still needed?",
+     "a": "Proctoscopy tonight",
+     "d": [
+      "Nothing more",
+      "Repeat CT in 24 hours",
+      "A rectal contrast enema"
+     ],
+     "x": "CT doesn't reliably exclude rectal injury."
+    },
+    {
+     "q": "Heavy pelvic bleeding at laparotomy. Preferred way to control the internal iliacs?",
+     "a": "Clamp them temporarily",
+     "d": [
+      "Ligate both",
+      "Ligate one and embolize the other",
+      "Pack and close"
+     ],
+     "x": "Restore flow at this or the next operation."
+    },
+    {
+     "q": "Torn common femoral vein, patient still cold. What do you do with it?",
+     "a": "Shunt or repair it",
+     "d": [
+      "Ligate it",
+      "Pack and leave it",
+      "Leave it for Role 4 to explore"
+     ],
+     "x": "Even brief outflow helps the tissue."
+    },
+    {
+     "q": "Which patient meets the fungal infection risk threshold?",
+     "a": "Foot patrol blast, high amputation, 24 units",
+     "d": [
+      "Foot patrol blast, below-knee amputation, 8 units",
+      "Vehicle rollover, above-knee amputation, 12 units",
+      "Gunshot to the perineum, 22 units"
+     ],
+     "x": "Three of four factors."
+    },
+    {
+     "q": "When should they go back for a second washout?",
+     "a": "Within 24 hours",
+     "d": [
+      "At 48–72 hours",
+      "When fever appears",
+      "After arrival at Role 4"
+     ],
+     "x": "Blast wounds keep evolving."
+    }
+   ],
+   "cases": [
+    {
+     "title": "Sixteen units",
+     "stem": "Role 2. Five minutes' warning: one casualty from a buried device, both legs gone above the knee, left hand gone, tourniquets on, IO in the sternum. You have 10 units of whole blood.",
+     "qa": [
+      [
+       "What do you do before they arrive?",
+       "Prime the rapid infuser with warm whole blood, activate massive transfusion and the walking blood bank, warm the operating room, put a binder on the litter."
+      ],
+      [
+       "Why isn't 10 units enough?",
+       "Plan on 8 per above-knee amputation: 16 in the first hour. Average use was 45 in 24 hours."
+      ],
+      [
+       "They're grey and muttering. The anesthetist wants to intubate. You say?",
+       "Not yet. Nasal airway, assist breathing, blood first."
+      ],
+      [
+       "The sternal IO won't run. Next?",
+       "The fastest large line: subclavian, internal jugular or the good arm."
+      ],
+      [
+       "Pressure reaches 90. What now?",
+       "Recheck and tighten every tourniquet."
+      ],
+      [
+       "The right stump still bleeds from the groin crease. Options?",
+       "Junctional tourniquet, or Zone 3 REBOA if trained and no abdominal injury. Keep moving to the operating room."
+      ]
+     ]
+    },
+    {
+     "title": "Getting out of the operating room",
+     "stem": "Same patient, 70 minutes into surgery. Bleeding is controlled and the pelvis is fixed. Temp 34.8°C. There are fragments in the perineum. The surgeon asks what's left.",
+     "qa": [
+      [
+       "What must be looked at before leaving?",
+       "The rectum. Proctoscopy, even if the rectal exam is normal."
+      ],
+      [
+       "Someone offers a wound vacuum. Your view?",
+       "Not tonight. Use gauze with Dakin's."
+      ],
+      [
+       "The testes are exposed, skin gone. What do you do?",
+       "Wrap them in petroleum gauze. Save the tissue."
+      ],
+      [
+       "Should the stumps be tidied into neat amputations?",
+       "No. Keep length and any living skin or muscle."
+      ],
+      [
+       "24 units given. What infection risk do you flag?",
+       "Invasive fungal infection. They have all four factors. Three is enough."
+      ],
+      [
+       "What goes in the evacuation message?",
+       "Second debridement due within 24 hours, nothing by mouth for the flight, clot prevention plan."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Blast Amputations",
+    "## Before arrival",
+    "- Warm whole blood",
+    "- Walking blood bank",
+    "- Binder on the litter",
+    "## Resuscitate",
+    "- Blood before tube",
+    "- 8 units per leg",
+    "- No crystalloid",
+    "- Retighten tourniquets",
+    "## Too high",
+    "- Junctional tourniquet",
+    "- Zone 3 REBOA",
+    "- Don't delay surgery",
+    "## Arrested",
+    "- Blood + CPR",
+    "- Then thoracotomy",
+    "## First operation",
+    "- Control distally",
+    "- Clamp, don't ligate",
+    "- External fixator",
+    "- Scope the rectum",
+    "- No wound vacuum",
+    "## After",
+    "- Back in 24 h",
+    "- Fungal risk: 3 of 4",
+    "- Clot prevention",
+    "## 🍁 Canada",
+    "- CBS whole blood, 21 days",
+    "- Few REBOA programs"
+   ]
+  },
+  {
+   "id": "ID34",
+   "slug": "pelvic-fracture-care",
+   "title": "Pelvic Fracture Care",
+   "priority": "high",
+   "date": "17 Feb 2026 (v1.1)",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/Pelvic_Fracture_Care_17_Feb_2026_ID34v1.1.pdf",
+   "pages": 18,
+   "why": "An unstable pelvis can hold a lethal bleed you can't see or compress. As team leader you put the binder in the right place, decide laparotomy or packing, and stop anyone from opening the hematoma.",
+   "bottom_line": [
+    "<b>Binder over the greater trochanters,</b> not the iliac crests. Buckle over the pubic symphysis.",
+    "<b>Two questions:</b> is the patient stable, and is the pelvis stable?",
+    "<b>Whole blood early.</b> Most of the bleeding is venous.",
+    "<b>X-ray with the binder on.</b> Release it for a second film only if the patient is stable.",
+    "<b>FAST positive and hypotensive</b> → laparotomy. Keep the incision out of the pelvic hematoma.",
+    "<b>FAST negative, still under 90</b> → preperitoneal packing plus external fixation, or embolization if you have it.",
+    "<b>Open fracture?</b> Rectal and vaginal exams. Half of these patients die.",
+    "<b>Binder off within 24 hours</b> if you can, packs out within 48."
+   ],
+   "key_numbers": [
+    [
+     "Bleeding source",
+     "Venous >70% · arterial 15–25% · the rest bone"
+    ],
+    [
+     "Mortality",
+     "Unstable patient >40% · open fracture 50%"
+    ],
+    [
+     "Combat pelvic fractures",
+     "71% open · 63% with a leg amputation"
+    ],
+    [
+     "Give blood if",
+     "Systolic <100, or <110 with suspected brain injury"
+    ],
+    [
+     "Go to packing if",
+     "Systolic <90 despite binder and blood"
+    ],
+    [
+     "Packs",
+     "3–4 on each side"
+    ],
+    [
+     "Packs out",
+     "24–48 h, never later than 48 h"
+    ],
+    [
+     "Binder over 6 h",
+     "Skin check at least every 12 h"
+    ],
+    [
+     "Binder limit",
+     "24 h if possible"
+    ],
+    [
+     "External fixator pins",
+     "2 fingerbreadths behind the ASIS, 2 per side"
+    ],
+    [
+     "Missed with a binder on",
+     "~13% of anterior-posterior compression injuries"
+    ],
+    [
+     "Needs a bleeding procedure",
+     "Anterior-posterior compression 72% · lateral compression 25%"
+    ]
+   ],
+   "flow": [
+    "<b>Blast, crush or hypotension</b> → binder ready on the litter before transfer.",
+    "<b>Shock</b> → whole blood, TXA, binder. Tape the knees and feet together.",
+    "<b>Look for other bleeding</b> → chest X-ray, pelvic X-ray, FAST, limbs, perineum.",
+    "<b>FAST positive + hypotensive</b> → laparotomy. Pack the pelvis through a separate low incision.",
+    "<b>FAST negative + hypotensive</b> → packing or embolization, plus external fixation.",
+    "<b>Bridge</b> → Zone 3 REBOA if trained and a surgeon is ready.",
+    "<b>Still bleeding after good packing</b> → think artery: embolization, or temporary internal iliac control.",
+    "<b>Stable</b> → ICU, CT, plan fixation. Definitive surgery usually waits for Role 4."
+   ],
+   "pitfalls": [
+    "<b>Binder too high.</b> Over the iliac crests, it doesn't close the ring properly.",
+    "<b>Extending the laparotomy down into the hematoma.</b> It releases the pressure that's holding the bleeding.",
+    "<b>Packs inside the peritoneum.</b> They don't press on the bleeding veins.",
+    "<b>Packing without stabilizing.</b> Do both. Use a binder only if you can't place an external fixator.",
+    "<b>A negative FAST.</b> It doesn't rule out bleeding, and it doesn't see the retroperitoneum well.",
+    "<b>A normal X-ray with the binder on.</b> It can hide an unstable ring.",
+    "<b>The pathway and text disagree on the iliac arteries.</b> The pathway lists tying off both if bleeding continues. The text says only in extreme cases, because of necrosis and infection. Clamp or loop them temporarily first.",
+    "<b>The pathway says fluid and blood.</b> The text says blood products, whole blood preferred.",
+    "<b>Forgetting the skin.</b> Pressure injury is reported after 3–4 hours in a binder."
+   ],
+   "caf_notes": [
+    "<b>Few Canadian teams have REBOA.</b> A <a href='https://www.traumacanada.org/wp-content/uploads/2021/10/Trauma-2021.pdf'>2021 survey</a> found programs in 6 of 22 level 1 trauma centres, with a median of 2 cases each. Plan on binder, blood and packing.",
+    "<b>Embolization belongs at a major centre.</b> A <a href='https://pubmed.ncbi.nlm.nih.gov/37001975/'>2023 Canadian expert panel</a> listed it among treatments needing direct transport to the highest-level trauma centre. Forward, expect packing instead.",
+    "<b>A Canadian bleeding score:</b> <a href='https://www.canjsurg.ca/content/63/5/E422'>CAN-BLEED</a>, from Ottawa, uses blood pressure, exam, lactate, FAST and CT. A score of 2 or more was 97.7% sensitive for needing a major bleeding intervention. It hasn't been tested in deployed care.",
+    "<b>BC has a provincial pelvic trauma guideline.</b> <a href='https://www.phsa.ca/health-professionals/clinical-resources/stan-clinical-practice-guidelines/pelvis-summary-of-recommendations'>Its page</a> wouldn't open when I checked, so I haven't compared it. Worth a look if you work there.",
+    "<b>I found no national Canadian or public CAF guideline</b> on bleeding pelvic fractures. Practise the packing steps with your deployed surgeon."
+   ],
+   "cards": [
+    {
+     "t": "Pelvic binder goes over the: {{c1::Greater trochanters}}",
+     "x": "Buckle over the pubic symphysis.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Pelvic fracture bleeding, most common source: {{c1::Venous plexus (>70%)}}",
+     "x": "Arterial 15–25%.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Pelvic fracture, exam signs: {{c1::Pain on palpation, short internally rotated leg, perineal hematoma::3}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Unstable pelvic fracture, 4 steps: {{c1::Blood, stabilize the pelvis, find the source, stop the bleeding::4}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Binder on, first pelvic X-ray: {{c1::Leave the binder on}}",
+     "x": "Release only if hemodynamically stable.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Unstable pelvis, SBP 78 after blood, FAST positive.<br>Mx: {{c1::Laparotomy}}<br>Avoid: {{c1::Cutting into the pelvic hematoma}}",
+     "x": "Pack the pelvis through a separate low incision.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Binder on, 6 units given, SBP 82, FAST negative.<br>Mx: {{c1::Preperitoneal packing + external fixation}}",
+     "x": "Or embolization if available.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Preperitoneal packs: {{c1::3–4}} per side, out within {{c1::48 h}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Preperitoneal packing controls: {{c1::Venous and bone bleeding}}<br>Not: {{c1::Arterial}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Still unstable after good pelvic packing, source: {{c1::Arterial}}<br>Mx: {{c1::Embolization}}",
+     "x": "Can't? Temporary internal iliac control.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Binder on more than 6 h: {{c1::Check skin every 12 h}}",
+     "x": "Off by 24 h if possible.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Iliac crest pins go: {{c1::2 fingerbreadths behind the ASIS}}",
+     "x": "Two per side. No fluoroscopy needed.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Open pelvic fracture, always do: {{c1::Rectal and vaginal exams}}",
+     "x": "Mortality about 50%.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Pelvic fracture type most likely to need a bleeding procedure: {{c1::Anterior-posterior compression}}",
+     "x": "72% vs 25% for lateral compression.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Pelvic fracture, use a fixator instead of a binder if: {{c1::Perineal or rectal wounds, binder won't hold it, pressure sores::3}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Definitive pelvic fixation usually happens at: {{c1::Role 4}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Where should the pelvic binder sit?",
+     "a": "Over the greater trochanters",
+     "d": [
+      "Over the iliac crests",
+      "At the level of the umbilicus",
+      "Just below the anterior superior iliac spines"
+     ],
+     "x": "The most common error is too high."
+    },
+    {
+     "q": "Binder on, systolic 85. You want a pelvic X-ray. What do you do with the binder?",
+     "a": "Leave it cinched down",
+     "d": [
+      "Release it for the film",
+      "Slide it up",
+      "Loosen it halfway"
+     ],
+     "x": "Release only if stable."
+    },
+    {
+     "q": "What does most of the bleeding in a pelvic fracture come from?",
+     "a": "Pelvic veins",
+     "d": [
+      "The internal iliac artery",
+      "The femoral artery",
+      "Broken bone surfaces"
+     ],
+     "x": "Over 70%, which is why closing the ring helps."
+    },
+    {
+     "q": "Hypotensive after 4 units, FAST positive, unstable pelvis. Next?",
+     "a": "Emergency laparotomy",
+     "d": [
+      "CT angiogram",
+      "Embolization",
+      "External fixation, then reassess"
+     ],
+     "x": "Abdominal blood plus shock goes to the operating room."
+    },
+    {
+     "q": "During that laparotomy, a large low midline hematoma is felt. What should the surgeon do?",
+     "a": "Stop the incision above it",
+     "d": [
+      "Open and evacuate it",
+      "Extend through it to the pubis",
+      "Pack it from inside"
+     ],
+     "x": "Cutting in releases the tamponade."
+    },
+    {
+     "q": "Binder on, FAST negative, systolic still 84 after blood. No radiology. Best next step?",
+     "a": "Pack the preperitoneal space",
+     "d": [
+      "Repeat FAST in 30 minutes",
+      "Watch in the ICU with more blood",
+      "Tie off both internal iliacs"
+     ],
+     "x": "Add external fixation."
+    },
+    {
+     "q": "Where do the packs go?",
+     "a": "Deep on each side of the bladder",
+     "d": [
+      "Inside the peritoneum",
+      "Through the perineal wound",
+      "Between the bladder and the pubis only"
+     ],
+     "x": "3–4 per side, rolled, placed posteriorly."
+    },
+    {
+     "q": "Well packed and fixed, still 80 systolic. Most likely source now?",
+     "a": "An arterial branch",
+     "d": [
+      "The venous plexus",
+      "Bone edges",
+      "The bladder wall and neck"
+     ],
+     "x": "Packing handles veins and bone."
+    },
+    {
+     "q": "When must preperitoneal packs come out?",
+     "a": "Within 48 hours",
+     "d": [
+      "Within the first 12 hours",
+      "At 5 days",
+      "When the fracture is definitively fixed"
+     ],
+     "x": "Usually 24–48 hours, in the operating room."
+    },
+    {
+     "q": "The binder has been on 8 hours and evacuation is delayed. What's needed?",
+     "a": "Skin checks every 12 hours",
+     "d": [
+      "Nothing further until 24 hours",
+      "Take it off now, no recheck",
+      "Loosen it for 10 minutes each hour"
+     ],
+     "x": "Hold the pelvis reduced while you look."
+    },
+    {
+     "q": "Large perineal wound, unstable pelvis, in the operating room. Best stabilization?",
+     "a": "An external fixator",
+     "d": [
+      "A binder left on alone",
+      "A sheet with towel clips",
+      "Skin traction on both legs"
+     ],
+     "x": "Gives access to the groin and perineum."
+    },
+    {
+     "q": "Which pattern most often needs a procedure to stop bleeding?",
+     "a": "Anterior-posterior compression",
+     "d": [
+      "Lateral compression with a sacral fracture",
+      "Isolated iliac wing",
+      "Single pubic ramus"
+     ],
+     "x": "72% versus 25% for lateral compression."
+    }
+   ],
+   "cases": [
+    {
+     "title": "Closing the book",
+     "stem": "Vehicle blast. A 30-year-old has pelvic pain and scrotal bruising, and the left leg is short. BP 84/50, HR 132. A medic has put a binder around the waist.",
+     "qa": [
+      [
+       "What's wrong with the binder?",
+       "Too high. Move it over the greater trochanters."
+      ],
+      [
+       "How do two people fit it well?",
+       "One presses the trochanters inward, the other tightens. Tape knees and feet together."
+      ],
+      [
+       "What do you give?",
+       "Whole blood, and TXA early."
+      ],
+      [
+       "Which three quick tests?",
+       "Chest X-ray, pelvic X-ray with the binder on, FAST."
+      ],
+      [
+       "FAST is negative and BP is 82 after 4 units. Plan?",
+       "Operating room: preperitoneal packing and external fixation."
+      ],
+      [
+       "There's blood at the meatus. What about the Foley?",
+       "JTS pelvic guideline: one gentle try. Any difficulty, retrograde urethrogram."
+      ]
+     ]
+    },
+    {
+     "title": "Packed, but still falling",
+     "stem": "Role 2 with one surgeon and no radiology. The pelvis is packed with 4 pads per side and a binder is on. BP was 100 and is now 78 again. The nearest embolization is 90 minutes away.",
+     "qa": [
+      [
+       "What does this suggest?",
+       "Arterial bleeding, or another source. Recheck chest, abdomen and limbs."
+      ],
+      [
+       "What stabilization would work better than the binder?",
+       "An external fixator. Pins go two fingerbreadths behind the ASIS."
+      ],
+      [
+       "What can the surgeon do to the internal iliacs?",
+       "Clamp or loop them temporarily. Tying off both is a last resort."
+      ],
+      [
+       "Could REBOA help?",
+       "Zone 3, if someone is trained and surgery is immediate."
+      ],
+      [
+       "BP holds at 95. What's the priority?",
+       "Evacuate to embolization and ICU as soon as they can travel."
+      ],
+      [
+       "What do you write in large letters on the handover?",
+       "Number of packs, time placed, out by 48 hours, binder time and last skin check."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Pelvic Fracture",
+    "## Binder",
+    "- Greater trochanters",
+    "- X-ray with it on",
+    "- Skin check every 12 h",
+    "- Off by 24 h",
+    "## Resuscitate",
+    "- Whole blood",
+    "- TXA",
+    "- SBP <100",
+    "## FAST positive",
+    "- Laparotomy",
+    "- Don't cut the hematoma",
+    "## FAST negative",
+    "- Still <90: pack",
+    "- 3–4 pads per side",
+    "- Add external fixator",
+    "- Out by 48 h",
+    "## Still bleeding",
+    "- Artery",
+    "- Embolize",
+    "- Clamp iliacs briefly",
+    "- Zone 3 REBOA",
+    "## Don't miss",
+    "- Rectum",
+    "- Vagina",
+    "- Urethra and bladder",
+    "## 🍁 Canada",
+    "- REBOA in 6 of 22 centres",
+    "- CAN-BLEED score"
+   ]
+  }
+ ]
+}
