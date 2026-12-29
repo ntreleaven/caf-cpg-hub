@@ -126,6 +126,8 @@ def cpg_page(cl, c, idx, total, audio_rel):
     rows = "".join(f"<tr><th>{k}</th><td>{v}</td></tr>" for k, v in c["key_numbers"])
     audio = (f'<audio controls preload="none" src="{audio_rel}"></audio>' if audio_rel
              else '<p class="muted">Episode not generated yet. The script is ready (link below).</p>')
+    if audio_rel and c.get("audio_note"):
+        audio += f'<p class="muted">{c["audio_note"]}</p>'
     caf = (f'<section class="caf"><h2>🍁 Canadian context <span class="flag">not from the CPG, verify locally</span></h2>'
            f'<ul>{li(c["caf_notes"])}</ul></section>') if c.get("caf_notes") else ""
     script_name = next((p.name for p in sorted((SCRIPTS / cl["slug"]).glob(f"{idx:02d}-*.md"))), None)
