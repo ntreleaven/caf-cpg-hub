@@ -1,0 +1,700 @@
+{
+ "cluster": {
+  "num": 22,
+  "slug": "hyperkalemia",
+  "title": "Hyperkalemia",
+  "blurb": "High potassium after crush, burns, shock or transfusion: the drugs that buy time, and dialysis with or without a machine.",
+  "order": [
+   "ID52"
+  ],
+  "compare": [
+   {
+    "title": "The drugs",
+    "cols": [
+     "Dose",
+     "Works in",
+     "Lasts",
+     "Watch for"
+    ],
+    "rows": [
+     [
+      "Calcium gluconate",
+      "1 g over 2–3 min",
+      "Immediate",
+      "30–60 min",
+      "High calcium"
+     ],
+     [
+      "Calcium chloride",
+      "1 g over 2–3 min",
+      "Immediate",
+      "30–60 min",
+      "Central line preferred"
+     ],
+     [
+      "Insulin + D50",
+      "10 units after 50 mL",
+      "10–20 min",
+      "4–6 h",
+      "Low glucose"
+     ],
+     [
+      "Salbutamol",
+      "10 mg nebulized",
+      "20–30 min",
+      "1–2 h",
+      "Fast heart rate"
+     ],
+     [
+      "Furosemide",
+      "40 mg IV (up to 200)",
+      "5 min",
+      "2 h",
+      "Hypotension, no urine"
+     ]
+    ],
+    "note": "Only furosemide in this table removes potassium. The rest protect or shift."
+   },
+   {
+    "title": "Binders",
+    "cols": [
+     "Dose",
+     "Works in",
+     "Avoid if"
+    ],
+    "rows": [
+     [
+      "Lokelma (best)",
+      "10 g three times a day for 48 h, then daily",
+      "1 h",
+      "Bowel obstruction, severe constipation"
+     ],
+     [
+      "Veltassa (better)",
+      "8.4 or 16.8 g daily",
+      "About 7 h",
+      "Same · keep 3 h from ciprofloxacin · refrigerate"
+     ],
+     [
+      "Kayexalate (good)",
+      "30 g by mouth",
+      ">2 h",
+      "Bowel injury, surgery or obstruction"
+     ]
+    ],
+    "note": "🍁 The Canadian labels for Lokelma and Veltassa say neither is an emergency treatment."
+   },
+   {
+    "title": "Machine or peritoneal?",
+    "cols": [
+     "Machine (CVVHD)",
+     "Peritoneal"
+    ],
+    "rows": [
+     [
+      "Needs",
+      "Machine, 12–14 Fr line, power, fluid",
+      "A drain, a surgeon, homemade fluid"
+     ],
+     [
+      "Start",
+      "3 L/h, zero potassium, blood flow 200–400",
+      "1 L, 1 h dwell, zero potassium"
+     ],
+     [
+      "Then",
+      "4K fluid once <6.0",
+      "2 L exchanges, 2–4 h dwells"
+     ],
+     [
+      "Removing fluid",
+      "Start at zero, or match hourly input",
+      "More dextrose"
+     ],
+     [
+      "Main problems",
+      "Clotting, access alarms",
+      "Leaks, infection, tight abdomen"
+     ]
+    ],
+    "note": "Recent laparotomy is a relative reason to avoid peritoneal dialysis, not an absolute one."
+   },
+   {
+    "title": "Homemade peritoneal fluid, potassium-free (add to 1 L of half-normal saline)",
+    "cols": [
+     "8.4% bicarbonate",
+     "D50",
+     "3% saline"
+    ],
+    "rows": [
+     [
+      "1.5% dextrose: normal or dry",
+      "40 mL",
+      "35 mL",
+      "60 mL"
+     ],
+     [
+      "2.5% dextrose: moderately overloaded",
+      "40 mL",
+      "60 mL",
+      "65 mL"
+     ],
+     [
+      "4.5% dextrose: severe pulmonary edema, stable BP",
+      "43 mL",
+      "105 mL",
+      "75 mL"
+     ]
+    ],
+    "note": "From Appendix D. Have a second person or pharmacist check the mix against the guideline."
+   },
+   {
+    "title": "Dry or overloaded?",
+    "cols": [
+     "Dry",
+     "Overloaded"
+    ],
+    "rows": [
+     [
+      "Circulation",
+      "Low BP, fast, pale",
+      "Normal or high BP, late edema"
+     ],
+     [
+      "Lungs",
+      "No specific finding",
+      "Crackles, effusion"
+     ],
+     [
+      "Ultrasound",
+      "Kissing ventricles, IVC collapses >50%",
+      "B lines, IVC stays wide"
+     ],
+     [
+      "Leg raise",
+      "BP responds",
+      "No response"
+     ],
+     [
+      "Treat",
+      "Balanced crystalloid",
+      "Furosemide"
+     ]
+    ],
+    "note": "No single sign is enough. Leg raise is unreliable with amputation, head injury, leg clot or a tight abdomen."
+   }
+  ]
+ },
+ "cpgs": [
+  {
+   "id": "ID52",
+   "slug": "hyperkalemia-and-dialysis",
+   "title": "Hyperkalemia and Dialysis in the Deployed Setting",
+   "priority": "high",
+   "date": "25 Apr 2022",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/Hyperkalemia_and_Dialysis_in_Deployed_Setting_25_Apr_2022_ID52.pdf",
+   "pages": 17,
+   "why": "Crushed or burnt muscle, shock and transfusion all raise potassium, and the kidneys may have stopped. Drugs only buy hours. You need to protect the heart, move the potassium, and decide early whether this patient flies out or gets dialysis where you are.",
+   "bottom_line": [
+    "<b>ECG changes or potassium over 6.5 → calcium.</b> It works at once but lasts only 30–60 minutes.",
+    "<b>Over 6.0 → insulin and dextrose,</b> with or without nebulized salbutamol.",
+    "<b>Flying soon, or rising fast?</b> Consider shifting at 5.5.",
+    "<b>Balanced crystalloid, not normal saline.</b> Saline causes acidosis and makes it worse. No crystalloid in uncontrolled bleeding.",
+    "<b>No bicarbonate for the potassium.</b> The 2022 update removed it.",
+    "<b>Shifting isn't removing.</b> Potassium only leaves by urine, bowel or dialysis.",
+    "<b>Still over 6.0 after drugs → dialysis.</b> Machine first, peritoneal if there's no machine.",
+    "<b>Dialysis at full speed and still rising? Look for dead muscle.</b> Call the surgeon."
+   ],
+   "key_numbers": [
+    [
+     "Calcium",
+     "1 g (10 mL of 10%) IV over 2–3 min · repeat at 5 min if ECG still abnormal"
+    ],
+    [
+     "Calcium lasts",
+     "30–60 min"
+    ],
+    [
+     "Insulin",
+     "10 units regular IV, after 50 mL of D50 (skip D50 if glucose >250 mg/dL, about 14 mmol/L)"
+    ],
+    [
+     "Insulin works in / lasts",
+     "10–20 min / 4–6 h"
+    ],
+    [
+     "Salbutamol",
+     "10 mg nebulized over 10 min · works in 20–30 min, lasts 1–2 h"
+    ],
+    [
+     "Furosemide",
+     "40 mg IV · up to 200 mg if the kidneys are injured"
+    ],
+    [
+     "Kidney injury",
+     "Creatinine up 0.3 mg/dL (about 27 µmol/L) in 48 h, or urine <0.5 mL/kg/h for 6 h"
+    ],
+    [
+     "Dialysis line",
+     "Right internal jugular first, 12–14 Fr, 15 cm"
+    ],
+    [
+     "Machine start",
+     "Blood flow 200–400 mL/min · dialysate 3 L/h, zero potassium"
+    ],
+    [
+     "Machine maximum",
+     "8.4 L/h of dialysate at 400 mL/min blood flow"
+    ],
+    [
+     "Switch to 4K fluid",
+     "Potassium <6.0 or ECG changes gone"
+    ],
+    [
+     "Peritoneal start",
+     "1 L in, 1 h dwell, continuous exchanges · then 2 L"
+    ],
+    [
+     "How common",
+     "Up to 34% of the most critically injured had kidney injury"
+    ]
+   ],
+   "flow": [
+    "<b>At risk</b> (rhabdo, shock, NSAIDs with dehydration, red cells, sepsis, blocked urine) → potassium, creatinine, hourly urine, ECG.",
+    "<b>ECG changes or >6.5</b> → calcium now. Repeat at 5 minutes if the ECG hasn't changed.",
+    "<b>>6.0</b> → D50 then insulin, plus or minus salbutamol. Check glucose within the hour.",
+    "<b>Fluid status</b> → dry or normal: balanced crystalloid, plus or minus furosemide. Overloaded: furosemide.",
+    "<b>Binder</b> → only if the bowel is intact and working. Slow.",
+    "<b>Still >6.0</b> → dialysis catheter, or evacuate to one.",
+    "<b>No machine</b> → peritoneal dialysis with a drain and homemade fluid.",
+    "<b>Machine at maximum, still high</b> → look for dead tissue."
+   ],
+   "pitfalls": [
+    "<b>Thinking calcium lowers potassium.</b> It only protects the heart, for under an hour.",
+    "<b>Forgetting the glucose.</b> With no urine, insulin lasts longer. Consider a D5W infusion.",
+    "<b>Losing the insulin effect mid-flight.</b> It lasts 4–6 hours. Plan the repeat dose before you load.",
+    "<b>Reaching for saline</b> because lactated Ringer's contains potassium. It has 4 mEq/L, which is lower than the patient's.",
+    "<b>Kayexalate after bowel injury.</b> Colon necrosis has been reported.",
+    "<b>Calcium chloride through a small vein.</b> It can kill tissue. Use gluconate peripherally.",
+    "<b>A subclavian dialysis line.</b> The vein can narrow and ruin later access.",
+    "<b>Routine heparin on the circuit.</b> Trauma patients bleed. Raise the blood flow first.",
+    "<b>The guideline's own slips.</b> Labs on dialysis are hourly in the flowchart but every 6 hours for calcium, magnesium and phosphate in the text: start hourly. Two appendix pointers are wrong: the starting prescription is in B, the homemade machine fluid is in C."
+   ],
+   "caf_notes": [
+    "<b>Binders are not emergency drugs in Canada.</b> The Canadian labels for <a href='https://pdf.hres.ca/dpd_pm/00084061.PDF'>Lokelma</a> and <a href='https://pdf.hres.ca/dpd_pm/00075173.PDF'>Veltassa</a> both say not to rely on them for life-threatening hyperkalemia, because they start too slowly. The US flowchart gives a binder alongside insulin. Treat it as an add-on.",
+    "<b>Albuterol is salbutamol.</b> 10 mg is two to four times the usual 2.5–5 mg asthma nebule.",
+    "<b>Canadian evidence agrees on the basics.</b> A <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC2952010/'>CMAJ review</a> (2010) also treats at 6.0, found insulin plus salbutamol better than either alone, and doesn't recommend routine bicarbonate. It suggests rechecking potassium in 1–2 hours and warns of rebound within 2 hours.",
+    "<b>The calcium salts aren't equal.</b> 10 mL of 10% chloride has about three times the calcium of 10 mL of gluconate. Know which your kit carries.",
+    "<b>Improvised peritoneal dialysis has been done in theatre.</b> <a href='https://pubmed.ncbi.nlm.nih.gov/20453775/'>Four cases</a> from Iraq and Afghanistan used chest or abdominal drains, even after laparotomy, and it corrected fluid, acid and electrolytes. Two recovered, one died, one was lost to follow-up. Three current or retired Canadian medical officers contributed to this guideline.",
+    "<b>I found no public CAF source</b> on which dialysis machine, if any, deploys. Ask before you go, and ask where the nearest one is."
+   ],
+   "cards": [
+    {
+     "t": "Hyperkalemia with ECG changes, first drug: {{c1::IV calcium}}",
+     "x": "1 g over 2–3 min. Repeat at 5 min if needed.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Calcium for hyperkalemia, lasts: {{c1::30–60 min}}",
+     "x": "Doesn't lower potassium.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Hyperkalemia, give calcium empirically above: {{c1::6.5}}<br>Shift with insulin above: {{c1::6.0}}",
+     "x": "mmol/L. Consider 5.5 if rising fast or about to evacuate.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Hyperkalemia, ECG changes: {{c1::Peaked T, flat P, wide QRS, bradycardia::4}}",
+     "x": "Then VT or VF.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Hyperkalemia, insulin dose: {{c1::10 units IV regular, after 50 mL D50}}",
+     "x": "Check glucose within 1 h.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Insulin in kidney failure, main risk: {{c1::Prolonged hypoglycemia}}",
+     "x": "Consider a D5W infusion.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Hyperkalemia, nebulized salbutamol dose: {{c1::10 mg}}",
+     "x": "Adds to insulin. Lasts 1–2 h.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Hyperkalemia, fluid of choice: {{c1::Lactated Ringer's or Plasma-Lyte}}<br>Avoid: {{c1::Normal saline}}",
+     "x": "Saline acidosis raises potassium.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Hyperkalemia, drug removed from the 2022 guideline: {{c1::Sodium bicarbonate}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Kayexalate, avoid after: {{c1::Bowel injury or surgery}}",
+     "x": "Colon necrosis.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "🍁 Lokelma for life-threatening hyperkalemia: {{c1::Too slow, add-on only}}",
+     "x": "Starts at about 1 h. Canadian label.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Crush injury, 20 mL of urine in 6 h, potassium 6.8 after calcium, insulin and salbutamol.<br>Mx: {{c1::Dialysis}}",
+     "x": "Threshold: still >6.0 despite drugs.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Clinical presentation: On dialysis at maximum flow, potassium still climbing.<br>Think: {{c1::Dead muscle}}<br>Mx: {{c1::Surgical debridement}}",
+     "x": "",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Burn patient, potassium 5.7 and rising, 5 h flight in 30 minutes.<br>Mx: {{c1::Shift the potassium now}}",
+     "x": "Consider treating at 5.5 before evacuation.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Dialysis catheter, best site: {{c1::Right internal jugular}}<br>Avoid: {{c1::Subclavian}}",
+     "x": "Femoral second, left internal jugular last.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Dialysis for hyperkalemia, starting fluid: {{c1::Zero potassium, 3 L/h}}",
+     "x": "Switch to 4K once <6.0.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Dialysis filter keeps clotting, first step: {{c1::Raise the blood flow}}",
+     "x": "Then cut fluid removal, then pre-filter saline. Heparin last.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "No dialysis machine, option: {{c1::Peritoneal dialysis}}",
+     "x": "JP drain or pediatric chest tube as the catheter.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Peritoneal dialysis for hyperkalemia, start with: {{c1::1 L, 1 h dwell, zero potassium::3}}",
+     "x": "Up to 2 L. Longer dwells once controlled.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Peritoneal dialysis, to remove more fluid: {{c1::Raise the dextrose}}",
+     "x": "1.5% → 2.5% → 4.5%.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Acute kidney injury, urine output: {{c1::<0.5 mL/kg/h for 6 h}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Potassium 7.2, wide QRS. What do you give first?",
+     "a": "IV calcium",
+     "d": [
+      "Insulin and dextrose",
+      "Nebulized salbutamol",
+      "Sodium zirconium cyclosilicate"
+     ],
+     "x": "Protect the heart, then shift."
+    },
+    {
+     "q": "The ECG is still abnormal 5 minutes after calcium. Next?",
+     "a": "Repeat the calcium",
+     "d": [
+      "Wait for the insulin",
+      "Give bicarbonate",
+      "Switch to magnesium instead"
+     ],
+     "x": "Then shift the potassium."
+    },
+    {
+     "q": "Potassium 6.3, normal ECG. What does the guideline suggest?",
+     "a": "D50 then insulin",
+     "d": [
+      "Calcium alone",
+      "Watch and repeat in 6 hours",
+      "Immediate dialysis"
+     ],
+     "x": "Shift above 6.0. Calcium is for >6.5 or ECG changes."
+    },
+    {
+     "q": "Potassium 5.7 and rising. The aircraft leaves in 30 minutes. What do you do?",
+     "a": "Shift it now",
+     "d": [
+      "Recheck on arrival",
+      "Nothing until 6.0",
+      "Cancel the flight"
+     ],
+     "x": "Consider treating at 5.5 before evacuation."
+    },
+    {
+     "q": "Dry patient, potassium 6.4, no bleeding. Which fluid?",
+     "a": "Lactated Ringer's",
+     "d": [
+      "Normal saline",
+      "Half-normal saline",
+      "Sodium bicarbonate infusion"
+     ],
+     "x": "Its potassium is lower than theirs. Saline causes acidosis."
+    },
+    {
+     "q": "No urine for 8 hours, insulin just given. What is the main danger over the next few hours?",
+     "a": "Low blood glucose",
+     "d": [
+      "Low sodium",
+      "Rebound acidosis",
+      "Pulmonary edema from D50"
+     ],
+     "x": "Insulin is cleared by the kidneys."
+    },
+    {
+     "q": "Glucose is 18 mmol/L, potassium 6.6. How do you change the insulin dose?",
+     "a": "Same insulin, no D50",
+     "d": [
+      "Half insulin, no D50",
+      "No insulin at all",
+      "Double insulin, full D50"
+     ],
+     "x": "Skip D50 above about 14 mmol/L."
+    },
+    {
+     "q": "Bowel resected yesterday, potassium 6.2. Which drug should you avoid?",
+     "a": "Kayexalate",
+     "d": [
+      "Insulin",
+      "Salbutamol",
+      "Calcium gluconate"
+     ],
+     "x": "Colon necrosis."
+    },
+    {
+     "q": "Why isn't Lokelma enough for a potassium of 7.0 with peaked T waves?",
+     "a": "It starts too slowly",
+     "d": [
+      "It needs a central line",
+      "It causes arrhythmia",
+      "It only works with urine output"
+     ],
+     "x": "Both Canadian binder labels say so."
+    },
+    {
+     "q": "When should drugs give way to dialysis?",
+     "a": "Over 6.0 despite treatment",
+     "d": [
+      "Over 5.0 after one dose",
+      "Only when the heart stops",
+      "Creatinine doubles, potassium normal"
+     ],
+     "x": "Also severe acidemia or fluid overload."
+    },
+    {
+     "q": "Where should the dialysis catheter go first?",
+     "a": "Right internal jugular",
+     "d": [
+      "Left internal jugular vein",
+      "Right subclavian",
+      "Either femoral vein"
+     ],
+     "x": "Lowest rate of catheter trouble."
+    },
+    {
+     "q": "The machine stops because access pressure is too negative. First move?",
+     "a": "Lower the blood flow",
+     "d": [
+      "Start heparin",
+      "Replace the whole circuit",
+      "Change to a 4K bath"
+     ],
+     "x": "Then twist the catheter 180° or reverse the lines."
+    },
+    {
+     "q": "Dialysis at 8.4 L/h and potassium is still rising. What are you missing?",
+     "a": "Dying tissue",
+     "d": [
+      "A clotted filter bag",
+      "Too much insulin",
+      "The wrong binder dose"
+     ],
+     "x": "Ask for surgical re-evaluation."
+    },
+    {
+     "q": "Role 2, no machine, evacuation blocked, potassium 6.9 after drugs. Best option?",
+     "a": "Peritoneal dialysis",
+     "d": [
+      "High-dose Kayexalate",
+      "Repeat furosemide only",
+      "Wait for the weather"
+     ],
+     "x": "Improvised catheter and homemade fluid."
+    },
+    {
+     "q": "What dwell time do you start with in peritoneal dialysis for high potassium?",
+     "a": "1 hour",
+     "d": [
+      "10 minutes",
+      "4 hours",
+      "12 hours"
+     ],
+     "x": "Extend to 2–4 hours once controlled."
+    }
+   ],
+   "cases": [
+    {
+     "title": "Pulled from the rubble",
+     "stem": "Role 2. A 24-year-old was trapped under a wall for 7 hours. Both thighs are tense, the urine is dark and scant. Potassium 6.9, ECG shows peaked T waves and a QRS of 140 ms. BP 98/60. No bleeding.",
+     "qa": [
+      [
+       "First drug, dose and speed?",
+       "Calcium gluconate 1 g (10 mL of 10%) IV over 2–3 minutes. Repeat at 5 minutes if the ECG hasn't changed."
+      ],
+      [
+       "How long have you got?",
+       "30–60 minutes. Start the shift now."
+      ],
+      [
+       "What do you shift with?",
+       "50 mL of D50, then 10 units of regular insulin IV. Add 10 mg of nebulized salbutamol."
+      ],
+      [
+       "Which fluid?",
+       "Lactated Ringer's or Plasma-Lyte. Not saline."
+      ],
+      [
+       "What must you check within the hour?",
+       "Glucose. With little urine, insulin lasts longer."
+      ],
+      [
+       "What does the source look like?",
+       "The thighs. Get the surgeon to assess the compartments."
+      ],
+      [
+       "Potassium is 6.4 two hours later. What now?",
+       "Plan dialysis: evacuate to it, or start it."
+      ]
+     ]
+    },
+    {
+     "title": "No machine, no flight",
+     "stem": "Same patient, 14 hours later. Fasciotomies are done and dead muscle is out. No urine. Potassium is 6.7 after three rounds of treatment. A sandstorm has closed the airfield for a day. There's no dialysis machine.",
+     "qa": [
+      [
+       "What can you do here?",
+       "Peritoneal dialysis."
+      ],
+      [
+       "What do you use for a catheter?",
+       "A Jackson-Pratt drain or pediatric chest tube, placed by the surgeon."
+      ],
+      [
+       "What fluid for high potassium?",
+       "Potassium-free. 1 L of half-normal saline + 40 mL of 8.4% bicarbonate + 35 mL of D50 + 60 mL of 3% saline."
+      ],
+      [
+       "First exchange?",
+       "1 L in, dwell 1 hour, drain, repeat continuously. Increase to 2 L if tolerated."
+      ],
+      [
+       "Fluid leaks from a wound. Options?",
+       "Keep them flat, use smaller volumes, or run it in one drain and out another."
+      ],
+      [
+       "The abdomen gets tight and airway pressures rise. What do you suspect?",
+       "Abdominal compartment syndrome. Drain the fluid."
+      ],
+      [
+       "When do you change the recipe?",
+       "When potassium is normal: use lactated Ringer's with dextrose, about 4 mEq/L of potassium. In shock, keep the bicarbonate fluid and add potassium."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# High Potassium",
+    "## Protect",
+    "- ECG change or >6.5",
+    "- Calcium 1 g",
+    "- Lasts <1 h",
+    "## Shift",
+    "- >6.0, or 5.5 if flying",
+    "- D50 then insulin 10",
+    "- Salbutamol 10 mg",
+    "- Glucose within 1 h",
+    "## Fluids",
+    "- Balanced crystalloid",
+    "- No saline",
+    "- No bicarbonate",
+    "## Remove",
+    "- Furosemide",
+    "- Binder: slow",
+    "- Dialysis",
+    "## Machine",
+    "- Right internal jugular",
+    "- 0K at 3 L/h",
+    "- <6.0: change to 4K",
+    "- Clotting: more flow",
+    "- Failing: dead muscle",
+    "## No machine",
+    "- Peritoneal dialysis",
+    "- 1 L, 1 h dwell",
+    "- Drain as catheter",
+    "## 🍁 Canada",
+    "- Binders aren't emergency drugs",
+    "- Albuterol = salbutamol"
+   ]
+  }
+ ]
+}
