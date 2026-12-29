@@ -1,0 +1,720 @@
+{
+ "cluster": {
+  "num": 19,
+  "slug": "genitourinary",
+  "title": "Genitourinary",
+  "blurb": "Kidney to urethra without a urologist: when to stop the Foley, what to image, and what can wait.",
+  "order": [
+   "ID42"
+  ],
+  "compare": [
+   {
+    "title": "Injury by injury",
+    "cols": [
+     "Clue",
+     "Test if stable",
+     "First treatment",
+     "If unstable"
+    ],
+    "rows": [
+     [
+      "Kidney",
+      "Flank wound, rib fractures, hematuria",
+      "CT with delayed images",
+      "Usually observe",
+      "Nephrectomy if bleeding from it"
+     ],
+     [
+      "Ureter",
+      "Wound track, rising creatinine",
+      "CT with delayed images",
+      "Repair over a stent",
+      "Drain to the skin, tag it"
+     ],
+     [
+      "Bladder",
+      "Pelvic fracture + gross hematuria",
+      "Cystogram ≥300 mL",
+      "Repair, or Foley if simple extraperitoneal",
+      "Catheter drainage, repair later"
+     ],
+     [
+      "Urethra",
+      "Blood at the meatus",
+      "RUG",
+      "Suprapubic (posterior), repair (clean anterior wound)",
+      "Suprapubic"
+     ],
+     [
+      "Testis",
+      "Any blast or scrotal wound",
+      "Ultrasound only if blunt",
+      "Explore both, save tissue",
+      "Wrap in saline gauze, delay"
+     ]
+    ],
+    "note": "Unstable bladder row is general damage-control practice. The guideline has no separate plan for it."
+   },
+   {
+    "title": "Bladder rupture: two types",
+    "cols": [
+     "Intraperitoneal",
+     "Extraperitoneal"
+    ],
+    "rows": [
+     [
+      "Cystogram",
+      "Contrast outlines bowel",
+      "Contrast stays in the pelvis"
+     ],
+     [
+      "Treatment",
+      "Always repair",
+      "Simple: Foley. Complex: repair"
+     ],
+     [
+      "Catheter",
+      "At least 2 weeks after repair",
+      "10–14 days (Canadian review: 2–3 weeks)"
+     ],
+     [
+      "Filling the bladder on the table",
+      "Finds large tears",
+      "Can miss it"
+     ]
+    ],
+    "note": "Complex means bone in the bladder, a rectal or vaginal tear, bladder neck injury, or clots blocking the catheter."
+   },
+   {
+    "title": "JTS and Canadian reviews",
+    "cols": [
+     "JTS (2024)",
+     "Canadian reviews (2019)"
+    ],
+    "rows": [
+     [
+      "Blood at the meatus",
+      "Text: RUG first. Flowchart: gentle Foley first",
+      "RUG, or one try by an experienced person"
+     ],
+     [
+      "Posterior urethral injury",
+      "Suprapubic, reconstruct later",
+      "Suprapubic or early realignment"
+     ],
+     [
+      "Simple extraperitoneal rupture",
+      "Foley 10–14 days",
+      "Foley 2–3 weeks + 7 days of antibiotics"
+     ],
+     [
+      "Testicular rupture",
+      "Repair when stable and skilled",
+      "Within 72 h, up to 90% saved"
+     ]
+    ],
+    "note": "Verify locally. Canadian column: Canadian Urological Association Journal reviews, not a formal guideline."
+   }
+  ]
+ },
+ "cpgs": [
+  {
+   "id": "ID42",
+   "slug": "genitourinary-injury",
+   "title": "Genitourinary Injury",
+   "priority": "high",
+   "date": "29 Mar 2024 (v1.2)",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/Genitourinary_Injury_Trauma_Management_29_Mar_2024_ID42_v1.2.pdf",
+   "pages": 24,
+   "why": "Surgeons usually deploy without a urologist. As team leader you decide whether the Foley goes in, spot the injuries that hide, and know which ones can wait for Role 4.",
+   "bottom_line": [
+    "<b>Bleeding first.</b> GU injuries rarely come alone: 35% of these casualties needed massive transfusion.",
+    "<b>Blood at the meatus or a high-riding prostate</b> → suspect the urethra. Retrograde urethrogram (RUG), or suprapubic catheter if you can't image.",
+    "<b>The amount of hematuria doesn't match the severity.</b> A torn pedicle can cause almost none.",
+    "<b>Pelvic fracture + gross hematuria</b> → cystogram with at least 300 mL.",
+    "<b>Bladder: inside the peritoneum, repair. Outside and simple, Foley.</b>",
+    "<b>Unstable with a high-grade kidney injury</b> → nephrectomy without hesitation, after checking there's another kidney.",
+    "<b>Blast or penetrating scrotal injury</b> → low threshold to explore both sides, even if it looks normal.",
+    "<b>Can't fix it now?</b> Drain the urine, control bleeding, save tissue, evacuate."
+   ],
+   "key_numbers": [
+    [
+     "External genitalia",
+     "73% of combat GU injuries"
+    ],
+    [
+     "Often comes with",
+     "Brain injury 40% · leg amputation 29% · pelvic fracture 25% · colorectal 22%"
+    ],
+    [
+     "Microscopic hematuria matters if",
+     "Initial systolic <90 mmHg"
+    ],
+    [
+     "RUG",
+     "12 Fr Foley or catheter-tip syringe · 20 mL undiluted water-soluble contrast"
+    ],
+    [
+     "Cystogram",
+     "≥300 mL · images full and drained"
+    ],
+    [
+     "CT for kidney and ureter",
+     "IV contrast, plus delayed images at 10 min"
+    ],
+    [
+     "On-table IVP",
+     "2 mL/kg contrast IV · one film at 10–15 min"
+    ],
+    [
+     "Simple extraperitoneal rupture",
+     "Foley 10–14 days"
+    ],
+    [
+     "Bladder repair",
+     "2 layers, absorbable · catheter at least 2 weeks"
+    ],
+    [
+     "Packed kidney",
+     "Back to the operating room within 24 h"
+    ],
+    [
+     "Testis repair",
+     "4-0 or 5-0 absorbable · 3-point fixation"
+    ],
+    [
+     "Flight",
+     "No air in the Foley balloon · no drain removed in the 12 h before"
+    ],
+    [
+     "DVT prophylaxis",
+     "Within 24 h if no ongoing bleeding"
+    ]
+   ],
+   "flow": [
+    "<b>Unstable?</b> → resuscitate, laparotomy, control bleeding. GU imaging waits.",
+    "<b>Look:</b> meatus, perineum, scrotum, vagina, rectal exam. Document it.",
+    "<b>Urethra suspect?</b> → RUG. No imaging: most experienced person, one gentle try. Any resistance → suprapubic.",
+    "<b>Catheter in, gross hematuria</b> → cystogram, and CT with delayed images if the kidney or ureter could be hit.",
+    "<b>Bladder leak</b> → intraperitoneal or complex: repair. Simple extraperitoneal: Foley.",
+    "<b>Kidney</b> → stable: usually no surgery. Unstable with expanding hematoma or arterial bleeding: nephrectomy.",
+    "<b>Ureter</b> → repair over a stent if stable. If not, tag it and drain it to the skin.",
+    "<b>Genitalia</b> → explore, irrigate at low pressure, debride little, leave high-energy wounds open."
+   ],
+   "pitfalls": [
+    "<b>The guideline disagrees with itself on the Foley.</b> The text says RUG before any catheter if there's blood at the meatus. The flowchart says try a gentle Foley first. Agree your team's approach before you need it.",
+    "<b>Clear urine, so no kidney injury.</b> Pedicle and ureteropelvic junction injuries can bleed little into the urine.",
+    "<b>Missing the ureter.</b> Hematuria may be absent. Think of it from the wound track, or when creatinine rises for no reason.",
+    "<b>Trusting a normal-looking scrotum after blast.</b> Overpressure can rupture a testis with no wound.",
+    "<b>Relying on ultrasound for penetrating scrotal wounds.</b> Explore instead.",
+    "<b>Filling the bladder on the table and calling it clear.</b> That test finds large intraperitoneal tears and can miss extraperitoneal ones.",
+    "<b>An underfilled cystogram.</b> Less than 300 mL isn't an adequate study.",
+    "<b>Forgetting the rectum</b> in a penetrating bladder injury. Do a rectal exam and proctoscopy.",
+    "<b>Early removal of a damaged testis.</b> It can be wrapped in saline gauze and dealt with later."
+   ],
+   "caf_notes": [
+    "<b>Catheter or RUG first?</b> A <a href='https://cuaj.ca/index.php/journal/article/download/5931/4083'>2019 Canadian urology review</a> supports RUG for suspected urethral injury, but calls one catheter attempt by an experienced person a reasonable first step. It found no evidence that this turns a partial tear into a complete one.",
+    "<b>Posterior urethral injury:</b> JTS prefers a suprapubic catheter. The <a href='https://cuaj.ca/index.php/journal/article/download/5931/4083'>Canadian review</a> considers early realignment by cystoscopy equally acceptable if stable, with suprapubic drainage if unstable.",
+    "<b>Simple extraperitoneal bladder rupture:</b> a <a href='https://cuaj.ca/index.php/journal/article/download/5930/4082'>Canadian review</a> keeps the catheter 2–3 weeks (JTS: 10–14 days), uses 16 Fr or larger, and gives 7 days of antibiotics. JTS doesn't mention antibiotics here. Both want a cystogram before the catheter comes out.",
+    "<b>Ruptured testis:</b> up to 90% can be saved if repaired within 72 hours, per a <a href='https://cuaj.ca/index.php/journal/article/download/5981/4084'>Canadian review</a>. Use that when you decide how fast to evacuate.",
+    "<b>Expect different injuries at home.</b> In Canada, kidney trauma is <a href='https://cuaj.ca/index.php/journal/article/download/5929/4079/27359'>mostly blunt, from vehicle crashes, and mostly managed without surgery</a>.",
+    "<b>Newer US guidance:</b> the <a href='https://www.facs.org/media-center/press-releases/2025/acs-releases-new-best-practices-guidelines-for-management-of-genitourinary-injuries/'>American College of Surgeons (Aug 2025)</a> also avoids surgery in stable patients, even with high-grade kidney injuries, and stresses angioembolization. JTS cites the 2014 US urology guideline, which was <a href='https://pubmed.ncbi.nlm.nih.gov/33053308/'>updated in 2020</a>.",
+    "<b>Fertility:</b> JTS doesn't cover sperm retrieval or storage. A <a href='https://www.canada.ca/en/military-grievances-external-review/services/case-summaries/case-2024-035.html'>2025 CAF grievance decision</a> said storage was funded only when medical treatment, such as chemotherapy, causes the infertility. I couldn't find a rule for combat injury, so call urology and CAF Health Services early if both testes are damaged."
+   ],
+   "cards": [
+    {
+     "t": "Suspect urethral injury if: {{c1::Blood at the meatus, high-riding prostate, catheter won't pass::3}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Suspected urethral injury:<br>Test: {{c1::Retrograde urethrogram (RUG)}}<br>Can't image and the catheter meets resistance: {{c1::Suprapubic catheter}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "RUG is normal only if contrast {{c1::enters the bladder without leaking}}",
+     "x": "20 mL undiluted water-soluble contrast.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Hematuria severity vs injury severity: {{c1::Don't correlate}}",
+     "x": "Pedicle injury can cause very little.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Trauma, image the kidneys if hematuria is:<br>{{c1::Gross}}, or<br>{{c1::Microscopic + initial SBP <90}}",
+     "x": "Also image for a worrying mechanism, such as a flank wound.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Best imaging for kidney and ureter (stable): {{c1::CT with IV contrast + delayed images}}",
+     "x": "Delayed at about 10 minutes.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Pelvic fracture, gross hematuria, catheter passed easily.<br>Next: {{c1::Retrograde cystogram}}<br>Volume: {{c1::≥300 mL}}",
+     "x": "Take images full and drained.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Bladder rupture, Mx:<br>Intraperitoneal: {{c1::Surgical repair}}<br>Simple extraperitoneal: {{c1::Foley 10–14 days}}",
+     "x": "🍁 Canadian review: 2–3 weeks plus 7 days of antibiotics.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Extraperitoneal bladder rupture, repair if: {{c1::Bone in the bladder, rectal or vaginal tear, bladder neck injury, clots blocking the catheter::4}}",
+     "x": "Also if already having open repair nearby and stable.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Bladder repair: {{c1::2}} layers, {{c1::absorbable}} suture, catheter ≥{{c1::2 weeks}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Penetrating bladder injury, also check the: {{c1::Rectum}}",
+     "x": "Rectal exam and proctoscopy.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Kidney injury, hemodynamically stable. Usual Mx: {{c1::No surgery}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Kidney injury grades:<br>4: {{c1::Into the collecting system}}<br>5: {{c1::Shattered kidney or pedicle avulsion}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "At laparotomy, explore the kidney if: {{c1::Penetrating zone 2, expanding hematoma, persistent bleeding, central hematoma::4}}",
+     "x": "Leave a stable perirenal hematoma alone.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Unstable, high-grade kidney injury.<br>Mx: {{c1::Nephrectomy}}<br>Check first: {{c1::Other kidney is present}}",
+     "x": "Palpate it, or one-shot IVP.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "One-shot IVP: contrast {{c1::2 mL/kg}} IV, film at {{c1::10–15 min}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Pelvic gunshot wound, no hematuria, creatinine rising.<br>Dx: {{c1::Missed ureteral injury}}",
+     "x": "Nearly always penetrating.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Ureter cut, repair:<br>Above the iliac vessels: {{c1::End-to-end over a stent}}<br>Below: {{c1::Reimplant over a stent}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Ureter cut, patient unstable. Mx: {{c1::Tube in the proximal ureter, out through the skin}}",
+     "x": "Pediatric feeding tube works. Tag it for later.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Blast injury, scrotum looks normal. Mx: {{c1::Low threshold to explore both sides}}",
+     "x": "Overpressure can rupture a testis.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Testicular rupture, repair: {{c1::Debride, close the tunica albuginea, fix at 3 points::3}}",
+     "x": "Leave a drain.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Can't repair a testis now. Mx: {{c1::Wrap in saline-soaked gauze, protect, hand over}}",
+     "x": "🍁 Up to 90% saved if repaired within 72 h.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Female GU injury, always examine: {{c1::Vaginal vault, urethra, meatus::3}}",
+     "x": "Irrigate at low pressure. Debride very little near the clitoris.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "High-energy penile skin wound: {{c1::Leave open}}",
+     "x": "Moist gauze or negative pressure.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Posterior urethral injury, JTS Mx: {{c1::Suprapubic catheter, reconstruct later}}",
+     "x": "🍁 Canadian review also accepts early realignment if stable.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Foley before a flight, balloon: {{c1::No air}}",
+     "x": "It expands at altitude.",
+     "tags": [
+      "#HighYield"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Pelvic fracture with blood at the meatus. Which test shows the problem?",
+     "a": "Retrograde urethrogram",
+     "d": [
+      "CT with delayed images",
+      "Retrograde cystogram",
+      "Flank and bladder ultrasound"
+     ],
+     "x": "The urethra comes before the bladder."
+    },
+    {
+     "q": "Same patient at a forward site, no X-ray. A careful catheter attempt meets resistance. Next?",
+     "a": "Suprapubic catheter",
+     "d": [
+      "A stiffer, larger urethral catheter",
+      "Wait until Role 3",
+      "Second attempt by someone else"
+     ],
+     "x": "Stop at any resistance."
+    },
+    {
+     "q": "Which patient needs kidney imaging for hematuria alone?",
+     "a": "Microscopic, first SBP 84",
+     "d": [
+      "Microscopic, never hypotensive",
+      "Trace on dipstick after a long march",
+      "Microscopic, normal vitals, isolated hand wound"
+     ],
+     "x": "Gross hematuria, or microscopic with a systolic under 90."
+    },
+    {
+     "q": "Flank wound, clear urine. What does that tell you about the kidney?",
+     "a": "Very little",
+     "d": [
+      "Injury is grade 1 or 2",
+      "It's intact",
+      "The ureter must be the injured structure instead"
+     ],
+     "x": "Severe pedicle injury can cause minimal hematuria."
+    },
+    {
+     "q": "Smallest adequate volume for a cystogram?",
+     "a": "300 mL",
+     "d": [
+      "100 mL",
+      "200 mL",
+      "500 mL"
+     ],
+     "x": "Take a second image after draining."
+    },
+    {
+     "q": "Cystogram outlines loops of bowel. Management?",
+     "a": "Open repair in two layers",
+     "d": [
+      "Foley for 10–14 days",
+      "Suprapubic catheter alone",
+      "Repeat the study after 48 hours of drainage"
+     ],
+     "x": "Contrast around bowel means intraperitoneal."
+    },
+    {
+     "q": "Which extraperitoneal bladder rupture needs repair?",
+     "a": "With a vaginal laceration",
+     "d": [
+      "With a small leak on the drained film",
+      "With a stable pelvic fracture",
+      "With gross hematuria that clears overnight"
+     ],
+     "x": "Risk of fistula."
+    },
+    {
+     "q": "Blunt trauma, stable, grade 4 kidney injury on CT. Usual first plan?",
+     "a": "Observe without surgery",
+     "d": [
+      "Nephrectomy",
+      "Explore and repair",
+      "Partial nephrectomy within 24 hours"
+     ],
+     "x": "Most stable patients don't need exploration."
+    },
+    {
+     "q": "Laparotomy: stable, non-expanding perirenal hematoma after blunt trauma. What do you do?",
+     "a": "Leave it undisturbed",
+     "d": [
+      "Open it and inspect",
+      "Remove the kidney",
+      "Pack it and return within 24 hours"
+     ],
+     "x": "Explore if expanding, central, still bleeding or penetrating."
+    },
+    {
+     "q": "Shocked, shattered kidney, still bleeding. What must you confirm before removing it?",
+     "a": "A second kidney is present",
+     "d": [
+      "Creatinine is normal",
+      "A urologist agrees by phone",
+      "The ureter on that side is intact"
+     ],
+     "x": "Palpate, or use a one-shot IVP."
+    },
+    {
+     "q": "Gunshot track crosses the ureter. Urinalysis is normal. Best next step in a stable patient?",
+     "a": "CT with delayed images",
+     "d": [
+      "Repeat urinalysis in 6 hours",
+      "No further workup",
+      "Retrograde urethrogram"
+     ],
+     "x": "Hematuria may be absent."
+    },
+    {
+     "q": "Cut ureter in a cold, acidotic patient. Best move?",
+     "a": "Drain it to the skin",
+     "d": [
+      "Tension-free repair over a stent",
+      "Reimplant into the bladder",
+      "Tie it off and remove the kidney"
+     ],
+     "x": "Reconstruct later."
+    },
+    {
+     "q": "Dismounted blast, bilateral amputations, no scrotal wound. What about the testes?",
+     "a": "Low threshold to explore both",
+     "d": [
+      "Examine again at Role 4",
+      "Explore only if ultrasound is abnormal",
+      "Nothing, since the skin is intact"
+     ],
+     "x": "Overpressure can rupture a testis without a wound."
+    },
+    {
+     "q": "Ruptured testis, unstable patient, no expertise. What's acceptable?",
+     "a": "Wrap it and hand over",
+     "d": [
+      "Remove it to prevent infection",
+      "Bury it in a thigh pouch",
+      "Close the scrotum tightly over it"
+     ],
+     "x": "Saline gauze, layers of dressing, clear handover."
+    }
+   ],
+   "cases": [
+    {
+     "title": "The catheter question",
+     "stem": "Role 2. A 26-year-old was thrown from a vehicle. The pelvis is unstable and in a binder. BP 108/70 after 2 units. There is a drop of blood at the meatus. A medic is opening a Foley kit.",
+     "qa": [
+      [
+       "What do you say?",
+       "Stop. The urethra may be injured."
+      ],
+      [
+       "Best next test?",
+       "Retrograde urethrogram, one image, 20 mL of contrast."
+      ],
+      [
+       "What makes it normal?",
+       "Contrast reaches the bladder with no leak."
+      ],
+      [
+       "The X-ray is broken. Options?",
+       "One gentle, well-lubricated try by the most experienced person, or go straight to suprapubic."
+      ],
+      [
+       "It passes and the urine is red. Next?",
+       "Cystogram with at least 300 mL, full and drained."
+      ],
+      [
+       "It shows a small extraperitoneal leak. Plan?",
+       "Foley 10–14 days, cystogram before removal. A Canadian review uses 2–3 weeks and 7 days of antibiotics."
+      ]
+     ]
+    },
+    {
+     "title": "The wrong side of stable",
+     "stem": "Fragment wound to the left flank. BP 82/50 after 4 units of whole blood. FAST is positive. The surgeon asks if you want a CT.",
+     "qa": [
+      [
+       "Do you?",
+       "No. Laparotomy."
+      ],
+      [
+       "The surgeon finds an expanding hematoma over the left kidney. Explore?",
+       "Yes. It's penetrating and expanding."
+      ],
+      [
+       "The kidney is shattered. Repair or remove?",
+       "Remove. Repair is for stable patients and experienced hands."
+      ],
+      [
+       "One check first?",
+       "A second kidney. Palpate it, or IVP: 2 mL/kg, one film at 10–15 minutes."
+      ],
+      [
+       "What else is in that track?",
+       "Ureter, colon, spleen, great vessels."
+      ],
+      [
+       "The ureter is cut and he's cold. Now what?",
+       "Tube in the proximal end, out through the skin, tag it, close temporarily."
+      ]
+     ]
+    },
+    {
+     "title": "Easy to miss",
+     "stem": "Dismounted blast. Bilateral above-knee amputations, tourniquets on, massive transfusion running. The perineum is torn. The scrotal skin has one 3 mm hole.",
+     "qa": [
+      [
+       "Is the scrotum a priority right now?",
+       "No. Bleeding first."
+      ],
+      [
+       "Once he's in the operating room and steadier?",
+       "Explore both sides."
+      ],
+      [
+       "Can ultrasound clear it?",
+       "No. Not for penetrating injury."
+      ],
+      [
+       "Left testis is ruptured. How is it repaired?",
+       "Irrigate, debride dead tubules, close the tunica with fine absorbable suture, fix at 3 points, leave a drain."
+      ],
+      [
+       "Not enough tunica to close?",
+       "Tunica vaginalis flap."
+      ],
+      [
+       "What goes in the handover?",
+       "What was found on each side, what was removed, what still needs surgery. Raise fertility early."
+      ]
+     ]
+    },
+    {
+     "title": "Day three",
+     "stem": "Role 3. A soldier had a bowel repair for a pelvic gunshot wound. Creatinine has gone from 80 to 190 µmol/L. Urine output is fine. No hematuria was ever recorded.",
+     "qa": [
+      [
+       "What injury worries you?",
+       "Missed ureter. A bladder leak can also raise creatinine."
+      ],
+      [
+       "Why was it missed?",
+       "Hematuria is often absent, and the track wasn't followed."
+      ],
+      [
+       "Test?",
+       "CT with IV contrast and delayed images, weighing the kidney function."
+      ],
+      [
+       "There's a drain with clear fluid. Useful test?",
+       "Fluid creatinine. High means urine."
+      ],
+      [
+       "No urologist here. Temporary fix?",
+       "Stent or nephrostomy if available, wide drainage, evacuate."
+      ],
+      [
+       "Two things to check before the flight?",
+       "No air in the Foley balloon, and don't pull drains in the 12 hours before."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# GU Injury",
+    "## Before the Foley",
+    "- Blood at meatus",
+    "- High-riding prostate",
+    "- RUG first",
+    "- No X-ray: suprapubic",
+    "## Hematuria",
+    "- Amount ≠ severity",
+    "- Gross: image",
+    "- Micro + SBP <90: image",
+    "## Kidney",
+    "- Stable: observe",
+    "- Unstable: nephrectomy",
+    "- Check the other kidney",
+    "- Penetrating zone 2: explore",
+    "## Ureter",
+    "- Penetrating",
+    "- Often no hematuria",
+    "- Repair over stent",
+    "- Unstable: drain to skin",
+    "## Bladder",
+    "- Cystogram ≥300 mL",
+    "- Intraperitoneal: repair",
+    "- Simple extraperitoneal: Foley",
+    "- Check the rectum",
+    "## Urethra",
+    "- Posterior: suprapubic",
+    "- Clean anterior wound: repair",
+    "- Tissue loss: divert",
+    "## Genitalia",
+    "- Explore both testes",
+    "- Save tissue",
+    "- Leave high-energy wounds open",
+    "- Female: full vaginal exam",
+    "## Flight",
+    "- No air in balloon",
+    "- Keep drains 12 h",
+    "- DVT prophylaxis 24 h",
+    "## 🍁 Canada",
+    "- One expert try is reasonable",
+    "- Foley 2–3 weeks",
+    "- 7 days antibiotics"
+   ]
+  }
+ ]
+}
