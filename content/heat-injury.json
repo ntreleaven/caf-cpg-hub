@@ -1,0 +1,1097 @@
+{
+ "cluster": {
+  "num": 20,
+  "slug": "heat-injury",
+  "title": "Heat Injury",
+  "blurb": "Cool first, transport second. And tell sore muscles from the kind that shuts down kidneys.",
+  "order": [
+   "ER",
+   "EHI"
+  ],
+  "compare": [
+   {
+    "title": "Collapse in the heat: what is it?",
+    "cols": [
+     "Temperature",
+     "Awake?",
+     "Clue",
+     "First move"
+    ],
+    "rows": [
+     [
+      "Heat stroke",
+      "Usually ≥40°C",
+      "Altered",
+      "Combative, confused, stumbling",
+      "Cool now"
+     ],
+     [
+      "Heat exhaustion",
+      "Usually ≤40°C",
+      "Yes",
+      "Tired, nauseated, mild headache",
+      "Shade, rest, simple cooling"
+     ],
+     [
+      "Low sodium",
+      "Usually <39°C",
+      "Often altered",
+      "Drank a lot, vomiting, headache",
+      "Check sodium, 3% saline"
+     ],
+     [
+      "Sickle cell trait (ECAST)",
+      "Usually <39°C",
+      "Yes at first",
+      "Weak, painful legs during hard effort",
+      "IV fluids, oxygen if low, transfer"
+     ],
+     [
+      "Simple collapse",
+      "Normal or mildly up",
+      "Yes",
+      "Right after stopping, better in <15 min",
+      "Legs up"
+     ],
+     [
+      "Cardiac arrest",
+      "Any",
+      "No",
+      "No pulse",
+      "CPR and AED"
+     ]
+    ],
+    "note": "If someone with sickle cell trait is over 40°C, treat as heat stroke."
+   },
+   {
+    "title": "Cooling methods",
+    "cols": [
+     "Rank",
+     "What you need",
+     "People"
+    ],
+    "rows": [
+     [
+      "Cold water immersion",
+      "Best",
+      "150-gallon tub, 60–80 gal water, 75–100 lb ice",
+      "3–4"
+     ],
+     [
+      "Quantico method",
+      "Best",
+      "Ice-water dousing + ice massage to the legs + ice packs",
+      "4–5"
+     ],
+     [
+      "Tarp-assisted (TACO)",
+      "Better",
+      "Tarp, 20 gal water, 10 gal ice",
+      "2–3"
+     ],
+     [
+      "Ice sheets + ice packs",
+      "Good",
+      "Cooler, ⅔ ice and ⅓ water. Change at least every 3 min",
+      "Few"
+     ],
+     [
+      "Hose, pond, body bag",
+      "Better than nothing",
+      "Whatever is there",
+      "Any"
+     ]
+    ],
+    "note": "100 US gallons is about 380 L. 100 lb is about 45 kg."
+   },
+   {
+    "title": "Rhabdo: home or hospital?",
+    "cols": [
+     "Outpatient",
+     "Admit"
+    ],
+    "rows": [
+     [
+      "CK",
+      "5,000 to <20,000",
+      "≥20,000"
+     ],
+     [
+      "Kidneys",
+      "Normal",
+      "AKI"
+     ],
+     [
+      "Urine",
+      "Normal colour",
+      "Dark, or myoglobin"
+     ],
+     [
+      "Limb",
+      "Soft",
+      "Possible compartment syndrome"
+     ],
+     [
+      "Fluids",
+      "Oral, urine ~200 mL/h",
+      "IV isotonic, urine 200–300 mL/h"
+     ],
+     [
+      "Recheck",
+      "24–72 h",
+      "Every 6–24 h"
+     ]
+    ],
+    "note": "One item in the right column is enough to strongly consider admission. So are sickle cell trait, bad electrolytes or unreliable follow-up."
+   },
+   {
+    "title": "US guideline and CAF guidance",
+    "cols": [
+     "US (2024)",
+     "CAF"
+    ],
+    "rows": [
+     [
+      "Body armour and WBGT",
+      "Add 5°F (example worksheet)",
+      "Add 5°C"
+     ],
+     [
+      "Ice sheets",
+      "5 per casualty",
+      "6 per cooler"
+     ],
+     [
+      "Cooling time",
+      "39–39.2°C within 30 min",
+      "Cooling within 30–60 min"
+     ],
+     [
+      "Daily water limit",
+      "12 qt (11.4 L)",
+      "15 L"
+     ],
+     [
+      "Acclimatization",
+      "7–14 days",
+      "Assume none in Canada"
+     ]
+    ],
+    "note": "Verify locally. CAF column: public CAF Health Services Kingston table (2024) and Force Health Protection supervisor guidance (2025)."
+   }
+  ]
+ },
+ "cpgs": [
+  {
+   "id": "ER",
+   "slug": "exertional-rhabdomyolysis",
+   "title": "Exertional Rhabdomyolysis",
+   "priority": "high",
+   "date": "Sep 2025",
+   "pdf": "https://www.hprc-online.org/sites/default/files/document/WHEC_Clinical_Practice_Guidelines_ER_091025_508.pdf",
+   "pages": 44,
+   "why": "Sore muscles are common after hard training. You need to pick out the few people who will lose a kidney or a limb, and keep the rest out of an evacuation chain they don't need.",
+   "bottom_line": [
+    "<b>Diagnosis needs three things:</b> severe muscle symptoms, recent exertion, and CK ≥5,000 IU/L.",
+    "<b>An early CK can mislead.</b> It starts rising around 12 hours and peaks at 24–72 hours. Repeat it.",
+    "<b>Don't use myoglobin</b> to rule it in or out.",
+    "<b>Strongly consider admission for any high-risk marker,</b> including CK ≥20,000, AKI, dark urine or possible compartment syndrome.",
+    "<b>Treat with isotonic fluid</b> to a urine output of 200–300 mL/h. No routine bicarbonate, mannitol or Foley.",
+    "<b>Check potassium and the ECG early.</b> High potassium can stop the heart.",
+    "<b>No NSAIDs at all.</b> Use acetaminophen.",
+    "<b>Too hot or confused?</b> Leave this pathway and cool them first."
+   ],
+   "key_numbers": [
+    [
+     "Diagnostic CK",
+     "≥5,000 IU/L (2020 version: about 1,000)"
+    ],
+    [
+     "CK timing",
+     "Rises ~12 h · peaks 24–72 h"
+    ],
+    [
+     "Admit on CK alone",
+     "≥20,000 IU/L"
+    ],
+    [
+     "AKI",
+     "Creatinine up 26.5 µmol/L in 48 h, or 1.5× in 7 days, or urine <0.5 mL/kg/h for 6–12 h"
+    ],
+    [
+     "McMahon score",
+     "<6: 3% risk of death or dialysis · ≥10: 52%"
+    ],
+    [
+     "Outpatient target",
+     "Drink to a urine output of ~200 mL/h · recheck in 24–72 h"
+    ],
+    [
+     "Inpatient fluid",
+     "Bolus, then 250–300 mL/h · urine 200–300 mL/h"
+    ],
+    [
+     "Labs",
+     "Every 24 h if mild · every 6–12 h if sicker"
+    ],
+    [
+     "Cardiac monitor",
+     "Potassium >5.5 mmol/L"
+    ],
+    [
+     "Compartment pressure",
+     ">30 mmHg: consider fasciotomy"
+    ],
+    [
+     "Phosphate warning",
+     ">5.4 mg/dL (~1.74 mmol/L): marker for dialysis"
+    ],
+    [
+     "Phase 1 rest",
+     "At least 72 h light indoor duty, no weights"
+    ],
+    [
+     "Not back to normal kidney function at 2 weeks",
+     "Refer to nephrology"
+    ]
+   ],
+   "flow": [
+    "<b>Hot or altered?</b> → treat as heat illness first.",
+    "<b>Muscle pain out of proportion after exertion</b> → CK, metabolic panel, urinalysis.",
+    "<b>CK <5,000 but still suspicious</b> → repeat labs in 24–72 h.",
+    "<b>CK ≥5,000</b> → look for high-risk markers, feel the compartments.",
+    "<b>Any high-risk marker</b> → strongly consider admission. ECG, potassium, calcium, phosphate, magnesium, creatinine.",
+    "<b>None, and CK <20,000, and reliable</b> → oral fluids, quarters, recheck in 24–72 h.",
+    "<b>Inpatient</b> → isotonic fluid, titrate to urine output, reassess for overload.",
+    "<b>Improving</b> → CK falling and symptoms settling: oral fluids, recheck next day, staged return."
+   ],
+   "pitfalls": [
+    "<b>The bolus differs within the guideline.</b> The flowchart says 2–4 L. The text says 2–6 L, at 1–2 L/h. Titrate to urine output and watch for overload.",
+    "<b>Using the old CK cutoff.</b> The 2020 version used five times the upper limit. Many references still do.",
+    "<b>Reassured by a CK drawn too early.</b> Under 12 hours, a normal value means little.",
+    "<b>Calling it delayed soreness.</b> Soreness peaks at 72 hours and settles. Swelling, weakness, lost range of motion or cola urine don't fit.",
+    "<b>Waiting for a lost pulse.</b> In compartment syndrome that's a late sign.",
+    "<b>Treating a low calcium number.</b> Give calcium only for arrhythmia, seizures or a high-potassium ECG.",
+    "<b>Starting dialysis for the CK.</b> Base it on the kidneys and complications.",
+    "<b>Waiting for a magic CK to discharge.</b> The 2020 cutoff of 32,000 was dropped, though one leftover footnote still uses it. Look for a falling CK, improving symptoms and good follow-up.",
+    "<b>Missing sickle cell trait.</b> Sudden weakness or collapse while awake during hard effort: IV fluids, oxygen if SpO₂ <94%, and transfer."
+   ],
+   "caf_notes": [
+    "<b>CAF advice for troops:</b> the <a href='https://www.canada.ca/en/department-national-defence/maple-leaf/defence/2024/06/ask-expert-exertional-rhabdomyolysis-whats-that.html'>Surgeon General's sports medicine advisor (June 2024)</a> says to seek care right away for excessive muscle pain, weakness or dark urine after a hard workout. It gives no CK cutoff.",
+    "<b>I found no CAF or Canadian guideline</b> for exertional rhabdomyolysis with its own CK threshold, fluid target or return-to-duty stages. Ask CAF Health Services which one applies.",
+    "<b>Expect other cutoffs in Canada.</b> Your lab or a consultant may still use five times the upper limit, about 1,000 IU/L. Say which definition you're using.",
+    "<b>Units:</b> the McMahon score uses US units. Creatinine 1.4 mg/dL ≈ 124 µmol/L and 2.2 ≈ 194. Calcium 7.5 mg/dL ≈ 1.87 mmol/L. Phosphate 5.4 mg/dL ≈ 1.74 mmol/L.",
+    "<b>Return to duty:</b> the US profiles don't map onto CAF rules. Use the stages as clinical guidance and write CAF medical employment limitations."
+   ],
+   "cards": [
+    {
+     "t": "Exertional rhabdo, Dx: {{c1::Severe muscle symptoms, recent exertion, CK ≥5,000::3}}",
+     "x": "2020 version: about 1,000.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "CK after exertion:<br>Starts rising: {{c1::~12 h}}<br>Peaks: {{c1::24–72 h}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Severe thigh pain 6 h after a hard workout. CK 1,800.<br>Next: {{c1::Repeat CK, metabolic panel and urinalysis in 24–72 h}}",
+     "x": "Drawn too early to rule it out.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Myoglobin to diagnose rhabdo? {{c1::No}}",
+     "x": "Don't rule in or out with it.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Urine dipstick positive for blood, no RBCs: {{c1::Myoglobinuria}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Rhabdo, not just delayed soreness, if: {{c1::Pain out of proportion, swelling, weakness, dark urine::4}}",
+     "x": "Ordinary soreness peaks at 72 h.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Exertional rhabdo, admit on CK alone if ≥{{c1::20,000}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Exertional rhabdo, other reasons to admit: {{c1::AKI, dark urine, possible compartment syndrome, bad electrolytes, sickle cell trait, unreliable follow-up::6}}",
+     "x": "Also McMahon ≥6.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "McMahon score predicts: {{c1::Death or dialysis}}<br>High risk if ≥{{c1::6}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Exertional rhabdo, inpatient fluid: {{c1::Isotonic (LR or saline)}}<br>Target urine output: {{c1::200–300 mL/h}}",
+     "x": "LR preferred.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Exertional rhabdo, NOT routine: {{c1::Bicarbonate, mannitol, Foley::3}}",
+     "x": "Diuretic only for fluid overload.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Rhabdo pain:<br>Give {{c1::acetaminophen}}<br>Avoid {{c1::all NSAIDs}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Rhabdo with low calcium, treat only if: {{c1::Arrhythmia or seizures}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Tense, painful calf after exertion. Compartment pressure to consider fasciotomy: {{c1::>30 mmHg}}",
+     "x": "Lost pulse and paralysis are late.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Severe loin pain and AKI after sprints. Urine clear, CK only mildly up.<br>Dx: {{c1::ALPE (acute kidney injury with loin pain after anaerobic exercise)}}",
+     "x": "Fluids by volume status. Avoid contrast.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Sickle cell trait, legs give out during sprints, awake and talking.<br>Dx: {{c1::ECAST}}<br>Mx: {{c1::IV fluids, oxygen if low, transfer}}",
+     "x": "Exertional collapse associated with sickle cell trait.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Exertional rhabdo, first phase after discharge: {{c1::72 h light indoor duty, no weights}}",
+     "x": "Then recheck. No fixed CK for discharge.",
+     "tags": [
+      "#HighYield"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which CK supports the 2025 diagnosis in someone with severe muscle pain after a ruck march?",
+     "a": "6,200 IU/L",
+     "d": [
+      "1,100 IU/L",
+      "2,600 IU/L",
+      "4,100 IU/L"
+     ],
+     "x": "The threshold is 5,000. In 2020 it was about 1,000."
+    },
+    {
+     "q": "Severe arm pain 5 hours after pull-ups. CK is 900. Best plan?",
+     "a": "Repeat labs in 24–72 h",
+     "d": [
+      "Reassure and discharge without follow-up",
+      "Send a serum myoglobin",
+      "Start 2 L of saline and admit"
+     ],
+     "x": "CK doesn't start rising until about 12 hours."
+    },
+    {
+     "q": "Which patient can be treated as an outpatient?",
+     "a": "CK 14,000, normal creatinine",
+     "d": [
+      "CK 9,000, cola-coloured urine",
+      "CK 24,000, feels well",
+      "CK 11,000 with a tense, swollen forearm"
+     ],
+     "x": "Under 20,000, no high-risk markers, reliable follow-up."
+    },
+    {
+     "q": "Inpatient fluid is titrated to which urine output?",
+     "a": "200–300 mL/h",
+     "d": [
+      "30–50 mL/h",
+      "75–100 mL/h",
+      "400–500 mL/h"
+     ],
+     "x": "Then watch for overload."
+    },
+    {
+     "q": "CK 60,000, potassium 6.4 with peaked T waves. First drug?",
+     "a": "IV calcium",
+     "d": [
+      "Sodium bicarbonate",
+      "Mannitol",
+      "Furosemide infusion"
+     ],
+     "x": "Calcium for ECG changes, then shift the potassium."
+    },
+    {
+     "q": "Calcium is 1.80 mmol/L. No symptoms, normal ECG. What do you do?",
+     "a": "Watch and recheck",
+     "d": [
+      "Give calcium gluconate now",
+      "Start a calcium infusion",
+      "Give vitamin D and oral calcium"
+     ],
+     "x": "Treat only for arrhythmia or seizures."
+    },
+    {
+     "q": "What should decide dialysis?",
+     "a": "Kidney function and complications",
+     "d": [
+      "CK over 100,000",
+      "Urine myoglobin level that keeps rising",
+      "Dark urine lasting more than 24 hours"
+     ],
+     "x": "There's no CK that triggers dialysis."
+    },
+    {
+     "q": "Which pain plan is right?",
+     "a": "Acetaminophen",
+     "d": [
+      "Ibuprofen with food",
+      "Ketorolac, one dose only",
+      "Naproxen once urine output is good"
+     ],
+     "x": "Avoid all NSAIDs."
+    },
+    {
+     "q": "Recruit with sickle cell trait slumps during hill sprints. Awake, weak painful legs, 38.4°C. Most likely?",
+     "a": "ECAST",
+     "d": [
+      "Heat stroke",
+      "Hyponatremia",
+      "Delayed muscle soreness"
+     ],
+     "x": "Conscious collapse, not very hot."
+    },
+    {
+     "q": "Loin pain and creatinine 310 after sprints. Urine is clear, CK 700. What should you avoid?",
+     "a": "IV contrast CT",
+     "d": [
+      "Oral fluids",
+      "Renal ultrasound",
+      "Acetaminophen for the pain"
+     ],
+     "x": "This is ALPE. NSAIDs are a trigger too."
+    },
+    {
+     "q": "When can an inpatient go home?",
+     "a": "CK falling, symptoms improving",
+     "d": [
+      "CK below 1,000 on one sample",
+      "CK normal on two separate samples",
+      "After 7 days of IV fluid"
+     ],
+     "x": "No fixed CK. Follow-up must be reliable."
+    },
+    {
+     "q": "Creatinine is still raised 2 weeks after discharge. Next?",
+     "a": "Refer to nephrology",
+     "d": [
+      "Full duty with more fluids",
+      "Repeat the CK only",
+      "Muscle biopsy this week"
+     ],
+     "x": "AKI risk also lingers for about 6 weeks."
+    }
+   ],
+   "cases": [
+    {
+     "title": "Too much, too soon",
+     "stem": "Day 4 of a course. A 21-year-old did a punishing upper-body circuit yesterday to impress the staff. They can't straighten their elbows. Temp 37.1°C. Urine is the colour of cola. They took ibuprofen this morning.",
+     "qa": [
+      [
+       "What do you think it is?",
+       "Exertional rhabdomyolysis."
+      ],
+      [
+       "Tests?",
+       "CK, metabolic panel, magnesium, phosphate, blood count, urinalysis with microscopy, ECG."
+      ],
+      [
+       "What do you examine carefully?",
+       "The compartments of both arms."
+      ],
+      [
+       "CK 38,000, creatinine 140 µmol/L, potassium 5.7. Admit?",
+       "Yes. CK over 20,000 and dark urine. Monitor for the potassium."
+      ],
+      [
+       "Fluid plan?",
+       "Isotonic bolus, then 250–300 mL/h, aiming for urine 200–300 mL/h. Reassess for overload."
+      ],
+      [
+       "What do you stop?",
+       "The ibuprofen. Give acetaminophen."
+      ],
+      [
+       "Pain climbs overnight and the forearm is tight. Next?",
+       "Measure pressures and call surgery. Over 30 mmHg, consider fasciotomy."
+      ]
+     ]
+    },
+    {
+     "title": "Sore, or sick?",
+     "stem": "Three members come to sick parade 36 hours after a fitness test. A: sore quads, walks fine. B: thighs swollen, can't climb stairs, clear urine. C: sore, dark urine, started a pre-workout supplement last week.",
+     "qa": [
+      [
+       "Who can go with advice only?",
+       "A. Ordinary soreness, normal function. Return if worse, dark urine, or not improving after 5–7 days."
+      ],
+      [
+       "B's CK is 12,000 with normal kidneys. Plan?",
+       "Outpatient if reliable: drink to about 200 mL/h of urine, quarters, recheck in 24–72 h."
+      ],
+      [
+       "What does C need?",
+       "Admission. Dark urine is a high-risk marker. Ask exactly what's in the supplement."
+      ],
+      [
+       "Two people from one session have it. Who else do you call?",
+       "The chain of command. Check the rest of the group and the training plan."
+      ],
+      [
+       "B is improving at day 4, CK 3,000. Full duty?",
+       "No. Light activity, then build up. Phase 2 may take 3–4 weeks."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Exertional Rhabdo",
+    "## Diagnose",
+    "- Severe muscle symptoms",
+    "- Recent exertion",
+    "- CK ≥5,000",
+    "- Early CK: repeat 24–72 h",
+    "- Not myoglobin",
+    "## Admit if",
+    "- CK ≥20,000",
+    "- AKI",
+    "- Dark urine",
+    "- Compartment syndrome",
+    "- Sickle cell trait",
+    "- McMahon ≥6",
+    "## Treat",
+    "- Isotonic fluid",
+    "- Urine 200–300 mL/h",
+    "- ECG and potassium",
+    "- No NSAIDs",
+    "- No routine bicarb or mannitol",
+    "## Look-alikes",
+    "- Delayed soreness",
+    "- Heat stroke",
+    "- ECAST",
+    "- ALPE",
+    "## Go home",
+    "- CK falling",
+    "- No fixed number",
+    "- Reliable follow-up",
+    "## Return",
+    "- 72 h light indoor",
+    "- Then build up",
+    "- Kidneys off at 2 weeks: nephrology",
+    "## 🍁 Canada",
+    "- No CAF CK cutoff found",
+    "- State your definition"
+   ]
+  },
+  {
+   "id": "EHI",
+   "slug": "exertional-heat-illness",
+   "title": "Exertional Heat Illness",
+   "priority": "high",
+   "date": "Jun 2024 (reposted Aug 2025)",
+   "pdf": "https://www.hprc-online.org/sites/default/files/document/CHAMP_WHEC_EHI%20CPG_081925_508.pdf",
+   "pages": 84,
+   "why": "Heat stroke kills young, fit, motivated people, and it's one of the few emergencies where a tub of ice beats a hospital. Your job is to have cooling ready before the event and to refuse to transport too early.",
+   "bottom_line": [
+    "<b>Cool first, transport second.</b> The exception is CPR or an airway, breathing or circulation emergency.",
+    "<b>Collapse + brain dysfunction = heat stroke</b> until proven otherwise. No thermometer? Start cooling anyway.",
+    "<b>Target 39–39.2°C within 30 minutes.</b> Start within 5–10 minutes.",
+    "<b>Only a rectal temperature counts.</b> Oral, axillary and temporal readings mislead.",
+    "<b>Cold water immersion is best.</b> Any cooling beats none.",
+    "<b>Check sodium and glucose</b> in anyone altered. No IV fluid bolus if sodium is under 130.",
+    "<b>No drug lowers this temperature.</b> No antipyretics, no dantrolene.",
+    "<b>First heat casualty?</b> Stop and reassess the training. More may follow."
+   ],
+   "key_numbers": [
+    [
+     "Heat stroke",
+     "≥40°C + brain dysfunction"
+    ],
+    [
+     "Over 41°C but lucid",
+     "Treat as heat stroke at first"
+    ],
+    [
+     "Start cooling",
+     "Within 5–10 min"
+    ],
+    [
+     "Stop cooling",
+     "39–39.2°C, reached within 30 min"
+    ],
+    [
+     "Cooling rate",
+     ">0.15°C/min, about 1°C every 5 min"
+    ],
+    [
+     "Rectal probe depth",
+     "≥15 cm"
+    ],
+    [
+     "Ice sheets",
+     "Change when warm, at least every 3 min"
+    ],
+    [
+     "No thermometer",
+     "Immerse 10–15 min, then transport"
+    ],
+    [
+     "Low sodium, ≤124 or altered",
+     "100 mL of 3% saline, repeat as needed"
+    ],
+    [
+     "Seizure",
+     "Midazolam 10 mg IM, or 2–5 mg IV"
+    ],
+    [
+     "Hypotension",
+     "Up to 30 mL/kg crystalloid, then norepinephrine 2–12 mcg/min"
+    ],
+    [
+     "Acclimatize",
+     "7–14 days of daily exercise in the heat"
+    ],
+    [
+     "Water limit (US)",
+     "1.5 qt (1.4 L) per hour · 12 qt (11.4 L) per day"
+    ]
+   ],
+   "flow": [
+    "<b>Collapse in the heat</b> → pulse and breathing first.",
+    "<b>Brain dysfunction</b> → shade, strip, start cooling now. Rectal temperature when you can.",
+    "<b>≥40°C with brain dysfunction</b> → immersion, or the best method you have.",
+    "<b>Not hot, but altered</b> → sodium and glucose. Think low sodium, sickle trait, cardiac.",
+    "<b>39–39.2°C reached</b> → stop, dry, watch for rebound. Rebounds twice: look for fever.",
+    "<b>Transport</b> → anyone with brain dysfunction or over 40°C, once cooled.",
+    "<b>Hospital</b> → keep cooling if still hot. CK, creatinine, liver enzymes, clotting. Watch for DIC.",
+    "<b>After</b> → sort by risk, return in stages."
+   ],
+   "pitfalls": [
+    "<b>Loading the ambulance first.</b> Cooling in the field takes minutes. Transport delays it.",
+    "<b>Trusting a lucid patient.</b> There can be a clear interval. Over 41°C, treat as heat stroke.",
+    "<b>Panicking when the temperature rises at first.</b> It can plateau or climb early in cooling. Keep going.",
+    "<b>Leaving warm sheets on.</b> They trap heat. The text says change at least every 3 minutes, the emergency department table says 3–5. Use the shorter.",
+    "<b>Two action temperatures.</b> One flowchart starts active cooling at 40°C, another at 40.8°C if there's no brain dysfunction. With brain dysfunction, both say cool.",
+    "<b>Benzodiazepines for shivering.</b> The text advises against them before hospital, but one figure lists them. Seizures are the clear reason.",
+    "<b>Pushing water.</b> Too much causes low sodium, which can look like heat stroke. That patient is usually under 39°C.",
+    "<b>Arm immersion as treatment.</b> It's a prevention tool. The guideline accepts it only when nothing stronger is available.",
+    "<b>Blaming dehydration.</b> Only 25% of heat stroke casualties at one US Army centre were dehydrated."
+   ],
+   "caf_notes": [
+    "<b>Body armour adjustment is bigger in the CAF table.</b> <a href='https://www.canada.ca/en/department-national-defence/services/bases-support-units/canadian-armed-forces-health-services-centre-kingston/annex-b.html'>CAF Health Services (Kingston)</a> adds <b>5°C</b> to the WBGT for body armour or CBRN clothing. The US risk worksheet adds <b>5°F</b>, about 3°C. Check the unit. The CAF table also says heavy activity and running aren't safe in either.",
+    "<b>Assume nobody is acclimatized.</b> The <a href='https://www.canada.ca/en/department-national-defence/services/bases-support-units/canadian-armed-forces-health-services-centre-kingston/annex-b.html'>same CAF table</a> says to treat everyone in Canada and similar northern climates as unacclimatized. Anyone who failed the FORCE test moves up one risk category.",
+    "<b>Ice sheets:</b> <a href='https://www.canada.ca/en/department-national-defence/maple-leaf/defence/2025/07/ehi-supervisor-guidance.html'>CAF supervisor guidance (July 2025)</a> says ⅔ ice, ⅓ water, 6 sheets, repeat every 3 minutes. The US guideline says 5 sheets per casualty.",
+    "<b>Time target:</b> CAF supervisor guidance says cooling within <a href='https://www.canada.ca/en/department-national-defence/maple-leaf/defence/2025/07/ehi-supervisor-guidance.html'>30–60 minutes</a> limits damage. The US guideline wants 39–39.2°C within 30. Aim for 30. Both say don't wait for the ambulance to start.",
+    "<b>Daily water ceiling differs:</b> the CAF table warns above <a href='https://www.canada.ca/en/department-national-defence/services/bases-support-units/canadian-armed-forces-health-services-centre-kingston/annex-b.html'>15 L a day</a>. The US limit is 12 quarts, about 11.4 L.",
+    "<b>CAF policy</b> is <a href='https://www.canada.ca/en/department-national-defence/corporate/policies-standards/defence-administrative-orders-directives/5000-series/5021/5021-2-heat-stress.html'>DAOD 5021-2, Heat Stress</a>. It requires removal from activity and first aid, but gives no clinical targets. I found no public CAF clinical protocol.",
+    "<b>Newer critical care guideline:</b> the <a href='https://pubmed.ncbi.nlm.nih.gov/39982186/'>Society of Critical Care Medicine (2025)</a> agrees. Active cooling, immersion first where available, and no drugs to lower the temperature."
+   ],
+   "cards": [
+    {
+     "t": "Exertional heat stroke, Dx: {{c1::≥40°C + CNS dysfunction}}",
+     "x": "Over 41°C and lucid: still treat as heat stroke at first.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Exertional heat illness:<br>Organ damage, no CNS dysfunction: {{c1::Heat injury}}<br>Neither: {{c1::Heat exhaustion}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Heat stroke: {{c1::Cool}} first, {{c1::transport}} second",
+     "x": "Unless CPR or an ABC emergency.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Heat stroke cooling:<br>Target: {{c1::39–39.2°C}}<br>Within: {{c1::30 min}}",
+     "x": "Start within 5–10 min.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Collapses at the finish line on a hot day, confused and combative. No thermometer.<br>Next: {{c1::Start cooling now}}",
+     "x": "Heat stroke until proven otherwise.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Exertional heat illness, only reliable field temperature: {{c1::Rectal}}",
+     "x": "Probe at least 15 cm.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Heat stroke, best cooling method: {{c1::Cold water immersion}}",
+     "x": "Quantico method is equally ranked: dousing, ice massage, ice packs.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Ice sheets, change at least every: {{c1::3 min}}",
+     "x": "Warm sheets trap heat. 🍁 CAF: ⅔ ice, ⅓ water, 6 sheets.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Drugs to lower temperature in heat stroke: {{c1::None}}",
+     "x": "No acetaminophen, NSAIDs or dantrolene.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Altered after exertion, 2 bedside labs: {{c1::Sodium, glucose::2}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Long march, drank constantly. Confused, vomiting, 37.8°C, sodium 121.<br>Mx: {{c1::3% saline, 100 mL}}<br>Avoid: {{c1::IV fluid bolus}}",
+     "x": "Repeat as needed. Each raises sodium 1–2.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Heat stroke, seizing. Give: {{c1::A benzodiazepine}}",
+     "x": "Midazolam 10 mg IM. Keep cooling.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Heat stroke, watch for: {{c1::Rhabdo, AKI, liver injury, DIC, ARDS, seizures::6}}",
+     "x": "Liver enzymes may triple in 24 h.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Heat acclimatization takes: {{c1::7–14 days}}",
+     "x": "Mostly lost within a month.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Heat risk index to use: {{c1::WBGT}}<br>Measure it {{c1::at the training site}}",
+     "x": "Hourly once above 24°C.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "🍁 Body armour, add to WBGT: {{c1::5°C}}",
+     "x": "US worksheet: 5°F.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "First heat casualty of the day. Commander should: {{c1::Halt and reassess training}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Confused runner, rectal 41.3°C. The ambulance is ready and the ice tub is full. What first?",
+     "a": "Immerse in the ice tub",
+     "d": [
+      "Load and go",
+      "IV line and labs",
+      "Transport with ice packs on"
+     ],
+     "x": "Cool first, transport second."
+    },
+    {
+     "q": "When do you take them out of the tub?",
+     "a": "39°C",
+     "d": [
+      "36.5°C",
+      "37.5°C",
+      "40°C"
+     ],
+     "x": "Guideline range is 39–39.2°C."
+    },
+    {
+     "q": "Collapse and confusion in the heat. The rectal thermometer is missing. Best action?",
+     "a": "Start cooling them now",
+     "d": [
+      "Use an oral reading",
+      "Send for a new one and wait",
+      "Transport for a core temperature"
+     ],
+     "x": "Cool 10–15 minutes by immersion, then transport."
+    },
+    {
+     "q": "Which reading can you trust after a hot march?",
+     "a": "Rectal",
+     "d": [
+      "Oral",
+      "Axillary",
+      "Temporal artery"
+     ],
+     "x": "Others can be off by 1–2°C."
+    },
+    {
+     "q": "Five minutes into immersion the temperature goes from 41.0 to 41.2°C. What does that mean?",
+     "a": "Expected early on, keep cooling",
+     "d": [
+      "Immersion has failed",
+      "Malignant hyperthermia is the likely cause",
+      "The probe is faulty"
+     ],
+     "x": "An early rise is common."
+    },
+    {
+     "q": "Rectal 41.4°C but chatting normally. How do you treat?",
+     "a": "As heat stroke at first",
+     "d": [
+      "Shade and water",
+      "As heat exhaustion",
+      "Forearm immersion, then observe"
+     ],
+     "x": "Lucid intervals happen."
+    },
+    {
+     "q": "Slow marcher, drank all day. Vomiting, confused, 38.0°C. Most likely?",
+     "a": "Low blood sodium",
+     "d": [
+      "Heat stroke",
+      "Rhabdomyolysis",
+      "Heat exhaustion"
+     ],
+     "x": "Usually under 39°C. Check sodium."
+    },
+    {
+     "q": "Sodium is 122 and they're confused. Treatment?",
+     "a": "100 mL of 3% saline",
+     "d": [
+      "1 L of cool normal saline",
+      "Salty broth by mouth",
+      "Fluid restriction and observation"
+     ],
+     "x": "No bolus of ordinary fluid when sodium is under 130."
+    },
+    {
+     "q": "Which drug helps lower the temperature in heat stroke?",
+     "a": "None",
+     "d": [
+      "Dantrolene",
+      "Acetaminophen",
+      "Ketorolac"
+     ],
+     "x": "Only physical cooling works."
+    },
+    {
+     "q": "Ice sheets have been on for 6 minutes. What now?",
+     "a": "Swap for cold ones",
+     "d": [
+      "Add dry blankets on top",
+      "Leave until 39°C",
+      "Transport"
+     ],
+     "x": "They trap heat once warm. At least every 3 minutes."
+    },
+    {
+     "q": "CAF body armour on, measured WBGT 27°C. Which value do you use in the CAF table?",
+     "a": "32°C",
+     "d": [
+      "27°C",
+      "30°C",
+      "37°C"
+     ],
+     "x": "Add 5°C, and use the unacclimatized row. No heavy activity or running in armour."
+    },
+    {
+     "q": "Heat stroke, cooled in 20 minutes, now lucid at 39°C. Disposition?",
+     "a": "Urgent transport",
+     "d": [
+      "Back to barracks",
+      "Observe 2 hours on site",
+      "Clinic within a week"
+     ],
+     "x": "Any initial brain dysfunction needs urgent evaluation."
+    },
+    {
+     "q": "Day 2 in the ICU: AST 4,000, INR 1.9, oozing from lines. What's happening?",
+     "a": "Liver injury and DIC",
+     "d": [
+      "Expected recovery pattern",
+      "Cooling was too aggressive",
+      "Isolated muscle injury"
+     ],
+     "x": "INR over 1.5 or a fast rise: consider N-acetylcysteine."
+    }
+   ],
+   "cases": [
+    {
+     "title": "Finish line",
+     "stem": "Timed ruck march, WBGT 28°C. A 24-year-old staggers 200 m from the end, swears at the medic, then drops. Pulse is strong. There's a cooler with ice sheets. The clinic is 25 minutes away.",
+     "qa": [
+      [
+       "Working diagnosis?",
+       "Exertional heat stroke."
+      ],
+      [
+       "First actions?",
+       "Pulse and breathing, shade, strip, ice sheets on. Rectal temperature without delaying cooling."
+      ],
+      [
+       "41.6°C. The driver wants to go. Your answer?",
+       "Not yet. Cool here to 39–39.2°C."
+      ],
+      [
+       "How do you use the sheets?",
+       "One under, one over, rolled ones at groin, armpits and neck. Change when warm, at least every 3 minutes."
+      ],
+      [
+       "They start to seize. Drug?",
+       "Midazolam 10 mg IM. Protect the airway and keep cooling."
+      ],
+      [
+       "After 24 minutes: 39.1°C, still confused. Now?",
+       "Stop cooling, check sodium and glucose, transport, watch for rebound."
+      ],
+      [
+       "What do you tell the commander?",
+       "Halt and check everyone else."
+      ]
+     ]
+    },
+    {
+     "title": "Wrong diagnosis",
+     "stem": "Day exercise in the heat. A member who finished last is brought in vomiting with a headache. They've been told to drink a canteen every half hour. Rectal 37.9°C. They're disoriented.",
+     "qa": [
+      [
+       "Why isn't this heat stroke?",
+       "Too cool, assuming no one cooled them first."
+      ],
+      [
+       "What do you test?",
+       "Sodium and glucose."
+      ],
+      [
+       "Sodium 119. Treatment?",
+       "100 mL of 3% saline, repeat as needed. Each dose raises sodium about 1–2."
+      ],
+      [
+       "What would make it worse?",
+       "A litre of saline or more water."
+      ],
+      [
+       "If they were alert with sodium 127?",
+       "Salty fluid by mouth, such as broth."
+      ],
+      [
+       "Prevention message?",
+       "Drink to a plan, with food. Don't force fluids."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Heat Illness",
+    "## Recognize",
+    "- Collapse + confusion",
+    "- Rectal temp only",
+    "- ≥40°C + CNS: stroke",
+    "- Over 41°C lucid: still treat",
+    "## Cool",
+    "- Start in 5–10 min",
+    "- 39–39.2°C in 30 min",
+    "- Immersion best",
+    "- Ice sheets: change every 3 min",
+    "- Any cooling beats none",
+    "## Don't",
+    "- Transport first",
+    "- Antipyretics",
+    "- Dantrolene",
+    "- Wait for a thermometer",
+    "## Not hot but altered",
+    "- Sodium",
+    "- Glucose",
+    "- Sickle cell trait",
+    "- Cardiac",
+    "## Hospital",
+    "- Keep cooling",
+    "- DIC",
+    "- Liver",
+    "- Rhabdo and AKI",
+    "## Prevent",
+    "- WBGT on site",
+    "- Acclimatize 7–14 days",
+    "- Work/rest cycles",
+    "- First casualty: halt",
+    "## 🍁 Canada",
+    "- Armour: add 5°C",
+    "- Assume unacclimatized",
+    "- 6 ice sheets"
+   ]
+  }
+ ]
+}
