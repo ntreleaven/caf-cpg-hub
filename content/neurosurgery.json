@@ -667,7 +667,8 @@
     "## Flight",
     "- Drains stay in",
     "- Cabin 5,000 ft"
-   ]
+   ],
+   "audio_note": "<b>The doses and targets match the guideline. Two notes:</b> (1) Silent seizures may show up only as not waking up. The \"vital sign crash\" is the hosts' wording. (2) The glucose limit is 10 <b>milli</b>moles per litre."
   },
   {
    "id": "ID63",
@@ -1049,7 +1050,8 @@
     "## Plan ahead",
     "- Teleconsult",
     "- Count supplies"
-   ]
+   ],
+   "audio_note": "<b>The doses and targets match the guideline. Four corrections:</b> (1) Only ASA blocks platelets irreversibly. Other NSAIDs do it temporarily, but still avoid them. (2) Lactated Ringer's should be avoided <b>when possible</b>. The hosts say never. (3) Optic nerve ultrasound isn't a validated stand-in for ICP. The guideline says there's no definite cut-off, and the neuro exam comes first. (4) Urine output as the \"most reliable\" sign of perfusion is the hosts' claim."
   },
   {
    "id": "ID68",
@@ -1381,7 +1383,8 @@
     "- Teleconsult",
     "- Stay at the surface",
     "- Control bleeding, close"
-   ]
+   ],
+   "audio_note": "<b>The criteria and measurements match the guideline. One correction:</b> the hosts say you alone decide whether to open the skull. The guideline requires a neurosurgery teleconsult, and your surgeon has to agree it's within their training. For a subdural, the dura is opened and <b>left open</b>."
   },
   {
    "id": "ID90",
@@ -1719,7 +1722,8 @@
     "## Limits",
     "- Not for concussion",
     "- Not validated in pure blast"
-   ]
+   ],
+   "audio_note": "<b>The numbers match the guideline. Three corrections:</b> (1) The hosts say there's no CAF policy on this test. I only know that I couldn't find a public one. (2) The test takes about <b>15</b> minutes. One line can sound like 50. (3) The cases and recall questions come from this site, not the JTS document. The explanation of how blast injures the brain is the hosts' own."
   },
   {
    "id": "DHA-PRA",
@@ -2102,7 +2106,8 @@
     "## CAF",
     "- 2011 guide: any LOC → Role 3",
     "- Ask for current policy"
-   ]
+   ],
+   "audio_note": "<b>The times and thresholds match the guidelines. Three corrections:</b> (1) The hosts say there's no public CAF concussion policy. I only know that I couldn't find one. (2) They treat the CAF's 2011 guide as current doctrine. It may have been replaced, so ask. (3) \"Any loss of consciousness, any amnesia or GCS under 15\" is the <b>med tech</b> list. The 2011 list for primary care providers uses loss of consciousness over 5 minutes and GCS under 15 for more than 2 hours."
   },
   {
    "id": "ID13",
@@ -2425,7 +2430,8 @@
     "- One full exam (adult)",
     "## Afterward",
     "- Look after staff"
-   ]
+   ],
+   "audio_note": "<b>The doses and targets match the guideline. Two notes:</b> (1) The INR goal is under <b>1.5</b>. It's said quickly. (2) This is a short episode, so read the page for the full order of steps."
   },
   {
    "id": "STROKE",
@@ -2805,7 +2811,8 @@
     "## Avoid",
     "- Aspirin before CT",
     "- Steroids"
-   ]
+   ],
+   "audio_note": "<b>The doses and blood pressure targets match the sources. Three corrections:</b> (1) The hosts call this a JTS guideline. The JTS hosts it but didn't write it. (2) The cases and recall questions come from this site, not the guideline. (3) Tenecteplase is given as <b>one 5-second</b> bolus."
   }
  ]
 }
