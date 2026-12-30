@@ -1,0 +1,2811 @@
+{
+ "cluster": {
+  "num": 25,
+  "slug": "neurosurgery",
+  "title": "Neurosurgery and TBI",
+  "blurb": "Severe head injury, prolonged care, last-ditch cranial surgery, blood biomarkers, concussion, non-survivable injury and stroke. The concussion and stroke guides are hosted by the JTS but written elsewhere.",
+  "order": [
+   "ID30",
+   "ID63",
+   "ID68",
+   "ID90",
+   "DHA-PRA",
+   "ID13",
+   "STROKE"
+  ],
+  "compare": [
+   {
+    "title": "Head injury: which path?",
+    "cols": [
+     "Looks like",
+     "Do this"
+    ],
+    "rows": [
+     [
+      "<b>Severe</b>",
+      "GCS 3–8",
+      "Airway, SBP &gt;110, 3% saline, levetiracetam, CT, neurosurgery"
+     ],
+     [
+      "<b>Moderate</b>",
+      "GCS 9–12",
+      "CT, neurosurgery, repeat exams"
+     ],
+     [
+      "<b>Mild, high risk</b>",
+      "GCS drop of 2, seizure, 2 vomits, focal deficit, anticoagulant",
+      "Urgent CT, no blood test"
+     ],
+     [
+      "<b>Mild, moderate risk</b>",
+      "1 vomit, double vision, severe headache, over 60, antiplatelet",
+      "Biomarkers within 24 h"
+     ],
+     [
+      "<b>Mild, low risk</b>",
+      "GCS 15, no risk features",
+      "MACE 2, 24 h rest"
+     ],
+     [
+      "<b>Penetrating</b>",
+      "Any GCS",
+      "Cover, antibiotics, CT angiogram, neurosurgery"
+     ]
+    ],
+    "note": "The T-MACE card (October 2026) treats double vision and severe headache as red flags: stop and call. The biomarker guide sorts them as moderate risk. If you have no analyzer, evacuate. Any change puts them back at the top."
+   },
+   {
+    "title": "Same drug, different guideline",
+    "cols": [
+     "TBI guideline (2023)",
+     "Prolonged care (2017)"
+    ],
+    "rows": [
+     [
+      "3% saline",
+      "250 mL over 10–15 min, then infusion",
+      "250 mL over 20 min, every 3 h"
+     ],
+     [
+      "Mannitol",
+      "1 g/kg, only if no hypertonic saline",
+      "1 g/kg, then 0.5 g/kg every 3 h"
+     ],
+     [
+      "Levetiracetam",
+      "1500 mg, then 1000 mg twice a day",
+      "Same"
+     ],
+     [
+      "Active seizure",
+      "Lorazepam 1–2 mg or midazolam 5–10 mg",
+      "Midazolam 5 mg every 5 min"
+     ],
+     [
+      "Antibiotic, penetrating",
+      "Cefazolin 2 g every 6–8 h",
+      "Ceftriaxone 2 g every 24 h or cefazolin 2 g every 8 h"
+     ],
+     [
+      "Head up",
+      "30–45°",
+      "30–60°"
+     ],
+     [
+      "TXA",
+      "2 g if under 3 h",
+      "Out of date"
+     ]
+    ],
+    "note": "The 2023 guideline is newer. The war-wound guideline also uses ceftriaxone for the brain. Pick one protocol for your team."
+   },
+   {
+    "title": "EtCO₂ in head injury: the numbers don't all agree",
+    "cols": [
+     "Usual target",
+     "If herniating"
+    ],
+    "rows": [
+     [
+      "TBI guideline (2023)",
+      "35–45",
+      "35, for 20 min at most"
+     ],
+     [
+      "Prolonged care",
+      "35–45",
+      "35, for 20 min at most"
+     ],
+     [
+      "En route care",
+      "38–42",
+      "30–35, for under 20 min"
+     ]
+    ],
+    "note": "38–42 fits inside all of them. If herniating, 35 satisfies all three."
+   },
+   {
+    "title": "What blood pressure do I want?",
+    "cols": [
+     "Target",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Severe TBI",
+      "SBP &gt;110",
+      "Protects perfusion"
+     ],
+     [
+      "Catastrophic injury",
+      "MAP &gt;65–70",
+      "Gets them home"
+     ],
+     [
+      "Ischemic stroke, no lysis",
+      "Allow up to 220",
+      "Feeds brain at risk"
+     ],
+     [
+      "Ischemic stroke, lysis",
+      "&lt;180/105 (Canada &lt;185/110)",
+      "Lowers bleeding risk"
+     ],
+     [
+      "Intracerebral hemorrhage",
+      "SBP &lt;160",
+      "Limits growth"
+     ],
+     [
+      "Subarachnoid hemorrhage",
+      "SBP &lt;140",
+      "Limits rebleeding"
+     ]
+    ],
+    "note": "Head injury needs a floor. Bleeds in the brain without trauma need a ceiling."
+   },
+   {
+    "title": "Desmopressin: three doses, two jobs",
+    "cols": [
+     "Dose",
+     "Source"
+    ],
+    "rows": [
+     [
+      "Diabetes insipidus, survivable TBI",
+      "2–4 mcg twice a day",
+      "TBI guideline"
+     ],
+     [
+      "Diabetes insipidus, catastrophic injury",
+      "1–2 mcg IV every 2–8 h",
+      "Catastrophic injury guideline"
+     ],
+     [
+      "Bleed on an antiplatelet",
+      "0.3–0.4 mcg/<b>kg</b> once",
+      "Usual published dose. The stroke PDF prints \"0.04 units/kg\", likely an error"
+     ]
+    ],
+    "note": "Confirm with pharmacy. The weight-based dose is about 10 times larger."
+   },
+   {
+    "title": "Can I send them back to duty?",
+    "cols": [
+     "US guide (2024)",
+     "CAF guide (2011)"
+    ],
+    "rows": [
+     [
+      "Minimum rest",
+      "24 h",
+      "24 h, supervised"
+     ],
+     [
+      "Exertion test",
+      "2 min at Borg 16 or more",
+      "65–85% of maximum heart rate"
+     ],
+     [
+      "MACE pass mark",
+      "Over 25",
+      "25 or more, no symptoms"
+     ],
+     [
+      "Brief loss of consciousness",
+      "Concussion if 30 min or less",
+      "Med tech: any LOC, evacuate to Role 3"
+     ],
+     [
+      "Not better",
+      "Recheck about every 3 days",
+      "Role 3 specialist at 7 days"
+     ],
+     [
+      "Repeat concussions",
+      "Third in 12 months: refer",
+      "Individual decision"
+     ]
+    ],
+    "note": "The CAF guide comes from a NATO paper. Ask for the current version."
+   }
+  ]
+ },
+ "cpgs": [
+  {
+   "id": "ID30",
+   "slug": "severe-tbi-neurosurgery",
+   "title": "Severe TBI and Neurosurgery",
+   "priority": "high",
+   "date": "15 Sep 2023",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/TBI_Neurosurgery_Deployed%20Environment_15_Sep_2023_ID30_v1.1.pdf",
+   "pages": 30,
+   "why": "You can't undo the first injury. You can prevent the second one. Most of that is blood pressure, oxygen, CO₂ and sodium, and all of it is in your hands before a neurosurgeon is.",
+   "bottom_line": [
+    "<b>Systolic over 110.</b> Low blood pressure is the strongest link to death. Give blood, not hypotonic fluid.",
+    "<b>No hypoxia.</b> SpO₂ over 93%, PaO₂ over 80.",
+    "<b>Normal CO₂.</b> 35–45 mmHg. Don't hyperventilate to prevent swelling.",
+    "<b>Three early drugs for severe TBI:</b> 3% saline 250 mL, levetiracetam 1500 mg, TXA 2 g if under 3 hours.",
+    "<b>Head up 30–45°</b>, midline, with a loose collar.",
+    "<b>Watch the exam every hour.</b> A motor drop of more than 1 point or a new blown pupil is an emergency.",
+    "<b>CT within 4 h, surgery within 5 h.</b> Call a neurosurgeon early.",
+    "<b>No steroids, no albumin, no D5W.</b>"
+   ],
+   "key_numbers": [
+    [
+     "Severe / moderate / mild",
+     "GCS 3–8 / 9–12 / 13–15"
+    ],
+    [
+     "Systolic pressure",
+     "Over 110 mmHg"
+    ],
+    [
+     "SpO₂ / PaO₂",
+     "Over 93% / over 80 mmHg"
+    ],
+    [
+     "PaCO₂ or EtCO₂",
+     "35–45 mmHg"
+    ],
+    [
+     "ICP / CPP",
+     "Under 22 / 60–70 mmHg"
+    ],
+    [
+     "Sodium",
+     "150–160 mmol/L"
+    ],
+    [
+     "Glucose",
+     "Under 10 mmol/L (180 mg/dL)"
+    ],
+    [
+     "3% saline",
+     "250 mL over 10–15 min, then 50 mL/h"
+    ],
+    [
+     "23.4% saline",
+     "30 mL over 10–15 min"
+    ],
+    [
+     "Levetiracetam",
+     "1500 mg IV, then 1000 mg twice a day for 7 days"
+    ],
+    [
+     "TXA",
+     "2 g if under 3 h"
+    ],
+    [
+     "Seizure",
+     "Lorazepam 1–2 mg IV or midazolam 5–10 mg IV/IM"
+    ],
+    [
+     "Operate",
+     "EDH over 30 mL. SDH over 10 mm or shift over 5 mm"
+    ]
+   ],
+   "flow": [
+    "<b>Stop bleeding, open the airway, breathe</b> → GCS 8 or less usually means a tube.",
+    "<b>Record GCS and pupils</b> → before sedation if you safely can.",
+    "<b>Systolic under 110?</b> → blood. Look for bleeding elsewhere.",
+    "<b>Severe TBI</b> → 3% saline 250 mL, levetiracetam 1500 mg, TXA 2 g if under 3 h.",
+    "<b>Open or penetrating?</b> → cefazolin 2 g, CT angiogram if available, urgent neurosurgery.",
+    "<b>GCS 12 or less</b> → CT head. Call neurosurgery.",
+    "<b>Getting worse?</b> → recheck oxygen and CO₂, repeat hypertonic saline, ventilate to EtCO₂ 35 for 20 min at most, CT.",
+    "<b>Move</b> → head up, drains stay in, cabin at 5,000 ft if possible."
+   ],
+   "pitfalls": [
+    "Blaming low blood pressure on the head injury. Find the bleeding.",
+    "Hyperventilating as routine treatment.",
+    "Giving mannitol to a bleeding or hypotensive patient.",
+    "Sedating without a recorded GCS and pupils.",
+    "Missing seizures you can't see. About half are non-convulsive.",
+    "Paralysing routinely. It hides the exam and seizures.",
+    "Pulling an ICP monitor or drain right before a flight.",
+    "Using MACE 2 to look for a worsening bleed. It only screens for concussion.",
+    "<b>Misprints in the PDF:</b> tier 3 says to keep \"ICP\" above 70. It should be CPP. Ketamine is once printed as 2 mL/kg, elsewhere 2 mg/kg. Hemoglobin \"under 9 g/L\" should be g/dL (90 g/L)."
+   ],
+   "caf_notes": [
+    "<b>Verify locally:</b> US guidance. Know which allied Role 3 has a neurosurgeon, and the number to call, before you need it.",
+    "<b>TXA:</b> the evidence is mixed. CRASH-3 found fewer head injury deaths in mild to moderate injury, but not in severe injury (<a href='https://pubmed.ncbi.nlm.nih.gov/31623894/'>2019</a>). A prehospital trial with Canadian sites found no better function at 6 months (<a href='https://pubmed.ncbi.nlm.nih.gov/32897344/'>2020</a>). Follow your CAF protocol.",
+    "<b>Drug supply:</b> injectable levetiracetam, lacosamide and mannitol are marketed in Canada (<a href='https://health-products.canada.ca/dpd-bdpp/'>Health Canada database</a>, checked December 2026). Confirm what's in your kit.",
+    "<b>Concentrated saline:</b> 23.4% needs a central or IO line and strict storage. Confirm you carry it. If not, use 3%.",
+    "<b>Units:</b> glucose 180 mg/dL is 10 mmol/L. Hemoglobin 9 g/dL is 90 g/L.",
+    "<b>Antibiotics differ between guidelines:</b> cefazolin here, ceftriaxone in the war-wound guideline. Use your formulary."
+   ],
+   "cards": [
+    {
+     "t": "GCS in TBI:<br>Mild: {{c1::13–15}}<br>Moderate: {{c2::9–12}}<br>Severe: {{c3::3–8}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Severe TBI, SBP target: {{c1::>110 mmHg}}",
+     "x": "Low BP has the strongest link to death. Give blood.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Severe TBI, CO₂ target: {{c1::35–45 mmHg}}",
+     "x": "No prophylactic hyperventilation.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Severe TBI, first 3 drugs: {{c1::3% saline 250 mL, levetiracetam 1500 mg, TXA 2 g (&lt;3 h)::3}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Severe TBI targets:<br>ICP: {{c1::&lt;22}}<br>CPP: {{c2::60–70}}<br>Na: {{c3::150–160}}",
+     "x": "CPP = MAP − ICP.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "TBI seizure prophylaxis: {{c1::Levetiracetam 1500 mg, then 1000 mg BID × 7 days}}",
+     "x": "2nd line lacosamide. Phenytoin last.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Raised ICP, 1st line osmotic: {{c1::Hypertonic saline}}",
+     "x": "3% 250 mL or 23.4% 30 mL over 10–15 min.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Mannitol in TBI, avoid if: {{c1::Bleeding or hypotensive}}",
+     "x": "1 g/kg only if no hypertonic saline.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Herniation, hyperventilate to: {{c1::EtCO₂ 35 for ≤20 min}}",
+     "x": "Bridge only.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Biconvex bleed, lucid interval, then a blown pupil.<br>Dx: {{c1::Epidural hematoma}}<br>Operate if: {{c2::>30 mL}}",
+     "x": "",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Subdural, operate if: {{c1::>10 mm thick or >5 mm shift}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Hypertension + bradycardia in TBI, think: {{c1::Raised ICP}}",
+     "x": "Late sign (Cushing).",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: TBI, urine 400 mL/h, sodium climbing, SG 1.003.<br>Dx: {{c1::Diabetes insipidus}}<br>Rx: {{c2::Desmopressin 2–4 mcg}}",
+     "x": "",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Avoid in TBI: {{c1::Steroids, albumin, hypotonic fluid::3}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Penetrating TBI: {{c1::Cefazolin 2 g + CT angiogram + neurosurgery::3}}",
+     "x": "Add metronidazole if organic contamination.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Enoxaparin after TBI:<br>Stable CT, low risk: {{c1::Within 24 h}}<br>High risk: {{c2::72 h}}",
+     "x": "30 mg BID. SCDs from the start.",
+     "tags": [
+      "#HighYield"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "GCS 6 after a blast, BP 84/50. What do you treat first?",
+     "a": "The blood pressure, with blood",
+     "d": [
+      "The ICP, with mannitol 1 g/kg",
+      "The swelling, with an infusion of albumin",
+      "The CO₂, by hyperventilating"
+     ],
+     "x": "Hypotension has the strongest link to death. Mannitol would make it worse."
+    },
+    {
+     "q": "What systolic pressure do you aim for in severe TBI?",
+     "a": "Over 110 mmHg",
+     "d": [
+      "Over 80 mmHg",
+      "90 to 100 mmHg only",
+      "Over 160 mmHg until CT"
+     ],
+     "x": "Permissive hypotension is wrong in TBI."
+    },
+    {
+     "q": "What EtCO₂ do you set on the ventilator?",
+     "a": "35–45 mmHg",
+     "d": [
+      "25–30 mmHg",
+      "30–35 mmHg for 24 h",
+      "46–55 mmHg"
+     ],
+     "x": "Low CO₂ constricts vessels and starves the brain."
+    },
+    {
+     "q": "What's the levetiracetam loading dose?",
+     "a": "1500 mg IV",
+     "d": [
+      "250 mg IV",
+      "500 mg IV",
+      "4500 mg IV over 1 hour"
+     ],
+     "x": "Then 1000 mg twice a day for 7 days."
+    },
+    {
+     "q": "Which patient should NOT get mannitol?",
+     "a": "BP 88/40 with a belly bleed",
+     "d": [
+      "BP 150/90 with a blown pupil",
+      "BP 135/80 and no saline left",
+      "Isolated TBI, BP 140/85, motor score falling"
+     ],
+     "x": "It's a diuretic. It drops the pressure further."
+    },
+    {
+     "q": "The left pupil blows. The tube and oxygen are fine. What next?",
+     "a": "Repeat hypertonic saline and call",
+     "d": [
+      "Dexamethasone 10 mg IV",
+      "Wait for the next hourly exam",
+      "EtCO₂ of 25 for the next 6 to 12 hours"
+     ],
+     "x": "Ventilate to EtCO₂ 35 for 20 minutes at most, then CT."
+    },
+    {
+     "q": "Which bleed usually needs surgery?",
+     "a": "Epidural of 45 mL",
+     "d": [
+      "Subdural of 4 mm, no shift",
+      "Small frontal contusion, GCS 15",
+      "Trace subarachnoid blood with a normal exam"
+     ],
+     "x": "The epidural cut-off is 30 mL."
+    },
+    {
+     "q": "What sodium range is the target?",
+     "a": "150–160 mmol/L",
+     "d": [
+      "130–135 mmol/L",
+      "135–145 mmol/L",
+      "Over 165 mmol/L"
+     ],
+     "x": "Hold hypertonic saline above 160."
+    },
+    {
+     "q": "The drain is working and the aircraft lands in 20 minutes. What do you do with it?",
+     "a": "Leave it in",
+     "d": [
+      "Remove it for transport",
+      "Clamp it until arrival at Role 4",
+      "Swap it for a lumbar drain"
+     ],
+     "x": "Don't remove monitors or drains just before flight."
+    },
+    {
+     "q": "Which drug has no place in TBI?",
+     "a": "Dexamethasone",
+     "d": [
+      "Propofol",
+      "Ketamine",
+      "Levetiracetam 1000 mg"
+     ],
+     "x": "Steroids aren't recommended."
+    },
+    {
+     "q": "They're sedated and still, but not waking up. What might you be missing?",
+     "a": "Non-convulsive seizures",
+     "d": [
+      "Normal effect of TXA",
+      "Cefazolin toxicity",
+      "A mild concussion that needs rest"
+     ],
+     "x": "About half of seizures after TBI are non-convulsive."
+    },
+    {
+     "q": "How soon should CT and surgery happen?",
+     "a": "CT by 4 h, surgery by 5 h",
+     "d": [
+      "CT by 12 h, surgery by 24 h",
+      "CT by 1 h, surgery by 12 h",
+      "Both only after transfer to Role 4"
+     ],
+     "x": "Early evacuation of a mass lesion saves lives."
+    }
+   ],
+   "cases": [
+    {
+     "title": "The turret gunner",
+     "stem": "A 24-year-old gunner is thrown from a vehicle. GCS 7 (E1 V2 M4), pupils equal, BP 92/60, HR 124, SpO₂ 90%. Their abdomen is tight. It's been 40 minutes.",
+     "qa": [
+      [
+       "What's the first priority?",
+       "Bleeding, airway and oxygen. The low pressure is probably from the abdomen, not the brain."
+      ],
+      [
+       "What systolic do you want, and with what?",
+       "Over 110, with blood."
+      ],
+      [
+       "Which three early drugs?",
+       "3% saline 250 mL over 10–15 min, levetiracetam 1500 mg IV, and TXA 2 g because it's under 3 hours."
+      ],
+      [
+       "Vent settings?",
+       "SpO₂ over 93%, EtCO₂ 35–45. Head up 30–45°, midline, loose collar."
+      ],
+      [
+       "Why not mannitol?",
+       "They're bleeding and hypotensive."
+      ],
+      [
+       "Then what?",
+       "CT head and call neurosurgery. The abdomen may need surgery at the same time."
+      ]
+     ]
+    },
+    {
+     "title": "Ninety minutes before the flight",
+     "stem": "A patient with a drained epidural is waiting for transport. The nurse says the right pupil is now 6 mm and not reacting. The motor score has gone from 5 to 3.",
+     "qa": [
+      [
+       "What does this mean?",
+       "Herniation until proven otherwise. The motor score dropped by more than 1 and a pupil blew."
+      ],
+      [
+       "What do you check first?",
+       "Oxygen, CO₂, tube, blood pressure and whether the drain is blocked."
+      ],
+      [
+       "What do you give?",
+       "Hypertonic saline: 3% 250 mL, or 23.4% 30 mL. Deepen sedation if the pressure allows."
+      ],
+      [
+       "How do you ventilate?",
+       "EtCO₂ 35 for 20 minutes at most."
+      ],
+      [
+       "Who do you call, and what test?",
+       "Neurosurgery now, and a repeat CT."
+      ],
+      [
+       "Does the flight still go?",
+       "Not until they're stable and the neurosurgeon agrees."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Severe TBI",
+    "## Protect the brain",
+    "- SBP >110",
+    "- SpO₂ >93%",
+    "- EtCO₂ 35–45",
+    "- Head up 30–45°",
+    "- Glucose &lt;10 mmol/L",
+    "## Early drugs",
+    "- 3% saline 250 mL",
+    "- Levetiracetam 1500 mg",
+    "- TXA 2 g if &lt;3 h",
+    "- Cefazolin if open",
+    "## Targets",
+    "- ICP &lt;22",
+    "- CPP 60–70",
+    "- Na 150–160",
+    "## Getting worse",
+    "- Oxygen, CO₂, drain",
+    "- Hypertonic saline",
+    "- EtCO₂ 35, ≤20 min",
+    "- CT + neurosurgery",
+    "## Surgery",
+    "- EDH >30 mL",
+    "- SDH >10 mm / shift >5 mm",
+    "- CT 4 h, OR 5 h",
+    "## Avoid",
+    "- Steroids",
+    "- Albumin, D5W",
+    "- Routine hyperventilation",
+    "## Flight",
+    "- Drains stay in",
+    "- Cabin 5,000 ft"
+   ]
+  },
+  {
+   "id": "ID63",
+   "slug": "tbi-prolonged-care",
+   "title": "TBI in Prolonged Field Care",
+   "priority": "high",
+   "date": "6 Dec 2017",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/Traumatic_Brain_Injury_PFC_06_Dec_2017_ID63.pdf",
+   "pages": 23,
+   "why": "No CT, no neurosurgeon, and the aircraft isn't coming until tomorrow. Your exam, repeated and written down, becomes the monitor.",
+   "bottom_line": [
+    "<b>Trend the exam.</b> GCS, pupils and movement, over and over, on paper.",
+    "<b>Any red flag</b> means serious TBI until proven otherwise. Evacuate.",
+    "<b>Fix blood pressure before ICP.</b> Systolic over 110.",
+    "<b>GCS 8 or less</b> needs a protected airway.",
+    "<b>Hypertonic saline:</b> 250 mL over 20 min, every 3 hours if needed. Call before giving more than 2.",
+    "<b>Levetiracetam:</b> 1500 mg, then 1000 mg every 12 h.",
+    "<b>Call early.</b> Teleconsult is part of the treatment.",
+    "<b>Never pack or irrigate an open head wound.</b> Cover it. Staple a bleeding scalp."
+   ],
+   "key_numbers": [
+    [
+     "Systolic pressure",
+     "Over 110 mmHg"
+    ],
+    [
+     "SpO₂",
+     "Over 93%, over 95% if ventilated"
+    ],
+    [
+     "EtCO₂",
+     "35–45 mmHg"
+    ],
+    [
+     "Head of bed",
+     "30–60°"
+    ],
+    [
+     "Temperature",
+     "35.6–37.5°C (96–99.5°F)"
+    ],
+    [
+     "Urine output",
+     "30–50 mL/h"
+    ],
+    [
+     "Hypertonic saline",
+     "250 mL over 20 min, every 3 h"
+    ],
+    [
+     "Effect of 250 mL of 3%",
+     "Raises sodium 2–3 mmol/L in 80 kg"
+    ],
+    [
+     "Seizure",
+     "Midazolam 5 mg every 5 min"
+    ],
+    [
+     "Low glucose",
+     "Treat under 5.6 mmol/L (100 mg/dL)"
+    ],
+    [
+     "Optic nerve sheath",
+     "Over 5.2 mm suggests high ICP"
+    ],
+    [
+     "Levetiracetam for a 36 h wait",
+     "About 4,500 mg"
+    ]
+   ],
+   "flow": [
+    "<b>Bleeding, airway, breathing</b> → same as any casualty.",
+    "<b>Red flags?</b> → priority evacuation and teleconsult.",
+    "<b>GCS and pupils</b> → write them down with the time.",
+    "<b>GCS 8 or less</b> → secure the airway, EtCO₂ 35–45.",
+    "<b>Systolic under 110</b> → blood. Look for the bleed.",
+    "<b>Head up, collar loose, warm but not hot</b> → recheck glucose.",
+    "<b>Signs of high ICP</b> → hypertonic saline 250 mL. EtCO₂ 35 for 20 min at most if herniating.",
+    "<b>Repeat the exam</b> → any change, call again."
+   ],
+   "pitfalls": [
+    "One good exam and then no more. Trends are what save people.",
+    "Waiting for Cushing's triad. It's late.",
+    "Giving hypotonic fluid. The guideline also avoids lactated Ringer's.",
+    "NSAIDs for the headache. They affect platelets. Use acetaminophen.",
+    "Packing or irrigating brain.",
+    "Heavy sedation that hides the exam. Use small doses.",
+    "Pressing on an injured eye for ultrasound.",
+    "Running out of levetiracetam. Do the math for the whole wait.",
+    "Relying on this guideline for TXA. It predates the trials. The 2023 guideline gives 2 g."
+   ],
+   "caf_notes": [
+    "<b>Verify locally:</b> the doses are for US medics' kits. Check your CAF protocols and drug list.",
+    "<b>Set up the call:</b> the US consult lines are for US forces. Confirm your own neurosurgery and critical care contact before deploying.",
+    "<b>Seizure doses differ:</b> midazolam 5 mg every 5 min here (lorazepam 4 mg as an alternative). The 2023 guideline says lorazepam 1–2 mg. Pick one protocol for your team.",
+    "<b>Head up:</b> 30–60° here, 30–45° in the 2023 guideline. 30–45° satisfies both.",
+    "<b>Units:</b> glucose 100 mg/dL is 5.6 mmol/L. 180 is 10.",
+    "<b>Older document:</b> it dates from 2017, with a small 2024 update. Where they conflict, the 2023 TBI guideline is newer."
+   ],
+   "cards": [
+    {
+     "t": "Prolonged TBI care, best monitor: {{c1::Serial neuro exam}}",
+     "x": "GCS, pupils, movement. Write the time.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "TBI red flags (JTS prolonged care): {{c1::LOC, seizure, repeated vomiting, unequal pupils, double vision, weakness, worsening headache, combative::8}}",
+     "x": "Also abnormal speech, disorientation, ≥2 blasts in 72 h.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "TBI, treat first:<br>{{c1::Low BP, before ICP}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Hypertonic saline in prolonged care: {{c1::250 mL over 20 min, q3h}}",
+     "x": "Teleconsult before >2 boluses.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "250 mL of 3% saline raises Na by: {{c1::2–3 mmol/L}}",
+     "x": "80 kg patient.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Open head wound, don't: {{c1::Pack or irrigate}}",
+     "x": "Cover it. Staple a bleeding scalp.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "TBI headache in the field:<br>Give: {{c1::Acetaminophen}}<br>Avoid: {{c2::NSAIDs}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Optic nerve sheath, raised ICP if: {{c1::>5.2 mm}}",
+     "x": "3 mm behind the globe. Not with an eye injury.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Cushing's triad: {{c1::Hypertension, bradycardia, irregular breathing::3}}",
+     "x": "Late.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Active seizure, prolonged care: {{c1::Midazolam 5 mg q5min}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "TBI, temperature goal: {{c1::35.6–37.5°C}}",
+     "x": "Fever harms the brain.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: TBI in a remote post, GCS 14 at 0800, 12 at 1000, vomiting.<br>Mx: {{c1::Teleconsult, hypertonic saline, urgent evacuation::3}}",
+     "x": "The trend matters more than one number.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Levetiracetam to carry for a 36 h wait: {{c1::4,500 mg}}",
+     "x": "1500 + 1000 q12h × 3.",
+     "tags": [
+      "#HighYield"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "There's no CT. What's your most useful monitor?",
+     "a": "Repeated, recorded neuro exams",
+     "d": [
+      "One detailed exam at arrival",
+      "The patient's own report of pain",
+      "Blood pressure readings every 6 hours"
+     ],
+     "x": "A change over time tells you more than one number."
+    },
+    {
+     "q": "Brain is visible in a scalp wound. What do you do?",
+     "a": "Cover it with a clean dressing",
+     "d": [
+      "Pack it with hemostatic gauze",
+      "Irrigate with 2 L of saline",
+      "Pull out any bone or metal that you can see"
+     ],
+     "x": "Don't pack or irrigate. You can staple the skin if it's bleeding."
+    },
+    {
+     "q": "You've given 2 boluses of 3% saline. What before a third?",
+     "a": "Call for a teleconsult",
+     "d": [
+      "Change to D5W",
+      "Wait 24 hours",
+      "Give mannitol, whatever the pressure is"
+     ],
+     "x": "The guideline asks for advice before more than 2."
+    },
+    {
+     "q": "What can they take for the headache?",
+     "a": "Acetaminophen",
+     "d": [
+      "Ibuprofen",
+      "Ketorolac",
+      "Naproxen with ASA"
+     ],
+     "x": "NSAIDs affect platelets."
+    },
+    {
+     "q": "Which finding is a red flag?",
+     "a": "Second vomit in an hour",
+     "d": [
+      "Mild fatigue",
+      "Trouble sleeping last week",
+      "Mild headache that's getting better"
+     ],
+     "x": "Repeated vomiting means possible serious TBI."
+    },
+    {
+     "q": "When does Cushing's triad appear?",
+     "a": "Late, near herniation",
+     "d": [
+      "Within minutes of any TBI",
+      "Only in children",
+      "Early, before the headache or the vomiting"
+     ],
+     "x": "Don't wait for it."
+    },
+    {
+     "q": "When shouldn't you do optic nerve ultrasound?",
+     "a": "The eye may be ruptured",
+     "d": [
+      "The patient is intubated",
+      "The pupils are unequal",
+      "The GCS is under 8 or falling"
+     ],
+     "x": "Pressure can push out the contents of the globe."
+    },
+    {
+     "q": "How do you ventilate someone who's herniating?",
+     "a": "EtCO₂ 35 for up to 20 min",
+     "d": [
+      "EtCO₂ 25 until evacuation",
+      "EtCO₂ 50 for 1 hour",
+      "As fast as you can bag until the pupil recovers"
+     ],
+     "x": "It's a short bridge while the saline works."
+    },
+    {
+     "q": "BP 86/50 and GCS 9. What's the likely reason for the BP?",
+     "a": "Bleeding somewhere else",
+     "d": [
+      "The head injury itself",
+      "Too much oxygen",
+      "Levetiracetam given in the last hour"
+     ],
+     "x": "Look at the chest, abdomen, pelvis and long bones."
+    },
+    {
+     "q": "How much levetiracetam covers a 36-hour wait?",
+     "a": "4,500 mg",
+     "d": [
+      "1,500 mg",
+      "2,500 mg",
+      "9,000 mg"
+     ],
+     "x": "1500 mg, then 1000 mg at 12, 24 and 36 hours."
+    }
+   ],
+   "cases": [
+    {
+     "title": "Aircraft tomorrow",
+     "stem": "You're at a remote post. A 30-year-old was hit by debris 2 hours ago. GCS 13, headache, one vomit. A sandstorm has closed the airfield for 18 hours.",
+     "qa": [
+      [
+       "What's your plan for the next hour?",
+       "Vitals, glucose, full neuro exam, pupils, and a written baseline. Head up, collar loose. Call for a teleconsult."
+      ],
+      [
+       "How will you know they're getting worse?",
+       "The same exam repeated on a schedule, charted with times. Watch for a GCS drop, a pupil change, weakness or more vomiting."
+      ],
+      [
+       "At hour 5 the GCS is 10 and they've vomited again. What do you do?",
+       "Check oxygen, BP and glucose. Give 3% saline 250 mL over 20 min. Prepare for an airway. Call again and push evacuation."
+      ],
+      [
+       "Do they get levetiracetam?",
+       "They've gone from mild to moderate and could get worse. Agree it on the call: 1500 mg, then 1000 mg every 12 h."
+      ],
+      [
+       "What will run out first?",
+       "Do the math now for saline, levetiracetam, sedation, oxygen and batteries."
+      ]
+     ]
+    },
+    {
+     "title": "The open wound",
+     "stem": "A fragment has gone through a corporal's helmet. There's brain tissue on the hair. GCS 9, BP 128/76, breathing on their own.",
+     "qa": [
+      [
+       "What do you do with the wound?",
+       "Cover it loosely. Don't pack, irrigate or explore. Suture or staple the skin if it's bleeding."
+      ],
+      [
+       "Which antibiotic?",
+       "Ceftriaxone 2 g every 24 h or cefazolin 2 g every 8 h, with metronidazole if contaminated. This guideline gives 5 days."
+      ],
+      [
+       "They become agitated. What do you check?",
+       "Oxygen, blood pressure, glucose, seizure, bladder and pain. Then small doses of sedation."
+      ],
+      [
+       "What do you avoid?",
+       "Ertapenem and moxifloxacin, if you have anything else. The guideline warns about seizures."
+      ],
+      [
+       "What do you tell the receiving team?",
+       "GCS trend, pupils, time of injury, saline and drug totals, and that it's penetrating."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# TBI, Prolonged Care",
+    "## Red flags",
+    "- LOC, seizure",
+    "- Repeated vomiting",
+    "- Unequal pupils, weakness",
+    "- Worsening headache",
+    "## Exam is the monitor",
+    "- GCS",
+    "- Pupils",
+    "- Movement",
+    "- Write the time",
+    "## Targets",
+    "- SBP >110",
+    "- SpO₂ >93%",
+    "- EtCO₂ 35–45",
+    "- 35.6–37.5°C",
+    "## ICP",
+    "- BP first",
+    "- 3% saline 250 mL q3h",
+    "- EtCO₂ 35, ≤20 min",
+    "## Wound",
+    "- Cover it",
+    "- Don't pack or irrigate",
+    "- Staple scalp",
+    "## Drugs",
+    "- Levetiracetam",
+    "- Midazolam 5 mg q5min",
+    "- Acetaminophen, no NSAIDs",
+    "## Plan ahead",
+    "- Teleconsult",
+    "- Count supplies"
+   ]
+  },
+  {
+   "id": "ID68",
+   "slug": "emergency-cranial-procedures",
+   "title": "Emergency Cranial Procedures",
+   "priority": "high",
+   "date": "10 Jun 2025",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/Emergency_Cranial_Procedures_by_Non-neurosurgeons_10_June_2025_ID68_v1.2.pdf",
+   "pages": 15,
+   "why": "As team leader, you probably won't hold the drill. You may be the one who decides, with a neurosurgeon on the phone, whether your surgeon should open a skull.",
+   "bottom_line": [
+    "<b>This is rare and last-ditch.</b> The best treatment is a neurosurgeon.",
+    "<b>Neurosurgery teleconsult is required</b> before a non-neurosurgeon starts.",
+    "<b>Only if</b> no neurosurgeon can be reached within about 5 hours.",
+    "<b>The patient needs all four:</b> closed supratentorial injury with GCS 8 or less, a lateralizing sign, Cushing's reflex, and failure of full medical treatment.",
+    "<b>Burr holes find blood. They don't treat it.</b> Clotted blood needs a craniectomy.",
+    "<b>Not for</b> a GCS of 3 with fixed, dilated pupils on both sides after resuscitation.",
+    "<b>Always close the scalp</b> after a craniectomy for closed injury.",
+    "<b>Don't chase bleeding you can't see</b>, and don't replace the bone."
+   ],
+   "key_numbers": [
+    [
+     "Neurosurgeon reachable",
+     "Within about 5 h? Send, don't cut"
+    ],
+    [
+     "GCS",
+     "8 or less"
+    ],
+    [
+     "Craniectomy size",
+     "At least 15 × 12 cm"
+    ],
+    [
+     "Stay off the midline",
+     "More than 2.5 cm"
+    ],
+    [
+     "Head turned",
+     "30–40°, slightly raised"
+    ],
+    [
+     "Burr hole sites",
+     "Frontal, temporal, parietal"
+    ],
+    [
+     "Training",
+     "10 or more supervised cases"
+    ],
+    [
+     "Recent practice",
+     "At least 1 case within a year"
+    ]
+   ],
+   "flow": [
+    "<b>Maximal medical care first</b> → airway, BP, hypertonic saline, sedation, brief EtCO₂ 35.",
+    "<b>Neurosurgeon within 5 h?</b> → yes: move the patient.",
+    "<b>Call neurosurgery</b> → agree on the side, the plan and when to stop.",
+    "<b>All four criteria?</b> → no: keep treating medically.",
+    "<b>Trained surgeon, drill, blood, ICU care?</b> → no: don't start.",
+    "<b>Craniectomy</b> → large, down to the floor of the middle fossa.",
+    "<b>Epidural</b> → evacuate and cauterize. <b>Subdural</b> → open the dura and leave it open.",
+    "<b>Close the scalp, drain if possible</b> → ICU care and evacuation."
+   ],
+   "pitfalls": [
+    "Drilling because the drill is there.",
+    "Making one small burr hole and expecting it to fix a clot.",
+    "Opening the wrong side. Match pupil, weakness and CT.",
+    "A small bone flap. The brain swells into the edge.",
+    "Crossing the midline into the sagittal sinus.",
+    "Digging into the brain after a fragment or a deep bleeder.",
+    "Leaving the scalp open after closed injury.",
+    "Trying this with no blood, no ICU bed and no way out."
+   ],
+   "caf_notes": [
+    "<b>Verify locally:</b> this is US guidance on who may operate. Ask your CAF chain about scope, credentialing and pre-deployment training for your surgeon.",
+    "<b>The phone line:</b> the number in the guideline is a US military service. Confirm which neurosurgeon you can call.",
+    "<b>Your role as team leader:</b> check the criteria, run the resuscitation, keep the call open, and watch the clock.",
+    "<b>Before deploying, ask your surgeon:</b> have you done this in the past year? Do we carry an electric drill?",
+    "<b>Small difference in the text:</b> the criteria say GCS 8 or less. The performance measure says under 8."
+   ],
+   "cards": [
+    {
+     "t": "Non-neurosurgeon craniectomy, all 4 needed: {{c1::Closed supratentorial GCS ≤8, lateralizing sign, Cushing's reflex, failed medical care::4}}",
+     "x": "Plus a neurosurgery teleconsult.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Emergency craniectomy, only if a neurosurgeon is: {{c1::>5 h away}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Burr holes in trauma are: {{c1::Diagnostic, not therapeutic}}",
+     "x": "Clot needs a craniectomy.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Trauma craniectomy, minimum size: {{c1::15 × 12 cm}}",
+     "x": "Down to the middle fossa floor.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Craniectomy, distance from midline: {{c1::>2.5 cm}}",
+     "x": "Avoids the sagittal sinus.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Dura:<br>Epidural: {{c1::Evacuate clot, cauterize}}<br>Subdural: {{c2::Open dura, leave open}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "After craniectomy for closed TBI:<br>Bone: {{c1::Leave out}}<br>Scalp: {{c2::Always close}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Don't operate if, after resuscitation: {{c1::GCS 3 + both pupils fixed and dilated}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Closed TBI, GCS 6, left pupil blown, right arm weak, BP 190/100, HR 48. Neurosurgeon 2 h away.<br>Mx: {{c1::Medical ICP care + transfer}}",
+     "x": "Under 5 h: send.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Penetrating TBI, in the OR don't: {{c1::Explore below the surface}}",
+     "x": "Remove bone, open dura, stop bleeding, close.",
+     "tags": [
+      "#HighYield"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A neurosurgeon is 3 hours away by air. The pupil just blew. What do you do?",
+     "a": "Treat medically and fly",
+     "d": [
+      "Make a burr hole first",
+      "Start a craniectomy on the pupil side",
+      "Watch for 6 hours, then decide with the surgeon"
+     ],
+     "x": "Under about 5 hours, moving is better."
+    },
+    {
+     "q": "What must happen before a non-neurosurgeon opens a skull?",
+     "a": "A neurosurgery teleconsult",
+     "d": [
+      "A second CT scan",
+      "Consent from the unit commander",
+      "Two burr holes on each side of the head"
+     ],
+     "x": "It's required, along with training and resources."
+    },
+    {
+     "q": "What does a burr hole do in acute trauma?",
+     "a": "Shows if blood is there",
+     "d": [
+      "Drains most clots fully",
+      "Replaces a craniectomy",
+      "Lowers the ICP for around 24 hours"
+     ],
+     "x": "Acute blood is clotted and won't drain through a small hole."
+    },
+    {
+     "q": "How big should the craniectomy be?",
+     "a": "At least 15 × 12 cm",
+     "d": [
+      "3 × 3 cm",
+      "5 × 5 cm around the clot",
+      "The whole vault, across the midline"
+     ],
+     "x": "Small openings let the brain strangulate at the edge."
+    },
+    {
+     "q": "Why stay more than 2.5 cm off the midline?",
+     "a": "The sagittal sinus is there",
+     "d": [
+      "The skull is too thick",
+      "The scalp won't close",
+      "The speech area is under the midline bone"
+     ],
+     "x": "Tearing it can cause fatal bleeding."
+    },
+    {
+     "q": "You find a subdural. What happens to the dura?",
+     "a": "Open it and leave it open",
+     "d": [
+      "Leave it closed",
+      "Open it, then suture it tight",
+      "Remove all of it on both sides"
+     ],
+     "x": "The swelling brain needs the room. Close the scalp."
+    },
+    {
+     "q": "After full resuscitation, which finding rules out surgery?",
+     "a": "GCS 3, both pupils fixed",
+     "d": [
+      "One blown pupil",
+      "Weakness on one side",
+      "High blood pressure with a slow heart rate"
+     ],
+     "x": "After resuscitation, that pattern isn't survivable."
+    },
+    {
+     "q": "Bleeding continues from deep in the brain. What now?",
+     "a": "Don't chase what you can't see",
+     "d": [
+      "Follow it with suction",
+      "Pack deeply with gauze",
+      "Extend the opening across the midline"
+     ],
+     "x": "Exploring deeper does more harm."
+    },
+    {
+     "q": "Which surgeon is ready to do this?",
+     "a": "12 supervised, last 6 months ago",
+     "d": [
+      "Watched a video last week",
+      "3 cases as a resident",
+      "Did 20 cases, but the last was 8 years ago"
+     ],
+     "x": "The guideline wants at least 10 cases, with 1 in the past year."
+    }
+   ],
+   "cases": [
+    {
+     "title": "Two hours or ten",
+     "stem": "Closed head injury, GCS 6. The right pupil is fixed at 7 mm and the left side is weak. BP 196/104, HR 46. You've given 3% saline twice, sedation, and 20 minutes at EtCO₂ 35. CT shows a right subdural with 12 mm of shift. A dust storm has grounded aircraft for 10 hours. Your general surgeon trained on a cranial course this year and has done 14 cases.",
+     "qa": [
+      [
+       "Are all four criteria met?",
+       "Yes. Closed supratentorial injury with GCS 8 or less, lateralizing signs, Cushing's reflex, and failed medical care."
+      ],
+      [
+       "What else must be true?",
+       "A neurosurgeon agrees by teleconsult, none is reachable within 5 hours, and you have the training, drill, blood and ICU care."
+      ],
+      [
+       "What's the operation?",
+       "A right craniectomy at least 15 × 12 cm, down to the middle fossa floor and 2.5 cm off the midline. Open the dura."
+      ],
+      [
+       "What happens to the dura, bone and scalp?",
+       "Dura stays open, bone stays out, scalp gets closed."
+      ],
+      [
+       "What's your job while they operate?",
+       "Systolic over 110, EtCO₂ 35–45, blood ready, saline, sodium checks, and the evacuation request."
+      ],
+      [
+       "The weather clears in 1 hour instead. Does the plan change?",
+       "Yes. If a neurosurgeon is within about 5 hours, treat medically and go."
+      ]
+     ]
+    },
+    {
+     "title": "The surgeon wants to try",
+     "stem": "A patient arrives with a gunshot wound that crosses both sides of the brain. After blood, oxygen and saline, GCS is 3 and both pupils are fixed at 8 mm. Your surgeon says, \"I could open them up.\"",
+     "qa": [
+      [
+       "Does this fit the guideline?",
+       "No. After resuscitation, GCS 3 with fixed, dilated pupils on both sides is a reason not to operate."
+      ],
+      [
+       "What if you're not sure they were fully resuscitated?",
+       "Fix pressure, oxygen, temperature and drugs first, then re-examine. Paralytics and sedation can mislead you."
+      ],
+      [
+       "Who helps you decide?",
+       "Neurosurgery by phone, and the team together. Don't decide alone."
+      ],
+      [
+       "What comes next?",
+       "The catastrophic brain injury guideline: supportive care, comfort, and transport if they can tolerate it."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Emergency Cranial Procedures",
+    "## Before you cut",
+    "- Max medical care",
+    "- Teleconsult",
+    "- Neurosurgeon >5 h away",
+    "- Trained + equipped",
+    "## All four",
+    "- Closed, GCS ≤8",
+    "- Lateralizing sign",
+    "- Cushing's reflex",
+    "- Failed medical care",
+    "## Not if",
+    "- Improving",
+    "- GCS 3 + fixed pupils",
+    "- No resources",
+    "## Burr holes",
+    "- Frontal, temporal, parietal",
+    "- Find blood only",
+    "## Craniectomy",
+    "- ≥15 × 12 cm",
+    "- >2.5 cm off midline",
+    "- To middle fossa floor",
+    "## Closing",
+    "- Dura open",
+    "- Bone out",
+    "- Scalp closed",
+    "## Penetrating",
+    "- Teleconsult",
+    "- Stay at the surface",
+    "- Control bleeding, close"
+   ]
+  },
+  {
+   "id": "ID90",
+   "slug": "tbi-biomarkers",
+   "title": "TBI Blood Biomarkers",
+   "priority": "medium",
+   "date": "14 Apr 2025",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/Use_of_TBI_Biomarkers_after_Potentially_Concussive_Event_14_Apr_2025_ID90_v1.2.pdf",
+   "pages": 23,
+   "why": "A CT may mean a helicopter through contested airspace. A 15-minute blood test can tell you who doesn't need that flight. Used on the wrong patient, it can delay a flight that matters.",
+   "bottom_line": [
+    "<b>It answers one question:</b> does this mild TBI need a CT?",
+    "<b>High-risk signs skip the test.</b> Go straight to urgent CT.",
+    "<b>Moderate risk gets the test.</b> It decides on evacuation.",
+    "<b>Low risk doesn't need it.</b> Use MACE 2.",
+    "<b>\"Not elevated\"</b> makes a bleed on CT very unlikely.",
+    "<b>\"Elevated\"</b> means CT and a consult. Most still won't have a bleed.",
+    "<b>It doesn't diagnose or rule out concussion.</b>",
+    "<b>Use it only for</b> age 18 and up, GCS 13–15, within 24 hours."
+   ],
+   "key_numbers": [
+    [
+     "Markers",
+     "GFAP and UCH-L1"
+    ],
+    [
+     "Cut-offs",
+     "GFAP 65 pg/mL, UCH-L1 360 pg/mL"
+    ],
+    [
+     "Time to result",
+     "About 15 min"
+    ],
+    [
+     "Window",
+     "Within 24 h of injury"
+    ],
+    [
+     "Sensitivity / specificity",
+     "96.5% / 40.3%"
+    ],
+    [
+     "Negative predictive value",
+     "About 99% if 6% have a bleed"
+    ],
+    [
+     "Mild TBI with a bleed on CT",
+     "6–8%"
+    ],
+    [
+     "Mild TBI needing surgery",
+     "1–2%"
+    ],
+    [
+     "Evacuated for CT, then back to duty",
+     "78%"
+    ],
+    [
+     "Blast distance that counts",
+     "Within 50 m"
+    ]
+   ],
+   "flow": [
+    "<b>Blast, crash or blow to the head</b> → GCS, neuro exam, red flags.",
+    "<b>GCS 12 or less?</b> → not for this test. Treat as moderate or severe TBI.",
+    "<b>High risk?</b> → urgent evacuation for CT. Don't wait for blood.",
+    "<b>Moderate risk?</b> → venous EDTA sample in the TBI cartridge.",
+    "<b>Not elevated</b> → stay, observe, do MACE 2, treat as concussion.",
+    "<b>Elevated</b> → CT and consult a specialist.",
+    "<b>Low risk</b> → MACE 2, no blood test.",
+    "<b>Any change at any time</b> → start again at the top."
+   ],
+   "pitfalls": [
+    "Testing someone who already needs a CT. A seizure or a GCS drop doesn't need a blood test.",
+    "Telling a soldier that a negative test means no concussion.",
+    "Testing after 24 hours.",
+    "Assuming \"elevated\" means a bleed. More than half of people with a normal CT are elevated.",
+    "Using it after pure blast exposure without caution. It wasn't validated there.",
+    "Letting cartridges warm up. They need a fridge.",
+    "Trying to run it on an older i-STAT 1. It needs the i-STAT Alinity.",
+    "Trusting the result over a worsening patient."
+   ],
+   "caf_notes": [
+    "<b>Verify locally:</b> I couldn't find a public CAF policy on this test. Ask if your deployment carries the analyzer and cartridges.",
+    "<b>Canada:</b> Abbott announced Health Canada authorization of the whole-blood i-STAT TBI test in June 2025, for adults within 24 hours (<a href='https://www.biospace.com/press-releases/abbott-receives-health-canada-authorization-for-whole-blood-rapid-test-to-help-assess-suspected-concussions'>press release</a>).",
+    "<b>At home it's different:</b> BC's guideline says blood biomarkers aren't part of the standard concussion assessment (<a href='https://www2.gov.bc.ca/assets/gov/health/practitioner-pro/bc-guidelines/concussion-mbti-full-guideline.pdf'>BC Guidelines</a>).",
+    "<b>Canadian CT Head Rule:</b> your usual tool for GCS 13–15 with loss of consciousness, amnesia or disorientation. It excludes anticoagulated patients and anyone who had a seizure (<a href='https://www.mdcalc.com/calc/608/canadian-ct-head-injury-trauma-rule'>MDCalc</a>).",
+    "<b>Age cut-offs differ:</b> over 60 is moderate risk here. The Canadian rule uses 65 and over."
+   ],
+   "cards": [
+    {
+     "t": "TBI blood biomarkers: {{c1::GFAP, UCH-L1::2}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "TBI biomarker test, who: {{c1::Adult, GCS 13–15, &lt;24 h::3}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "TBI biomarkers answer: {{c1::Does this patient need a CT?}}",
+     "x": "Not whether they have a concussion.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Biomarker \"not elevated\", means: {{c1::Bleed on CT very unlikely}}",
+     "x": "Sensitivity 96.5%.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Biomarker \"elevated\", next: {{c1::CT + consult}}",
+     "x": "Specificity only 40%.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Mild TBI triage:<br>High risk: {{c1::CT now, no blood test}}<br>Moderate: {{c2::Biomarkers}}<br>Low: {{c3::MACE 2}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Mild TBI, high-risk signs: {{c1::GCS drop ≥2, seizure, ≥2 vomits, focal deficit, anticoagulant, skull fracture::6}}",
+     "x": "Also combative or agitated.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Rollover, GCS 15, severe headache, 1 vomit, on ASA.<br>Next: {{c1::TBI biomarkers}}",
+     "x": "Moderate risk.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "TBI biomarkers, not validated in: {{c1::Pure blast}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Mild TBI with a bleed on CT: {{c1::6–8%}}",
+     "x": "1–2% need surgery.",
+     "tags": [
+      "#HighYield"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "GCS 14, on apixaban, hit by a door. What's next?",
+     "a": "CT, without a blood test",
+     "d": [
+      "Biomarkers, CT only if elevated",
+      "MACE 2 and light duty",
+      "Rest for 24 hours, then test the blood"
+     ],
+     "x": "Anticoagulants are high risk. Don't delay for a test."
+    },
+    {
+     "q": "GCS 15 with double vision after a rollover 3 hours ago. What's next?",
+     "a": "Biomarker test",
+     "d": [
+      "Return to duty",
+      "Craniectomy team on standby",
+      "Wait until 24 hours, then test"
+     ],
+     "x": "Double vision and a rollover are both moderate risk."
+    },
+    {
+     "q": "The result is \"not elevated\". What can you say?",
+     "a": "A bleed on CT is very unlikely",
+     "d": [
+      "There's no concussion",
+      "They can return to full duty now",
+      "They never need another neuro exam"
+     ],
+     "x": "They can still have a concussion. Do MACE 2."
+    },
+    {
+     "q": "The result is \"elevated\". What's true?",
+     "a": "They need a CT, and it may be normal",
+     "d": [
+      "They have a bleed",
+      "They need surgery",
+      "The test must be repeated every 6 hours until it falls"
+     ],
+     "x": "Specificity is about 40%, so false positives are common."
+    },
+    {
+     "q": "Who's outside the test window?",
+     "a": "Injured 30 hours ago",
+     "d": [
+      "Injured 2 hours ago",
+      "Injured 11 hours ago",
+      "Injured 23 hours ago, GCS 15"
+     ],
+     "x": "It's only for the first 24 hours."
+    },
+    {
+     "q": "What sample does it need?",
+     "a": "Venous blood in EDTA",
+     "d": [
+      "Capillary finger prick",
+      "Urine",
+      "Arterial blood in a heparin tube"
+     ],
+     "x": "The cartridge runs on whole blood in about 15 minutes."
+    },
+    {
+     "q": "What does this test save in the field?",
+     "a": "Unneeded flights for CT",
+     "d": [
+      "The need for neuro exams",
+      "The 24-hour rest period",
+      "All of the follow-up for concussion"
+     ],
+     "x": "In one group, 78% of those flown for CT went back to duty."
+    },
+    {
+     "q": "A soldier seizes 10 minutes after a blast. GCS is now 14. What next?",
+     "a": "Urgent evacuation for CT",
+     "d": [
+      "Run the biomarkers",
+      "Do MACE 2 when they're calm",
+      "Observe, and test if they seize again"
+     ],
+     "x": "A seizure is high risk."
+    },
+    {
+     "q": "Which exposure hasn't been validated?",
+     "a": "Blast alone, no blow to the head",
+     "d": [
+      "A fall from a truck",
+      "A vehicle rollover",
+      "An assault with a blow to the face"
+     ],
+     "x": "Use extra caution there."
+    }
+   ],
+   "cases": [
+    {
+     "title": "Four from one truck",
+     "stem": "A vehicle rolls over. You have four patients, all under an hour out. A: GCS 15, mild headache, normal exam. B: GCS 15, vomited once, 45 minutes of amnesia. C: was GCS 15, now 13. D: GCS 15, on warfarin, small scalp cut.",
+     "qa": [
+      [
+       "Who goes for CT right away?",
+       "C, because GCS dropped by 2, and D, because of warfarin."
+      ],
+      [
+       "Who gets the blood test?",
+       "B. Amnesia of 30 minutes or more and one vomit are moderate risk."
+      ],
+      [
+       "And A?",
+       "The rollover itself is a worrisome mechanism, so a test is reasonable. Do MACE 2 and rest for 24 hours either way."
+      ],
+      [
+       "B's result is \"not elevated\". What's the plan?",
+       "Keep them here, repeat neuro exams, MACE 2, and concussion care."
+      ],
+      [
+       "Two hours later B is confused and vomits again. Now what?",
+       "Urgent CT. The patient outranks the test."
+      ]
+     ]
+    },
+    {
+     "title": "Convince the commander",
+     "stem": "The commander has heard about \"the concussion blood test\" and wants it used on everyone who was near an explosion this morning, 31 people.",
+     "qa": [
+      [
+       "What does the test really tell you?",
+       "Whether a CT is likely to show a bleed. It doesn't diagnose concussion."
+      ],
+      [
+       "Who actually needs it?",
+       "Those with GCS 13–15 and a moderate-risk feature, within 24 hours."
+      ],
+      [
+       "What about pure blast exposure?",
+       "It wasn't validated for that. Go by symptoms and exam."
+      ],
+      [
+       "What do you offer the rest?",
+       "Red flag check, MACE 2, at least 24 hours of rest if they were exposed, and recheck."
+      ],
+      [
+       "What's the risk of testing all 31?",
+       "Many false positives, and flights nobody needed."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# TBI Biomarkers",
+    "## The test",
+    "- GFAP + UCH-L1",
+    "- 15 min, venous EDTA",
+    "- i-STAT Alinity",
+    "- Keep cartridges cold",
+    "## Who",
+    "- 18+",
+    "- GCS 13–15",
+    "- Under 24 h",
+    "## High risk: CT now",
+    "- GCS drop ≥2",
+    "- Seizure, ≥2 vomits",
+    "- Focal deficit",
+    "- Anticoagulant",
+    "- Skull fracture",
+    "## Moderate: test",
+    "- 1 vomit, double vision",
+    "- Severe headache",
+    "- >60 y, antiplatelet",
+    "- Amnesia ≥30 min",
+    "## Low: MACE 2",
+    "## Result",
+    "- Not elevated: observe",
+    "- Elevated: CT + consult",
+    "## Limits",
+    "- Not for concussion",
+    "- Not validated in pure blast"
+   ]
+  },
+  {
+   "id": "DHA-PRA",
+   "slug": "concussion-return-to-activity",
+   "title": "Concussion and Return to Duty",
+   "priority": "high",
+   "date": "Jan 2024",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/Progressive_Return_to_Activity_Primary_Care_for_Acute_Concussion_Management_January_2024.pdf",
+   "pages": 18,
+   "why": "Most head injuries you see on deployment will be concussions. The work is catching the few that aren't, then getting the rest back safely instead of quickly.",
+   "bottom_line": [
+    "<b>Red flags first.</b> Any one means evacuate, not a concussion test.",
+    "<b>At least 24 hours of rest</b> after a possible concussion, even if they feel fine.",
+    "<b>Rest is relative.</b> Light daily activity is fine. Lying in the dark for days isn't.",
+    "<b>Start moving within 72 hours.</b>",
+    "<b>Six stages, at least 24 hours each.</b> Move up if they're the same or better.",
+    "<b>Earliest full duty is day 7.</b> Most take 2–4 weeks.",
+    "<b>Test before clearing:</b> 2 minutes of hard exertion, then a cognitive check.",
+    "<b>Third concussion in 12 months:</b> stop at stage 5 and refer."
+   ],
+   "key_numbers": [
+    [
+     "Loss of consciousness",
+     "30 min or less"
+    ],
+    [
+     "Altered consciousness",
+     "24 h or less"
+    ],
+    [
+     "Amnesia",
+     "1 day or less"
+    ],
+    [
+     "Minimum rest",
+     "24 h"
+    ],
+    [
+     "Stages",
+     "6, at least 24 h each"
+    ],
+    [
+     "Follow-up",
+     "About every 3 days"
+    ],
+    [
+     "Earliest full duty",
+     "7 days"
+    ],
+    [
+     "Average recovery",
+     "15 days, most 2–4 weeks"
+    ],
+    [
+     "Exertion test",
+     "2 min at Borg 16 or more"
+    ],
+    [
+     "Cognitive pass",
+     "MACE 2 over 25, or ANAM"
+    ],
+    [
+     "Failed the test",
+     "Retry in 48–72 h"
+    ],
+    [
+     "Second concussion in 12 months",
+     "At least 7 days in the program"
+    ]
+   ],
+   "flow": [
+    "<b>Blast, crash or blow</b> → remove from duty and check red flags.",
+    "<b>Red flag, or GCS under 13?</b> → evacuate, neuro checks every hour.",
+    "<b>Altered, amnesic or knocked out?</b> → that's a concussion. Do the full MACE 2.",
+    "<b>Rest 24 h, educate</b> → acetaminophen, sleep, no alcohol, no driving.",
+    "<b>Stage 2–3</b> → light daily activity, then light exercise. Lift under 20 lb.",
+    "<b>Stage 4–5</b> → moderate, then intense. Advance if no new symptoms.",
+    "<b>After 24 h at stage 5</b> → exertion test, then cognitive test.",
+    "<b>Pass</b> → full duty. <b>Fail</b> → retest in 48–72 h. <b>Third in a year</b> → refer."
+   ],
+   "pitfalls": [
+    "Asking only about being knocked out. Dazed or amnesic counts.",
+    "Prescribing a week in a dark room.",
+    "NSAIDs in the first 48 hours. Start with acetaminophen.",
+    "Opioids, tramadol or butalbital for the headache.",
+    "Clearing at rest. Symptoms often show up only with exertion.",
+    "Forgetting to ask about other concussions in the past 12 months.",
+    "Letting them drive while dizzy or seeing double.",
+    "Missing neck injury, sleep loss, mood or dizziness as the reason they're stuck."
+   ],
+   "caf_notes": [
+    "<b>Verify locally:</b> I found no current CAF concussion policy in public. Ask your chain for it.",
+    "<b>Older CAF field guide (2011):</b> it was published in a <a href='https://publications.sto.nato.int/publications/STO%20Educational%20Notes/STO-EN-HFM-240/EN-HFM-240-01.pdf'>NATO paper</a>. It also requires at least 24 hours of supervised rest, then exertion at 65–85% of maximum heart rate and a repeat MACE. A score under 25, or symptoms, means not cleared.",
+    "<b>CAF med tech red flags are broader:</b> in that guide, <b>any</b> loss of consciousness, <b>any</b> amnesia or GCS under 15 means evacuation to Role 3 (<a href='https://publications.sto.nato.int/publications/STO%20Educational%20Notes/STO-EN-HFM-240/EN-HFM-240-01.pdf'>Figure 5</a>).",
+    "<b>Slow recovery:</b> still symptomatic at 7 days meant referral to Role 3 for a specialist (<a href='https://publications.sto.nato.int/publications/STO%20Educational%20Notes/STO-EN-HFM-240/EN-HFM-240-01.pdf'>Figure 6</a>).",
+    "<b>At home:</b> BC advises 24–48 hours of relative rest with no driving, then gradual return, even with mild symptoms (<a href='https://www2.gov.bc.ca/assets/gov/health/practitioner-pro/bc-guidelines/concussion-mbti-full-guideline.pdf'>BC Guidelines</a>).",
+    "<b>Sport:</b> Ontario requires medical clearance before unrestricted sport (<a href='https://www.ontario.ca/files/2025-09/sport-rowans-law-booklet-ages-15-and-up-en-2025-09-05.pdf'>Rowan’s Law booklet, 2025</a>)."
+   ],
+   "cards": [
+    {
+     "t": "Concussion, any one after a head injury event: {{c1::LOC ≤30 min, altered ≤24 h, amnesia ≤1 day::3}}",
+     "x": "Normal CT if done.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Possible concussion on deployment, minimum rest: {{c1::24 h}}",
+     "x": "Even with no symptoms.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Concussion, start increasing activity by: {{c1::72 h}}",
+     "x": "Prolonged strict rest slows recovery.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Return to activity stages: {{c1::Relative rest, symptom-limited, light, moderate, intensive, full duty::6}}",
+     "x": "≥24 h each.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Concussion, earliest full duty: {{c1::7 days}}",
+     "x": "Average 15 days.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Before full duty after concussion, test: {{c1::Exertion, then cognition::2}}",
+     "x": "2 min at Borg ≥16. MACE 2 >25 or ANAM.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Failed return-to-duty test, retry in: {{c1::48–72 h}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Concussion headache, first 48 h:<br>Give: {{c1::Acetaminophen}}<br>Avoid: {{c2::NSAIDs, opioids, tramadol, butalbital}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Concussions in 12 months:<br>2nd: {{c1::≥7 days in the program}}<br>3rd: {{c2::Specialist, stop at stage 5}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Blast, dazed 10 min, no LOC, no red flags.<br>Dx: {{c1::Concussion}}<br>Mx: {{c2::24 h rest, MACE 2, staged return::3}}",
+     "x": "",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "CAF 2011 med tech guide, extra red flags: {{c1::Any LOC, any amnesia, GCS &lt;15::3}}",
+     "x": "Evacuate to Role 3. Check for a newer version.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "MACE 2 must not be used for: {{c1::Worsening bleed}}",
+     "x": "It screens for concussion.",
+     "tags": [
+      "#HighYield"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A soldier was dazed for 5 minutes after a blast and never passed out. Is it a concussion?",
+     "a": "Yes, altered awareness counts",
+     "d": [
+      "No, they stayed awake",
+      "Only if the CT is abnormal",
+      "Only if they still have symptoms after 24 hours"
+     ],
+     "x": "Loss of consciousness isn't needed."
+    },
+    {
+     "q": "They feel fine 1 hour later and want to go back out. What do you say?",
+     "a": "Rest for at least 24 hours",
+     "d": [
+      "Go, but wear a new helmet",
+      "Go if the MACE 2 is over 25",
+      "Strict bed rest for the next 7 days"
+     ],
+     "x": "The commander can override it, but it's a medical minimum."
+    },
+    {
+     "q": "What does \"relative rest\" mean?",
+     "a": "Light daily activity is fine",
+     "d": [
+      "Dark room, no talking",
+      "Normal training, no contact",
+      "Bed rest until all of the symptoms have gone"
+     ],
+     "x": "Strict rest for days slows recovery."
+    },
+    {
+     "q": "What's best for the headache on day 1?",
+     "a": "Acetaminophen",
+     "d": [
+      "Ibuprofen",
+      "Tramadol",
+      "Butalbital with caffeine"
+     ],
+     "x": "Wait 48 hours before NSAIDs."
+    },
+    {
+     "q": "When can they move up a stage?",
+     "a": "24 h, same or better, nothing new",
+     "d": [
+      "When 7 days have passed in each stage",
+      "Only when completely symptom-free",
+      "Whenever the unit needs them back at work"
+     ],
+     "x": "Mild symptoms don't have to be gone."
+    },
+    {
+     "q": "What's the earliest return to full duty?",
+     "a": "Day 7",
+     "d": [
+      "Day 1",
+      "Day 3",
+      "Day 30"
+     ],
+     "x": "Most take 2–4 weeks."
+    },
+    {
+     "q": "They pass at rest. What's still needed?",
+     "a": "2 minutes of hard exertion",
+     "d": [
+      "A repeat CT head",
+      "A blood biomarker test",
+      "A full week with no exercise"
+     ],
+     "x": "Then a cognitive check. Symptoms can appear only under load."
+    },
+    {
+     "q": "They fail the exertion test. What next?",
+     "a": "Try again in 48–72 hours",
+     "d": [
+      "Medical release",
+      "Same test an hour later",
+      "Restart at stage 1 with a month of rest"
+     ],
+     "x": "Keep treating symptoms in between."
+    },
+    {
+     "q": "This is their third concussion in a year. What changes?",
+     "a": "Stop at stage 5 and refer",
+     "d": [
+      "Nothing, same stages",
+      "Skip to stage 4, they know it",
+      "Permanent ban from all physical activity"
+     ],
+     "x": "They need specialist evaluation before full duty."
+    },
+    {
+     "q": "Which finding means evacuate instead of MACE 2?",
+     "a": "Unequal pupils",
+     "d": [
+      "Poor sleep",
+      "Mild headache",
+      "Sensitivity to light and noise"
+     ],
+     "x": "Any red flag stops the concussion pathway."
+    },
+    {
+     "q": "What did the CAF's 2011 med tech guide do with ANY loss of consciousness?",
+     "a": "Evacuate to Role 3",
+     "d": [
+      "Rest for 24 hours",
+      "Repeat MACE in 3 days",
+      "Return to duty if MACE is over 25"
+     ],
+     "x": "It's stricter than the US guide. Check for a newer CAF version."
+    }
+   ],
+   "cases": [
+    {
+     "title": "Feels fine",
+     "stem": "A 21-year-old private was 30 m from an IED. A friend says they \"looked out of it\" for a few minutes. Now they have a mild headache, GCS 15, and a normal exam. Their patrol leaves in 4 hours.",
+     "qa": [
+      [
+       "Is this a concussion?",
+       "Yes. A blast, plus altered awareness."
+      ],
+      [
+       "What do you check first?",
+       "Red flags, neuro exam, neck, ears and other injuries. Then the full MACE 2."
+      ],
+      [
+       "Do they go on patrol?",
+       "No. At least 24 hours of rest."
+      ],
+      [
+       "What do you tell them?",
+       "Sleep, eat, light activity, acetaminophen, no alcohol, no driving. Come back right away for vomiting, a worse headache, confusion or weakness."
+      ],
+      [
+       "What's the plan from there?",
+       "Recheck, start light activity within 72 hours, move through the stages, then the exertion and cognitive tests. Day 7 at the earliest."
+      ]
+     ]
+    },
+    {
+     "title": "The stuck sergeant",
+     "stem": "Day 12 after a vehicle crash. A sergeant is at stage 3 with headaches and dizziness whenever they turn their head. They sleep 4 hours a night. They had another concussion 8 months ago.",
+     "qa": [
+      [
+       "Is day 12 worrying?",
+       "Not on its own. The average is 15 days. But look for a treatable reason."
+      ],
+      [
+       "What might be holding them back?",
+       "Neck strain, inner ear or balance problems, poor sleep, mood and stress."
+      ],
+      [
+       "Does the earlier concussion matter?",
+       "Yes. It's their second in 12 months, so at least 7 days in the program and a slower return."
+      ],
+      [
+       "Can they drive?",
+       "Not while they're dizzy."
+      ],
+      [
+       "When do you refer?",
+       "If they aren't progressing, or with new or worse symptoms. The CAF's 2011 guide referred at 7 days if still symptomatic."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Concussion",
+    "## Red flags: evacuate",
+    "- GCS &lt;13, seizure",
+    "- Repeated vomiting",
+    "- Unequal pupils, weakness",
+    "- Worse headache",
+    "## Diagnose",
+    "- Event + dazed, amnesia or LOC",
+    "- MACE 2",
+    "## First 24–48 h",
+    "- Relative rest",
+    "- Acetaminophen",
+    "- No NSAIDs, alcohol, driving",
+    "## 6 stages",
+    "- Rest",
+    "- Symptom-limited",
+    "- Light",
+    "- Moderate",
+    "- Intensive",
+    "- Full duty",
+    "## Clear them",
+    "- 24 h at stage 5",
+    "- 2 min exertion",
+    "- MACE 2 >25 or ANAM",
+    "## Repeat concussion",
+    "- 2nd: ≥7 days",
+    "- 3rd: refer",
+    "## CAF",
+    "- 2011 guide: any LOC → Role 3",
+    "- Ask for current policy"
+   ]
+  },
+  {
+   "id": "ID13",
+   "slug": "catastrophic-brain-injury",
+   "title": "Catastrophic Non-Survivable Brain Injury",
+   "priority": "medium",
+   "date": "27 Feb 2017",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/Catastrophic_Non-Survivable_Brain_Injury_27_Jan_2017_ID13.pdf",
+   "pages": 11,
+   "why": "Sometimes the best thing you can do is get someone home while their family can still hold their hand. It takes real ICU care, and an honest team decision about whether it's possible.",
+   "bottom_line": [
+    "<b>The goal is time.</b> Get the patient to Role 4 and their family. Organ donation is secondary.",
+    "<b>This guideline isn't a brain death test.</b> Don't declare it from here.",
+    "<b>Exclude what can fool you:</b> shock, cold, sedatives, paralytics.",
+    "<b>Expect collapse.</b> Up to 60% arrest without active care.",
+    "<b>Pressure:</b> volume, then norepinephrine, then vasopressin if diabetes insipidus.",
+    "<b>Watch the urine.</b> Over 600 mL/h with rising sodium means desmopressin.",
+    "<b>If they respond,</b> transport. If they don't, or you can't, give comfort care.",
+    "<b>Decide as a team.</b> Nobody carries this alone."
+   ],
+   "key_numbers": [
+    [
+     "MAP goal",
+     "Over 65–70 mmHg"
+    ],
+    [
+     "Norepinephrine",
+     "0.1–0.5 mcg/kg/min"
+    ],
+    [
+     "Vasopressin",
+     "0.01–0.04 U/min"
+    ],
+    [
+     "Fluid bolus",
+     "1 L normal saline, or 500 mL of 3%"
+    ],
+    [
+     "Hemoglobin goal",
+     "100 g/L (10 g/dL)"
+    ],
+    [
+     "INR / platelets",
+     "Under 1.5 / over 50"
+    ],
+    [
+     "Diabetes insipidus",
+     "Na over 150 and urine over 600 mL/h"
+    ],
+    [
+     "Desmopressin",
+     "1–2 mcg IV every 2–8 h"
+    ],
+    [
+     "Replace urine",
+     "The part above 200 mL/h, with half-normal saline"
+    ],
+    [
+     "Arrest if unmanaged",
+     "Up to 60%"
+    ]
+   ],
+   "flow": [
+    "<b>Devastating injury</b> → resuscitate fully first.",
+    "<b>Exclude confounders</b> → pressure, temperature, sedation, paralysis, glucose.",
+    "<b>Neurosurgery teleconsult</b> → is anything survivable or operable?",
+    "<b>Not survivable</b> → team agrees on the goal: get home, or comfort care here.",
+    "<b>MAP low</b> → volume, norepinephrine, vasopressin.",
+    "<b>Urine pouring out</b> → sodium, desmopressin, replace the losses.",
+    "<b>Still unstable</b> → hormone protocol with expert advice.",
+    "<b>Responds</b> → critical care transport. <b>Doesn't</b> → comfort, dignity, chaplain."
+   ],
+   "pitfalls": [
+    "Calling it non-survivable before treating shock, cold or drugs.",
+    "Saying \"brain dead\" to the unit or family. That needs a formal determination.",
+    "Chasing the pressure surge during herniation. It passes, then the pressure crashes.",
+    "Missing diabetes insipidus until the sodium is 170.",
+    "Using steroids from this protocol in a survivable head injury. There, they're not recommended.",
+    "Discussing organ donation yourself. Leave it to the donation team.",
+    "Using scarce blood and beds during a mass casualty event without a team decision.",
+    "Forgetting the staff afterward."
+   ],
+   "caf_notes": [
+    "<b>Verify locally:</b> US guidance. Ask how the CAF repatriates a dying member and who contacts the family.",
+    "<b>Death determination in Canada:</b> the 2023 national guideline defines death by permanent loss of brain function. The exam needs a core temperature of 36°C or higher, and an apnea test to a PaCO₂ of at least 60 and 20 above baseline (<a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC10203028/'>2023 guideline</a>).",
+    "<b>Exams:</b> one complete exam is enough from age 1 up. If the exam can't be completed, options include CT angiography or CT perfusion. EEG isn't suggested (<a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC10203028/'>same guideline</a>).",
+    "<b>Provincial law applies</b> at home for death and donation. In theatre, get legal and command advice.",
+    "<b>T4 protocol:</b> the evidence is inconclusive and the drugs may not be in your kit. Get critical care advice first.",
+    "<b>The date:</b> the file name says 27 January 2017. The document inside says 27 February."
+   ],
+   "cards": [
+    {
+     "t": "Catastrophic brain injury in theatre, main goal: {{c1::Get home to family}}",
+     "x": "Donation is secondary.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Before calling a brain injury non-survivable, exclude: {{c1::Shock, hypothermia, sedatives, paralytics::4}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Catastrophic brain injury, pressors:<br>1st: {{c1::Norepinephrine}}<br>If DI: {{c2::Vasopressin}}",
+     "x": "MAP >65–70.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Devastating TBI, urine 800 mL/h, Na 156.<br>Dx: {{c1::Diabetes insipidus}}<br>Rx: {{c2::Desmopressin 1–2 mcg IV + replace losses}}",
+     "x": "Replace what's above 200 mL/h with ½NS.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Pressure surge during herniation, Mx: {{c1::Don't treat it}}",
+     "x": "Collapse usually follows.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Unmanaged catastrophic brain injury, arrest risk: {{c1::Up to 60%}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Canada, death by neurologic criteria, temperature: {{c1::≥36°C}}",
+     "x": "2023 national guideline.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Canada, apnea test threshold: {{c1::PaCO₂ ≥60 and ≥20 above baseline}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Catastrophic brain injury, no response to care: {{c1::Comfort care with dignity}}",
+     "x": "A team decision.",
+     "tags": [
+      "#HighYield"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What's the main purpose of this guideline?",
+     "a": "Get the patient to their family",
+     "d": [
+      "Declare brain death in theatre",
+      "Recover organs at Role 3",
+      "Offer surgery to patients that others have refused"
+     ],
+     "x": "Donation may follow, but it isn't the reason."
+    },
+    {
+     "q": "GCS 3, fixed pupils, temperature 32°C, BP 70/40. What now?",
+     "a": "Warm and resuscitate first",
+     "d": [
+      "Stop all care now",
+      "Test for brain death",
+      "Tell the unit that they've died"
+     ],
+     "x": "Cold, shock and drugs can all mimic this."
+    },
+    {
+     "q": "Urine is 900 mL/h and sodium is 158. What do you give?",
+     "a": "Desmopressin 1–2 mcg IV",
+     "d": [
+      "Furosemide 40 mg IV",
+      "3% saline 250 mL",
+      "Fluid restriction to 1 L a day"
+     ],
+     "x": "Also replace losses above 200 mL/h with half-normal saline."
+    },
+    {
+     "q": "The BP hits 220/120 as they herniate. What do you do?",
+     "a": "Leave it and prepare for a crash",
+     "d": [
+      "Start labetalol now",
+      "Give nitroglycerin by infusion",
+      "Give a diuretic and repeat it hourly until it settles"
+     ],
+     "x": "The surge is short. Low pressure follows."
+    },
+    {
+     "q": "Volume hasn't fixed a MAP of 55. What's the first pressor?",
+     "a": "Norepinephrine",
+     "d": [
+      "Dopamine",
+      "Phenylephrine boluses",
+      "Dexamethasone, then epinephrine"
+     ],
+     "x": "0.1–0.5 mcg/kg/min. Add vasopressin with diabetes insipidus."
+    },
+    {
+     "q": "A friend asks, \"Are they brain dead?\" What do you say?",
+     "a": "\"The injury can't be survived\"",
+     "d": [
+      "\"Yes, they're gone\"",
+      "\"No, they could still recover\"",
+      "\"I can't tell you anything at all\""
+     ],
+     "x": "Be honest without using a formal term. Share only what you're allowed to."
+    },
+    {
+     "q": "In Canada, what core temperature is needed for the exam?",
+     "a": "36°C or higher",
+     "d": [
+      "32°C or higher",
+      "34°C or higher",
+      "38°C or higher"
+     ],
+     "x": "The 2023 guideline raised it from 34."
+    },
+    {
+     "q": "There are 14 casualties coming and one ICU bed. Who decides about this patient?",
+     "a": "The team, with command and triage lead",
+     "d": [
+      "The most junior medic on shift",
+      "You, alone, to spare the others",
+      "The family, by phone, before the casualties arrive"
+     ],
+     "x": "Resources are part of the decision. Share it."
+    }
+   ],
+   "cases": [
+    {
+     "title": "Getting them home",
+     "stem": "A 26-year-old has a gunshot wound across both hemispheres. After blood, warming and time off sedation, GCS is 3 with fixed pupils. Neurosurgery says it isn't survivable. The next flight to Role 4 is in 9 hours. Their parents could be there tomorrow.",
+     "qa": [
+      [
+       "What's the goal now?",
+       "Keep them stable enough to reach Role 4 and their family."
+      ],
+      [
+       "Hour 2: BP is 74/40. What do you do?",
+       "Volume, then norepinephrine 0.1–0.5 mcg/kg/min for a MAP over 65–70. Check hemoglobin."
+      ],
+      [
+       "Hour 4: urine is 700 mL/h, sodium 154. Now what?",
+       "Diabetes insipidus. Desmopressin 1–2 mcg IV, vasopressin if pressure is low, and replace losses above 200 mL/h."
+      ],
+      [
+       "What do you hand over to the flight team?",
+       "Goal of the flight, pressor doses, sodium trend, urine replacement, and what to do if they arrest."
+      ],
+      [
+       "What do you do for your own team?",
+       "Tell them why it mattered. Give them a pause, a chaplain if wanted, and a check-in."
+      ]
+     ]
+    },
+    {
+     "title": "When you can't",
+     "stem": "Same injury, different night. You have 2 ventilators, 3 units of blood, and 11 casualties arriving in 20 minutes.",
+     "qa": [
+      [
+       "What's different?",
+       "You can't give this care without costing someone else their life."
+      ],
+      [
+       "Who makes the decision?",
+       "The team: you, the surgeon, nursing and the triage lead, with command informed."
+      ],
+      [
+       "What does the patient get?",
+       "Comfort care, privacy, dignity, and someone with them. Never alone."
+      ],
+      [
+       "What do you document?",
+       "The exam, what you excluded, who agreed, and why."
+      ],
+      [
+       "What about later?",
+       "Reassess if things change. Debrief the staff, because decisions like this stay with people."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Catastrophic Brain Injury",
+    "## Goal",
+    "- Home to family",
+    "- Donation is secondary",
+    "- Not a brain death test",
+    "## Exclude",
+    "- Shock",
+    "- Cold",
+    "- Sedatives, paralytics",
+    "## Pressure",
+    "- Volume",
+    "- Norepinephrine",
+    "- Vasopressin if DI",
+    "- MAP >65–70",
+    "## Diabetes insipidus",
+    "- UOP >600, Na >150",
+    "- Desmopressin 1–2 mcg",
+    "- Replace above 200 mL/h",
+    "## Decide",
+    "- Neurosurgery call",
+    "- Team consensus",
+    "- Responds: transport",
+    "- Doesn't: comfort care",
+    "## Canada 2023",
+    "- ≥36°C",
+    "- PaCO₂ ≥60, up ≥20",
+    "- One full exam (adult)",
+    "## Afterward",
+    "- Look after staff"
+   ]
+  },
+  {
+   "id": "STROKE",
+   "slug": "stroke-deployed",
+   "title": "Stroke in the Deployed Setting",
+   "priority": "medium",
+   "date": "3 Jul 2024",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/Stroke_Cerebrovascular_Emergencies_Deployed_Setting_03_July_2024.pdf",
+   "pages": 13,
+   "why": "Contractors, coalition partners and local patients have strokes too, and so do healthy 30-year-olds with a neck dissection. You already know this disease. What changes is the distance to a CT and an angiography suite.",
+   "bottom_line": [
+    "<b>Last known well</b> decides everything. Get a time.",
+    "<b>Check glucose</b> before you call it a stroke.",
+    "<b>CT first.</b> No thrombolysis without excluding a bleed.",
+    "<b>BE-FAST to spot it, VAN to find a large vessel.</b>",
+    "<b>Thrombolysis within 4.5 hours</b> for a disabling stroke.",
+    "<b>Thrombectomy within 6 hours</b>, or up to 24 with the right imaging. That's an evacuation decision.",
+    "<b>Blood pressure depends on the type.</b> Under 180/105 after lysis, 160 for a brain bleed, 140 for subarachnoid.",
+    "<b>No aspirin or anticoagulant</b> until a bleed is excluded and the lysis decision is made."
+   ],
+   "key_numbers": [
+    [
+     "Alteplase",
+     "0.9 mg/kg, max 90 mg. 10% over 1 min, rest over 60 min"
+    ],
+    [
+     "Lysis window",
+     "4.5 h"
+    ],
+    [
+     "Thrombectomy window",
+     "6 h, up to 24 h if selected"
+    ],
+    [
+     "BP around lysis",
+     "Under 180/105 (Canada: under 185/110)"
+    ],
+    [
+     "BP, no lysis",
+     "Leave it up to 220/110"
+    ],
+    [
+     "BP, brain bleed",
+     "Systolic under 160"
+    ],
+    [
+     "BP, subarachnoid",
+     "Systolic under 140"
+    ],
+    [
+     "Labetalol",
+     "10 mg IV"
+    ],
+    [
+     "Lysis bleed",
+     "Stop, cryoprecipitate 10 U, TXA 10–15 mg/kg"
+    ],
+    [
+     "Warfarin bleed",
+     "4F-PCC 25–50 U/kg by INR, plus vitamin K 10 mg"
+    ],
+    [
+     "Large infarct",
+     "Over a third of the MCA territory: call neurosurgery"
+    ]
+   ],
+   "flow": [
+    "<b>Sudden deficit</b> → airway, glucose, last known well, anticoagulants.",
+    "<b>BE-FAST and NIHSS</b> → VAN for a large vessel.",
+    "<b>No CT here?</b> → fastest route to one. Don't lyse blind.",
+    "<b>CT shows blood</b> → control BP, reverse anticoagulants, call neurosurgery.",
+    "<b>No blood, disabling, under 4.5 h</b> → BP under 180/105, thrombolysis.",
+    "<b>VAN positive</b> → CT angiogram, thrombectomy centre, evacuate.",
+    "<b>Not a candidate</b> → allow a high BP, antiplatelet after specialist advice.",
+    "<b>In flight</b> → neuro checks, BP limits, plan for a lysis bleed."
+   ],
+   "pitfalls": [
+    "Using the time they were found instead of last known well.",
+    "Missing low glucose, a seizure or migraine.",
+    "Missing posterior strokes. Look for balance, eye and vertigo signs.",
+    "Dropping the pressure too fast in an ischemic stroke.",
+    "Using the heart attack dose of tenecteplase for stroke. It's twice as big.",
+    "Waiting for symptoms to improve after lysis before arranging thrombectomy.",
+    "Steroids for the swelling. They don't help.",
+    "<b>Likely misprint in the PDF:</b> desmopressin is printed as \"0.04 units/kg\". The usual published dose is 0.3–0.4 <b>mcg</b>/kg. Check with pharmacy before giving it."
+   ],
+   "caf_notes": [
+    "<b>Verify locally:</b> this US document is hosted by the JTS but not written by them. Confirm the stroke centre for your theatre.",
+    "<b>Tenecteplase:</b> Canadian guidance accepts 0.25 mg/kg, maximum 25 mg, as one 5-second bolus within 4.5 hours (<a href='https://www.strokebestpractices.ca/recommendations/acute-stroke-management/acute-ischemic-stroke-treatment'>Canadian Stroke Best Practices</a>). One syringe is easier in the field.",
+    "<b>Thrombectomy:</b> Canadian guidance includes selected patients up to 24 hours (<a href='https://www.strokebestpractices.ca/recommendations/acute-stroke-management/acute-ischemic-stroke-treatment'>same source</a>).",
+    "<b>Blood pressure:</b> Canada uses under 185/110 before and during lysis and for 24 hours after. Without lysis, consider treatment only above 220 systolic or 120 diastolic (<a href='https://www.strokebestpractices.ca/recommendations/acute-stroke-management/emergency-department-evaluation-and-management'>Section 4.3</a>).",
+    "<b>Not on the Canadian market:</b> I found no injectable nicardipine, and andexanet (Ondexxya) is listed as cancelled. Labetalol, clevidipine, PCC and idarucizumab are listed (<a href='https://health-products.canada.ca/dpd-bdpp/'>Health Canada database</a>, checked December 2026). Plan on PCC for factor Xa inhibitors.",
+    "<b>What you already have may work:</b> check if your kit carries a thrombolytic, and which one."
+   ],
+   "cards": [
+    {
+     "t": "Suspected stroke, first two questions: {{c1::Last known well? Glucose?::2}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "VAN screen, weakness plus any of: {{c1::Vision, aphasia, neglect::3}}",
+     "x": "Positive: think large vessel.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Alteplase for stroke: {{c1::0.9 mg/kg, max 90 mg}}",
+     "x": "10% bolus, rest over 60 min. Within 4.5 h.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Tenecteplase for stroke (Canada): {{c1::0.25 mg/kg, max 25 mg, single bolus}}",
+     "x": "Not the heart attack dose.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "BP target, stroke:<br>After lysis: {{c1::&lt;180/105}}<br>ICH: {{c2::SBP &lt;160}}<br>SAH: {{c3::SBP &lt;140}}",
+     "x": "JTS-hosted guide. Canada: &lt;185/110 around lysis.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Ischemic stroke, no lysis, treat BP above: {{c1::220 systolic}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Thrombectomy window: {{c1::6 h, up to 24 h if selected}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: 40 min into alteplase, new headache, vomiting, GCS falls.<br>Mx: {{c1::Stop lysis, CT, cryoprecipitate 10 U, TXA::4}}",
+     "x": "",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Bleed on warfarin: {{c1::4F-PCC + vitamin K 10 mg}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Bleed on dabigatran: {{c1::Idarucizumab}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Bleed on apixaban in Canada: {{c1::PCC}}",
+     "x": "Andexanet is no longer marketed.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Stroke, call neurosurgery: {{c1::ICH, SAH, large infarct, cerebellar stroke with obstruction::4}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Age 30, neck pain after body armour training, Horner syndrome, arm weakness.<br>Think: {{c1::Carotid dissection}}",
+     "x": "CT angiogram. General knowledge, not from this guide.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "They woke at 0600 with weakness and went to bed well at 2300. What's the onset time?",
+     "a": "2300",
+     "d": [
+      "0600",
+      "When the medic arrived",
+      "Halfway between, around 0230"
+     ],
+     "x": "Use last known well."
+    },
+    {
+     "q": "What do you check before calling it a stroke?",
+     "a": "Glucose",
+     "d": [
+      "Troponin",
+      "D-dimer",
+      "Lipid profile and HbA1c"
+     ],
+     "x": "Low glucose can look exactly like a stroke."
+    },
+    {
+     "q": "You have alteplase but no CT. What do you do?",
+     "a": "Move them to a CT fast",
+     "d": [
+      "Give half the dose",
+      "Give the full dose within 4.5 h",
+      "Give aspirin and clopidogrel, then observe"
+     ],
+     "x": "You can't tell a bleed from a clot at the bedside."
+    },
+    {
+     "q": "An 80 kg patient gets alteplase. What's the total dose?",
+     "a": "72 mg",
+     "d": [
+      "8 mg",
+      "50 mg",
+      "90 mg"
+     ],
+     "x": "0.9 mg/kg. 7.2 mg goes in over 1 minute, the rest over an hour."
+    },
+    {
+     "q": "BP is 205/100, ischemic stroke, not getting lysis. What do you do?",
+     "a": "Leave it and monitor",
+     "d": [
+      "Labetalol to under 140",
+      "Get it to normal within the hour",
+      "Start 2 infusions and aim for 160/90"
+     ],
+     "x": "The brain at risk needs the pressure."
+    },
+    {
+     "q": "Arm weakness with neglect and gaze deviation at 3 h. What does VAN suggest?",
+     "a": "A large vessel blockage",
+     "d": [
+      "A small lacunar stroke",
+      "Conversion disorder",
+      "A migraine that will settle within the hour"
+     ],
+     "x": "CT angiogram and thrombectomy centre."
+    },
+    {
+     "q": "Headache and drowsiness start during the alteplase. First step?",
+     "a": "Stop the infusion",
+     "d": [
+      "Finish the dose, then CT",
+      "Give acetaminophen",
+      "Lower the bed and recheck in 30 minutes"
+     ],
+     "x": "Then CT, cryoprecipitate 10 units and TXA."
+    },
+    {
+     "q": "In Canada, what tenecteplase dose is used for stroke?",
+     "a": "0.25 mg/kg, max 25 mg",
+     "d": [
+      "0.5 mg/kg, max 50 mg",
+      "0.9 mg/kg, max 90 mg",
+      "10 units, twice, 30 minutes apart"
+     ],
+     "x": "The heart attack dose is about double."
+    },
+    {
+     "q": "Brain bleed on apixaban at a Canadian hospital. What's realistic?",
+     "a": "PCC",
+     "d": [
+      "Andexanet",
+      "Protamine",
+      "Fresh frozen plasma alone, 2 units"
+     ],
+     "x": "Ondexxya is listed as cancelled in Canada."
+    },
+    {
+     "q": "What systolic do you aim for in subarachnoid hemorrhage?",
+     "a": "Under 140",
+     "d": [
+      "Under 100",
+      "Under 180",
+      "Under 220, as in ischemic stroke"
+     ],
+     "x": "For intracerebral hemorrhage this guide says under 160."
+    }
+   ],
+   "cases": [
+    {
+     "title": "The contractor",
+     "stem": "A 58-year-old contractor drops their coffee at 0910. At 0940 they have right face and arm weakness and can't find words. BP 192/104, glucose 6.4. Your Role 3 has CT and CT angiography. The nearest thrombectomy centre is a 5-hour flight.",
+     "qa": [
+      [
+       "What do you need in the first 5 minutes?",
+       "Last known well (0910), anticoagulants, airway, IV access, NIHSS and a CT."
+      ],
+      [
+       "Is VAN positive?",
+       "Yes. Arm weakness with aphasia. Suspect a left large vessel blockage."
+      ],
+      [
+       "The CT shows no bleed at 1000. What about the pressure?",
+       "Bring it under 180/105 with labetalol 10 mg IV, then thrombolyse."
+      ],
+      [
+       "What do you give?",
+       "Alteplase 0.9 mg/kg, or tenecteplase 0.25 mg/kg under Canadian guidance if that's your stock and protocol."
+      ],
+      [
+       "Do you wait to see if it works?",
+       "No. CT angiogram and launch the flight now. Selected patients can have thrombectomy up to 24 hours."
+      ],
+      [
+       "In flight they become drowsy with a headache. What do you do?",
+       "Assume a bleed. Stop any infusion, check BP and glucose, give cryoprecipitate or TXA if carried, and divert to CT."
+      ]
+     ]
+    },
+    {
+     "title": "Worst headache",
+     "stem": "A 34-year-old gets a sudden, severe headache while lifting. They vomit once, have a stiff neck, and are GCS 14. BP 178/96.",
+     "qa": [
+      [
+       "What's your working diagnosis?",
+       "Subarachnoid hemorrhage."
+      ],
+      [
+       "First test?",
+       "CT head, with a CT angiogram if you can."
+      ],
+      [
+       "The CT shows subarachnoid blood. What pressure do you want?",
+       "Systolic under 140."
+      ],
+      [
+       "What do you hold?",
+       "All antiplatelets, anticoagulants and NSAIDs."
+      ],
+      [
+       "Who do you call?",
+       "Neurosurgery, now. Watch for hydrocephalus, rebleeding and seizures, and plan the evacuation."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Stroke, Deployed",
+    "## First 5 minutes",
+    "- Last known well",
+    "- Glucose",
+    "- Anticoagulants?",
+    "- BE-FAST, NIHSS",
+    "## Imaging",
+    "- CT before anything",
+    "- VAN + → CT angiogram",
+    "## Lysis ≤4.5 h",
+    "- Alteplase 0.9 mg/kg",
+    "- Tenecteplase 0.25 (Canada)",
+    "- BP &lt;180/105",
+    "## Thrombectomy",
+    "- ≤6 h",
+    "- ≤24 h if selected",
+    "- Launch evacuation early",
+    "## Bleed",
+    "- ICH: SBP &lt;160",
+    "- SAH: SBP &lt;140",
+    "- Neurosurgery",
+    "## Reversal",
+    "- Warfarin: PCC + vit K",
+    "- Dabigatran: idarucizumab",
+    "- Xa: PCC",
+    "- Lysis: stop, cryo, TXA",
+    "## Avoid",
+    "- Aspirin before CT",
+    "- Steroids"
+   ]
+  }
+ ]
+}
