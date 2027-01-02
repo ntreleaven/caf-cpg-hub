@@ -28,7 +28,7 @@ Frame this as what changes when the eye surgeon is days away. The 90 minutes is 
 
 ## What to do, in order
 
-1. **Do the first-care steps:** irrigate, decompress, shield, call.
+1. **Do the first-care steps:** irrigate a chemical injury, decompress a tight orbit, shield, call.
 2. **Get on video** with an eye specialist. Photos help a lot.
 3. **Open globe:** daily antibiotic, antiemetic, head up, recheck every 4 h.
 4. **Tight orbit, after the cut:** ice, no compressive dressing, recheck pressure and vision.

@@ -693,7 +693,8 @@
     "## 🍁 Canada",
     "- Know your eye surgeon",
     "- 20/40 = 6/12"
-   ]
+   ],
+   "audio_note": "<b>One clarification.</b> The hosts say drops for a corneal ulcer do harm by getting inside an open globe. That reason is theirs. The guidance is simply no drops or ointment before repair, unless an eye surgeon tells you to."
   },
   {
    "id": "ID66",
@@ -769,7 +770,7 @@
     ]
    ],
    "flow": [
-    "<b>Do the first-care steps:</b> irrigate, decompress, shield, call.",
+    "<b>Do the first-care steps:</b> irrigate a chemical injury, decompress a tight orbit, shield, call.",
     "<b>Get on video</b> with an eye specialist. Photos help a lot.",
     "<b>Open globe:</b> daily antibiotic, antiemetic, head up, recheck every 4 h.",
     "<b>Tight orbit, after the cut:</b> ice, no compressive dressing, recheck pressure and vision.",
@@ -1128,7 +1129,8 @@
     "## 🍁 Canada",
     "- Newer guideline wins",
     "- Pack shields, scissors"
-   ]
+   ],
+   "audio_note": "<b>Clarifications.</b> The hosts call irrigate, decompress, shield and call \"universal\" steps. Irrigate for a <b>chemical injury</b> and decompress for a <b>tight orbit</b>. Don't flush an open globe as routine. They mention a scalpel for the canthotomy; use <b>blunt scissors</b>. They say an open globe \"almost certainly\" has gas inside. It <b>may</b>, so ask the eye surgeon before a flight."
   },
   {
    "id": "DHA-EYE",
@@ -1463,7 +1465,8 @@
     "## Optic nerve",
     "- No steroids",
     "- CT for compression"
-   ]
+   ],
+   "audio_note": "<b>Corrections.</b> In the Ocular Trauma Score, the hosts misread the 80-point band. It is vision of <b>1/200 to 19/200</b>. 20/200 to 20/50 scores 90. In recall question 4 the risk of sympathetic ophthalmia is garbled. It is <b>0.3–0.9%</b>."
   },
   {
    "id": "ID79",
@@ -1730,7 +1733,8 @@
     "- DAOD 2050-1",
     "- Not \"eye-safe\"",
     "- Aircrew: flight medicine"
-   ]
+   ],
+   "audio_note": "<b>Clarifications.</b> The hosts say wavy lines on the Amsler grid \"confirm\" damage. They only <b>suggest</b> it, so the patient needs an eye doctor. They also say steroids carry \"guaranteed\" harm. The point is that the benefit is unproven and steroids have risks, so the eye specialist decides."
   }
  ]
 }
