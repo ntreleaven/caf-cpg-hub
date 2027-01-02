@@ -53,7 +53,7 @@ The listener is a physician leading the team, not the person doing each task. Fr
 - IV flush: 5 mL saline every 4 h (8 h at minimum)
 - Tubing: Continuous 7 days · intermittent 24 h · propofol 12 h · blood 4 units
 - Dressings: Check every 24 h · every 12 h if critical (tracker)
-- Pain relief before wound care: Oral 60 min · IV 15–30 min · ketamine 0.5–1 mg/kg, 2–3 min
+- Pain relief before wound care: Oral 60 min · IV 15–30 min · ketamine (0.5–1 mg/kg) 2–3 min before
 - Airway suction: Only when needed · 15 s at most · 30 s between passes
 - Tube feeding: Start 10–20 mL/h · up 10 mL/h every 4 h · goal 60 mL/h
 - Feeding tube flush: 30 mL water every 4 h

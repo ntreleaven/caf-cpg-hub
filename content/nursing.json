@@ -276,7 +276,7 @@
     ],
     [
      "Pain relief before wound care",
-     "Oral 60 min · IV 15–30 min · ketamine 0.5–1 mg/kg, 2–3 min"
+     "Oral 60 min · IV 15–30 min · ketamine (0.5–1 mg/kg) 2–3 min before"
     ],
     [
      "Airway suction",
@@ -801,7 +801,8 @@
     "- No whoosh test",
     "- Use ORS packets",
     "- Feed in 24–48 h"
-   ]
+   ],
+   "audio_note": "<b>One timing error to know about: ketamine.</b> The hosts say to give it slowly \"over 2 to 3 minutes\". The guideline says to give it 2–3 minutes <b>before</b> wound care, and gives no injection speed. <b>Four smaller corrections:</b> (1) A lost pulse is a late sign of compartment syndrome. It doesn't prove the muscle is dead, so still act fast. (2) The X-ray rule comes from one CMAJ article, not a national Canadian standard. (3) The reason given for the saltier US drink is the hosts' guess. (4) Clot prevention also includes compression devices. Urine output is 0.5 <b>mL</b>/kg/h. The other numbers match the guideline."
   }
  ]
 }
