@@ -1,0 +1,1736 @@
+{
+ "cluster": {
+  "num": 28,
+  "slug": "ophthalmology",
+  "title": "Ophthalmology",
+  "blurb": "Two eye emergencies to treat yourself, how to shield and ship the rest, and what to do when you can't ship.",
+  "order": [
+   "ID03",
+   "ID66",
+   "DHA-EYE",
+   "ID79"
+  ],
+  "compare": [
+   {
+    "title": "Red, painful or blurry: what is it?",
+    "cols": [
+     "Key clue",
+     "First move"
+    ],
+    "rows": [
+     [
+      "Chemical burn",
+      "Splash, white patches",
+      "<b>Irrigate now</b>"
+     ],
+     [
+      "Orbital compartment syndrome",
+      "Rock-hard lids, bulging, RAPD",
+      "<b>Canthotomy and cantholysis now</b>"
+     ],
+     [
+      "Open globe",
+      "Peaked pupil, dark tissue, flat chamber",
+      "Shield, levofloxacin, ship"
+     ],
+     [
+      "Hyphema",
+      "Blood level in front of the iris",
+      "Rule out open globe, shield, head up"
+     ],
+     [
+      "Trapped muscle",
+      "Can't look up, slow pulse, vomiting",
+      "Urgent repair"
+     ],
+     [
+      "Corneal ulcer",
+      "White spot, contact lenses",
+      "Fluoroquinolone drops hourly"
+     ],
+     [
+      "Corneal abrasion",
+      "Takes up dye, no white spot",
+      "Antibiotic ointment or drops"
+     ],
+     [
+      "Angle closure",
+      "Halos, hazy cornea, fixed mid-size pupil",
+      "Acetazolamide, pressure drops"
+     ],
+     [
+      "Orbital cellulitis",
+      "Painful eye movement, bulging",
+      "IV antibiotics, urgent CT"
+     ],
+     [
+      "Retinal detachment",
+      "Missing part of the visual field",
+      "Urgent eye surgeon"
+     ]
+    ],
+    "note": "All of these need an eye surgeon's advice. Only the first two can't wait for the call."
+   },
+   {
+    "title": "Where the eye guidelines disagree",
+    "cols": [
+     "Older",
+     "Newer",
+     "Use"
+    ],
+    "rows": [
+     [
+      "Open globe antibiotic",
+      "2021: levofloxacin + vancomycin, or moxifloxacin",
+      "<a href='https://jts.health.mil/assets/docs/cpgs/Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf'>Nov 2026</a>: levofloxacin, or moxifloxacin",
+      "2026, and ask the eye surgeon"
+     ],
+     [
+      "Open globe, IV backup",
+      "2017: ertapenem + clindamycin",
+      "2026: levofloxacin or moxifloxacin IV",
+      "2026"
+     ],
+     [
+      "Flying with an open globe",
+      "2017: no altitude limit",
+      "2021: cabin 2,500 ft or lower if air in the eye",
+      "2021"
+     ],
+     [
+      "Eye ultrasound",
+      "2017: fine if no open globe",
+      "2021: not in any injured eye",
+      "2021, unless an eye surgeon asks"
+     ],
+     [
+      "Vitamin C, severe chemical burn",
+      "2017: 2 g four times a day",
+      "2022: 500 mg twice a day",
+      "Ask the eye specialist"
+     ],
+     [
+      "Steroids after laser",
+      "2020: consider prednisone",
+      "2022: only with an ophthalmologist",
+      "2022"
+     ],
+     [
+      "Orbital cellulitis",
+      "2017: ertapenem or levofloxacin",
+      "2021: ampicillin-sulbactam or pip-tazo, plus vancomycin",
+      "2021"
+     ]
+    ],
+    "note": "The \"use\" column is this site's suggestion, based on which document is newer. It isn't a JTS ruling."
+   },
+   {
+    "title": "Who should not get what",
+    "cols": [
+     "Avoid in",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Acetazolamide",
+      "Sickle cell disease or trait",
+      "Sickling, higher eye pressure"
+     ],
+     [
+      "NSAIDs",
+      "Hyphema or bleeding inside the eye",
+      "More bleeding"
+     ],
+     [
+      "High-dose steroids",
+      "Head injury",
+      "Harmful in head injury"
+     ],
+     [
+      "Mannitol, acetazolamide",
+      "Burn resuscitation",
+      "Fluid loss: cut instead"
+     ],
+     [
+      "Drops or ointment",
+      "Open globe before repair",
+      "Only if the eye surgeon says so"
+     ],
+     [
+      "Numbing drops to go",
+      "Ulcer, chemical burn",
+      "Slows corneal healing"
+     ],
+     [
+      "Ultrasound, patch, pressure check",
+      "Possible open globe",
+      "Pushes contents out"
+     ],
+     [
+      "Surgical lubricant",
+      "Any eye",
+      "Toxic to the cornea"
+     ]
+    ],
+    "note": "From the three JTS eye guidelines, the 2022 eye surgeon guideline and the 2026 infection guideline."
+   }
+  ]
+ },
+ "cpgs": [
+  {
+   "id": "ID03",
+   "slug": "eye-trauma-initial-care",
+   "title": "Eye Trauma: Initial Care",
+   "priority": "core",
+   "date": "1 Jun 2021 (updated Jun 2023)",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/Eye_Trauma_Initial_Care_01_Jun_2021_ID03.pdf",
+   "pages": 41,
+   "why": "Two eye emergencies need your hands right away: chemical burns and orbital compartment syndrome. For almost everything else, the job is to check vision, put on a rigid shield, call an eye surgeon and move the patient within 24 hours.",
+   "bottom_line": [
+    "<b>Chemical in the eye: irrigate now</b>, before the full exam. At least 2 L, or until pH is 7.0–7.5.",
+    "<b>Rock-hard lids, bulging eye, falling vision: cut now.</b> Lateral canthotomy and inferior cantholysis. Don't wait for CT.",
+    "<b>Everything else that threatens vision: shield and ship.</b>",
+    "<b>Rigid shield, nothing under it.</b> No patch, no gauze, no wrap. Shield only the injured eye.",
+    "<b>Possible open globe: no pressure and no ultrasound.</b> Start an antibiotic, an antiemetic and tetanus cover.",
+    "<b>Check vision in both eyes and write it down.</b> It may be the best predictor of the final result.",
+    "<b>Eye surgeon within 24 h</b>, and a call to one as soon as you can.",
+    "<b>Flying with an open globe?</b> Talk to an eye surgeon before a fixed-wing flight. Air inside the eye expands."
+   ],
+   "key_numbers": [
+    [
+     "Share of combat casualties with an eye injury",
+     "10–15% (Iraq and Afghanistan)"
+    ],
+    [
+     "Goal to reach an eye surgeon",
+     "Within 24 h"
+    ],
+    [
+     "Irrigation",
+     "At least 2 L · some need up to 10 L · stop at pH 7.0–7.5"
+    ],
+    [
+     "Canthotomy cut",
+     "1–2 cm, full thickness, to the bony rim"
+    ],
+    [
+     "Cantholysis cut",
+     "1–2 cm, full thickness, across the lower lid"
+    ],
+    [
+     "Open globe antibiotic (Nov 2026)",
+     "Levofloxacin 750 mg IV or PO daily · or moxifloxacin 400 mg daily"
+    ],
+    [
+     "How long",
+     "7 days, or until an eye surgeon takes over"
+    ],
+    [
+     "Antiemetic",
+     "Ondansetron 4–8 mg IV"
+    ],
+    [
+     "Head of bed",
+     "30°"
+    ],
+    [
+     "Cabin altitude if there is air in the eye",
+     "Sea level to 2,500 ft"
+    ],
+    [
+     "Burned lids that won't close",
+     "Eye ointment every 2–4 h"
+    ],
+    [
+     "Angle closure",
+     "Acetazolamide 500 mg PO, then 250 mg every 4 h"
+    ],
+    [
+     "Field vision test",
+     "Uniform name tape at 3 ft (about 1 m)"
+    ]
+   ],
+   "flow": [
+    "<b>Treat life threats first.</b> Then look at the eyes, even if the patient can't complain.",
+    "<b>Chemical?</b> Numb the eye, irrigate with saline or Ringer's. Water is fine if that's what you have.",
+    "<b>Tight orbit?</b> Lateral canthotomy and inferior cantholysis.",
+    "<b>Vision, each eye:</b> letters → count fingers → hand motion → light.",
+    "<b>Swinging flashlight test.</b> It works in an unconscious patient too.",
+    "<b>Look from outside in:</b> face, lids, white of the eye, cornea, front chamber, pupil.",
+    "<b>Open globe signs?</b> Odd-shaped pupil, dark tissue showing, shallow front chamber, or blood all the way around the white of the eye.",
+    "<b>Shield it.</b> Three strips of tape, resting on bone.",
+    "<b>Give</b> antibiotic, antiemetic, pain relief and tetanus. Nothing by mouth. Head up 30°.",
+    "<b>Call an eye surgeon.</b> Send the story, the vision and photos.",
+    "<b>Move them</b> within 24 h."
+   ],
+   "pitfalls": [
+    "<b>Padding under the shield.</b> In <a href='https://pubmed.ncbi.nlm.nih.gov/25159350/'>one US review</a> of Afghanistan casualties, only 39% of eye injuries got a shield at the point of injury.",
+    "<b>Trusting the new TCCC antibiotic to cover the eye.</b> TCCC's <a href='https://pubmed.ncbi.nlm.nih.gov/41474877/'>2025 antibiotic paper</a> moved to cefadroxil or ceftriaxone, and itself asks for a watch on eye infections. For a penetrating eye injury, the <a href='https://jts.health.mil/assets/docs/cpgs/Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf'>JTS infection guideline (Nov 2026)</a> still says levofloxacin or moxifloxacin.",
+    "<b>Adding vancomycin because the 2021 page says so.</b> The 2021 eye guideline pairs it with levofloxacin. The November 2026 infection guideline lists levofloxacin alone. Ask your eye surgeon.",
+    "<b>Drops or ointment in an open globe.</b> The 2026 infection guideline says no topical agents before repair, unless an eye surgeon tells you to.",
+    "<b>Canthotomy without cantholysis.</b> The canthotomy only gives you access. You're done when the lower lid swings free. There may be no gush of blood.",
+    "<b>Trusting a normal CT.</b> In a <a href='https://pubmed.ncbi.nlm.nih.gov/41423323/'>2026 review</a>, CT picked up about 74% of open globes and 69% of foreign bodies inside the eye.",
+    "<b>Skipping ketamine because of the eye.</b> JTS cites two studies in children whose eyes were healthy. Pressure rose only a few mmHg (<a href='https://pubmed.ncbi.nlm.nih.gov/24582603/'>one of them</a>). There's little direct evidence in open globes.",
+    "<b>Pulling out an object stuck in the eye or orbit.</b> Leave it. Only loose surface specks come off.",
+    "<b>Missing a trapped muscle.</b> Orbital fracture with a slow pulse, vomiting or fainting needs urgent repair."
+   ],
+   "caf_notes": [
+    "<b>Verify locally.</b> This is US guidance. I couldn't find a public CAF version.",
+    "<b>Who do you call?</b> The JTS phone lines are American. Get the number for your own on-call eye surgeon before you deploy, and test it.",
+    "<b>Early repair:</b> a <a href='https://pubmed.ncbi.nlm.nih.gov/39218161/'>2025 review of 8,497 eyes</a> linked repair within 24 h to fewer eye infections. Final vision was no different. All the studies looked back in time, so certainty is low.",
+    "<b>Flushing time:</b> Alberta's <a href='https://myhealth.alberta.ca/health/Pages/conditions.aspx?hwid=tw9187'>public first aid advice</a> is 30 minutes, or until it stops hurting, whichever is longer. JTS uses volume and pH instead.",
+    "<b>Home example:</b> an <a href='https://pubmed.ncbi.nlm.nih.gov/35483430/'>Edmonton review</a> counted 551 open globe repairs in 10 years. Where it was recorded, only 11% had worn eye protection.",
+    "<b>Eyewear:</b> the APEL list is a US Army list. Ask your supply chain which ballistic eyewear is approved for you.",
+    "<b>Units:</b> 20/20 = 6/6, 20/40 = 6/12, 20/200 = 6/60. Say which you're using.",
+    "<b>Supply check:</b> moxifloxacin (tablets, IV and eye drops), IV levofloxacin, acetazolamide (tablets and IV) and tetracaine and proparacaine drops are all listed as <a href='https://health-products.canada.ca/dpd-bdpp/'>marketed in Canada</a> (checked January 2027). Confirm what's in your kit."
+   ],
+   "cards": [
+    {
+     "t": "Eye emergencies, treat before full exam: {{c1::Chemical burn, orbital compartment syndrome::2}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Chemical eye burn:<br>Mx: {{c1::Immediate irrigation}}<br>Minimum volume: {{c1::2 L}}<br>Stop at: {{c1::pH 7.0–7.5}}",
+     "x": "Some need up to 10 L. Don't neutralize acid with base.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Facial blow, bulging eye, rock-hard lids, falling vision.<br>Dx: {{c1::Orbital compartment syndrome}}<br>Mx: {{c1::Lateral canthotomy + inferior cantholysis}}",
+     "x": "Don't wait for CT.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Orbital compartment syndrome, most common cause: {{c1::Retrobulbar hemorrhage}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Cantholysis is complete when: {{c1::The lower lid swings free}}",
+     "x": "There may be no gush of blood.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Canthotomy and inferior cantholysis done, orbit still tense. Next: {{c1::Superior cantholysis}}",
+     "x": "Consider acetazolamide 500 mg IV.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Open globe, exam signs: {{c1::Peaked pupil, dark tissue showing, shallow chamber, 360° blood::4}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Open globe, initial Mx: {{c1::Rigid shield, antibiotic, antiemetic, tetanus::4}}",
+     "x": "Nothing by mouth. Head up 30°.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Open globe, don't: {{c1::Patch, ultrasound, check pressure::3}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Under a rigid eye shield, place: {{c1::Nothing}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Penetrating eye injury, 1st line antibiotic: {{c1::Levofloxacin}}<br>Alternative: {{c1::Moxifloxacin}}",
+     "x": "JTS infection guideline, Nov 2026. 750 mg or 400 mg daily.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Eye surgeon goal, vision-threatening injury: {{c1::Within 24 h}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Can't read letters. Vision test order: {{c1::Count fingers → hand motion → light perception}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Swinging flashlight, abnormal: {{c1::Pupils dilate when light hits the injured eye}}",
+     "x": "RAPD. Suggests optic nerve or major retinal damage.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Open globe with air in the eye, flight: {{c1::Cabin altitude ≤2,500 ft}}",
+     "x": "Keeps gas expansion to 10% or less.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Orbital fracture, can't look up, HR 42, vomiting.<br>Dx: {{c1::Trapped eye muscle}}<br>Mx: {{c1::Urgent repair}}",
+     "x": "Oculocardiac reflex.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Hyphema, ask about: {{c1::Sickle cell disease or trait}}",
+     "x": "Also rule out an open globe.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Contact lens wearer, painful eye, white spot on cornea:<br>Dx: {{c1::Infectious keratitis}}<br>Mx: {{c1::Fluoroquinolone drops hourly while awake}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Severe eye pain, halos, hazy cornea, fixed mid-dilated pupil.<br>Dx: {{c1::Acute angle-closure glaucoma}}<br>1st drug: {{c1::Acetazolamide}}",
+     "x": "Avoid in sickle cell disease or trait.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Preseptal vs orbital cellulitis, orbital has: {{c1::Painful or limited eye movement, proptosis, vision loss::3}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Caustic cleaner splashed in both eyes 2 minutes ago. First step?",
+     "a": "Irrigate with any clean fluid",
+     "d": [
+      "Check vision in each eye first",
+      "Neutralize it with a weak acid, then rinse",
+      "Wait for a Morgan lens"
+     ],
+     "x": "Time matters most. Saline or Ringer's is best, but water works."
+    },
+    {
+     "q": "Irrigation is running. When can you stop?",
+     "a": "When the pH is 7.0–7.5",
+     "d": [
+      "When the pain is gone",
+      "After one litre",
+      "When the redness has cleared"
+     ],
+     "x": "If you can't test pH, give at least 2 L. Some burns need up to 10 L."
+    },
+    {
+     "q": "Bulging, rock-hard eye after a rifle butt to the face. Vision is dropping. CT is free in 20 minutes. What now?",
+     "a": "Canthotomy and cantholysis now",
+     "d": [
+      "CT first, then decide",
+      "Acetazolamide and recheck in 1 hour",
+      "Shield it and arrange a flight"
+     ],
+     "x": "This is a clinical diagnosis. Waiting costs vision."
+    },
+    {
+     "q": "You've cut the lateral canthus. The lower lid still sits firmly against the eye. What does that mean?",
+     "a": "The cantholysis is incomplete",
+     "d": [
+      "The diagnosis is wrong",
+      "The swelling just needs time",
+      "You should stop and apply pressure"
+     ],
+     "x": "Feel for a tight band like a guitar string and keep cutting until the lid swings free."
+    },
+    {
+     "q": "Blast casualty with a teardrop-shaped pupil. What goes over the eye?",
+     "a": "Rigid shield, no padding",
+     "d": [
+      "Gauze pad and tape",
+      "Rigid shield over soft gauze",
+      "Pressure bandage around the head"
+     ],
+     "x": "Anything touching the eye can push its contents out."
+    },
+    {
+     "q": "Penetrating eye injury. The patient already took cefadroxil from the combat pill pack. Antibiotic for the eye?",
+     "a": "Add levofloxacin daily",
+     "d": [
+      "Nothing more is needed",
+      "Add antibiotic ointment",
+      "Add metronidazole"
+     ],
+     "x": "The JTS infection guideline (Nov 2026) lists levofloxacin, or moxifloxacin, for the eye."
+    },
+    {
+     "q": "Suspected open globe. Which test should you skip?",
+     "a": "Ultrasound of the eye",
+     "d": [
+      "CT of the orbits",
+      "Reading name tape",
+      "Swinging flashlight test"
+     ],
+     "x": "The probe puts pressure on the eye. The 2021 guideline says no eye ultrasound at all in injured eyes."
+    },
+    {
+     "q": "CT of the orbits is normal, but he was hammering metal and the pupil is peaked. What now?",
+     "a": "Still treat as an open globe",
+     "d": [
+      "Clear the eye and recheck tomorrow",
+      "Repeat the CT in 6 hours before you call anyone",
+      "Patch and discharge"
+     ],
+     "x": "CT misses some open globes and foreign bodies."
+    },
+    {
+     "q": "Open globe. CT shows a bubble of air inside the eye. Fixed-wing flight tonight. What do you ask for?",
+     "a": "Cabin at 2,500 ft or lower",
+     "d": [
+      "Cabin at 8,000 ft",
+      "No flight for 2 weeks",
+      "Extra oxygen by mask for the whole flight"
+     ],
+     "x": "Trapped gas expands as cabin pressure falls. Speak to an eye surgeon first."
+    },
+    {
+     "q": "Orbital floor fracture. He can't look up, pulse is 40 and he keeps vomiting. What's going on?",
+     "a": "A trapped eye muscle",
+     "d": [
+      "Raised pressure inside the skull",
+      "A reaction to the morphine",
+      "An open globe"
+     ],
+     "x": "It triggers the oculocardiac reflex. He needs urgent repair."
+    },
+    {
+     "q": "Unconscious patient with facial wounds. Which eye test can you still do?",
+     "a": "Swinging flashlight",
+     "d": [
+      "Name tape at 3 feet",
+      "Following a finger with the eyes",
+      "Counting fingers"
+     ],
+     "x": "It checks the retina and optic nerve without needing cooperation."
+    },
+    {
+     "q": "A wood splinter is stuck firmly in the cornea. What do you do?",
+     "a": "Leave it in and shield the eye",
+     "d": [
+      "Pull it out with forceps",
+      "Flush it out at high pressure",
+      "Cut it flush, then patch the eye shut"
+     ],
+     "x": "Only loose surface specks come off at your level."
+    },
+    {
+     "q": "Open globe, severe pain. Blood pressure is low. Is ketamine off the table?",
+     "a": "No, it's reasonable to use",
+     "d": [
+      "Yes, in any eye injury",
+      "Yes, unless the eye is numbed first",
+      "Only after an eye surgeon repairs the globe"
+     ],
+     "x": "Studies in healthy eyes show only small pressure rises. Uncontrolled pain and vomiting are also harmful."
+    }
+   ],
+   "cases": [
+    {
+     "title": "The quiet eye",
+     "stem": "Role 2. A 26-year-old was 10 m from an IED. Tourniquet on the left leg, now stable. Awake. \"My right eye is a bit blurry.\" No eyewear. The right pupil is teardrop-shaped. There's a small dark spot at the edge of the iris.",
+     "qa": [
+      [
+       "What do you think it is?",
+       "An open globe until proven otherwise. The dark spot is likely iris poking out."
+      ],
+      [
+       "What's the first thing you put on?",
+       "A rigid shield resting on bone, with nothing under it."
+      ],
+      [
+       "How do you check vision?",
+       "Each eye separately. Name tape at 3 feet, then fingers, hand motion and light. Don't press on the right eye."
+      ],
+      [
+       "Which drugs?",
+       "Levofloxacin 750 mg, ondansetron, pain relief and tetanus cover."
+      ],
+      [
+       "What don't you do?",
+       "No ultrasound, no pressure check, no drops or ointment unless the eye surgeon asks, and no attempt to repair it."
+      ],
+      [
+       "Who do you call, and what do you send?",
+       "An eye surgeon. Send the mechanism, whether he wore eyewear, vision in each eye, and photos."
+      ],
+      [
+       "What's the time goal?",
+       "An eye surgeon within 24 hours."
+      ]
+     ]
+    },
+    {
+     "title": "Going blind in front of you",
+     "stem": "A soldier took a rifle butt to the left face. Over 30 minutes the left eye has started to bulge. The lids are tight and rock hard. Vision went from reading letters to seeing only light. The left pupil dilates when you swing the flashlight to it.",
+     "qa": [
+      [
+       "What's the diagnosis?",
+       "Orbital compartment syndrome, most often from bleeding behind the eye."
+      ],
+      [
+       "Do you need a CT?",
+       "No. Treat first."
+      ],
+      [
+       "What's the procedure?",
+       "Lateral canthotomy, then inferior cantholysis."
+      ],
+      [
+       "Talk through the first cut.",
+       "Lidocaine with epinephrine if you can. Blunt scissors at the outer corner, full thickness, 1–2 cm to the bony rim."
+      ],
+      [
+       "And the second?",
+       "Pull the lower lid away from the eye. Aim the scissors toward the corner of the mouth and cut 1–2 cm, full thickness, until the lid swings free."
+      ],
+      [
+       "Vision is still poor and the orbit is tense. Next?",
+       "Cut the upper limb too (superior cantholysis). Consider acetazolamide 500 mg IV, if no sickle cell disease or trait."
+      ],
+      [
+       "What then?",
+       "Recheck vision, shield, call the eye surgeon and evacuate."
+      ]
+     ]
+    },
+    {
+     "title": "Drain cleaner",
+     "stem": "A cook splashed drain cleaner into both eyes. They're screaming and can't open them. You have tetracaine, 4 L of Ringer's, IV tubing and a nasal cannula. No Morgan lens.",
+     "qa": [
+      [
+       "What first?",
+       "Tetracaine drops and start flushing. Don't stop for a full exam."
+      ],
+      [
+       "How do you flush both eyes at once?",
+       "Tape the nasal cannula to the forehead so the prongs run into both eyes, join it to the IV tubing and run it wide open."
+      ],
+      [
+       "How much?",
+       "At least 2 L, and keep going until pH is 7.0–7.5."
+      ],
+      [
+       "No pH paper?",
+       "Use a urine dipstick."
+      ],
+      [
+       "pH won't come down. What did you miss?",
+       "Bits of chemical under the lids. Sweep them out with a moist cotton swab."
+      ],
+      [
+       "After that?",
+       "Check vision, shield, call an eye surgeon and ship."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Eye Trauma: First Care",
+    "## Treat now",
+    "- Chemical: irrigate",
+    "- Tight orbit: cut",
+    "## Irrigate",
+    "- 2 L or more",
+    "- pH 7.0–7.5",
+    "- Sweep under lids",
+    "## Tight orbit",
+    "- Rock-hard lids",
+    "- Bulging, vision falling",
+    "- Lid must swing free",
+    "## Open globe",
+    "- Peaked pupil",
+    "- Dark tissue",
+    "- Shield, nothing under",
+    "- Levofloxacin",
+    "- Antiemetic, tetanus",
+    "## Never",
+    "- Patch or pad",
+    "- Ultrasound",
+    "- Pull objects out",
+    "## Exam",
+    "- Vision, both eyes",
+    "- Swinging flashlight",
+    "## Fly",
+    "- Call eye surgeon",
+    "- Air in eye: 2,500 ft",
+    "## 🍁 Canada",
+    "- Know your eye surgeon",
+    "- 20/40 = 6/12"
+   ]
+  },
+  {
+   "id": "ID66",
+   "slug": "eye-injuries-prolonged-care",
+   "title": "Eye Injuries When Evacuation Is Delayed",
+   "priority": "high",
+   "date": "1 Dec 2017",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/Ocular_Injuries_Vision-Threatening_Conditions_PFC_01_Dec_2017_ID66.pdf",
+   "pages": 29,
+   "why": "Shield and ship only works if you can ship. This guideline covers what to do when an eye surgeon is more than a day away: which drugs to start, what to recheck, and when a second procedure may be needed.",
+   "bottom_line": [
+    "<b>The goal is still an eye surgeon within 24 h.</b> This is the plan for when that fails.",
+    "<b>Tight orbit: cut within 90 minutes of injury.</b> Vision is typically lost after about that long.",
+    "<b>When in doubt, cut.</b> The risk to the eye is low.",
+    "<b>Keep checking after you cut.</b> The orbit can bleed again.",
+    "<b>No acetazolamide in sickle cell disease or trait.</b>",
+    "<b>Blunt injury or hyphema: head up, shield, no NSAIDs.</b>",
+    "<b>Numbing drops are for the exam and for irrigation</b>, not for ongoing pain.",
+    "<b>Sedated or burned face: keep the eyes wet.</b> Check at least every 8 h."
+   ],
+   "key_numbers": [
+    [
+     "Canthotomy and cantholysis",
+     "Within 90 min of injury, if surgery is over 60 min away"
+    ],
+    [
+     "Head of bed",
+     "30–45°"
+    ],
+    [
+     "Open globe recheck",
+     "Every 4 h and before transfer"
+    ],
+    [
+     "Open globe surgery",
+     "Goal 24 h · best within 8 h"
+    ],
+    [
+     "Acetazolamide, tight orbit or hyphema",
+     "500 mg PO, then 250 mg four times a day"
+    ],
+    [
+     "Acetazolamide, angle closure",
+     "500 mg PO, then 250 mg every 4 h"
+    ],
+    [
+     "Can't use acetazolamide",
+     "3% saline 250 mL IV, or mannitol 1 g/kg over 30–60 min"
+    ],
+    [
+     "Hyphema rebleed window",
+     "Usually 3–5 days after injury"
+    ],
+    [
+     "Hyphema drops",
+     "Prednisolone 1% four times a day + cyclopentolate 1% every 8 h"
+    ],
+    [
+     "Corneal ulcer",
+     "Moxifloxacin drops every 15 min for 2 h, then hourly while awake"
+    ],
+    [
+     "Herpes keratitis",
+     "Acyclovir 400 mg PO five times a day"
+    ],
+    [
+     "Nasal decongestant",
+     "Twice a day, 3 days at most"
+    ],
+    [
+     "Trapped muscle with symptoms",
+     "Surgery within 72 h"
+    ]
+   ],
+   "flow": [
+    "<b>Do the first-care steps:</b> irrigate, decompress, shield, call.",
+    "<b>Get on video</b> with an eye specialist. Photos help a lot.",
+    "<b>Open globe:</b> daily antibiotic, antiemetic, head up, recheck every 4 h.",
+    "<b>Tight orbit, after the cut:</b> ice, no compressive dressing, recheck pressure and vision.",
+    "<b>Bleeding again?</b> Lower the pressure with drugs. Call for help.",
+    "<b>Chemical burn:</b> once pH is normal, grade it. Look at cornea clarity and white patches at its edge.",
+    "<b>Blunt injury, globe intact:</b> look for blood in the front chamber. Ultrasound the back of the eye only if there's no sign of an open globe.",
+    "<b>Lid laceration:</b> save every piece of tissue, cover with clean plastic film, then shield. Fat showing means antibiotics.",
+    "<b>Infection:</b> lid only, or the orbit too? The orbit needs IV antibiotics and the fastest flight you can get.",
+    "<b>Sedated patient:</b> lubricate, tape the lids shut sideways, and check every 8 h or sooner."
+   ],
+   "pitfalls": [
+    "<b>Using the 2017 IV backup.</b> It says ertapenem 1 g if the patient can't swallow. The <a href='https://jts.health.mil/assets/docs/cpgs/Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf'>2026 infection guideline</a> uses levofloxacin 750 mg or moxifloxacin 400 mg, and both can go IV.",
+    "<b>\"No altitude restrictions\" for an open globe.</b> This guideline says so. The <a href='https://jts.health.mil/assets/docs/cpgs/Eye_Trauma_Initial_Care_01_Jun_2021_ID03.pdf'>2021 eye guideline</a> is newer and asks for a cabin at 2,500 ft or lower if there's air in the eye.",
+    "<b>Methylprednisolone 1 g for a tight orbit.</b> It rests on one old case report. Don't give high-dose steroids if there's a head injury.",
+    "<b>Starting steroid drops on a corneal ulcer.</b> Only an eye specialist should start those, after the infection is under control.",
+    "<b>Handing out numbing drops.</b> JTS says they slow corneal healing. A <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC10501323/'>2023 Cochrane review</a> found very weak evidence either way. Some <a href='https://pubmed.ncbi.nlm.nih.gov/42342302/'>emergency physicians</a> now support very short use for simple scratches, but not for ulcers or chemical burns.",
+    "<b>Surgical lubricant in the eye.</b> Surgilube damages the cornea. For ultrasound, put a thin film over the closed lid first.",
+    "<b>Expecting TXA to save vision in hyphema.</b> JTS says it didn't help. <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC10010597/'>Cochrane (2023)</a> found fewer rebleeds but no clear effect on vision. Give it for other trauma reasons, not for the eye.",
+    "<b>Letting an orbital fracture patient blow their nose.</b> Air can be forced into the orbit and cause compartment syndrome.",
+    "<b>Treating every lid infection as minor.</b> Pain with eye movement, bulging or vision change means the orbit is involved."
+   ],
+   "caf_notes": [
+    "<b>Verify locally.</b> US guidance from 2017, so it's older than the other eye pages. I couldn't find a public CAF version.",
+    "<b>Which guideline wins?</b> Where they differ, lean on the newer ones: 2021 for first care and flights, 2026 for antibiotics.",
+    "<b>Time limit:</b> a <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC7936795/'>2021 emergency medicine review</a> agrees that 90–120 minutes without blood flow carries a high risk of blindness. It also says some patients recovered after later surgery, so still cut if you're late.",
+    "<b>Pack for it:</b> rigid shields, blunt scissors, toothed forceps, a hemostat, tetracaine, fluorescein, pH strips, eye ointment and acetazolamide.",
+    "<b>Rabies:</b> for a bite to the lid, follow your own public health or force health protection advice.",
+    "<b>Units:</b> normal eye pressure is 10–21 mmHg.",
+    "<b>Supply check:</b> moxifloxacin (tablets, IV and eye drops), IV levofloxacin, acetazolamide (tablets and IV) and tetracaine and proparacaine drops are all listed as <a href='https://health-products.canada.ca/dpd-bdpp/'>marketed in Canada</a> (checked January 2027). Confirm what's in your kit."
+   ],
+   "cards": [
+    {
+     "t": "Orbital compartment syndrome, decompress within: {{c1::90 min of injury}}",
+     "x": "Still cut if you're late.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Acetazolamide, contraindicated in: {{c1::Sickle cell disease or trait}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "High eye pressure, can't take acetazolamide. IV options: {{c1::3% saline, mannitol::2}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Hyphema Mx: {{c1::Shield, head up 30–45°, avoid NSAIDs::3}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Hyphema, rebleed peak: {{c1::3–5 days}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Tranexamic acid for hyphema, effect on vision: {{c1::None shown}}",
+     "x": "Cochrane 2023: fewer rebleeds.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Blunt eye injury, part of the visual field missing, positive RAPD.<br>Worry about: {{c1::Retinal detachment}}",
+     "x": "Oxygen may help. Ultrasound only if no open globe.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Fat visible in a lid laceration means: {{c1::Orbital septum is breached}}<br>Mx: {{c1::Antibiotics, don't cut or suture the fat}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Orbital fracture, patient instruction: {{c1::Don't blow your nose}}",
+     "x": "Air can enter the orbit.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Chemical burn, worst sign at the corneal edge: {{c1::White (ischemic) limbus}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Mild chemical burn, after irrigation: {{c1::Antibiotic ointment, cycloplegic, artificial tears::3}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Numbing drops for ongoing eye pain: {{c1::Avoid}}",
+     "x": "Slows corneal healing.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Corneal ulcer Mx: {{c1::Moxifloxacin drops, loading then hourly}}",
+     "x": "Steroid drops only if an eye specialist says so.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Dendrite on fluorescein:<br>Dx: {{c1::Herpes simplex keratitis}}<br>Mx: {{c1::Oral acyclovir}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Sedated patient, eye care: {{c1::Lubricate, tape lids, check every 8 h::3}}",
+     "x": "Facial burns: ointment every 2–4 h.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Never use as an eye lubricant: {{c1::Surgilube}}",
+     "x": "Toxic to the cornea.",
+     "tags": [
+      "#HighYield"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Tight orbit after a blast. The surgeon is 3 hours away. What's the JTS time limit to decompress?",
+     "a": "90 minutes",
+     "d": [
+      "30 minutes",
+      "6 hours",
+      "24 hours"
+     ],
+     "x": "JTS counts from the injury. Vision is typically lost after about 90 minutes of high pressure."
+    },
+    {
+     "q": "You decompressed an orbit 4 hours ago. Now it's firm again and vision is worse. What's likely?",
+     "a": "Bleeding behind the eye again",
+     "d": [
+      "Normal swelling after surgery",
+      "Infection of the orbit",
+      "Retinal detachment"
+     ],
+     "x": "Keep checking after the cut. Check the cantholysis is complete, and lower pressure with drugs."
+    },
+    {
+     "q": "High eye pressure. Patient has sickle cell trait. Which drug do you avoid?",
+     "a": "Acetazolamide",
+     "d": [
+      "Timolol drops",
+      "Ondansetron",
+      "3% saline"
+     ],
+     "x": "It can cause sickling and make the pressure worse."
+    },
+    {
+     "q": "Hyphema, globe intact, mild pain. Which painkiller should you avoid?",
+     "a": "Ibuprofen",
+     "d": [
+      "Fentanyl",
+      "Acetaminophen",
+      "Ketamine"
+     ],
+     "x": "NSAIDs may make bleeding in the eye worse."
+    },
+    {
+     "q": "Hyphema on day 4. Vision is suddenly worse and the blood level is higher. Why?",
+     "a": "Clot retraction and rebleeding",
+     "d": [
+      "Infection in the eye",
+      "Side effect of the cycloplegic drop",
+      "Normal clearing"
+     ],
+     "x": "Rebleeds usually come 3–5 days after injury."
+    },
+    {
+     "q": "Lid laceration with yellow fat showing. What does it tell you?",
+     "a": "The orbit has been entered",
+     "d": [
+      "The wound is only superficial",
+      "The tear duct is cut",
+      "The eye must be removed"
+     ],
+     "x": "The septum is the barrier to infection. Start antibiotics, don't trim the fat, and move them sooner."
+    },
+    {
+     "q": "Chemical burn, pH now 7. They ask for the numbing drops for the night. Answer?",
+     "a": "No, use pain pills instead",
+     "d": [
+      "Yes, every hour as needed",
+      "Yes, mixed with steroid drops",
+      "No, use an eye patch instead"
+     ],
+     "x": "JTS: numbing drops slow healing of the cornea."
+    },
+    {
+     "q": "Contact lens wearer, painful eye, 3 mm white spot on the cornea. No flight for 2 days. Best start?",
+     "a": "Frequent moxifloxacin eye drops",
+     "d": [
+      "Steroid drops four times a day",
+      "Oral moxifloxacin only, with an eye patch",
+      "Erythromycin ointment at bedtime"
+     ],
+     "x": "Load every 15 minutes for 2 hours, then hourly while awake."
+    },
+    {
+     "q": "Ventilated patient with facial burns. Lids don't close. What's the plan for the eyes?",
+     "a": "Eye ointment every 2–4 hours",
+     "d": [
+      "Saline drops once a day",
+      "Surgilube under a taped lid",
+      "Dry gauze pads over both eyes"
+     ],
+     "x": "Exposed corneas dry out and ulcerate. Surgilube is toxic."
+    },
+    {
+     "q": "Which eye can you safely ultrasound?",
+     "a": "Blunt injury, no open globe signs",
+     "d": [
+      "Peaked pupil after shrapnel",
+      "Any eye, if you press lightly",
+      "Collapsed front chamber, no vision left"
+     ],
+     "x": "Never if an open globe is possible. Use a thin film over the closed lid."
+    },
+    {
+     "q": "Swollen red lid. Which finding means you need IV antibiotics and a fast evacuation?",
+     "a": "Pain when the eye moves",
+     "d": [
+      "Warm, tender lid",
+      "Itchy, crusted lashes",
+      "Swelling that's worse in the morning"
+     ],
+     "x": "That suggests the infection is in the orbit."
+    }
+   ],
+   "cases": [
+    {
+     "title": "Two days from an eye surgeon",
+     "stem": "Remote outpost. A metal fragment hit a 31-year-old's right eye. Peaked pupil, sees hand motion only. Sandstorm. No flight for about 48 hours. They took the cefadroxil from their pill pack.",
+     "qa": [
+      [
+       "What's on the eye?",
+       "A rigid shield with nothing under it."
+      ],
+      [
+       "Is cefadroxil enough?",
+       "No. Add levofloxacin 750 mg daily, or moxifloxacin 400 mg daily."
+      ],
+      [
+       "How do you position them?",
+       "Head up 30–45°, moving as little as possible."
+      ],
+      [
+       "What else do they need?",
+       "Ondansetron, pain relief, tetanus cover, and a video call with an eye surgeon."
+      ],
+      [
+       "How often do you recheck?",
+       "Every 4 hours, with any change, and before transfer. Check vision, pain and the pupil test."
+      ],
+      [
+       "What would suggest infection in the eye?",
+       "More pain, falling vision, redness, or a white layer in the front chamber."
+      ],
+      [
+       "The aircraft arrives. What do you tell the crew?",
+       "Possible air in the eye. Ask the eye surgeon about cabin altitude. The 2021 guideline says 2,500 ft or lower."
+      ]
+     ]
+    },
+    {
+     "title": "The line of blood",
+     "stem": "A 22-year-old took a tent pole to the eye. Vision is count fingers. Blood fills the lower third of the front chamber. Round pupil, no sign of an open globe. Evacuation in 3 days.",
+     "qa": [
+      [
+       "What is it?",
+       "A hyphema."
+      ],
+      [
+       "What do you ask about?",
+       "Sickle cell disease or trait, and blood thinners."
+      ],
+      [
+       "First steps?",
+       "Shield, head up 30–45°, antiemetic, and no NSAIDs."
+      ],
+      [
+       "Why head up?",
+       "Blood settles away from the pupil."
+      ],
+      [
+       "Which drops, after a specialist call?",
+       "Prednisolone 1% four times a day and cyclopentolate 1% every 8 hours."
+      ],
+      [
+       "Pressure goes up. What can you use?",
+       "Timolol 0.5% twice a day and acetazolamide. Not acetazolamide if they have sickle cell disease or trait."
+      ],
+      [
+       "When are you most worried?",
+       "Days 3 to 5, when the clot shrinks and can bleed again."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Eyes, Delayed Evacuation",
+    "## Tight orbit",
+    "- Cut within 90 min",
+    "- Recheck: can rebleed",
+    "- Ice, no tight dressing",
+    "- Acetazolamide",
+    "## Open globe",
+    "- Shield",
+    "- Daily levofloxacin",
+    "- Recheck every 4 h",
+    "## Hyphema",
+    "- Head up 30–45°",
+    "- No NSAIDs",
+    "- Rebleeds day 3–5",
+    "- Sickle cell?",
+    "## Lids and orbit",
+    "- Save all tissue",
+    "- Fat showing: antibiotics",
+    "- No nose blowing",
+    "## Infection",
+    "- Lid only: pills",
+    "- Painful movement: IV",
+    "- Ulcer: hourly drops",
+    "## Sedated or burned",
+    "- Ointment every 2–4 h",
+    "- Tape lids",
+    "- Never Surgilube",
+    "## 🍁 Canada",
+    "- Newer guideline wins",
+    "- Pack shields, scissors"
+   ]
+  },
+  {
+   "id": "DHA-EYE",
+   "slug": "eye-surgeon-care-deployed",
+   "title": "What the Deployed Eye Surgeon Does Next",
+   "priority": "medium",
+   "date": "5 May 2022",
+   "pdf": "https://www.health.mil/Reference-Center/Clinical-Practice-Guidelines/2022/05/05/DHA-CPG-Treatment-of-Ocular-Trauma-and-Vision-threatening-Conditions-by-Deployed-Ophthalmologists",
+   "pages": 27,
+   "why": "Written for eye surgeons, so you won't do most of this. It's still useful: it tells you what they need from you, what can wait, and which decisions you shouldn't rush.",
+   "bottom_line": [
+    "<b>Life before eye.</b> Bleeding, airway and resuscitation come first. Open globe repair starts once the patient is stable.",
+    "<b>Repair goal: within 24 h.</b> Within 12 h may lower infection risk further.",
+    "<b>Send five findings:</b> vision, pupil test, rupture or through-and-through wound, infection, retinal detachment.",
+    "<b>Nobody removes a foreign body from inside the eye</b> without a retina surgeon.",
+    "<b>A destroyed eye is rarely an emergency removal.</b> Protect the other eye first.",
+    "<b>Big burn with big fluids: check the orbits every 6 h for 3 days.</b>",
+    "<b>Traumatic optic neuropathy: no steroids.</b> Look for something pressing on the nerve.",
+    "<b>Torn lids and tear ducts can wait.</b> Keep them moist and cover the cornea."
+   ],
+   "key_numbers": [
+    [
+     "Open globe repair",
+     "Within 24 h · within 12 h if possible"
+    ],
+    [
+     "Burn: orbital compartment risk",
+     "Over 25% TBSA · fluids over 5.5 mL/kg/% TBSA · burns around the eye"
+    ],
+    [
+     "When it happens in burns",
+     "Starts at 6–12 h · can occur up to 72 h"
+    ],
+    [
+     "Rebleed after canthotomy",
+     "Within 24 h"
+    ],
+    [
+     "Ocular Trauma Score, starting points",
+     "No light 60 · light or hand motion 70 · 1/200–19/200 80 · 20/200–20/50 90 · 20/40 or better 100"
+    ],
+    [
+     "Ocular Trauma Score, subtract",
+     "Rupture 23 · endophthalmitis 17 · perforating 14 · detachment 11 · RAPD 10"
+    ],
+    [
+     "Score 0–44",
+     "73% chance of no light perception at 6 months"
+    ],
+    [
+     "Score 92–100",
+     "92% chance of 20/40 or better"
+    ],
+    [
+     "Risk of sympathetic ophthalmia",
+     "0.3–0.9% in recent studies"
+    ],
+    [
+     "Orbital fracture repair",
+     "Good results up to a month later"
+    ],
+    [
+     "Retinal tear or detachment",
+     "Recheck every 48 h"
+    ],
+    [
+     "Orbital cellulitis surgery",
+     "Within 24 h · right away if the nerve is threatened"
+    ]
+   ],
+   "flow": [
+    "<b>Stabilize the patient.</b> Tell the eye surgeon when they're fit for the OR.",
+    "<b>CT head and orbits, thin slices</b>, if available. Look for foreign bodies and trapped air.",
+    "<b>Keep antibiotics going</b> and keep them fasted.",
+    "<b>Hand over the five findings.</b> If you can't test vision, write down why.",
+    "<b>Plan the OR together.</b> The eye may share a slot with other teams.",
+    "<b>After repair:</b> watch for pain, redness and falling vision. That's infection in the eye until proven otherwise.",
+    "<b>Foreign body still inside?</b> Evacuate to a centre with a retina surgeon.",
+    "<b>Before flight:</b> tight orbit risk, lubrication, antiemetic, litter and an escort."
+   ],
+   "pitfalls": [
+    "<b>Giving promethazine from this document.</b> It still lists 50 mg IV. JTS took injectable promethazine out of its eye guideline in June 2023. Use ondansetron.",
+    "<b>High-dose steroids for optic nerve injury.</b> Never with a head injury. A <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC11306366/'>2024 review</a> also found no good evidence for any one treatment.",
+    "<b>Drugs instead of surgery for a tight orbit in a fresh burn.</b> Mannitol and acetazolamide aren't advised during burn resuscitation. Cut.",
+    "<b>Assuming no subconjunctival tear means no rupture.</b> A scleral wound can hide under blood, away from the surface tear.",
+    "<b>MRI with an unknown metal fragment.</b> Rule out metal first.",
+    "<b>Missing wood.</b> Organic material can be hard to see on CT, and it usually needs to come out.",
+    "<b>Mixing up two rules about covering wounds.</b> Wet gauze under a shield is only for lid wounds when an open globe has been ruled out.",
+    "<b>Two vitamin C doses.</b> For severe chemical burns this guideline says 500 mg twice a day, if kidneys are normal. The 2017 guideline says 2 g four times a day. Let the eye specialist choose."
+   ],
+   "caf_notes": [
+    "<b>Verify locally.</b> US guidance. I couldn't find a public CAF version.",
+    "<b>Plan ahead:</b> find out which role in your evacuation chain has an eye surgeon, and which hospital has a retina surgeon.",
+    "<b>Time to repair:</b> a <a href='https://pubmed.ncbi.nlm.nih.gov/39218161/'>2025 review</a> supports 24 h for lowering infection risk. Certainty is low.",
+    "<b>Antibiotics:</b> this page lists levofloxacin plus vancomycin, or moxifloxacin. The <a href='https://jts.health.mil/assets/docs/cpgs/Infection_Prevention_in_Combat_Injuries_03_Nov_2026_ID24.pdf'>JTS infection guideline (Nov 2026)</a> lists levofloxacin alone first.",
+    "<b>Units:</b> 20/40 = 6/12. 20/200 = 6/60."
+   ],
+   "cards": [
+    {
+     "t": "Open globe repair, time goal: {{c1::&lt;24 h}}",
+     "x": "Under 12 h may lower infection risk further.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Polytrauma with an open globe. Comes first: {{c1::Life threats}}",
+     "x": "Repair once hemodynamically stable.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Ocular Trauma Score, 5 things to subtract: {{c1::Rupture, endophthalmitis, perforation, detachment, RAPD::5}}",
+     "x": "Starts from the first visual acuity.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Foreign body inside the eye, who removes it: {{c1::Retina surgeon}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Day 2 after open globe repair. More pain, red eye, vision falling.<br>Dx: {{c1::Endophthalmitis}}",
+     "x": "Eye surgeon injects antibiotics into the eye.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Burn, risk factors for orbital compartment syndrome: {{c1::&gt;25% TBSA, big fluids, burns around the eye::3}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "High-risk burn, orbit checks: {{c1::Every 6 h for 3 days}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Traumatic optic neuropathy, steroids: {{c1::Avoid}}",
+     "x": "Never with a head injury.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Unsalvageable eye, first priority: {{c1::Protect the other eye}}",
+     "x": "Removal can usually wait.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Wood in the orbit vs small metal fragment:<br>Wood: {{c1::Usually remove}}<br>Small metal: {{c1::Can often observe}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Open globe, and a belly full of blood. What's first in the OR?",
+     "a": "Stop the abdominal bleeding",
+     "d": [
+      "Repair the globe, since it has a 24-hour limit",
+      "Both at once, always",
+      "CT of the orbits"
+     ],
+     "x": "The eye has up to 24 hours. The bleeding doesn't."
+    },
+    {
+     "q": "The eye surgeon calls back. Which set of findings helps most?",
+     "a": "Vision, pupil test, globe status",
+     "d": [
+      "Eye colour, tear volume, blink rate",
+      "Exact eye pressure and lens type",
+      "Ultrasound pictures of the torn globe"
+     ],
+     "x": "These feed the Ocular Trauma Score, along with infection and retinal detachment."
+    },
+    {
+     "q": "40% burn, 14 hours in, over 6 mL/kg/% TBSA so far. Lids are tense. What do you worry about?",
+     "a": "Orbital compartment syndrome",
+     "d": [
+      "Infection of the lids",
+      "Corneal foreign body",
+      "Normal burn swelling that needs no checks"
+     ],
+     "x": "All the risk factors are here. Check orbits every 6 hours for 3 days."
+    },
+    {
+     "q": "Same patient. The orbit is now rock hard. Best treatment?",
+     "a": "Canthotomy and cantholysis",
+     "d": [
+      "IV mannitol, then recheck in an hour",
+      "Acetazolamide by mouth",
+      "Stop all fluids and wait"
+     ],
+     "x": "Drugs to lower eye pressure aren't advised during burn resuscitation."
+    },
+    {
+     "q": "Blast casualty with a destroyed left eye. Someone wants it removed tonight to protect the right eye. Best reply?",
+     "a": "Removal can usually wait",
+     "d": [
+      "Yes, within 24 hours",
+      "Yes, if vision is gone",
+      "No, it must never be removed"
+     ],
+     "x": "Sympathetic ophthalmia is rare (0.3–0.9%). Put the effort into the other eye."
+    },
+    {
+     "q": "Head injury. Poor vision in one eye, positive RAPD, globe intact, orbit soft. Which treatment should you avoid?",
+     "a": "High-dose steroids",
+     "d": [
+      "Fine-cut CT of the orbits",
+      "Head elevation",
+      "Serial vision checks"
+     ],
+     "x": "Optic nerve injury. Steroids are harmful in head injury and aren't proven here."
+    },
+    {
+     "q": "Metal fragment inside the eye at a Role 3 with a general eye surgeon. What's the plan?",
+     "a": "Close the globe, then evacuate",
+     "d": [
+      "Take the fragment out through the wound",
+      "Leave the globe open",
+      "MRI to find the fragment"
+     ],
+     "x": "Removal needs a retina surgeon. MRI can move metal."
+    }
+   ],
+   "cases": [
+    {
+     "title": "The one-page handover",
+     "stem": "Role 2, no eye surgeon. After a vehicle rollover, a 24-year-old has a repaired femoral artery and is now stable. Left eye: sees hand motion only, positive RAPD, peaked pupil. No signs of infection. You can't see the retina. The eye surgeon at Role 3 asks for a report.",
+     "qa": [
+      [
+       "What starting score does hand motion give?",
+       "70."
+      ],
+      [
+       "What do you subtract so far?",
+       "Globe rupture (minus 23) and RAPD (minus 10). That's 37."
+      ],
+      [
+       "What does 37 mean?",
+       "Category 1. About a 73% chance of no light perception at 6 months."
+      ],
+      [
+       "Do you tell the patient that number?",
+       "Not now. It's an early estimate and you haven't seen the whole eye. Be honest that the injury is serious."
+      ],
+      [
+       "What else goes in the report?",
+       "Time of injury, antibiotic and time given, tetanus, last meal, eyewear, CT result and fitness for the OR."
+      ],
+      [
+       "When should repair happen?",
+       "Within 24 hours of injury, once stable."
+      ]
+     ]
+    },
+    {
+     "title": "The swollen burn",
+     "stem": "Role 3, hour 10. 45% burn including the face. Fluids have run at 6 mL/kg/% TBSA. Sedated and ventilated. The lids are too swollen to open easily.",
+     "qa": [
+      [
+       "What are the two eye risks?",
+       "Orbital compartment syndrome now, and a dried-out cornea over days."
+      ],
+      [
+       "How often do you check the orbits?",
+       "Every 6 hours for the first 3 days."
+      ],
+      [
+       "What do you check?",
+       "Firmness on both sides, bulging, pupils and eye pressure if someone trained can measure it without an open globe."
+      ],
+      [
+       "The right orbit turns rock hard. What do you do?",
+       "Canthotomy and inferior cantholysis, then the upper lid if it's still tight."
+      ],
+      [
+       "Why not mannitol?",
+       "It pulls off fluid while you're trying to resuscitate."
+      ],
+      [
+       "How do you protect the corneas?",
+       "Eye ointment every 2–4 hours and a moisture chamber or clean plastic film."
+      ],
+      [
+       "Flight tomorrow. What do you discuss?",
+       "Cutting early if the orbit is tightening, and keeping the head up."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# The Eye Surgeon's Side",
+    "## Order",
+    "- Life first",
+    "- Globe repair under 24 h",
+    "- Lids can wait",
+    "## Send them",
+    "- Vision",
+    "- Pupil test",
+    "- Rupture?",
+    "- Infection?",
+    "- Retina?",
+    "## Foreign body",
+    "- In the eye: retina surgeon",
+    "- Wood: remove",
+    "- Metal: no MRI",
+    "## Burns",
+    "- Orbits every 6 h",
+    "- 3 days",
+    "- Cut, not mannitol",
+    "## Lost eye",
+    "- Protect the other",
+    "- Removal can wait",
+    "## Optic nerve",
+    "- No steroids",
+    "- CT for compression"
+   ]
+  },
+  {
+   "id": "ID79",
+   "slug": "laser-eye-exposure",
+   "title": "Suspected Laser Exposure",
+   "priority": "medium",
+   "date": "14 Feb 2020",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/Ocular_Evaluation_Disposition_After_Laser_Exposure_14_Feb_2020_ID79.pdf",
+   "pages": 19,
+   "why": "Most laser exposures dazzle and then pass. A few burn the retina for good. You need a simple way to tell them apart, treat early, report it, and decide who goes back to work.",
+   "bottom_line": [
+    "<b>Everyone exposed gets checked</b>, and then daily until symptoms clear.",
+    "<b>Two tests matter most:</b> vision in each eye, and an Amsler grid.",
+    "<b>Back to normal within 2–4 h, grid normal?</b> Back to duty, if not aircrew.",
+    "<b>Aircrew follow their own flight medicine rules.</b>",
+    "<b>Still not right after 2–4 h?</b> Start an NSAID.",
+    "<b>Worse than 20/40 with a grid change?</b> Call an eye doctor. Steroids are their decision.",
+    "<b>Getting worse, or symptoms past 24 h: priority evacuation.</b>",
+    "<b>Report it.</b> Someone may be targeting your people."
+   ],
+   "key_numbers": [
+    [
+     "Permanent damage in US records, 2006–2018",
+     "5 of 132 exposed"
+    ],
+    [
+     "Blink reflex",
+     "About 0.25 seconds"
+    ],
+    [
+     "Wavelengths that reach the retina",
+     "400–1,400 nm (visible and near infrared)"
+    ],
+    [
+     "Hits the cornea",
+     "Far UV and far infrared"
+    ],
+    [
+     "Most visible colour",
+     "Green"
+    ],
+    [
+     "Amsler grid distance",
+     "40 cm (16 in), one eye at a time, with reading glasses"
+    ],
+    [
+     "Return to duty (not aircrew)",
+     "Normal vision and grid within 2–4 h"
+    ],
+    [
+     "NSAID",
+     "Ibuprofen 800 mg three times a day, or indomethacin 25 mg three times a day"
+    ],
+    [
+     "Evacuate",
+     "Symptoms past 24 h, or any worsening"
+    ],
+    [
+     "Follow-up after evacuation",
+     "At least 1, 3 and 6 months"
+    ]
+   ],
+   "flow": [
+    "<b>Get them out of the beam.</b> A pilot who can't see hands over control.",
+    "<b>Ask:</b> colour, how long, direct or reflected, one eye or both, any scope or night vision device.",
+    "<b>Check vision in each eye</b>, with glasses if worn.",
+    "<b>Amsler grid, each eye.</b> Ask about wavy, dark or missing areas.",
+    "<b>Look at the outside of the eye, pupils and retina</b> if you can. Check colour vision.",
+    "<b>Other injuries?</b> Treat abrasions or bleeding in the eye as usual.",
+    "<b>Treat</b> by vision, grid and time.",
+    "<b>Repeat daily</b> until clear.",
+    "<b>Report</b> up the chain and to laser safety.",
+    "<b>Book a full eye exam</b> for anyone who had symptoms, even if they're better."
+   ],
+   "pitfalls": [
+    "<b>Giving prednisone on your own.</b> The 2020 guideline suggests 0.5–1 mg/kg. The <a href='https://health.mil/Reference-Center/Technical-Documents/2022/08/01/DHA-Practice-Recommendation-Ocular--Evaluation-and-Disposition-after--Suspected-Laser-Exposure'>2022 US update</a> dropped the dose and says steroids only with an ophthalmologist.",
+    "<b>Giving an NSAID when there's blood in the eye.</b> The eye trauma guidelines say avoid them.",
+    "<b>Thinking an invisible beam is a safe one.</b> Most military lasers are infrared. There's no flash to warn you.",
+    "<b>Forgetting optics.</b> A scope can focus more energy into the eye.",
+    "<b>Trusting the blink reflex.</b> It limits exposure but doesn't guarantee safety.",
+    "<b>Overstating the drug evidence.</b> The guideline is expert opinion. There's very little human data on treatment.",
+    "<b>Secret details in the chart.</b> Put only unclassified facts in the medical record."
+   ],
+   "caf_notes": [
+    "<b>Canada has its own rules.</b> <a href='https://www.canada.ca/en/department-national-defence/corporate/policies-standards/defence-administrative-orders-directives/2000-series/2050/2050-1-laser-safety-programme.html'>DAOD 2050-1</a> sets up the National Defence laser safety programme, including emergency response and investigation of exposures.",
+    "<b>Medical follow-up:</b> that order points to a Canadian Forces Health Services instruction (4440-16, Annex E) for medical exams after a laser incident. I couldn't find it online, so ask for it.",
+    "<b>Don't say \"eye-safe laser\".</b> The DAOD doesn't allow the term in DND or the CAF.",
+    "<b>Who to report to:</b> the US hotline isn't yours. Know your unit's laser safety officer.",
+    "<b>Canadian pilots:</b> in <a href='https://pubmed.ncbi.nlm.nih.gov/26651301/'>64 airline laser strikes</a> seen by one specialist, all pilots had irritation or light sensitivity. None had lasting damage.",
+    "<b>Units:</b> 20/40 = 6/12."
+   ],
+   "cards": [
+    {
+     "t": "Laser exposure, key bedside tests: {{c1::Visual acuity, Amsler grid::2}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Laser wavelengths that injure the retina: {{c1::400–1,400 nm}}",
+     "x": "Visible and near infrared.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Laser exposure, return to duty (not aircrew): {{c1::Vision and grid normal within 2–4 h}}",
+     "x": "Aircrew follow flight medicine rules.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Laser exposure, 20/30 and still blurry at 5 h. Mx: {{c1::NSAID}}",
+     "x": "Not if there's bleeding in the eye.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Laser exposure, steroids: {{c1::Only with an ophthalmologist}}",
+     "x": "2022 US update.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Laser exposure, priority evacuation if: {{c1::Worsening, or symptoms &gt;24 h::2}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Laser term not allowed in the CAF: {{c1::&quot;Eye-safe laser&quot;}}",
+     "x": "🍁 DAOD 2050-1.",
+     "tags": [
+      "#HighYield"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Sentry dazzled by a green beam. 3 hours later vision and Amsler grid are normal. Duty status?",
+     "a": "Full duty, with an eye exam booked",
+     "d": [
+      "Light duty for 30 days",
+      "Evacuate tonight",
+      "Full duty, with nothing else to do or write"
+     ],
+     "x": "Anyone with symptoms still needs a full eye exam and a report."
+    },
+    {
+     "q": "Same story, but the patient is a helicopter pilot. Who decides on flying?",
+     "a": "Flight medicine rules",
+     "d": [
+      "You, if 20/20",
+      "The pilot, once comfortable",
+      "The laser safety officer"
+     ],
+     "x": "Aircrew return under their own service's rules."
+    },
+    {
+     "q": "5 hours after exposure: 20/30, grid normal, no bleeding. What do you start?",
+     "a": "Ibuprofen",
+     "d": [
+      "Morphine",
+      "Acetazolamide",
+      "Steroid eye drops"
+     ],
+     "x": "Not back to baseline after 2–4 hours means an NSAID."
+    },
+    {
+     "q": "20/80 and a wavy patch on the grid. What now?",
+     "a": "Call an ophthalmologist",
+     "d": [
+      "Prednisone for 5 days, then review",
+      "Return to duty tomorrow",
+      "Patch both eyes"
+     ],
+     "x": "The retina may be burned. Steroids are the specialist's decision."
+    },
+    {
+     "q": "Soldier looked through a rifle scope at the beam. Why does that matter?",
+     "a": "It can focus more energy",
+     "d": [
+      "It blocks all lasers",
+      "It only affects colour vision",
+      "It makes the blink reflex slower"
+     ],
+     "x": "Magnifying optics raise the risk of injury."
+    },
+    {
+     "q": "Burning eyes, but nobody saw any light. Could it still be a laser?",
+     "a": "Yes, infrared is invisible",
+     "d": [
+      "No, lasers are always visible",
+      "Only if it was green",
+      "Only at night"
+     ],
+     "x": "Most military lasers work at infrared wavelengths."
+    }
+   ],
+   "cases": [
+    {
+     "title": "Green light at the gate",
+     "stem": "Night shift. Two soldiers were hit by a green beam from a rooftop. Soldier A had afterimages for 10 minutes and now feels fine. Soldier B was using a magnified scope and sees a smudge in the centre of the right eye, 3 hours later.",
+     "qa": [
+      [
+       "What do you ask both of them?",
+       "Colour, how long, direct or reflected, which eye, and any optics in use."
+      ],
+      [
+       "What do you test?",
+       "Vision and an Amsler grid in each eye, then pupils, colour vision and retina if you can."
+      ],
+      [
+       "Soldier A is normal. Plan?",
+       "Full duty. Report it and book a full eye exam."
+      ],
+      [
+       "Soldier B is 20/60 with a dark spot on the grid. What are you worried about?",
+       "A burn to the central retina."
+      ],
+      [
+       "Treatment?",
+       "Call an ophthalmologist now. An NSAID is reasonable if there's no bleeding. Steroids only on their advice."
+      ],
+      [
+       "When does Soldier B leave?",
+       "Priority evacuation if it's worse or still there at 24 hours. An eye exam as soon as possible either way."
+      ],
+      [
+       "Who else needs to know?",
+       "The chain of command and laser safety. Others may be at risk tonight."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Laser Exposure",
+    "## Ask",
+    "- Colour, time",
+    "- Direct or reflected",
+    "- Scope or NVG",
+    "## Test",
+    "- Vision, each eye",
+    "- Amsler grid, 40 cm",
+    "- Retina if able",
+    "## Treat",
+    "- Normal by 2–4 h: duty",
+    "- Not normal: NSAID",
+    "- Under 20/40 + grid: call",
+    "- Steroids: specialist only",
+    "## Evacuate",
+    "- Getting worse",
+    "- Past 24 h",
+    "## Report",
+    "- Chain of command",
+    "- Laser safety",
+    "- Unclassified facts only",
+    "## 🍁 Canada",
+    "- DAOD 2050-1",
+    "- Not \"eye-safe\"",
+    "- Aircrew: flight medicine"
+   ]
+  }
+ ]
+}
