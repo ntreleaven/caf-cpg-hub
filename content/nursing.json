@@ -1,0 +1,807 @@
+{
+ "cluster": {
+  "num": 26,
+  "slug": "nursing",
+  "title": "Nursing Care",
+  "blurb": "What to do for the hours after the saves: turning, tubes, splints, feeding, and who does which.",
+  "order": [
+   "ID70"
+  ],
+  "compare": [
+   {
+    "title": "The schedule",
+    "cols": [
+     "Non-critical",
+     "Critical"
+    ],
+    "rows": [
+     [
+      "Vital signs",
+      "12 h (serious but stable: 4 h)",
+      "15–30 min until stable"
+     ],
+     [
+      "Turn and check padding",
+      "2 h",
+      "1–2 h"
+     ],
+     [
+      "Splint checks",
+      "6 h",
+      "2 h"
+     ],
+     [
+      "Mouth, nose and lip care",
+      "12 h",
+      "4 h"
+     ],
+     [
+      "Leg massage",
+      "2 h",
+      "2 h"
+     ],
+     [
+      "Range of motion",
+      "8 h",
+      "8 h"
+     ],
+     [
+      "Deep breaths and cough",
+      "1 h",
+      "Not if intubated"
+     ],
+     [
+      "Check tubes",
+      "4 h",
+      "4 h"
+     ],
+     [
+      "Flush unused lines",
+      "4–8 h",
+      "4–8 h"
+     ],
+     [
+      "Wounds and dressings",
+      "24 h",
+      "12 h"
+     ],
+     [
+      "Wash, catheter care",
+      "24 h",
+      "24 h"
+     ]
+    ],
+    "note": "Mostly from the JTS tracker. Vital signs come from the text. Unconscious counts as critical for splint checks."
+   },
+   {
+    "title": "Who can do it?",
+    "cols": [
+     "Trained non-medic",
+     "Medic"
+    ],
+    "rows": [
+     [
+      "Assessment",
+      "Pulse, breathing rate, pain, skin, alert or not",
+      "Full vitals, GCS, head to toe"
+     ],
+     [
+      "Skin and joints",
+      "Turn, pad, wash, exercises",
+      "Same, plus judge pressure injuries"
+     ],
+     [
+      "Lungs",
+      "Mouth care, coach deep breaths, suction the mouth",
+      "Suction an airway tube (advanced training)"
+     ],
+     [
+      "Food and fluid",
+      "Help with eating and drinking, record it",
+      "IV fluids, tube feeding"
+     ],
+     [
+      "Splints",
+      "Is it in place? Is it causing pain?",
+      "Pulses, fit, compartment syndrome"
+     ],
+     [
+      "Wounds",
+      "Wash small ones, help with dressing changes",
+      "Irrigate, pain relief, judge infection"
+     ],
+     [
+      "Lines and tubes",
+      "Report problems",
+      "Flush, change, remove"
+     ]
+    ],
+    "note": "Train non-medics before you deploy, not on the night."
+   },
+   {
+    "title": "How long does it stay in?",
+    "cols": [
+     "Change or remove",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Peripheral IV",
+      "Only if infected, blocked or infiltrated",
+      "Routine change doesn't help"
+     ],
+     [
+      "Intraosseous",
+      "24 h, 48 h at most",
+      "Get an IV in that time"
+     ],
+     [
+      "Continuous tubing",
+      "7 days",
+      "Fewer openings"
+     ],
+     [
+      "Intermittent tubing",
+      "24 h",
+      "Opened often"
+     ],
+     [
+      "Propofol tubing",
+      "12 h",
+      "Fat-based, grows bacteria"
+     ],
+     [
+      "Blood tubing",
+      "4 units",
+      ""
+     ],
+     [
+      "Opened saline syringe",
+      "24 h, one patient only",
+      "Label with the time"
+     ],
+     [
+      "Foley",
+      "As soon as you can",
+      "Infection"
+     ]
+    ],
+    "note": "The reasons for the tubing intervals are general practice. The guideline gives a reason only for propofol (lipid). Supplies may force longer intervals."
+   },
+   {
+    "title": "Homemade rehydration, per litre of water",
+    "cols": [
+     "JTS \"better\"",
+     "JTS \"optimal\"",
+     "Alberta (2024)"
+    ],
+    "rows": [
+     [
+      "Salt",
+      "½ tsp",
+      "<b>1 tsp</b>",
+      "½ tsp"
+     ],
+     [
+      "Baking soda",
+      "None",
+      "<b>1 tsp</b>",
+      "½ tsp"
+     ],
+     [
+      "Potassium salt",
+      "None",
+      "¼ tsp",
+      "¼ tsp"
+     ],
+     [
+      "Sugar",
+      "5–6 tsp",
+      "9 tsp",
+      "2 tbsp (6 tsp)"
+     ]
+    ],
+    "note": "Packets are better than any of these. The JTS \"optimal\" recipe has about twice the sodium of Alberta's."
+   }
+  ]
+ },
+ "cpgs": [
+  {
+   "id": "ID70",
+   "slug": "nursing-prolonged-care",
+   "title": "Nursing Care in Prolonged Casualty Care",
+   "priority": "high",
+   "date": "8 Jul 2025 (v1.1)",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/Nursing_Interventions_PCC_08_July_2025_ID70_v1.1.pdf",
+   "pages": 33,
+   "why": "Once the bleeding stops, turning, mouth care and splint checks are what prevent pneumonia, pressure injuries and a lost limb. Most of it can be done by people who aren't medics. Your job is to set the schedule, hand out the tasks and make sure they happen.",
+   "bottom_line": [
+    "<b>Put it on a schedule.</b> Use the tracker, name who does what, and plan rest for the team.",
+    "<b>Can't move? Turn every 1–2 h.</b> Head up 30°. A spine injury means a careful log roll, not no turning.",
+    "<b>Unconscious: mouth care every 4 h</b>, and check for soiling every 2 h.",
+    "<b>Splints: check pulses every 6 h if awake, every 2 h if not.</b>",
+    "<b>Urine output about 0.5 mL/kg/h.</b> Don't rely on urine colour.",
+    "<b>Leave a good peripheral IV alone.</b> Take the IO out at 24 h (48 h at most).",
+    "<b>Glucose under 4.4 mmol/L: treat now.</b>",
+    "<b>Never trust the \"whoosh\" alone</b> for a feeding tube. X-ray is the gold standard."
+   ],
+   "key_numbers": [
+    [
+     "Vital signs",
+     "Critical 15–30 min · serious but stable 4 h · non-critical 12 h"
+    ],
+    [
+     "Intake and output",
+     "Critical: chart every 1–2 h · everyone: total at 24 h"
+    ],
+    [
+     "Urine output",
+     "About 0.5 mL/kg/h (85 kg: about 43 mL/h)"
+    ],
+    [
+     "Maintenance fluid",
+     "100–150 mL/h · Plasma-Lyte A, then Ringer's, then saline"
+    ],
+    [
+     "Drinking, at rest",
+     "Men 2.6 L/day · women 2.1 L/day · more with burns or heat"
+    ],
+    [
+     "Turning",
+     "Every 1–2 h if unconscious · every 1 h on a hard surface"
+    ],
+    [
+     "Mouth care",
+     "Awake 12 h · unconscious 4 h"
+    ],
+    [
+     "Range of motion",
+     "Every 8 h · 5–10 repetitions"
+    ],
+    [
+     "Deep breathing",
+     "10 breaths every hour while awake"
+    ],
+    [
+     "IV flush",
+     "5 mL saline every 4 h (8 h at minimum)"
+    ],
+    [
+     "Tubing",
+     "Continuous 7 days · intermittent 24 h · propofol 12 h · blood 4 units"
+    ],
+    [
+     "Dressings",
+     "Check every 24 h · every 12 h if critical (tracker)"
+    ],
+    [
+     "Pain relief before wound care",
+     "Oral 60 min · IV 15–30 min · ketamine 0.5–1 mg/kg, 2–3 min"
+    ],
+    [
+     "Airway suction",
+     "Only when needed · 15 s at most · 30 s between passes"
+    ],
+    [
+     "Tube feeding",
+     "Start 10–20 mL/h · up 10 mL/h every 4 h · goal 60 mL/h"
+    ],
+    [
+     "Feeding tube flush",
+     "30 mL water every 4 h"
+    ],
+    [
+     "Glucose, if not eating",
+     "Every 8 h · treat under 4.4 · high is over 11.1 mmol/L"
+    ]
+   ],
+   "flow": [
+    "<b>Repeat MARCH-PAWS.</b> Recheck everything done before you arrived, then head to toe. Write the baseline down.",
+    "<b>Sort:</b> sick or not sick? Stable or unstable? Better or worse than last time?",
+    "<b>Critical or non-critical?</b> That sets the interval for every task.",
+    "<b>Fill in the tracker.</b> Give turning, mouth care, skin care, exercises and breathing to trained non-medics. Keep lines, tubes, splints and drugs with medics.",
+    "<b>Fluids in, urine out.</b> Mouth first if awake. IV if intubated or sedated. Adjust to urine output.",
+    "<b>Each turn, look:</b> back of head, elbows, sacrum, heels. Red and doesn't blanch → outline it and keep pressure off.",
+    "<b>Each splint check:</b> pain, pulse, skin, fit. Suspect compartment syndrome → loosen, reassess, remove, call.",
+    "<b>Each tube, each line:</b> right place, working, secured, labelled. Ask if it can come out.",
+    "<b>Intubated with a long hold (48–72 h)?</b> Plan feeding, once out of shock and the tube is confirmed.",
+    "<b>Hand over the trend</b> and the tracker, not just the last set of vitals."
+   ],
+   "pitfalls": [
+    "<b>Skipping turns because of a possible spine injury.</b> The guideline still wants them turned, with a log roll.",
+    "<b>Waiting for pain in someone who can't feel it or say it.</b> Unconscious casualties need splint checks every 2 h for this reason.",
+    "<b>Feeding after a \"whoosh\".</b> The guideline allows air plus aspirate if there's no X-ray. Canadian and US critical care sources call listening for air unreliable.",
+    "<b>Feeding someone in shock.</b> JTS's <a href='https://jts.health.mil/assets/docs/cpgs/Nutrition_Using_Enteral_and_Parenteral_Methods_04_Aug_2016_ID33.pdf'>nutrition guideline</a> lists active shock, MAP under 60 and rising pressor needs as absolute contraindications.",
+    "<b>Quoting \"96% higher mortality\" for late feeding in burns.</b> The source is a conference abstract about the <i>odds</i> of death. It isn't a 96% risk of dying.",
+    "<b>Trusting output from a condom catheter.</b> It can read falsely low during resuscitation.",
+    "<b>Leaving the foreskin back after catheter care.</b> The guideline says to retract it but never says to return it. Always do.",
+    "<b>Two exercise schedules.</b> The text says every hour, then every 2 hours. The tracker uses every 2 hours for leg care.",
+    "<b>Counting leg exercises as enough clot prevention.</b> JTS's <a href='https://jts.health.mil/assets/docs/cpgs/Prevention_of_Venous_Thromboembolism_29_Mar_2024_ID36v1.2.pdf'>clot prevention guideline</a> still wants compression devices, and drug prophylaxis from 24 h unless the bleeding risk is high.",
+    "<b>Unrinsed baby wipes.</b> Residue irritates skin. Rinse them first."
+   ],
+   "caf_notes": [
+    "<b>Verify locally.</b> This is US guidance. I couldn't find a public CAF version. Ask which flowsheet your team uses, and whether the <a href='https://jts.health.mil/assets/docs/forms/PCC_Nursing_Care_Tracker.pdf'>JTS tracker</a> is acceptable.",
+    "<b>Feeding tubes:</b> a <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC4786405/'>2016 CMAJ article</a> calls for X-ray before any feed or drug goes down a blindly placed tube, with no exceptions. It calls air, aspirate and pH all unreliable. The <a href='https://www.aacn.org/newsroom/feeding-tube-placement'>US critical care nurses' association</a> also says not to use the air method. With no X-ray, get a teleconsult and weigh waiting.",
+    "<b>When to feed:</b> <a href='https://criticalcarenutrition.com/docs/CPGs%202015/2.0%202015.pdf'>Canadian critical care nutrition guidelines (2015)</a> recommend starting within 24–48 h of ICU admission, once resuscitated and stable. That fits JTS.",
+    "<b>Rehydration drink:</b> the JTS \"optimal\" homemade recipe has twice the salt and twice the baking soda of a similar <a href='https://www.albertahealthservices.ca/assets/info/nutrition/if-nfs-ors-recipes.pdf'>Alberta Health Services recipe (2024)</a>. Use packets if you have them. Canada's <a href='https://travel.gc.ca/travelling/health-safety/rehydration'>travel health advice</a> says homemade drinks are only a stopgap.",
+    "<b>Alberta's recipe, per litre:</b> ½ tsp salt, ½ tsp baking soda, ¼ tsp potassium salt substitute, 2 tbsp sugar. Measure level spoons. Avoid the potassium in kidney injury or crush.",
+    "<b>Catheter care:</b> <a href='https://811.novascotia.ca/health_topics/paraphimosis/'>Nova Scotia 811</a> lists a foreskin left back after a catheter as a cause of paraphimosis.",
+    "<b>Who can help:</b> the CAF's <a href='https://forces.ca/en/career/critical-care-nursing-officer/'>critical care nursing officers</a> may work in prolonged casualty care. Ask early if one is in reach, in person or by phone.",
+    "<b>Supply check:</b> Plasma-Lyte A, Ringer's lactate, naloxone and flumazenil injections are all <a href='https://health-products.canada.ca/dpd-bdpp/'>marketed in Canada</a> (checked January 2027). Confirm what's in your kit.",
+    "<b>Units:</b> glucose 80 mg/dL = 4.4 mmol/L, and 200 mg/dL = 11.1 mmol/L."
+   ],
+   "cards": [
+    {
+     "t": "Vital signs, how often:<br>Critical: {{c1::15–30 min}}<br>Serious but stable: {{c1::4 h}}<br>Non-critical: {{c1::12 h}}",
+     "x": "Critical: until stable.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Unconscious casualty:<br>Turn every {{c1::1–2 h}}<br>Head of bed: {{c1::30°}}",
+     "x": "Hard surface: every 1 h. 🍁 Verify locally.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Possible spine injury. Turning: {{c1::Still turn, with a log roll}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Pressure injury, check: {{c1::Back of head, elbows, sacrum, heels::4}}",
+     "x": "Look at every turn.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Red area over the sacrum, doesn't blanch.<br>Dx: {{c1::Stage 1 pressure injury}}<br>Mx: {{c1::Outline it, keep pressure off}}",
+     "x": "",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Mouth care, how often:<br>Awake: {{c1::12 h}}<br>Unconscious: {{c1::4 h}}",
+     "x": "Lowers pneumonia risk.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Splint, check pulses every:<br>Awake: {{c1::6 h}}<br>Unconscious: {{c1::2 h}}",
+     "x": "Sooner if the splint hurts.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Compartment syndrome, first and most important symptom: {{c1::Pain}}",
+     "x": "Worsening, out of proportion, or with passive motion.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Compartment syndrome in a splint, Mx in order: {{c1::Loosen, reassess, remove, call::4}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Adult urine output target: {{c1::0.5 mL/kg/h}}",
+     "x": "85 kg: about 43 mL/h.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Condom catheter in resuscitation, problem: {{c1::Output reads falsely low}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Peripheral IV, replace when: {{c1::Infected, blocked or infiltrated::3}}",
+     "x": "No routine change.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "IO, remove by: {{c1::24 h}}<br>Maximum: {{c1::48 h}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Change tubing:<br>Continuous: {{c1::7 days}}<br>Intermittent: {{c1::24 h}}<br>Propofol: {{c1::12 h}}<br>Blood: {{c1::4 units}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Pain relief before wound care:<br>Oral: {{c1::60 min}}<br>IV: {{c1::15–30 min}}<br>Ketamine: {{c1::2–3 min}}",
+     "x": "Ketamine 0.5–1 mg/kg.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Airway suction, longest pass: {{c1::15 s}}<br>Wait between: {{c1::30 s}}",
+     "x": "Only on the way out, and only if needed.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Feeding tube position, gold standard: {{c1::X-ray}}",
+     "x": "🍁 CMAJ: air, aspirate and pH are unreliable.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Facial or skull base fracture, feeding tube route: {{c1::Orogastric}}",
+     "x": "Not nasogastric.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Tube feeding:<br>Start: {{c1::10–20 mL/h}}<br>Increase: {{c1::10 mL/h every 4 h}}<br>Goal: {{c1::60 mL/h}}",
+     "x": "Flush 30 mL water every 4 h.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Don't tube feed if: {{c1::Active shock, MAP &lt;60, rising pressors::3}}",
+     "x": "Also ileus, obstruction, peritonitis, major GI bleed.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Not eating, check glucose every {{c1::8 h}}<br>Treat if under: {{c1::4.4 mmol/L}}",
+     "x": "80 mg/dL.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Awake but stuck in bed, pneumonia prevention: {{c1::10 deep breaths every hour}}",
+     "x": "Hold 3–5 s. Cough if secretions.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "After catheter care in an uncircumcised male: {{c1::Return the foreskin}}",
+     "x": "Prevents paraphimosis. Not in the JTS guideline.",
+     "tags": [
+      "#HighYield"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Sedated casualty on a folding litter, possible spine injury. Turning?",
+     "a": "Log roll every 1–2 hours",
+     "d": [
+      "Keep flat until imaging clears the spine",
+      "Tilt the head end only",
+      "Turn every 6 hours"
+     ],
+     "x": "Skin still breaks down. Protect the spine and turn anyway."
+    },
+    {
+     "q": "How often do you check pulses below a splint if the casualty is unconscious?",
+     "a": "2 hours",
+     "d": [
+      "30 minutes",
+      "6 hours",
+      "12 hours"
+     ],
+     "x": "They can't tell you it hurts. Awake is every 6 hours."
+    },
+    {
+     "q": "Which task needs a medic, not a trained non-medic?",
+     "a": "Flushing an IV line",
+     "d": [
+      "Turning and padding",
+      "Mouth care",
+      "Range of motion exercises"
+     ],
+     "x": "Lines, tubes and drugs stay with medical responders."
+    },
+    {
+     "q": "Peripheral IV, day 4, flushes well, skin looks normal. What do you do?",
+     "a": "Leave it and keep flushing",
+     "d": [
+      "Move it to the other arm today",
+      "Replace it now, same arm",
+      "Remove it and use an IO"
+     ],
+     "x": "Replace only for infection, blockage or infiltration."
+    },
+    {
+     "q": "An IO went in 26 hours ago and you now have a good IV. The IO?",
+     "a": "Remove it and use the IV",
+     "d": [
+      "Keep it as a spare until evacuation",
+      "Flush it every 4 hours",
+      "Leave until 72 hours"
+     ],
+     "x": "Out at 24 hours, or 48 at most if IV access is hard."
+    },
+    {
+     "q": "85 kg, intubated. Which hourly urine output meets the target?",
+     "a": "45 mL",
+     "d": [
+      "15 mL",
+      "25 mL",
+      "35 mL"
+     ],
+     "x": "0.5 mL/kg/h is about 43 mL."
+    },
+    {
+     "q": "Oral pain medication before a dressing change: how early?",
+     "a": "60 minutes",
+     "d": [
+      "5 minutes",
+      "15 minutes",
+      "30 minutes"
+     ],
+     "x": "IV is 15–30 minutes."
+    },
+    {
+     "q": "New nasogastric tube, X-ray available. What confirms it before feeding?",
+     "a": "Chest or abdominal film",
+     "d": [
+      "Air heard over the stomach",
+      "Green fluid in the syringe",
+      "No coughing on insertion"
+     ],
+     "x": "X-ray is the gold standard. Bedside signs can mislead."
+    },
+    {
+     "q": "Intubated burn patient, MAP 54, norepinephrine going up. Start tube feeds?",
+     "a": "No, resuscitate first",
+     "d": [
+      "Yes, at 10 mL/h",
+      "Yes, at the full goal rate",
+      "Yes, if the tube aspirates bile"
+     ],
+     "x": "Active shock is an absolute contraindication in the nutrition guideline."
+    },
+    {
+     "q": "Basal skull fracture, needs a feeding tube. Which route?",
+     "a": "Through the mouth",
+     "d": [
+      "Either nostril",
+      "The nostril opposite the fracture",
+      "Nose, using a smaller tube"
+     ],
+     "x": "Avoid the nose with facial or skull base fractures."
+    },
+    {
+     "q": "Longest single pass with a suction catheter?",
+     "a": "15 seconds",
+     "d": [
+      "5 seconds",
+      "30 seconds",
+      "60 seconds"
+     ],
+     "x": "Suction on the way out, then wait at least 30 seconds."
+    },
+    {
+     "q": "Nothing by mouth, drowsy, glucose 3.9 mmol/L. What now?",
+     "a": "Give glucose by IV now",
+     "d": [
+      "Recheck in 8 hours",
+      "Increase the saline rate",
+      "Give juice by syringe into the mouth"
+     ],
+     "x": "Under 4.4 is treated right away. Drowsy means not by mouth."
+    },
+    {
+     "q": "Splinted leg, pain getting worse, toes hurt when moved. First step?",
+     "a": "Loosen the splint and reassess",
+     "d": [
+      "Raise the leg and recheck in 6 hours",
+      "Add padding and re-wrap it",
+      "Give ketamine and observe"
+     ],
+     "x": "Then reassess. Still there? Remove the splint and call."
+    },
+    {
+     "q": "You're using a condom catheter to guide resuscitation. What's the risk?",
+     "a": "Output can look too low",
+     "d": [
+      "Output can look too high",
+      "Glucose reads falsely low",
+      "It raises the infection risk above a Foley"
+     ],
+     "x": "The bladder may not empty right away."
+    }
+   ],
+   "cases": [
+    {
+     "title": "Thirty-six hours to go",
+     "stem": "Role 1. Weather has closed the airfield for 36 hours. You have three casualties: one intubated, one awake with a splinted tibia, one with a small arm wound. You have two medics and six soldiers with basic first aid.",
+     "qa": [
+      [
+       "What's your first move?",
+       "Repeat MARCH-PAWS on all three and write down a baseline."
+      ],
+      [
+       "How often for vital signs?",
+       "Intubated and critical: every 15–30 minutes until stable. Serious but stable: every 4 hours. Arm wound: every 12 hours."
+      ],
+      [
+       "What can the soldiers do?",
+       "Turning, padding, mouth care, washing, leg and joint exercises, coaching deep breaths, food and drink."
+      ],
+      [
+       "What stays with the medics?",
+       "Lines, tubes, suctioning the airway, drugs, splint problems."
+      ],
+      [
+       "How do you stop tasks being missed overnight?",
+       "One tracker per casualty, a name beside each task, and planned rest."
+      ],
+      [
+       "The awake casualty won't move because it hurts. What matters most?",
+       "Treat pain, then hourly deep breaths, exercises in the other leg, and sitting up if allowed."
+      ]
+     ]
+    },
+    {
+     "title": "To feed or not to feed",
+     "stem": "Hour 20. A 40-year-old with 30% burns is intubated. MAP 72 on a falling dose of norepinephrine. Evacuation is at least 48 hours away. There's facial swelling and a possible midface fracture. You have a feeding tube but no X-ray.",
+     "qa": [
+      [
+       "Is feeding worth planning?",
+       "Yes. Early feeding matters in large burns, and the wait is long."
+      ],
+      [
+       "Is the patient ready?",
+       "Nearly. Out of shock, MAP over 60, pressors falling, no gut problem. Agree on it by teleconsult."
+      ],
+      [
+       "Which route?",
+       "Orogastric. Avoid the nose with a possible facial fracture."
+      ],
+      [
+       "How do you confirm the tube?",
+       "X-ray is the standard and you don't have one. The guideline then asks for air over the stomach AND gastric or bile aspirate. A CMAJ article calls both unreliable, so decide on the call whether to wait."
+      ],
+      [
+       "You agree to go ahead. What rate?",
+       "10–20 mL/h, with 30 mL of water every 4 hours."
+      ],
+      [
+       "What makes you stop?",
+       "Falling MAP, rising pressors, vomiting, a distending belly, or any doubt about the tube."
+      ]
+     ]
+    },
+    {
+     "title": "The quiet leg",
+     "stem": "A 23-year-old with a head injury is sedated and ventilated. The left tibia was splinted 9 hours ago. Nobody has looked at it since. The calf is tense.",
+     "qa": [
+      [
+       "What was missed?",
+       "Splint checks every 2 hours."
+      ],
+      [
+       "What can't this patient tell you?",
+       "Pain, the first and most important symptom."
+      ],
+      [
+       "What do you do first?",
+       "Loosen the splint and reassess pulse, skin and tension."
+      ],
+      [
+       "Still tense?",
+       "Remove the splint and call for surgical advice now. Don't wait for the pulse to go."
+      ],
+      [
+       "Anything else to look for?",
+       "A missed wound under the splint, pressure marks, and other fractures."
+      ],
+      [
+       "How do you stop a repeat?",
+       "Add 2-hourly splint checks to the tracker, with a name."
+      ]
+     ]
+    },
+    {
+     "title": "Day two housekeeping",
+     "stem": "Same site, 30 hours in. The intubated patient has an IO from the first hour, two peripheral IVs, propofol running, a Foley, and a dressing stained through. The sacrum has a red patch that doesn't blanch.",
+     "qa": [
+      [
+       "Which access comes out?",
+       "The IO. It's past 24 hours and you have IVs."
+      ],
+      [
+       "Change the IVs too?",
+       "No, unless infected, blocked or infiltrated."
+      ],
+      [
+       "And the propofol tubing?",
+       "Every 12 hours."
+      ],
+      [
+       "The sacrum?",
+       "Stage 1 pressure injury. Outline it, keep weight off it, turn more often."
+      ],
+      [
+       "Before you change that dressing?",
+       "Pain relief with time to work, clean hands, and a sheltered spot."
+      ],
+      [
+       "The Foley?",
+       "Ask if it's still needed. If yes, clean daily, secure to the thigh, keep the bag below the bladder, and return the foreskin."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Nursing Care",
+    "## Schedule",
+    "- Tracker per casualty",
+    "- Name per task",
+    "- Plan rest",
+    "## Vitals",
+    "- Critical 15–30 min",
+    "- Serious 4 h",
+    "- Non-critical 12 h",
+    "## Skin",
+    "- Turn 1–2 h",
+    "- Log roll if spine",
+    "- Heels, sacrum, head",
+    "- Bath every 24 h",
+    "## Lungs",
+    "- Head up 30°",
+    "- Mouth care 4 h",
+    "- 10 breaths hourly",
+    "- Suction ≤15 s",
+    "## Limbs",
+    "- Splint 2 h / 6 h",
+    "- Pain comes first",
+    "- Loosen, then remove",
+    "- Joints every 8 h",
+    "## Lines",
+    "- IV: leave if good",
+    "- IO out at 24 h",
+    "- Propofol 12 h",
+    "- Foley: still needed?",
+    "## Fluids and food",
+    "- Urine 0.5 mL/kg/h",
+    "- X-ray the tube",
+    "- Start 10–20 mL/h",
+    "- Not in shock",
+    "- Glucose ≥4.4",
+    "## Wounds",
+    "- Pain relief first",
+    "- Check every 24 h",
+    "## 🍁 Canada",
+    "- No whoosh test",
+    "- Use ORS packets",
+    "- Feed in 24–48 h"
+   ]
+  }
+ ]
+}
