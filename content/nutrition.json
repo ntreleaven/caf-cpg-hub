@@ -1,0 +1,752 @@
+{
+ "cluster": {
+  "num": 27,
+  "slug": "nutrition",
+  "title": "Nutrition",
+  "blurb": "When it's safe to feed, how to start, what to do before a flight, and what has changed since 2016.",
+  "order": [
+   "ID33"
+  ],
+  "compare": [
+   {
+    "title": "Can I feed through the gut?",
+    "cols": [
+     "What to do",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Shock, MAP under 60, pressors rising",
+      "<b>Hold</b>",
+      "Bowel necrosis"
+     ],
+     [
+      "Stable on pressors above JTS limits",
+      "20 mL/h elemental, don't increase",
+      "Small amounts only"
+     ],
+     [
+      "On dobutamine or milrinone only",
+      "Feed as usual",
+      "JTS: no change needed"
+     ],
+     [
+      "Obstruction, ischemia, peritonitis, major GI bleed",
+      "<b>Hold</b>",
+      "Gut can't be used"
+     ],
+     [
+      "Open abdomen, bowel connected",
+      "20–30 mL/h for 24 h",
+      "Then advance"
+     ],
+     [
+      "Under 35.6°C, or bladder pressure over 25 mmHg",
+      "Caution",
+      "Relative contraindications"
+     ],
+     [
+      "Moving again within 24 h",
+      "Consider waiting",
+      "Can't watch tolerance in flight"
+     ]
+    ],
+    "note": "JTS pressor limits: norepinephrine 5 mcg/min, dopamine 10 mcg/kg/min, vasopressin 0.04 units/min, phenylephrine 50 mcg/min, or any epinephrine. JTS also uses the slow rate during continuous paralysis."
+   },
+   {
+    "title": "What has changed since 2016?",
+    "cols": [
+     "JTS 2016",
+     "Newer evidence"
+    ],
+    "rows": [
+     [
+      "Calories",
+      "25–35 kcal/kg/day (ventilated 20–25)",
+      "<a href='https://pubmed.ncbi.nlm.nih.gov/34784064/'>ASPEN 2022</a>: 12–25. <a href='https://pubmed.ncbi.nlm.nih.gov/36958363/'>NUTRIREA-3</a>: very low in week 1 was safe in shock"
+     ],
+     [
+      "Protein",
+      "1.2–2.0 g/kg/day",
+      "<a href='https://pubmed.ncbi.nlm.nih.gov/36708732/'>EFFORT Protein</a> and <a href='https://pubmed.ncbi.nlm.nih.gov/39153816/'>PRECISe</a>: going higher didn't help"
+     ],
+     [
+      "Glutamine",
+      "Consider in isolated burns",
+      "<a href='https://pubmed.ncbi.nlm.nih.gov/36082909/'>RE-ENERGIZE</a>: no benefit in burns"
+     ],
+     [
+      "Vitamin C",
+      "500 mg IV daily (if CrCl is low)",
+      "High doses: possible harm in <a href='https://pubmed.ncbi.nlm.nih.gov/42267875/'>burns</a> and <a href='https://pubmed.ncbi.nlm.nih.gov/35704292/'>sepsis</a>"
+     ],
+     [
+      "Pre-albumin",
+      "Every Monday in long ICU stays",
+      "<a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC13690351/'>US trauma protocol 2026</a>: don't use it"
+     ],
+     [
+      "Refeeding syndrome",
+      "Not mentioned",
+      "Screen, give thiamine, start low"
+     ]
+    ],
+    "note": "Only about 1 in 10 patients in the two protein trials had trauma. The vitamin C trials used about 50 mg/kg every 6 h, far more than JTS."
+   },
+   {
+    "title": "Stomach or jejunum?",
+    "cols": [
+     "Stomach tube",
+     "Jejunal tube"
+    ],
+    "rows": [
+     [
+      "Getting it in",
+      "Bedside",
+      "Laparotomy, endoscopy or fluoroscopy"
+     ],
+     [
+      "JTS preference",
+      "Acceptable if that's what you have",
+      "<b>Preferred</b>"
+     ],
+     [
+      "Before a flight or the OR",
+      "Stop 6 h before transfer",
+      "Keep running"
+     ],
+     [
+      "Check position",
+      "X-ray",
+      "X-ray, within 12 h of a flight"
+     ],
+     [
+      "Residuals",
+      "Every 4–8 h",
+      "From a separate stomach tube"
+     ],
+     [
+      "Main problem",
+      "Aspiration, interruptions",
+      "Clogs: flush 20 mL every 2 h"
+     ]
+    ],
+    "note": "Trials in civilian ICUs found no difference in outcome. JTS prefers jejunal because flights and surgery interrupt stomach feeds."
+   },
+   {
+    "title": "Feeding isn't going well",
+    "cols": [
+     "Do this",
+     "Feed rate"
+    ],
+    "rows": [
+     [
+      "Vomiting",
+      "Stomach tube to suction, check it's working",
+      "Cut by half"
+     ],
+     [
+      "Mild or moderate swelling",
+      "Abdominal X-ray, treat constipation",
+      "Hold steady, don't increase"
+     ],
+     [
+      "Severe swelling",
+      "Lactate, bladder pressure, consider CT",
+      "<b>Stop</b>"
+     ],
+     [
+      "More swelling on pressors",
+      "Think bowel ischemia",
+      "<b>Stop</b>"
+     ],
+     [
+      "Residual over 300 mL twice",
+      "Call, metoclopramide or erythromycin",
+      "Keep going if under 500 mL"
+     ],
+     [
+      "Severe diarrhea (over 4 a day)",
+      "Review drugs, test for <i>C. difficile</i>",
+      "Cut by half"
+     ],
+     [
+      "No stool for 48 h",
+      "Rectal exam, then docusate and senna",
+      "Keep going"
+     ]
+    ],
+    "note": "From the JTS text and its intolerance table. Don't give loperamide until <i>C. difficile</i> is ruled out."
+   }
+  ]
+ },
+ "cpgs": [
+  {
+   "id": "ID33",
+   "slug": "nutrition-support",
+   "title": "Nutrition Support: Tube and IV Feeding",
+   "priority": "medium",
+   "date": "4 Aug 2016",
+   "pdf": "https://jts.health.mil/assets/docs/cpgs/Nutrition_Using_Enteral_and_Parenteral_Methods_04_Aug_2016_ID33.pdf",
+   "pages": 21,
+   "why": "Feed the gut early, but only once shock is over. The guideline is from 2016, and bigger trials since then favour a slower start. Learn when it's safe to feed, how to start, and which parts are out of date.",
+   "bottom_line": [
+    "<b>Use the gut if you can.</b> Start within 48 h, once resuscitated. Even a slow trickle helps.",
+    "<b>Don't feed in shock:</b> active resuscitation, MAP under 60, or rising pressors.",
+    "<b>Start at 20 mL/h.</b> Go up 20 mL/h every 6–8 h (every 4 h in burns or head injury without abdominal injury).",
+    "<b>Flying soon?</b> Stop stomach feeds 6 h before transfer. Jejunal feeds can keep running.",
+    "<b>Moving again within 24 h?</b> Consider waiting to start.",
+    "<b>Don't stop for a stomach residual under 500 mL.</b>",
+    "<b>Belly swelling more while on pressors? Think bowel ischemia.</b> Stop the feed.",
+    "<b>Newer evidence:</b> no glutamine, even in burns. Don't rush to full calories in week 1."
+   ],
+   "key_numbers": [
+    [
+     "When to start",
+     "Within 48 h, after resuscitation · tube in within 24 h of reaching Role 3"
+    ],
+    [
+     "Starting rate",
+     "20 mL/h, full-strength formula"
+    ],
+    [
+     "Going up",
+     "20 mL/h every 6–8 h · every 4 h in burns or head injury"
+    ],
+    [
+     "High risk of intolerance, open abdomen",
+     "Stay at 20–30 mL/h for the first 24 h"
+    ],
+    [
+     "Calories (JTS 2016)",
+     "Trauma or burn 25–35 kcal/kg/day · ventilated over 72 h or ARDS 20–25"
+    ],
+    [
+     "Calories (ASPEN 2022)",
+     "12–25 kcal/kg/day"
+    ],
+    [
+     "Protein (JTS 2016)",
+     "Most 1.2–1.5 g/kg/day · major trauma, burn or TBI 1.5–2.0"
+    ],
+    [
+     "Worked example: 80 kg, ventilated",
+     "20 kcal/kg = 1,600 kcal/day = about 44 mL/h of a 1.5 kcal/mL formula"
+    ],
+    [
+     "Stomach residual",
+     "Call at over 300 mL twice · don't hold under 500 mL"
+    ],
+    [
+     "Jejunal tube flush",
+     "20 mL water every 2 h, and before and after every drug"
+    ],
+    [
+     "Head of bed",
+     "Over 30° (tilt the whole bed if the spine isn't cleared)"
+    ],
+    [
+     "Before a flight",
+     "X-ray of a jejunal tube within 12 h of moving"
+    ],
+    [
+     "On stable pressors above JTS limits",
+     "20 mL/h elemental formula, don't increase (norepinephrine over 5 mcg/min)"
+    ],
+    [
+     "IV nutrition",
+     "If the gut can't meet over 50% of needs by day 7"
+    ]
+   ],
+   "flow": [
+    "<b>Can they eat?</b> Let them. Add 2–4 high-protein drinks a day if intake is poor.",
+    "<b>Can't eat for 5–7 days or more?</b> Plan tube feeding. Ask a dietitian, by teleconsult if needed.",
+    "<b>Is it safe?</b> Out of shock, MAP over 60, pressors not rising, no obstruction, peritonitis, ischemia, major GI bleed or bowel left in discontinuity.",
+    "<b>Staying put for 24 h?</b> If not, it may be better to wait.",
+    "<b>Going for a laparotomy?</b> Ask the surgeon to place a nasojejunal tube during it.",
+    "<b>No jejunal tube?</b> A stomach tube is acceptable. Confirm position by X-ray.",
+    "<b>At risk of refeeding?</b> Little food for days, weight loss or alcohol use → thiamine, check phosphate, potassium and magnesium, start low.",
+    "<b>Start at 20 mL/h</b> and go up in steps.",
+    "<b>Check the belly, residuals, stool and electrolytes.</b>",
+    "<b>Not tolerating it?</b> Fix constipation and try a drug to help the stomach empty before giving up.",
+    "<b>Day 7 and still under half of needs?</b> Plan IV nutrition at a higher level of care."
+   ],
+   "pitfalls": [
+    "<b>Treating 25–35 kcal/kg/day as a day 1 goal.</b> In <a href='https://pubmed.ncbi.nlm.nih.gov/36958363/'>NUTRIREA-3 (2023)</a>, ventilated patients in shock given about 6 kcal/kg/day in week 1 recovered sooner and had less bowel ischemia than those given 25. Deaths were similar.",
+    "<b>Pushing protein in kidney injury.</b> In <a href='https://pubmed.ncbi.nlm.nih.gov/36708732/'>EFFORT Protein (2023)</a>, high doses didn't help overall and looked harmful with acute kidney injury.",
+    "<b>Giving glutamine to burns.</b> The guideline left this open while a trial finished. <a href='https://pubmed.ncbi.nlm.nih.gov/36082909/'>RE-ENERGIZE (2022)</a> found no benefit in 1,200 burn patients.",
+    "<b>Assuming vitamin C is harmless.</b> The guideline's only dose is 500 mg IV a day, written for poor kidney function. Much bigger doses (50 mg/kg every 6 h) were linked to more deaths in <a href='https://pubmed.ncbi.nlm.nih.gov/42267875/'>burns (2026)</a>, and to more death or organ failure in <a href='https://pubmed.ncbi.nlm.nih.gov/35704292/'>sepsis (2022)</a>. Those trials didn't test the small dose, but don't go higher.",
+    "<b>Forgetting refeeding syndrome.</b> The guideline never mentions it. Phosphate, potassium and magnesium can crash in the first 5 days.",
+    "<b>Following albumin or pre-albumin.</b> They fall with inflammation. The guideline still checks pre-albumin weekly. A <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC13690351/'>2026 US trauma protocol</a> says not to use either.",
+    "<b>Stopping jejunal feeds for every CT or OR trip.</b> If the tube is past the ligament of Treitz, the guideline says keep going.",
+    "<b>Fibre formula in an unstable patient.</b> Avoid it if the bowel is at risk.",
+    "<b>Using the IV nutrition order form as printed.</b> It says 500 mL of 50% or 70% dextrose holds 125 g. The real amounts are 250 g and 350 g.",
+    "<b>Mixed messages inside the guideline.</b> IV nutrition: under 50% of needs by day 7 in the text, under 60% by ICU day 5 on the pocket card. High stomach output: 1,200 mL per 24 h in the text, per 12 h in the table."
+   ],
+   "caf_notes": [
+    "<b>Verify locally.</b> This is US guidance from 2016. I couldn't find a public CAF version. Ask your ICU dietitian which targets your team uses.",
+    "<b>Timing:</b> <a href='https://criticalcarenutrition.com/docs/CPGs%202015/2.0%202015.pdf'>Canadian critical care nutrition guidelines (2015)</a> also start within 24–48 h of ICU admission, once resuscitated and stable.",
+    "<b>Tube check:</b> a <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC4786405/'>2016 CMAJ article</a> calls for X-ray before any feed or drug goes down a blindly placed tube.",
+    "<b>Newer calorie advice:</b> <a href='https://pubmed.ncbi.nlm.nih.gov/34784064/'>ASPEN (2022)</a> lowered its range to 12–25 kcal/kg/day because no dose was clearly better.",
+    "<b>Two JTS feeding rates:</b> the 2025 nursing guideline goes slower (start 10–20 mL/h, up 10 every 4 h, goal 60). That suits a field setting with few staff.",
+    "<b>Metoclopramide:</b> JTS gives 10 mg IV every 6 h. The <a href='https://pdf.hres.ca/dpd_pm/00073135.PDF'>Canadian product monograph</a> says 10 mg two or three times a day, given slowly, and about half the dose if creatinine clearance is under 40 mL/min.",
+    "<b>Refeeding risk:</b> one <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC7843537/'>2021 review</a> suggests starting at 10–15 kcal/kg/day if risk is high, with thiamine 200–300 mg a day. Agree on a plan with your dietitian or ICU.",
+    "<b><i>C. difficile</i>:</b> the guideline still offers oral metronidazole. <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC6693025/'>Newer US guidelines</a> prefer oral vancomycin or fidaxomicin. Follow your hospital's protocol.",
+    "<b>Supply check:</b> IV metoclopramide and IV erythromycin are both listed as <a href='https://health-products.canada.ca/dpd-bdpp/'>marketed in Canada</a> (checked January 2027). Confirm what's in your kit, and whether you carry formula at all.",
+    "<b>Units:</b> 96°F = 35.6°C. Glucose 110 mg/dL = 6.1 mmol/L."
+   ],
+   "cards": [
+    {
+     "t": "Can't eat, gut works. First choice: {{c1::Enteral feeding}}",
+     "x": "Fewer infections than IV nutrition in selected patients.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Start tube feeding within: {{c1::48 h}}<br>But only after: {{c1::Resuscitation}}",
+     "x": "🍁 Canadian guideline (2015): 24–48 h.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Don't tube feed, shock signs: {{c1::Active resuscitation, MAP &lt;60, rising pressors::3}}",
+     "x": "Risk: bowel necrosis.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Don't tube feed, gut problems: {{c1::Obstruction, ischemia, peritonitis, major GI bleed::4}}",
+     "x": "Also ileus, bowel in discontinuity, high-output fistula.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Tube feeding, adult trauma:<br>Start: {{c1::20 mL/h}}<br>Increase: {{c1::20 mL/h every 6–8 h}}",
+     "x": "Field setting (nursing guideline): slower.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Burn or head injury, no abdominal injury. Increase feeds every: {{c1::4 h}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Open abdomen, first 24 h feeding rate: {{c1::20–30 mL/h}}",
+     "x": "Advance after that if tolerated.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Patient moves again in under 24 h. Tube feeds: {{c1::Consider waiting}}",
+     "x": "Hard to watch tolerance in flight.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Before transfer:<br>Stomach feeds: {{c1::Stop 6 h before}}<br>Jejunal feeds: {{c1::Keep running}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Jejunal tube before a flight: {{c1::X-ray within 12 h}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Best time to place a nasojejunal tube in trauma: {{c1::During the laparotomy}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Stomach residual:<br>Call if: {{c1::&gt;300 mL twice}}<br>Don't hold feeds if: {{c1::&lt;500 mL}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "High residuals, prokinetic options: {{c1::Metoclopramide, erythromycin::2}}",
+     "x": "Rule out ileus and obstruction first. 🍁 Halve metoclopramide if CrCl &lt;40.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Tube fed on low-dose norepinephrine, belly getting more distended.<br>Worry about: {{c1::Bowel ischemia}}<br>Mx: {{c1::Stop the feed}}",
+     "x": "",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Severe distension on tube feeds, bedside test: {{c1::Bladder pressure}}",
+     "x": "Stop feeds. Consider lactate and CT.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Clinical presentation: Barely ate for 10 days. Day 2 of feeds, phosphate falls sharply.<br>Dx: {{c1::Refeeding syndrome}}<br>Vitamin: {{c1::Thiamine}}",
+     "x": "Also watch K and Mg. Not in the JTS guideline.",
+     "tags": [
+      "#HighYield",
+      "vignette"
+     ]
+    },
+    {
+     "t": "Glutamine in severe burns: {{c1::No benefit}}",
+     "x": "RE-ENERGIZE, 2022. Newer than the JTS guideline.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "High-dose protein in the ICU, possible harm with: {{c1::Acute kidney injury}}",
+     "x": "EFFORT Protein, 2023.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Calories in week 1, ventilated:<br>JTS 2016: {{c1::20–25 kcal/kg/day}}<br>ASPEN 2022: {{c1::12–25 kcal/kg/day}}",
+     "x": "",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Albumin for nutrition after trauma, why not: {{c1::Falls with inflammation}}",
+     "x": "It's an acute phase reactant.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "IV nutrition if the gut can't meet: {{c1::50% of needs by day 7}}",
+     "x": "Generally not available in theatre.",
+     "tags": [
+      "#HighYield"
+     ]
+    },
+    {
+     "t": "Jejunal tube, prevent clogging: {{c1::20 mL water every 2 h}}",
+     "x": "Also before and after every drug.",
+     "tags": [
+      "#HighYield"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Ventilated, MAP 56, norepinephrine climbing. Tube feeds?",
+     "a": "Hold feeds until shock resolves",
+     "d": [
+      "Start at 20 mL/h and hold there",
+      "Start, using an elemental formula",
+      "Start if the tube is in the jejunum"
+     ],
+     "x": "All three shock signs are absolute contraindications."
+    },
+    {
+     "q": "Resuscitated, head injury, no abdominal injury. Feeds at 20 mL/h and tolerated. When do you go up?",
+     "a": "4 hours",
+     "d": [
+      "1 hour",
+      "8 hours",
+      "24 hours"
+     ],
+     "x": "Burns and head injuries advance faster. Others go up every 6–8 hours."
+    },
+    {
+     "q": "Stomach residual is 350 mL, first time. Belly soft. What do you do?",
+     "a": "Keep feeding and recheck",
+     "d": [
+      "Hold feeds for 12 hours",
+      "Discard it and halve the rate",
+      "Start IV nutrition"
+     ],
+     "x": "Don't stop for under 500 mL. Call if it's over 300 twice."
+    },
+    {
+     "q": "Flight in 8 hours, nasogastric feeds running. Plan?",
+     "a": "Stop feeds 6 hours before",
+     "d": [
+      "Keep feeding through the flight",
+      "Stop feeds 1 hour before",
+      "Halve the rate just before loading"
+     ],
+     "x": "Stomach feeds stop 6 hours ahead. Jejunal feeds don't need to."
+    },
+    {
+     "q": "The feeding tube tip is well past the ligament of Treitz. Patient is going to CT. Feeds?",
+     "a": "Leave the feeds running",
+     "d": [
+      "Stop 6 hours before",
+      "Stop on leaving the ICU",
+      "Switch to water for the trip"
+     ],
+     "x": "JTS says jejunal feeds needn't stop for tests, the OR or flights."
+    },
+    {
+     "q": "Trickle feeds on stable low-dose pressor. The belly is now clearly bigger. First step?",
+     "a": "Stop feeds, look for ischemia",
+     "d": [
+      "Give metoclopramide and recheck in 8 hours",
+      "Switch to a fibre formula",
+      "Cut the rate by half"
+     ],
+     "x": "More distension on pressors should make you hold feeds and think of ischemia."
+    },
+    {
+     "q": "35% burn, stable. Someone suggests glutamine. Best answer?",
+     "a": "No, it didn't help in a large trial",
+     "d": [
+      "Yes, it shortens hospital stay in burns",
+      "Yes, but only by the IV route",
+      "Only if albumin is low"
+     ],
+     "x": "RE-ENERGIZE (2022) found no benefit in 1,200 burn patients."
+    },
+    {
+     "q": "Ventilated, day 3, new acute kidney injury, not on dialysis. Which protein plan fits the newer evidence?",
+     "a": "Usual dose, about 1.2 g/kg",
+     "d": [
+      "High dose, 2.2 g/kg or more",
+      "No protein at all",
+      "High dose plus glutamine"
+     ],
+     "x": "High doses looked harmful with kidney injury in EFFORT Protein."
+    },
+    {
+     "q": "Found after 12 days with almost no food. You start feeds. Which result will drop first?",
+     "a": "Phosphate",
+     "d": [
+      "Sodium",
+      "Creatinine",
+      "Hemoglobin"
+     ],
+     "x": "Refeeding syndrome. Give thiamine and start low. Also watch potassium and magnesium."
+    },
+    {
+     "q": "80 kg, ventilated, goal 20 kcal/kg/day, formula is 1.5 kcal/mL. About what rate?",
+     "a": "45 mL/h",
+     "d": [
+      "25 mL/h",
+      "65 mL/h",
+      "90 mL/h"
+     ],
+     "x": "1,600 kcal ÷ 1.5 = 1,067 mL a day, or 44 mL/h."
+    },
+    {
+     "q": "Why not use albumin to track nutrition after major trauma?",
+     "a": "It falls with inflammation",
+     "d": [
+      "It takes a week to run",
+      "It rises with IV fluids",
+      "It only reflects fat stores"
+     ],
+     "x": "It's an acute phase reactant."
+    },
+    {
+     "q": "Arriving casualty will fly to the next role in 10 hours. Intubated, never fed. Start feeds?",
+     "a": "Usually wait until they stay put",
+     "d": [
+      "Yes, at the goal rate right away",
+      "Yes, by bolus every hour",
+      "No, start IV nutrition instead"
+     ],
+     "x": "JTS: it may be best to wait until they'll be in one place for 24 hours."
+    },
+    {
+     "q": "Trauma laparotomy today, long ICU stay expected. What do you ask the surgeon for?",
+     "a": "Nasojejunal tube during the case",
+     "d": [
+      "Large nasogastric tube after the case",
+      "Central line for IV nutrition",
+      "Gastrostomy tube on day 1"
+     ],
+     "x": "It's the easiest time to place one, and feeds won't need stopping."
+    }
+   ],
+   "cases": [
+    {
+     "title": "When to open the tap",
+     "stem": "Role 3, hour 14. A 29-year-old, 80 kg, had a damage control laparotomy after a blast. Bowel was resected and left in discontinuity. Intubated. MAP 58. Norepinephrine has doubled in the last hour.",
+     "qa": [
+      [
+       "Start tube feeds now?",
+       "No. There are three reasons: low MAP, rising pressors, and bowel that isn't connected."
+      ],
+      [
+       "What's the danger?",
+       "Feeding a gut with poor blood flow can lead to bowel necrosis."
+      ],
+      [
+       "What can you set up now?",
+       "Ask the surgeon to place a nasojejunal tube at the next laparotomy, and call a dietitian."
+      ],
+      [
+       "Hour 40: bowel rejoined, MAP 74, norepinephrine off. What now?",
+       "Confirm the tube by X-ray, then start at 20 mL/h."
+      ],
+      [
+       "The abdomen is still open. How fast do you go up?",
+       "Stay at 20–30 mL/h for 24 hours, then advance if tolerated."
+      ],
+      [
+       "What's a sensible calorie goal this week?",
+       "JTS 2016 says 20–25 kcal/kg/day if ventilated over 72 hours. Newer guidance accepts 12–25. There's no rush to hit the top."
+      ]
+     ]
+    },
+    {
+     "title": "The flight list",
+     "stem": "Two intubated casualties leave on the same flight in 9 hours. One has nasogastric feeds at 60 mL/h. The other has a tube placed in the jejunum at laparotomy, also at 60 mL/h.",
+     "qa": [
+      [
+       "What do you do with the stomach feeds?",
+       "Stop them 6 hours before transfer."
+      ],
+      [
+       "And the jejunal feeds?",
+       "They can keep running, if the tip is confirmed past the ligament of Treitz."
+      ],
+      [
+       "How do you confirm it?",
+       "Abdominal X-ray within 12 hours of the move."
+      ],
+      [
+       "How do you position both of them?",
+       "Head up over 30°. If the spine isn't cleared, tilt the whole bed."
+      ],
+      [
+       "What goes in the handover?",
+       "Tube type and depth, X-ray time, rate, last residual, last bowel movement, and any insulin running."
+      ],
+      [
+       "Why mention the insulin?",
+       "Feeds off with insulin still running means a low glucose. Recheck it."
+      ]
+     ]
+    },
+    {
+     "title": "The belly gets bigger",
+     "stem": "Day 3. A 40-year-old with 35% burns has been fed at 60 mL/h. Sepsis starts. Norepinephrine is back on and rising. The belly is tense and the last bowel movement was 4 days ago.",
+     "qa": [
+      [
+       "What do you do first?",
+       "Stop the feed."
+      ],
+      [
+       "What are you worried about?",
+       "Bowel ischemia and abdominal compartment syndrome."
+      ],
+      [
+       "What do you check?",
+       "Exam, lactate, blood gas, bladder pressure, and CT if stable and available."
+      ],
+      [
+       "Could it just be constipation?",
+       "It may add to it, but that's a diagnosis for after you've ruled out the dangerous ones."
+      ],
+      [
+       "Should a bowel regimen have started earlier?",
+       "Yes. Opioids and immobility make constipation likely. Act at 48 hours without a bowel movement."
+      ],
+      [
+       "Someone suggests high-dose vitamin C. Your answer?",
+       "No. A 2026 burn trial of high-dose IV vitamin C stopped early, with more deaths in the vitamin C group."
+      ]
+     ]
+    },
+    {
+     "title": "The hungry detainee",
+     "stem": "A detainee in your care has a femur fracture and has hardly eaten for two weeks. Very thin, awake, stable, and wants food. Your team is keen to catch up on calories fast.",
+     "qa": [
+      [
+       "What's the risk?",
+       "Refeeding syndrome, in the first 5 days of eating again."
+      ],
+      [
+       "What falls in the blood?",
+       "Phosphate, potassium and magnesium."
+      ],
+      [
+       "What do you do before feeding?",
+       "Give thiamine, check and replace electrolytes, and get a baseline weight."
+      ],
+      [
+       "How do you start?",
+       "Low and slow. One review suggests 10–15 kcal/kg/day if risk is high. Get a dietitian or ICU on the phone."
+      ],
+      [
+       "Mouth or tube?",
+       "Mouth. They're awake and can eat."
+      ],
+      [
+       "What do you watch for?",
+       "Falling electrolytes, arrhythmia, swelling, breathlessness, weakness and confusion."
+      ]
+     ]
+    }
+   ],
+   "mindmap": [
+    "# Nutrition Support",
+    "## Safe to feed?",
+    "- Out of shock",
+    "- MAP over 60",
+    "- Pressors not rising",
+    "- Gut connected, no leak",
+    "## Start",
+    "- Within 48 h",
+    "- 20 mL/h",
+    "- Up 20 every 6–8 h",
+    "- Burn, head: every 4 h",
+    "## Tube",
+    "- Jejunal if laparotomy",
+    "- Stomach is acceptable",
+    "- Confirm by X-ray",
+    "- Flush 20 mL every 2 h",
+    "## Flights",
+    "- Stomach: stop 6 h before",
+    "- Jejunal: keep going",
+    "- X-ray within 12 h",
+    "## Trouble",
+    "- Residual: 500 mL limit",
+    "- Swelling on pressors: stop",
+    "- Severe: bladder pressure",
+    "- No stool 48 h: treat",
+    "## New since 2016",
+    "- No glutamine",
+    "- Lower calories week 1",
+    "- Care with protein in AKI",
+    "- No high-dose vitamin C",
+    "## Refeeding",
+    "- Low phosphate",
+    "- Thiamine first",
+    "- Start low",
+    "## 🍁 Canada",
+    "- Start 24–48 h",
+    "- X-ray every tube",
+    "- Metoclopramide: less often"
+   ]
+  }
+ ]
+}
